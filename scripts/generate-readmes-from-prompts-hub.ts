@@ -54,21 +54,21 @@ function promptsCountFloor(total: number): number {
 
 const SUPPORTED_LANGUAGES: LanguageConfig[] = [
   { code: "en", name: "English", readmeFileName: "README.md" },
-  { code: "zh", name: "简体中文", readmeFileName: "README_zh.md" },
-  { code: "zh-TW", name: "繁體中文", readmeFileName: "README_zh-TW.md" },
-  { code: "ja-JP", name: "日本語", readmeFileName: "README_ja-JP.md" },
-  { code: "ko-KR", name: "한국어", readmeFileName: "README_ko-KR.md" },
-  { code: "th-TH", name: "ไทย", readmeFileName: "README_th-TH.md" },
-  { code: "vi-VN", name: "Tiếng Việt", readmeFileName: "README_vi-VN.md" },
-  { code: "hi-IN", name: "हिन्दी", readmeFileName: "README_hi-IN.md" },
-  { code: "es-ES", name: "Español", readmeFileName: "README_es-ES.md" },
-  { code: "es-419", name: "Español (Latinoamérica)", readmeFileName: "README_es-419.md" },
-  { code: "de-DE", name: "Deutsch", readmeFileName: "README_de-DE.md" },
-  { code: "fr-FR", name: "Français", readmeFileName: "README_fr-FR.md" },
-  { code: "it-IT", name: "Italiano", readmeFileName: "README_it-IT.md" },
-  { code: "pt-BR", name: "Português (Brasil)", readmeFileName: "README_pt-BR.md" },
-  { code: "pt-PT", name: "Português", readmeFileName: "README_pt-PT.md" },
-  { code: "tr-TR", name: "Türkçe", readmeFileName: "README_tr-TR.md" },
+  { code: "zh", name: "简体中文", readmeFileName: "i18n/README_zh.md" },
+  { code: "zh-TW", name: "繁體中文", readmeFileName: "i18n/README_zh-TW.md" },
+  { code: "ja-JP", name: "日本語", readmeFileName: "i18n/README_ja-JP.md" },
+  { code: "ko-KR", name: "한국어", readmeFileName: "i18n/README_ko-KR.md" },
+  { code: "th-TH", name: "ไทย", readmeFileName: "i18n/README_th-TH.md" },
+  { code: "vi-VN", name: "Tiếng Việt", readmeFileName: "i18n/README_vi-VN.md" },
+  { code: "hi-IN", name: "हिन्दी", readmeFileName: "i18n/README_hi-IN.md" },
+  { code: "es-ES", name: "Español", readmeFileName: "i18n/README_es-ES.md" },
+  { code: "es-419", name: "Español (Latinoamérica)", readmeFileName: "i18n/README_es-419.md" },
+  { code: "de-DE", name: "Deutsch", readmeFileName: "i18n/README_de-DE.md" },
+  { code: "fr-FR", name: "Français", readmeFileName: "i18n/README_fr-FR.md" },
+  { code: "it-IT", name: "Italiano", readmeFileName: "i18n/README_it-IT.md" },
+  { code: "pt-BR", name: "Português (Brasil)", readmeFileName: "i18n/README_pt-BR.md" },
+  { code: "pt-PT", name: "Português", readmeFileName: "i18n/README_pt-PT.md" },
+  { code: "tr-TR", name: "Türkçe", readmeFileName: "i18n/README_tr-TR.md" },
 ];
 
 const CATEGORY_GROUPS: CategoryGroup[] = [
@@ -360,7 +360,7 @@ function generateLanguageNavigation(currentLocale: string): string {
     const color = isCurrent ? "brightgreen" : "lightgrey";
     const text = isCurrent ? "Current" : "Click%20to%20View";
     const safeName = encodeURIComponent(lang.name);
-    return `[![${lang.name}](https://img.shields.io/badge/${safeName}-${text}-${color})](${lang.readmeFileName})`;
+    return `[![${lang.name}](https://img.shields.io/badge/${safeName}-${text}-${color})](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/blob/main/${lang.readmeFileName})`;
   });
 
   return `${badges.join(" ")}\n\n---\n\n`;
@@ -667,6 +667,7 @@ async function main() {
     const prompts = readPrompts(lang.code);
     const markdown = generateMarkdown(lang.code, prompts);
     const outputPath = path.join(REPO_ROOT, lang.readmeFileName);
+    fs.mkdirSync(path.dirname(outputPath), { recursive: true });
     fs.writeFileSync(outputPath, markdown, "utf-8");
     console.log(`Updated ${lang.readmeFileName} with ${prompts.length} prompts`);
   }

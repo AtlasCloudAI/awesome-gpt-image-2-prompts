@@ -1,5 +1,5 @@
 
-# 🚀 Tuyển tập GPT Image 2 Prompts
+# 🚀 शानदार GPT Image 2 प्रॉम्पट्स
 
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
@@ -7,9 +7,9 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](docs/CONTRIBUTING.md)
 [![Prompts](https://img.shields.io/badge/prompts-1100%2B-blue.svg)](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
 
-> 🎨 Bộ sưu tập các câu lệnh sáng tạo cho OpenAI GPT Image 2 — with **real previews generated via Atlas Cloud**.
+> 🎨 OpenAI GPT Image 2 के लिए रचनात्मक प्रॉम्पट्स का संग्रह — with **real previews generated via Atlas Cloud**.
 
-> ⚠️ **Thông báo bản quyền**: Tất cả các câu lệnh được thu thập từ cộng đồng cho mục đích giáo dục. Nếu bạn tin rằng bất kỳ nội dung nào vi phạm quyền của bạn, vui lòng [mở một issue](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=bug-report.yml) và chúng tôi sẽ xóa nó ngay lập tức.
+> ⚠️ **कॉपीराइट सूचना**: सभी प्रॉम्पट्स शैक्षिक उद्देश्यों के लिए समुदाय से एकत्र किए गए हैं। यदि आपको लगता है कि कोई सामग्री आपके अधिकारों का उल्लंघन करती है, तो कृपया [एक समस्या खोलें](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=bug-report.yml) और हम इसे तुरंत हटा देंगे।
 
 ### 🧩 Supported Models
 
@@ -28,94 +28,94 @@
 
 ---
 
-[![English](https://img.shields.io/badge/English-Click%20to%20View-lightgrey)](README.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Click%20to%20View-lightgrey)](README_zh.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-Click%20to%20View-lightgrey)](README_zh-TW.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-Click%20to%20View-lightgrey)](README_ja-JP.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-Click%20to%20View-lightgrey)](README_ko-KR.md) [![ไทย](https://img.shields.io/badge/%E0%B9%84%E0%B8%97%E0%B8%A2-Click%20to%20View-lightgrey)](README_th-TH.md) [![Tiếng Việt](https://img.shields.io/badge/Ti%E1%BA%BFng%20Vi%E1%BB%87t-Current-brightgreen)](README_vi-VN.md) [![हिन्दी](https://img.shields.io/badge/%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80-Click%20to%20View-lightgrey)](README_hi-IN.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-Click%20to%20View-lightgrey)](README_es-ES.md) [![Español (Latinoamérica)](https://img.shields.io/badge/Espa%C3%B1ol%20(Latinoam%C3%A9rica)-Click%20to%20View-lightgrey)](README_es-419.md) [![Deutsch](https://img.shields.io/badge/Deutsch-Click%20to%20View-lightgrey)](README_de-DE.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-Click%20to%20View-lightgrey)](README_fr-FR.md) [![Italiano](https://img.shields.io/badge/Italiano-Click%20to%20View-lightgrey)](README_it-IT.md) [![Português (Brasil)](https://img.shields.io/badge/Portugu%C3%AAs%20(Brasil)-Click%20to%20View-lightgrey)](README_pt-BR.md) [![Português](https://img.shields.io/badge/Portugu%C3%AAs-Click%20to%20View-lightgrey)](README_pt-PT.md) [![Türkçe](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-Click%20to%20View-lightgrey)](README_tr-TR.md)
+[![English](https://img.shields.io/badge/English-Click%20to%20View-lightgrey)](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/blob/main/README.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Click%20to%20View-lightgrey)](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/blob/main/i18n/README_zh.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-Click%20to%20View-lightgrey)](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/blob/main/i18n/README_zh-TW.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-Click%20to%20View-lightgrey)](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/blob/main/i18n/README_ja-JP.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-Click%20to%20View-lightgrey)](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/blob/main/i18n/README_ko-KR.md) [![ไทย](https://img.shields.io/badge/%E0%B9%84%E0%B8%97%E0%B8%A2-Click%20to%20View-lightgrey)](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/blob/main/i18n/README_th-TH.md) [![Tiếng Việt](https://img.shields.io/badge/Ti%E1%BA%BFng%20Vi%E1%BB%87t-Click%20to%20View-lightgrey)](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/blob/main/i18n/README_vi-VN.md) [![हिन्दी](https://img.shields.io/badge/%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80-Current-brightgreen)](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/blob/main/i18n/README_hi-IN.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-Click%20to%20View-lightgrey)](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/blob/main/i18n/README_es-ES.md) [![Español (Latinoamérica)](https://img.shields.io/badge/Espa%C3%B1ol%20(Latinoam%C3%A9rica)-Click%20to%20View-lightgrey)](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/blob/main/i18n/README_es-419.md) [![Deutsch](https://img.shields.io/badge/Deutsch-Click%20to%20View-lightgrey)](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/blob/main/i18n/README_de-DE.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-Click%20to%20View-lightgrey)](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/blob/main/i18n/README_fr-FR.md) [![Italiano](https://img.shields.io/badge/Italiano-Click%20to%20View-lightgrey)](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/blob/main/i18n/README_it-IT.md) [![Português (Brasil)](https://img.shields.io/badge/Portugu%C3%AAs%20(Brasil)-Click%20to%20View-lightgrey)](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/blob/main/i18n/README_pt-BR.md) [![Português](https://img.shields.io/badge/Portugu%C3%AAs-Click%20to%20View-lightgrey)](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/blob/main/i18n/README_pt-PT.md) [![Türkçe](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-Click%20to%20View-lightgrey)](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/blob/main/i18n/README_tr-TR.md)
 
 ---
 
-## 🌐 Xem trong Thư viện Web
+## 🌐 वेब गैलरी में देखें
 
 <div align="center">
 
-**[👉 Duyệt trên Thư viện Atlas Cloud GPT Image 2](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 Atlas Cloud GPT Image 2 गैलरी ब्राउज़ करें](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
-**[Kham pha Atlas Cloud GPT Image Family](https://www.atlascloud.ai/models/media?utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[Atlas Cloud GPT Image Family dekhen](https://www.atlascloud.ai/models/media?utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 </div>
 
-Tại sao nên sử dụng thư viện của chúng tôi?
+हमारी गैलरी का उपयोग क्यों करें?
 
-| Feature | GitHub README | Thư viện atlascloud.ai |
+| Feature | GitHub README | atlascloud.ai गैलरी |
 |---------|--------------|---------------------|
-| 🎨 Bố cục trực quan | Danh sách tuyến tính | Lưới Masonry đẹp mắt |
-| 🔍 Tìm kiếm | Chỉ Ctrl+F | Tìm kiếm toàn văn với bộ lọc |
-| 🤖 Tạo bằng AI một cú nhấp | - | Tạo bằng AI một cú nhấp |
-| 📱 Di động | Cơ bản | Hoàn toàn phản hồi |
-| 🏷️ Danh mục | - | Duyệt theo danh mục |
+| 🎨 दृश्य लेआउट | रैखिक सूची | सुंदर Masonry ग्रिड |
+| 🔍 खोजें | केवल Ctrl+F | फ़िल्टर के साथ पूर्ण-पाठ खोज |
+| 🤖 AI एक-क्लिक जनरेशन | - | AI एक-क्लिक जनरेशन |
+| 📱 मोबाइल | बुनियादी | पूरी तरह से उत्तरदायी |
+| 🏷️ श्रेणियाँ | - | श्रेणी ब्राउज़िंग |
 
-### 🏷️ Duyệt theo danh mục
+### 🏷️ श्रेणी के अनुसार ब्राउज़ करें
 
 - **Use Cases**
-  - [Profile / Avatar](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=profile-avatar&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Social Media Post](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=social-media-post&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Infographic / Edu Visual](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=infographic-edu-visual&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [YouTube Thumbnail](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=youtube-thumbnail&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Comic / Storyboard](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=comic-storyboard&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Product Marketing](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=product-marketing&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [E-commerce Main Image](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=ecommerce-main-image&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Game Asset](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=game-asset&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Poster / Flyer](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=poster-flyer&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [App / Web Design](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=app-web-design&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Profile / Avatar](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=profile-avatar&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Social Media Post](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=social-media-post&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Infographic / Edu Visual](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=infographic-edu-visual&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [YouTube Thumbnail](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=youtube-thumbnail&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Comic / Storyboard](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=comic-storyboard&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Product Marketing](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=product-marketing&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [E-commerce Main Image](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=ecommerce-main-image&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Game Asset](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=game-asset&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Poster / Flyer](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=poster-flyer&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [App / Web Design](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=app-web-design&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
 - **Style**
-  - [Photography](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=photography&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Cinematic / Film Still](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=cinematic-film-still&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Anime / Manga](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=anime-manga&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Illustration](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=illustration&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Sketch / Line Art](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=sketch-line-art&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Comic / Graphic Novel](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=comic-graphic-novel&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [3D Render](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=3d-render&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Chibi / Q-Style](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=chibi-q-style&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Isometric](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=isometric&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Pixel Art](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=pixel-art&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Oil Painting](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=oil-painting&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Watercolor](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=watercolor&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Ink / Chinese Style](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=ink-chinese-style&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Retro / Vintage](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=retro-vintage&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Cyberpunk / Sci-Fi](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=cyberpunk-sci-fi&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Minimalism](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=minimalism&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Photography](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=photography&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Cinematic / Film Still](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=cinematic-film-still&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Anime / Manga](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=anime-manga&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Illustration](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=illustration&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Sketch / Line Art](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=sketch-line-art&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Comic / Graphic Novel](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=comic-graphic-novel&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [3D Render](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=3d-render&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Chibi / Q-Style](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=chibi-q-style&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Isometric](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=isometric&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Pixel Art](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=pixel-art&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Oil Painting](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=oil-painting&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Watercolor](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=watercolor&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Ink / Chinese Style](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=ink-chinese-style&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Retro / Vintage](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=retro-vintage&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Cyberpunk / Sci-Fi](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=cyberpunk-sci-fi&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Minimalism](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=minimalism&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
 - **Subjects**
-  - [Portrait / Selfie](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=portrait-selfie&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Influencer / Model](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=influencer-model&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Character](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=character&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Group / Couple](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=group-couple&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Product](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=product&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Food / Drink](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=food-drink&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Fashion Item](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=fashion-item&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Animal / Creature](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=animal-creature&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Vehicle](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=vehicle&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Architecture / Interior](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=architecture-interior&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Landscape / Nature](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=landscape-nature&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Cityscape / Street](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=cityscape-street&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Diagram / Chart](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=diagram-chart&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Text / Typography](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=text-typography&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
-  - [Abstract / Background](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&categories=abstract-background&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Portrait / Selfie](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=portrait-selfie&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Influencer / Model](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=influencer-model&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Character](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=character&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Group / Couple](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=group-couple&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Product](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=product&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Food / Drink](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=food-drink&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Fashion Item](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=fashion-item&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Animal / Creature](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=animal-creature&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Vehicle](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=vehicle&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Architecture / Interior](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=architecture-interior&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Landscape / Nature](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=landscape-nature&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Cityscape / Street](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=cityscape-street&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Diagram / Chart](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=diagram-chart&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Text / Typography](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=text-typography&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+  - [Abstract / Background](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&categories=abstract-background&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
 
 ---
 
 ## 📖 Contents
 
-- [🌐 Xem trong Thư viện Web](#-view-in-web-gallery)
-- [🤔 GPT Image 2 là gì?](#-what-is-gpt-image-2)
-- [📊 Thống kê](#-statistics)
-- [🔥 Câu lệnh nổi bật](#-featured-prompts)
-- [📋 Tất cả câu lệnh](#-all-prompts)
-- [🤝 Cách đóng góp](#-how-to-contribute)
-- [📄 Giấy phép](#-license)
-- [🙏 Lời cảm ơn](#-acknowledgements)
-- [⭐ Lịch sử sao](#-star-history)
+- [🌐 वेब गैलरी में देखें](#-view-in-web-gallery)
+- [🤔 GPT Image 2 क्या है?](#-what-is-gpt-image-2)
+- [📊 आंकड़े](#-statistics)
+- [🔥 विशेष प्रॉम्पट्स](#-featured-prompts)
+- [📋 सभी प्रॉम्पट्स](#-all-prompts)
+- [🤝 योगदान कैसे करें](#-how-to-contribute)
+- [📄 लाइसेंस](#-license)
+- [🙏 आभार](#-acknowledgements)
+- [⭐ स्टार इतिहास](#-star-history)
 
 ---
 
-## 🤔 GPT Image 2 là gì?
+## 🤔 GPT Image 2 क्या है?
 
 **GPT Image 2** (codename **"duct-tape"**) is OpenAI's next-generation image model. Community testing highlights a leap in these areas:
 
@@ -128,473 +128,473 @@ Tại sao nên sử dụng thư viện của chúng tôi?
 
 📚 **Learn More:** See community testing in our [report summary](docs/FAQ.md)
 
-### 🚀 Tích hợp Raycast
+### 🚀 Raycast एकीकरण
 
-Một số câu lệnh hỗ trợ **đối số động** sử dụng cú pháp [Raycast Snippets](https://raycast.com/help/snippets). Tìm huy hiệu 🚀 Raycast Friendly!
+कुछ प्रॉम्पट्स [Raycast Snippets](https://raycast.com/help/snippets) सिंटैक्स का उपयोग करके **गतिशील तर्क** का समर्थन करते हैं। 🚀 Raycast Friendly बैज देखें!
 
-**Ví dụ:**
+**उदाहरण:**
 ```
 A quote card with "{argument name="quote" default="Stay hungry, stay foolish"}"
 by {argument name="author" default="Steve Jobs"}
 ```
 
-Khi sử dụng trong Raycast, bạn có thể thay thế động các đối số để lặp lại nhanh chóng!
+Raycast में उपयोग करते समय, आप त्वरित पुनरावृत्ति के लिए तर्कों को गतिशील रूप से प्रतिस्थापित कर सकते हैं!
 
 ---
 
-## 📊 Thống kê
+## 📊 आंकड़े
 
 <div align="center">
 
-| Chỉ số | Số lượng |
+| मीट्रिक | गिनती |
 |--------|-------|
-| 📝 Tổng số câu lệnh | **1145** |
-| ⭐ Nổi bật | **6** |
-| 🔄 Cập nhật lần cuối | **lúc 11:15:17 UTC Thứ Hai, 15 tháng 6, 2026** |
+| 📝 कुल प्रॉम्पट्स | **1145** |
+| ⭐ विशेष | **6** |
+| 🔄 अंतिम अपडेट | **सोमवार, 15 जून 2026 को 11:19:04 am UTC बजे** |
 
 </div>
 
 ---
 
-## 🔥 Câu lệnh nổi bật
+## 🔥 विशेष प्रॉम्पट्स
 
-> ⭐ Được nhóm của chúng tôi chọn lọc thủ công vì chất lượng và sáng tạo xuất sắc
+> ⭐ असाधारण गुणवत्ता और रचनात्मकता के लिए हमारी टीम द्वारा हाथ से चुना गया
 
-### No. 1: Truyện Tranh 4 Khung Ấm Áp Về Cặp Vợ Chồng
+### No. 1: हार्दिक 4-पैनल विवाहित जोड़े की मंगा
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Featured](https://img.shields.io/badge/⭐-Featured-gold)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Lời nhắc này tạo ra một truyện tranh Nhật Bản bốn khung mềm mại, lãng mạn để kỷ niệm một cặp vợ chồng, lý tưởng cho bài đăng mạng xã hội, minh họa kỷ niệm, hoặc nghệ thuật manga theo chủ đề tình cảm.
+यह प्रॉम्प्ट एक विवाहित जोड़े का जश्न मनाते हुए एक नरम, रोमांटिक चार-पैनल जापानी कॉमिक बनाता है, जो सोशल पोस्ट, स्मारक चित्रण, या रिश्ते-थीम वाली मंगा कला के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 {"type":"4-panel romantic manga illustration","style":"clean hand-drawn anime line art with a warm beige and light brown monochrome palette, soft cream background, simple shading, cozy and gentle atmosphere, social media post aesthetic","format":"square 2x2 comic layout with thin brown panel borders","headline":{"text":"{argument name=\"headline text\" default=\"夫婦の日\"}","position":"top center","decorations":{"count":2,"items":["small heart on the left","small heart on the right"]}},"panels":[{"panel":1,"count":2,"scene":"standing portrait of a young couple","composition":"the man stands behind the woman with one hand on her shoulder, both looking calm and affectionate","characters":[{"role":"man","appearance":"messy light brown hair, glasses, cream hoodie, tall and slim"},{"role":"woman","appearance":"light brown hair in a loose low bun with strands framing the face, white long-sleeve shirt, warm brown sweater vest, shoulder bag strap visible"}],"text":["今日は","夫婦の日！"],"decorations":{"count":3,"items":["small heart","small heart","small heart"]}},{"panel":2,"count":2,"scene":"the couple sitting together indoors holding mugs and smiling at each other","characters":[{"role":"man","appearance":"same glasses and hoodie, holding a muted green mug"},{"role":"woman","appearance":"same hairstyle and outfit, holding a light mug"}],"speech_bubble":{"speaker":"man","text":"いつもありがとう。 一緒にいられることが、 いちばんの幸せだよ。"},"decorations":{"count":4,"items":["small sparkle","small sparkle","small dot cluster","small dot cluster"]}},{"panel":3,"count":2,"scene":"the couple cooking together in a kitchen, both stirring a pan on the stove","background":"simple shelves and potted plant in soft sketchy detail","characters":[{"role":"man","appearance":"same glasses and hoodie"},{"role":"woman","appearance":"same bun hairstyle and layered outfit"}],"speech_bubble":{"speaker":"man","text":"これからも、 笑い合って、支え合って、 一緒にいろんな景色を 見ていこうね。"}},{"panel":4,"count":2,"scene":"close affectionate embrace, the man kisses the woman on the forehead while holding her shoulder","characters":[{"role":"man","appearance":"same glasses and hoodie"},{"role":"woman","appearance":"same hair and outfit, leaning into him"}],"speech_bubble":{"speaker":"man","text":"大好きだよ。 これからも、 よろしくね！"},"decorations":{"count":3,"items":["small heart","small heart","small heart"]}}],"footer":{"text":"{argument name=\"footer text\" default=\"いつもそばにいてくれて、ありがとう。\"}","position":"bottom center","decorations":{"count":1,"items":["small heart"]}},"character_design":{"count":2,"items":[{"role":"husband","hair color":"{argument name=\"hair color\" default=\"light brown\"}","expression":"kind, gentle, affectionate"},{"role":"wife","hair color":"{argument name=\"hair color\" default=\"light brown\"}","expression":"soft smile, loving, slightly shy"}]},"rendering_notes":"keep all text handwritten in Japanese, use lots of white space, preserve a sweet commemorative mood for a couple's appreciation post, make the linework slightly loose and sketchlike rather than polished ink"}
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14492_1.jpg" width="700" alt="Truyện Tranh 4 Khung Ấm Áp Về Cặp Vợ Chồng - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14492_1.jpg" width="700" alt="हार्दिक 4-पैनल विवाहित जोड़े की मंगा - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [むく | AIアート× Threads](https://x.com/muku_sns)
-- **Nguồn:** [Twitter Post](https://x.com/muku_sns/status/2046932542998364645#reversed-1)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [むく | AIアート× Threads](https://x.com/muku_sns)
+- **स्रोत:** [Twitter Post](https://x.com/muku_sns/status/2046932542998364645#reversed-1)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14492&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14492&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 2: Tờ Sticker Mèo Đen Dễ Thương Phong Cách Nhật
+### No. 2: क्यूट ब्लैक किटन जापानी स्टिकर शीट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Featured](https://img.shields.io/badge/⭐-Featured-gold)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một tờ sticker 15 ô với hình mèo đen biểu cảm cùng các cụm từ tiếng Nhật, lý tưởng làm sticker chat, ý tưởng tem LINE, hoặc hình ảnh cho mạng xã hội.
+जापानी वाक्यांशों के साथ एक अभिव्यंजनात्मक काले बिल्ली के बच्चे की 15-पैनल स्टिकर-शैली शीट, चैट स्टिकर, लाइन स्टैम्प अवधारणाओं, या सोशल मीडिया दृश्यों के लिए आदर्श।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 {"type":"cute sticker sheet illustration","subject":{"species":"black kitten","style":"adorable chibi, soft painterly anime-cartoon look, big round amber-brown eyes, tiny muzzle, expressive ears, fluffy dark charcoal-black fur with warm brown highlights, thick clean outline"},"layout":{"background":"plain white","grid":{"rows":3,"columns":5,"count":15},"sections":[{"title":"01. ありがとう！","position":"row 1 col 1","count":1,"labels":["happy grateful pose with both paws clasped at chest, open smiling mouth, pink cherry blossom petals around the cat"]},{"title":"02. おつかれさま！","position":"row 1 col 2","count":1,"labels":["content relaxed cat holding a green mug with a paw-print emblem, eyes closed, small puff of steam, celebratory yellow accent lines"]},{"title":"03. 了解です！","position":"row 1 col 3","count":1,"labels":["upright kitten raising one paw in acknowledgment, bright attentive expression, yellow accent lines above"]},{"title":"04. ＯＫ！","position":"row 1 col 4","count":1,"labels":["winking kitten making an OK hand gesture with one paw, slight smile, yellow accent lines"]},{"title":"05. はーい！","position":"row 1 col 5","count":1,"labels":["excited kitten waving one paw high, open smiling mouth, yellow accent lines"]},{"title":"06. いいね！","position":"row 2 col 1","count":1,"labels":["winking kitten giving a thumbs-up, small pink heart beside it, yellow accent lines"]},{"title":"07. がんばる！","position":"row 2 col 2","count":1,"labels":["determined kitten with clenched paws and fierce eyes, surrounded by stylized orange flames"]},{"title":"08. なんとかなる！","position":"row 2 col 3","count":1,"labels":["confident serene kitten with eyes closed and chest slightly puffed out, pink blossoms floating around"]},{"title":"09. ごめんね…","position":"row 2 col 4","count":1,"labels":["apologetic sad kitten with paws held together at chest, droopy eyes, one blue sweat drop"]},{"title":"10. 待ってるね！","position":"row 2 col 5","count":1,"labels":["kitten peeking over a wooden ledge with both paws visible, expectant expression, small motion lines on both sides"]},{"title":"11. おやすみなさい","position":"row 3 col 1","count":1,"labels":["sleeping curled-up kitten on a pink cushion, blue ZZZ letters, crescent moon and small stars above"]},{"title":"12. いってきます！","position":"row 3 col 2","count":1,"labels":["rear view of kitten cheerfully walking away with one paw raised, wearing a green backpack with paw-print patch and small dangling charm, yellow accent lines"]},{"title":"13. ただいま！","position":"row 3 col 3","count":1,"labels":["front-facing kitten with both paws raised high, happy open smile, golden sparkle marks around it"]},{"title":"14. よろしくね！","position":"row 3 col 4","count":1,"labels":["polite seated kitten facing forward, gentle smile, yellow accent lines beside the head"]},{"title":"15. 大好き！","position":"row 3 col 5","count":1,"labels":["content kitten hugging a large pink heart, eyes closed, several small pink hearts floating around"]}],"spacing":"evenly spaced with generous white margins"},"rendering":{"quality":"high detail","lighting":"soft even studio lighting","color_palette":"black fur, warm brown eyes, pink hearts and blossoms, yellow accent marks, green accessories, minimal pastel decorations","mood":"friendly, wholesome, sticker-ready, messaging app pack","composition":"each sticker isolated and centered in its own cell with bold Japanese text above"}}
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14490_1.jpg" width="700" alt="Tờ Sticker Mèo Đen Dễ Thương Phong Cách Nhật - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14490_1.jpg" width="700" alt="क्यूट ब्लैक किटन जापानी स्टिकर शीट - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [むく | AIアート× Threads](https://x.com/muku_sns)
-- **Nguồn:** [Twitter Post](https://x.com/muku_sns/status/2046932542998364645#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [むく | AIアート× Threads](https://x.com/muku_sns)
+- **स्रोत:** [Twitter Post](https://x.com/muku_sns/status/2046932542998364645#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14490&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14490&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 3: Gợi ý Áp Phích Xếp Hạng Ẩm Thực Paris
+### No. 3: पेरिस फूड रैंकिंग पोस्टर प्रॉम्प्ट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Featured](https://img.shields.io/badge/⭐-Featured-gold)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một gợi ý đơn giản để tạo áp phích cho bảng xếp hạng ẩm thực thành phố, được thiết kế để sử dụng với GPT Image 2.
+एक शहर के भोजन रैंकिंग के लिए पोस्टर बनाने के लिए एक सरल प्रॉम्प्ट, जिसे जीपीटी इमेज 2 के साथ उपयोग के लिए डिज़ाइन किया गया है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Create a poster for a {argument name="city" default="Paris"} {argument name="topic" default="food"} ranking
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14370_1.jpg" width="700" alt="Gợi ý Áp Phích Xếp Hạng Ẩm Thực Paris - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14370_1.jpg" width="700" alt="पेरिस फूड रैंकिंग पोस्टर प्रॉम्प्ट - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [ToroJushiAi](https://x.com/ToroJushiAi)
-- **Nguồn:** [Twitter Post](https://x.com/ToroJushiAi/status/2046930310613332075)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [ToroJushiAi](https://x.com/ToroJushiAi)
+- **स्रोत:** [Twitter Post](https://x.com/ToroJushiAi/status/2046930310613332075)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14370&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14370&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 4: Chân Dung Chân Thực Trong Cửa Hàng Nhỏ Màu Nâu
+### No. 4: ब्राउन में कैंडिड बुटीक पोर्ट्रेट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Featured](https://img.shields.io/badge/⭐-Featured-gold)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Lời nhắc này tạo ra một bức ảnh lối sống dọc chân thực về một người phụ nữ trong không gian nội thất cửa hàng tông màu ấm, hữu ích cho hình ảnh biên tập thời trang, bán lẻ hoặc mạng xã hội.
+यह प्रॉम्प्ट एक गर्म-टोन वाली दुकान के इंटीरियर में एक महिला का यथार्थवादी ऊर्ध्वाधर लाइफस्टाइल फोटो जनरेट करता है, जो फैशन, रिटेल या सोशल मीडिया संपादकीय इमेजरी के लिए उपयोगी है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A candid, photorealistic vertical smartphone photo of a young East Asian woman standing in a warm-toned boutique or home fragrance shop, shot from a slightly high angle looking down at her upper body and torso. She has {argument name="hair color" default="dark brown to black"} hair tied back in a low ponytail with a few loose strands near the face, and she is holding a small creamy-white cup or candle jar close to her mouth with one hand. She wears a very fitted ribbed zip-front long-sleeve top in {argument name="outfit color" default="chocolate brown"}, partially unzipped, paired with matching high-waisted pants in the same brown tone for a monochrome look. Her pose is casual and slightly leaning, with the other arm relaxed behind her back, giving the image an off-guard lifestyle snapshot feeling. The store shelves around her are wooden and filled with many glass candle jars and small product containers, softly blurred in the background and along the left side of the frame. Use warm indoor ambient lighting, shallow depth of field, realistic skin texture, subtle highlights on the hair, natural hand pose, and a cozy artisanal retail atmosphere. Compose it as a tight mid-to-full body crop in portrait orientation, with the subject centered and the background angled diagonally to enhance the candid perspective. Photographic style: realistic, high-detail, soft bokeh, boutique shopping snapshot, 35mm lens look, natural color grading.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14630_1.jpg" width="700" alt="Chân Dung Chân Thực Trong Cửa Hàng Nhỏ Màu Nâu - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14630_1.jpg" width="700" alt="ब्राउन में कैंडिड बुटीक पोर्ट्रेट - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [浅野 美咲（Asano Misaki）](https://x.com/Asan0_Misaki)
-- **Nguồn:** [Twitter Post](https://x.com/Asan0_Misaki/status/2046904727674462560#reversed-2)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [浅野 美咲（Asano Misaki）](https://x.com/Asan0_Misaki)
+- **स्रोत:** [Twitter Post](https://x.com/Asan0_Misaki/status/2046904727674462560#reversed-2)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14630&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14630&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 5: Cuộc Đột Kích Xuyên Mái Nhà Cyberpunk
+### No. 5: साइबरपंक छत पर घुसपैठ छापा
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Featured](https://img.shields.io/badge/⭐-Featured-gold)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Gợi ý này tạo ra một cảnh hành động cyberpunk rộng và kịch tính về một đội chiến thuật năm người đang phá cửa trên một mái nhà mưa rơi với ánh đèn neon, lý tưởng cho nghệ thuật khái niệm khoa học viễn tưởng dystopian hoặc hình ảnh điện ảnh trong game.
+यह प्रॉम्प्ट बारिश वाली नीयन-रोशनी वाली छत पर एक दरवाजे में घुस रहे पांच-सदस्यीय सामरिक दल का एक नाटकीय विस्तृत साइबरपंक एक्शन दृश्य उत्पन्न करता है, जो डायस्टोपियन साइ-फाई कॉन्सेप्ट आर्ट या सिनेमाई गेम दृश्यों के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A cinematic cyberpunk night raid on a rain-soaked rooftop balcony in a dense futuristic megacity, viewed in a wide-angle shot from slightly behind and to the side of the squad. Five heavily armed tactical soldiers in black futuristic body armor and full helmets stack at a metal door on the far left: 1 soldier is actively breaching the door with one boot raised and bright orange sparks exploding outward, 1 soldier stands just behind aiming into the doorway, 1 soldier crouches low in the center with rifle ready, 1 soldier stands mid-right aiming across the balcony toward the city, and 1 soldier kneels in the right foreground behind the railing. The environment is packed with towering skyscrapers, elevated skybridges, distant traffic lanes, wet reflective metal surfaces, drifting steam, rain haze, and a deep blue-black stormy sky. Neon signage and giant billboards dominate the scene in magenta, cyan, violet, and electric blue, including visible signs reading "POCARI SWEAT" twice, "softsys", "DATA INC", "ROSE", "BARIKI", "2F", "KIROSHI", and multiple vertical Japanese and Chinese-style neon signs. Include 2 hovering flying vehicles in the mid-distance sky and countless illuminated windows receding into the background. The overall mood should feel gritty, moody, high-contrast, and slightly glitchy, with nostalgic old-school AI-art instability: some billboard portraits are malformed or partially censored by soft purple rectangular blocks, a few signs feel inconsistent, and fine architectural details subtly smear or repeat. Emphasize wet reflections, volumetric fog, sparks, rim lighting on the soldiers, dense urban depth, and a dramatic action-movie composition in the style of a dystopian sci-fi concept art keyframe.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14507_1.jpg" width="700" alt="Cuộc Đột Kích Xuyên Mái Nhà Cyberpunk - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14507_1.jpg" width="700" alt="साइबरपंक छत पर घुसपैठ छापा - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [AI東京にセクシーではない現るおじさんイラスト](https://x.com/AIgendora)
-- **Nguồn:** [Twitter Post](https://x.com/AIgendora/status/2046895274917077140#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [AI東京にセクシーではない現るおじさんイラスト](https://x.com/AIgendora)
+- **स्रोत:** [Twitter Post](https://x.com/AIgendora/status/2046895274917077140#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14507&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14507&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 6: Bảng So sánh Phong cách Thư pháp Trung Hoa
+### No. 6: चीनी कैलिग्राफी शैली तुलना पत्र
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Featured](https://img.shields.io/badge/⭐-Featured-gold)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một áp phích tham chiếu dọc thể hiện cùng một cụm từ tiếng Trung được thể hiện theo năm phong cách thư pháp nổi tiếng, hữu ích cho các bài kiểm tra typography, nghiên cứu thiết kế văn hóa và so sánh chữ viết bằng bút lông.
+एक ऊर्ध्वाधर रेफरेंस पोस्टर जो एक ही चीनी वाक्यांश को पाँच प्रसिद्ध कैलिग्राफी शैलियों में प्रस्तुत करता है, जो टाइपोग्राफी टेस्ट, सांस्कृतिक डिज़ाइन अध्ययन और ब्रश-स्क्रिप्ट तुलना के लिए उपयोगी है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 {"type":"Chinese calligraphy comparison sheet","subject":"the same five-character phrase written in five different historical calligraphy styles","phrase":"{argument name=\"calligraphy text\" default=\"视觉新时代\"}","canvas":{"orientation":"vertical poster","background":"warm off-white xuan paper texture with subtle fibers, light aging, and soft uneven tone"},"layout":{"structure":"5 horizontal rows separated by faint thin divider lines","row count":5,"left labels count":5,"seal count":5,"left labels":["王羲之","宋徽宗","赵孟頫","颜真卿","苏轼"],"rows":[{"position":"top row","style":"semi-cursive running script inspired by Wang Xizhi","main text":"视觉新时代","label":"王羲之","seal":"small red square seal at far right"},{"position":"second row","style":"slender elegant calligraphy inspired by Emperor Huizong's thin-gold script, with sharp angular strokes and airy spacing","main text":"视觉新时代","label":"宋徽宗","seal":"small red square seal at far right"},{"position":"third row","style":"refined regular-running script inspired by Zhao Mengfu","main text":"视觉新时代","label":"赵孟頫","seal":"small red square seal at far right"},{"position":"fourth row","style":"bold weighty regular script inspired by Yan Zhenqing","main text":"视觉新时代","label":"颜真卿","seal":"small red square seal at far right"},{"position":"bottom row","style":"expressive robust running script inspired by Su Shi","main text":"视觉新时代","label":"苏轼","seal":"small red square seal at far right"}],"left label design":"each row has one narrow vertical beige name plaque aligned on the far left with black Chinese characters","centerpiece":"large black brush-written phrase centered in each row"},"style":{"ink":"deep black sumi ink with visible dry-brush texture, feathering, pressure variation, and natural brushstroke taper","mood":"scholarly, experimental, museum-sheet presentation","composition":"clean spacious margins, balanced row spacing, flat front-facing scan or photographed document"},"quality":{"detail":"high-resolution, crisp brush textures, realistic paper grain","lighting":"soft even studio lighting with no harsh shadows"}}
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14448_1.jpg" width="700" alt="Bảng So sánh Phong cách Thư pháp Trung Hoa - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14448_1.jpg" width="700" alt="चीनी कैलिग्राफी शैली तुलना पत्र - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [-Zho-](https://x.com/ZHO_ZHO_ZHO)
-- **Nguồn:** [Twitter Post](https://x.com/ZHO_ZHO_ZHO/status/2046852355535274063#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [-Zho-](https://x.com/ZHO_ZHO_ZHO)
+- **स्रोत:** [Twitter Post](https://x.com/ZHO_ZHO_ZHO/status/2046852355535274063#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14448&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14448&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-## 📋 Tất cả câu lệnh
+## 📋 सभी प्रॉम्पट्स
 
-> 📝 Sắp xếp theo ngày xuất bản (mới nhất trước)
+> 📝 प्रकाशन तिथि के अनुसार क्रमबद्ध (नवीनतम पहले)
 
-### No. 1: Ảnh chụp màn hình website mô hình AI
+### No. 1: एआई मॉडल वेबसाइट स्क्रीनशॉट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một màn hình kỹ thuật số hiển thị nền tảng AI với nhiều mô hình và nội dung khác nhau.
+एक एआई प्लेटफॉर्म का डिजिटल प्रदर्शन जो विभिन्न मॉडल और सामग्री प्रदर्शित कर रहा है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 a computer screen showing a website with AI models and video thumbnails, vibrant colors, modern interface
 ```
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Choya](https://x.com/choyamymuna)
-- **Nguồn:** [Twitter Post](https://x.com/choyamymuna/status/2064988339296743515)
-- **Đã xuất bản:** 11 tháng 6, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Choya](https://x.com/choyamymuna)
+- **स्रोत:** [Twitter Post](https://x.com/choyamymuna/status/2064988339296743515)
+- **प्रकाशित:** 11 जून 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14699&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14699&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 2: Ảnh biên tập thời trang du lịch cao cấp trên vách đá
+### No. 2: लक्जरी यात्रा फैशन एडिटोरियल चट्टानी दृश्य
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một bức ảnh biên tập thời trang siêu thực về một phụ nữ đứng trên vách đá nhìn ra thiên đường nhiệt đới.
+एक चट्टानी किनारे पर एक महिला की अति-यथार्थवादी फैशन एडिटोरियल तस्वीर जो एक उष्णकटिबंधीय स्वर्ग को देख रही है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Ultra-realistic luxury travel fashion editorial photography featuring a sophisticated young woman seated naturally on a cliffside coastal pathway overlooking a stunning tropical paradise. She wears a flowing pastel yellow silk
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14700_0.jpg" width="600" alt="Ảnh biên tập thời trang du lịch cao cấp trên vách đá - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14700_0.jpg" width="600" alt="लक्जरी यात्रा फैशन एडिटोरियल चट्टानी दृश्य - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14700_1.jpg" width="600" alt="Ảnh biên tập thời trang du lịch cao cấp trên vách đá - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14700_1.jpg" width="600" alt="लक्जरी यात्रा फैशन एडिटोरियल चट्टानी दृश्य - Image 2">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Shahid Wani](https://x.com/meng_dagg695)
-- **Nguồn:** [Twitter Post](https://x.com/meng_dagg695/status/2064987513513808059)
-- **Đã xuất bản:** 11 tháng 6, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Shahid Wani](https://x.com/meng_dagg695)
+- **स्रोत:** [Twitter Post](https://x.com/meng_dagg695/status/2064987513513808059)
+- **प्रकाशित:** 11 जून 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14700&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14700&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 3: Ảnh chụp màn hình website mô hình AI
+### No. 3: एआई मॉडल वेबसाइट स्क्रीनशॉट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một màn hình kỹ thuật số hiển thị nền tảng AI với nhiều mô hình và nội dung khác nhau.
+एक एआई प्लेटफॉर्म का डिजिटल प्रदर्शन जो विभिन्न मॉडल और सामग्री प्रदर्शित कर रहा है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 An ancient, towering tree with massive twisted roots stands at the center of a lush mystical landscape, its roots curling into a
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14699_0.jpg" width="600" alt="Ảnh chụp màn hình website mô hình AI - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14699_0.jpg" width="600" alt="एआई मॉडल वेबसाइट स्क्रीनशॉट - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14699_1.jpg" width="600" alt="Ảnh chụp màn hình website mô hình AI - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14699_1.jpg" width="600" alt="एआई मॉडल वेबसाइट स्क्रीनशॉट - Image 2">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [PromptLab](https://x.com/iamaiistudio)
-- **Nguồn:** [Twitter Post](https://x.com/iamaiistudio/status/2064605486180335893)
-- **Đã xuất bản:** 10 tháng 6, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [PromptLab](https://x.com/iamaiistudio)
+- **स्रोत:** [Twitter Post](https://x.com/iamaiistudio/status/2064605486180335893)
+- **प्रकाशित:** 10 जून 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14699&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14699&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 4: Ảnh biên tập thời trang du lịch cao cấp trên vách đá
+### No. 4: लक्जरी यात्रा फैशन एडिटोरियल चट्टानी दृश्य
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một bức ảnh biên tập thời trang siêu thực về một phụ nữ đứng trên vách đá nhìn ra thiên đường nhiệt đới.
+एक चट्टानी किनारे पर एक महिला की अति-यथार्थवादी फैशन एडिटोरियल तस्वीर जो एक उष्णकटिबंधीय स्वर्ग को देख रही है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Use my uploaded image as a STRICT facial reference with absolute identity preservation. Maintain my exact facial structure, eyes, nose, lips, hairstyle, skin tone, facial proportions
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14700_0.jpg" width="600" alt="Ảnh biên tập thời trang du lịch cao cấp trên vách đá - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14700_0.jpg" width="600" alt="लक्जरी यात्रा फैशन एडिटोरियल चट्टानी दृश्य - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14700_1.jpg" width="600" alt="Ảnh biên tập thời trang du lịch cao cấp trên vách đá - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14700_1.jpg" width="600" alt="लक्जरी यात्रा फैशन एडिटोरियल चट्टानी दृश्य - Image 2">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [𝐌](https://x.com/Strength04_X)
-- **Nguồn:** [Twitter Post](https://x.com/Strength04_X/status/2064600238254653836)
-- **Đã xuất bản:** 10 tháng 6, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [𝐌](https://x.com/Strength04_X)
+- **स्रोत:** [Twitter Post](https://x.com/Strength04_X/status/2064600238254653836)
+- **प्रकाशित:** 10 जून 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14700&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14700&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 5: Ảnh Tự Sướng Trong Gương với Trang Phục Truyền Thống
+### No. 5: पारंपरिक पोशाक में दर्पण सेल्फी
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một gợi ý để tạo hình ảnh một phụ nữ mặc Shalwar Kameez chụp ảnh tự sướng trong gương bằng iPhone.
+शलवार कमीज पहने एक महिला की आईफोन के साथ दर्पण सेल्फी लेती हुई छवि बनाने के लिए एक प्रॉम्प्ट।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A high-quality mirror selfie of a beautiful young woman with stylish, messy, high-volume long hair. She is holding a white iPhone 16 and giving a thumbs-up. She is wearing a traditional white Shalwar Kameez with a pink floral dupatta, modern
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14701_0.jpg" width="600" alt="Ảnh Tự Sướng Trong Gương với Trang Phục Truyền Thống - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14701_0.jpg" width="600" alt="पारंपरिक पोशाक में दर्पण सेल्फी - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Mahnoor Fatima](https://x.com/MahnoorAi12)
-- **Nguồn:** [Twitter Post](https://x.com/MahnoorAi12/status/2064597141604155427)
-- **Đã xuất bản:** 10 tháng 6, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Mahnoor Fatima](https://x.com/MahnoorAi12)
+- **स्रोत:** [Twitter Post](https://x.com/MahnoorAi12/status/2064597141604155427)
+- **प्रकाशित:** 10 जून 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14701&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14701&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 6: Chân Dung Điện Ảnh của Người Đàn Ông Phong Cách với Cây Ghita
+### No. 6: गिटार वाले स्टाइलिश व्यक्ति का सिनेमाई चित्र
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một bức chân dung siêu thực lấy cảm hứng từ thời trang xa xỉ và năng lượng ngôi sao nhạc rock.
+लक्ज़री फैशन और रॉकस्टार एनर्जी से प्रेरित अतियथार्थवादी चित्र।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Create a hyper-realistic cinematic portrait of an intense, stylish man with a guitar in hand, inspired by luxury fashion editorial aesthetics and rockstar energy.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14702_0.jpg" width="600" alt="Chân Dung Điện Ảnh của Người Đàn Ông Phong Cách với Cây Ghita - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14702_0.jpg" width="600" alt="गिटार वाले स्टाइलिश व्यक्ति का सिनेमाई चित्र - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14702_1.jpg" width="600" alt="Chân Dung Điện Ảnh của Người Đàn Ông Phong Cách với Cây Ghita - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14702_1.jpg" width="600" alt="गिटार वाले स्टाइलिश व्यक्ति का सिनेमाई चित्र - Image 2">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Sheikh Sharik 2.0](https://x.com/NoOneIsHere2603)
-- **Nguồn:** [Twitter Post](https://x.com/NoOneIsHere2603/status/2064596064087527636)
-- **Đã xuất bản:** 10 tháng 6, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Sheikh Sharik 2.0](https://x.com/NoOneIsHere2603)
+- **स्रोत:** [Twitter Post](https://x.com/NoOneIsHere2603/status/2064596064087527636)
+- **प्रकाशित:** 10 जून 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14702&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14702&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 7: Gợi Ý Áp Phích Thời trang Đường Phố Mùa Hè Cao Cấp
+### No. 7: लक्ज़री समर स्ट्रीटवियर फैशन पोस्टर प्रॉम्प्ट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một gợi ý để tạo áp phích thời trang đường phố cao cấp định hướng dọc với thẩm mỹ anime-hiện thực.
+एनिमे-यथार्थवादी सौंदर्यशास्त्र के साथ एक ऊर्ध्वाधर हाई-एंड स्ट्रीटवियर फैशन पोस्टर बनाने के लिए एक प्रॉम्प्ट।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Generate a vertical 4:5 high-end streetwear fashion poster featuring a "luxury summer streetwear ad" / "anime-realistic fashion poster" aesthetic.
@@ -602,169 +602,169 @@ Generate a vertical 4:5 high-end streetwear fashion poster featuring a "luxury s
 Vibe: [Character Vibe] (Sweet girl / Sophisticated cool woman / Cool & aloof /
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14703_0.jpg" width="600" alt="Gợi Ý Áp Phích Thời trang Đường Phố Mùa Hè Cao Cấp - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14703_0.jpg" width="600" alt="लक्ज़री समर स्ट्रीटवियर फैशन पोस्टर प्रॉम्प्ट - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Al-Shamus](https://x.com/im_shahid7)
-- **Nguồn:** [Twitter Post](https://x.com/im_shahid7/status/2064595181132034277)
-- **Đã xuất bản:** 10 tháng 6, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Al-Shamus](https://x.com/im_shahid7)
+- **स्रोत:** [Twitter Post](https://x.com/im_shahid7/status/2064595181132034277)
+- **प्रकाशित:** 10 जून 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14703&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14703&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 8: Chân Dung Thời Trang Trong Studio với Nền Xanh Coban
+### No. 8: कोबाल्ट ब्लू बैकग्राउंड के साथ स्टूडियो फैशन पोर्ट्रेट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một gợi ý cho một bức chân dung thời trang chuyên nghiệp có hình một phụ nữ mặc trang phục đường phố cao cấp trên nền màu xanh coban.
+कोबाल्ट नीले पृष्ठभूमि के खिलाफ लक्ज़री स्ट्रीटवियर पहने एक महिला का पेशेवर फैशन चित्र बनाने के लिए एक प्रॉम्प्ट।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Professional studio fashion portrait, cobalt blue background, beautiful Japanese/Korean woman, luxury streetwear, realistic skin texture, soft lighting, magazine-cover quality, shallow depth of field, premium editorial photography, ultra photorealistic.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14704_0.jpg" width="600" alt="Chân Dung Thời Trang Trong Studio với Nền Xanh Coban - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14704_0.jpg" width="600" alt="कोबाल्ट ब्लू बैकग्राउंड के साथ स्टूडियो फैशन पोर्ट्रेट - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14704_1.jpg" width="600" alt="Chân Dung Thời Trang Trong Studio với Nền Xanh Coban - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14704_1.jpg" width="600" alt="कोबाल्ट ब्लू बैकग्राउंड के साथ स्टूडियो फैशन पोर्ट्रेट - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14704_2.jpg" width="600" alt="Chân Dung Thời Trang Trong Studio với Nền Xanh Coban - Image 3">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14704_2.jpg" width="600" alt="कोबाल्ट ब्लू बैकग्राउंड के साथ स्टूडियो फैशन पोर्ट्रेट - Image 3">
 </div>
 
 ##### Image 4
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14704_3.jpg" width="600" alt="Chân Dung Thời Trang Trong Studio với Nền Xanh Coban - Image 4">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14704_3.jpg" width="600" alt="कोबाल्ट ब्लू बैकग्राउंड के साथ स्टूडियो फैशन पोर्ट्रेट - Image 4">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Arina Ai](https://x.com/Arina_hoqe)
-- **Nguồn:** [Twitter Post](https://x.com/Arina_hoqe/status/2064592065200275573)
-- **Đã xuất bản:** 10 tháng 6, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Arina Ai](https://x.com/Arina_hoqe)
+- **स्रोत:** [Twitter Post](https://x.com/Arina_hoqe/status/2064592065200275573)
+- **प्रकाशित:** 10 जून 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14704&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14704&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 9: Đồ Họa Thông Tin Tạp Chí Khoa Học về Giải Phẫu Não Người
+### No. 9: मानव मस्तिष्क की शारीरिक रचना का वैज्ञानिक जर्नल इन्फोग्राफिक
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một gợi ý để tạo áp phích đồ họa thông tin theo phong cách tạp chí khoa học tỷ lệ 16:9, chi tiết về giải phẫu não người.
+मानव मस्तिष्क की शारीरिक रचना का विवरण देने वाला 16:9 वैज्ञानिक जर्नल-शैली का इन्फोग्राफिक पोस्टर बनाने के लिए एक प्रॉम्प्ट।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A scientific journal style infographic poster in 16:9 horizontal format about the anatomy of the human brain, designed to look exactly like a premium academic publication plate
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14705_0.jpg" width="600" alt="Đồ Họa Thông Tin Tạp Chí Khoa Học về Giải Phẫu Não Người - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14705_0.jpg" width="600" alt="मानव मस्तिष्क की शारीरिक रचना का वैज्ञानिक जर्नल इन्फोग्राफिक - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Easy A.I.](https://x.com/92digitalartArt)
-- **Nguồn:** [Twitter Post](https://x.com/92digitalartArt/status/2064590417048358927)
-- **Đã xuất bản:** 10 tháng 6, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Easy A.I.](https://x.com/92digitalartArt)
+- **स्रोत:** [Twitter Post](https://x.com/92digitalartArt/status/2064590417048358927)
+- **प्रकाशित:** 10 जून 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14705&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14705&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 10: Gợi Ý Tượng Nhỏ Thể Thao Hiện Thực
+### No. 10: यथार्थवादी लघु खेल पुतला प्रॉम्प्ट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Gợi ý này biến một bức ảnh đã tải lên thành một bức tượng nhỏ đẳng cự hiện thực trong bộ trang phục thể thao đầy đủ.
+यह प्रॉम्प्ट एक अपलोड की गई तस्वीर को पूर्ण खेल परिधान में एक यथार्थवादी लघु सममितीय पुतले में बदल देता है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Turn [uploaded_photo] into a realistic miniature isometric figurine, full body, dressed in their famous sports
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14706_0.jpg" width="600" alt="Gợi Ý Tượng Nhỏ Thể Thao Hiện Thực - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14706_0.jpg" width="600" alt="यथार्थवादी लघु खेल पुतला प्रॉम्प्ट - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14706_1.jpg" width="600" alt="Gợi Ý Tượng Nhỏ Thể Thao Hiện Thực - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14706_1.jpg" width="600" alt="यथार्थवादी लघु खेल पुतला प्रॉम्प्ट - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14706_2.jpg" width="600" alt="Gợi Ý Tượng Nhỏ Thể Thao Hiện Thực - Image 3">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14706_2.jpg" width="600" alt="यथार्थवादी लघु खेल पुतला प्रॉम्प्ट - Image 3">
 </div>
 
 ##### Image 4
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14706_3.jpg" width="600" alt="Gợi Ý Tượng Nhỏ Thể Thao Hiện Thực - Image 4">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14706_3.jpg" width="600" alt="यथार्थवादी लघु खेल पुतला प्रॉम्प्ट - Image 4">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [PromptLab](https://x.com/iamaiistudio)
-- **Nguồn:** [Twitter Post](https://x.com/iamaiistudio/status/2064590233317061092)
-- **Đã xuất bản:** 10 tháng 6, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [PromptLab](https://x.com/iamaiistudio)
+- **स्रोत:** [Twitter Post](https://x.com/iamaiistudio/status/2064590233317061092)
+- **प्रकाशित:** 10 जून 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14706&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14706&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 11: Bố Cục Vui Tươi với Nét Vẽ Nguệch Ngoạc và Câu Chuyện Vi Mô
+### No. 11: डूडल और सूक्ष्म कहानी के साथ हर्षित रचना
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một gợi ý để tạo hình ảnh pha trộn chủ thể hiện thực với những nét vẽ nguệch ngoạc vui tươi và một câu chuyện ngầm tinh tế.
+एक छवि बनाने के लिए एक प्रॉम्प्ट जो एक यथार्थवादी विषय को चंचल हाथ से बने डूडल और एक सूक्ष्म कथा के साथ मिलाती है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Create a cheerful, creative composition that blends a realistic subject with playful hand-drawn doodles and a subtle micro-story.
@@ -776,352 +776,352 @@ Layout:
 - Invisible clean grid system
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://pbs.twimg.com/media/HKblgZQaoAAdrQK.jpg" width="600" alt="Bố Cục Vui Tươi với Nét Vẽ Nguệch Ngoạc và Câu Chuyện Vi Mô - Image 1">
+<img src="https://pbs.twimg.com/media/HKblgZQaoAAdrQK.jpg" width="600" alt="डूडल और सूक्ष्म कहानी के साथ हर्षित रचना - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://pbs.twimg.com/media/HKblgaeagAAbUlL.jpg" width="600" alt="Bố Cục Vui Tươi với Nét Vẽ Nguệch Ngoạc và Câu Chuyện Vi Mô - Image 2">
+<img src="https://pbs.twimg.com/media/HKblgaeagAAbUlL.jpg" width="600" alt="डूडल और सूक्ष्म कहानी के साथ हर्षित रचना - Image 2">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Oogie](https://x.com/oggii_0)
-- **Nguồn:** [Twitter Post](https://x.com/oggii_0/status/2064589838935015811)
-- **Đã xuất bản:** 10 tháng 6, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Oogie](https://x.com/oggii_0)
+- **स्रोत:** [Twitter Post](https://x.com/oggii_0/status/2064589838935015811)
+- **प्रकाशित:** 10 जून 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14707&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14707&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 12: Chân Dung Phong Cách Fujifilm Cổ Điển tại Quầy Báo
+### No. 12: अखबार की दुकान पर विंटेज फ़ूजीफिल्म पोर्ट्रेट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một gợi ý cho một bức chân dung phong cách Fujifilm cổ điển, bảo toàn các đặc điểm khuôn mặt với ánh sáng ấm và hạt phim.
+गर्म रोशनी और फिल्म ग्रेन के साथ चेहरे की विशेषताओं को संरक्षित करते हुए एक विंटेज फ़ूजीफिल्म-शैली का चित्र बनाने के लिए एक प्रॉम्प्ट।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Use the uploaded person as the only subject, strictly preserve real facial features and identity. Vintage Fujifilm film photography, strong film grain, old newspaper kiosk, coral pink flowers, warm golden-hour light, cinematic storytelling.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://pbs.twimg.com/media/HKblBXlbAAAfdnE.jpg" width="600" alt="Chân Dung Phong Cách Fujifilm Cổ Điển tại Quầy Báo - Image 1">
+<img src="https://pbs.twimg.com/media/HKblBXlbAAAfdnE.jpg" width="600" alt="अखबार की दुकान पर विंटेज फ़ूजीफिल्म पोर्ट्रेट - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://pbs.twimg.com/media/HKblBXcagAAdx08.jpg" width="600" alt="Chân Dung Phong Cách Fujifilm Cổ Điển tại Quầy Báo - Image 2">
+<img src="https://pbs.twimg.com/media/HKblBXcagAAdx08.jpg" width="600" alt="अखबार की दुकान पर विंटेज फ़ूजीफिल्म पोर्ट्रेट - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://pbs.twimg.com/media/HKblBX1aAAAOaTJ.jpg" width="600" alt="Chân Dung Phong Cách Fujifilm Cổ Điển tại Quầy Báo - Image 3">
+<img src="https://pbs.twimg.com/media/HKblBX1aAAAOaTJ.jpg" width="600" alt="अखबार की दुकान पर विंटेज फ़ूजीफिल्म पोर्ट्रेट - Image 3">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Ciri](https://x.com/Ciri_ai)
-- **Nguồn:** [Twitter Post](https://x.com/Ciri_ai/status/2064589308347195394)
-- **Đã xuất bản:** 10 tháng 6, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Ciri](https://x.com/Ciri_ai)
+- **स्रोत:** [Twitter Post](https://x.com/Ciri_ai/status/2064589308347195394)
+- **प्रकाशित:** 10 जून 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14708&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14708&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 13: Gợi Ý Áp Phích Phân Cảnh Đồ Họa Thông Tin của Họa Sĩ Vẽ Tranh Tường
+### No. 13: भित्ति चित्रकार इन्फोग्राफिक स्टोरीबोर्ड पोस्टर प्रॉम्प्ट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một gợi ý để tạo áp phích phân cảnh đồ họa thông tin 3D phong cách Pixar với màu sắc sống động và kiểu chữ sạch sẽ.
+ज्वलंत रंगों और साफ टाइपोग्राफी के साथ पिक्सर-शैली का 3डी इन्फोग्राफिक स्टोरीबोर्ड पोस्टर बनाने के लिए एक प्रॉम्प्ट।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Create a crisp, clean infographic storyboard poster for THE MURALIST. Wide 16:9 layout, white background, black borders, bold black typography, premium Pixar 3D stylized rendering, explosive vivid colors — electric cobalt blues, vibrant sunflower
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://pbs.twimg.com/media/HKbh9_4aYAA1DGa.jpg" width="600" alt="Gợi Ý Áp Phích Phân Cảnh Đồ Họa Thông Tin của Họa Sĩ Vẽ Tranh Tường - Image 1">
+<img src="https://pbs.twimg.com/media/HKbh9_4aYAA1DGa.jpg" width="600" alt="भित्ति चित्रकार इन्फोग्राफिक स्टोरीबोर्ड पोस्टर प्रॉम्प्ट - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [𝐌](https://x.com/Strength04_X)
-- **Nguồn:** [Twitter Post](https://x.com/Strength04_X/status/2064585959359058219)
-- **Đã xuất bản:** 10 tháng 6, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [𝐌](https://x.com/Strength04_X)
+- **स्रोत:** [Twitter Post](https://x.com/Strength04_X/status/2064585959359058219)
+- **प्रकाशित:** 10 जून 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14709&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14709&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 14: Gợi Ý Tạo Hình Ảnh Cầu Thủ Động
+### No. 14: गतिशील खिलाड़ी छवि निर्माण प्रॉम्प्ट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một gợi ý có cấu trúc để tạo hình ảnh một cầu thủ với sự tương đồng chính xác và tư thế năng động.
+सटीक समानता और गतिशील मुद्रा वाले एक खिलाड़ी की छवियाँ बनाने के लिए एक संरचित प्रॉम्प्ट।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 {"type": "image_generation_prompt", "subject": {"main_subject": "[PLAYER NAME]", "identity_preservation": "100% accurate facial features, hairstyle, body proportions and likeness", "pose": "Dynamic"}
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://pbs.twimg.com/media/HKbgsm_asAAa0b3.jpg" width="600" alt="Gợi Ý Tạo Hình Ảnh Cầu Thủ Động - Image 1">
+<img src="https://pbs.twimg.com/media/HKbgsm_asAAa0b3.jpg" width="600" alt="गतिशील खिलाड़ी छवि निर्माण प्रॉम्प्ट - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://pbs.twimg.com/media/HKbgskFbcAAUBfH.jpg" width="600" alt="Gợi Ý Tạo Hình Ảnh Cầu Thủ Động - Image 2">
+<img src="https://pbs.twimg.com/media/HKbgskFbcAAUBfH.jpg" width="600" alt="गतिशील खिलाड़ी छवि निर्माण प्रॉम्प्ट - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://pbs.twimg.com/media/HKbgsqLb0AAzkHS.jpg" width="600" alt="Gợi Ý Tạo Hình Ảnh Cầu Thủ Động - Image 3">
+<img src="https://pbs.twimg.com/media/HKbgsqLb0AAzkHS.jpg" width="600" alt="गतिशील खिलाड़ी छवि निर्माण प्रॉम्प्ट - Image 3">
 </div>
 
 ##### Image 4
 
 <div align="center">
-<img src="https://pbs.twimg.com/media/HKbgsy9aEAAiy6r.jpg" width="600" alt="Gợi Ý Tạo Hình Ảnh Cầu Thủ Động - Image 4">
+<img src="https://pbs.twimg.com/media/HKbgsy9aEAAiy6r.jpg" width="600" alt="गतिशील खिलाड़ी छवि निर्माण प्रॉम्प्ट - Image 4">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Saul Goodman](https://x.com/Goodmanprotocol)
-- **Nguồn:** [Twitter Post](https://x.com/Goodmanprotocol/status/2064584543135465882)
-- **Đã xuất bản:** 10 tháng 6, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Saul Goodman](https://x.com/Goodmanprotocol)
+- **स्रोत:** [Twitter Post](https://x.com/Goodmanprotocol/status/2064584543135465882)
+- **प्रकाशित:** 10 जून 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14710&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14710&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 15: Người phụ nữ phong cách băng qua vạch kẻ đường vào ban ngày
+### No. 15: दिन के उजाले में ज़ेबरा क्रॉसिंग पार करती स्टाइलिश महिला
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Hình ảnh một phụ nữ trẻ tự tin với mái tóc đen và đeo kính, mặc áo len đen và quần màu beige đang băng qua vạch kẻ đường.
+ज़ेबरा क्रॉसिंग पर काले स्वेटर और बेज ट्राउजर पहने काले बालों और चश्मे वाली एक आत्मविश्वासी युवा महिला की एक छवि।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A stylish young woman with long dark brown hair and round black glasses walks confidently across a wide zebra crossing in bright natural daylight. She wears a relaxed black oversized sweater tucked into high-waisted beige pleated trousers.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://pbs.twimg.com/media/HKbeeL0WQAAbk3J.jpg" width="600" alt="Người phụ nữ phong cách băng qua vạch kẻ đường vào ban ngày - Image 1">
+<img src="https://pbs.twimg.com/media/HKbeeL0WQAAbk3J.jpg" width="600" alt="दिन के उजाले में ज़ेबरा क्रॉसिंग पार करती स्टाइलिश महिला - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Mira](https://x.com/miratechtool)
-- **Nguồn:** [Twitter Post](https://x.com/miratechtool/status/2064582851287212249)
-- **Đã xuất bản:** 10 tháng 6, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Mira](https://x.com/miratechtool)
+- **स्रोत:** [Twitter Post](https://x.com/miratechtool/status/2064582851287212249)
+- **प्रकाशित:** 10 जून 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14711&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14711&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 16: Người Phụ Nữ và Alpaca Chụp Ảnh Tự Sướng Ngoài Trời Nắng
+### No. 16: अल्पाका के साथ धूप में बाहरी सेल्फी लेती महिला
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một gợi ý hình ảnh cho một bức ảnh tự sướng ngoài trời nắng có hình một phụ nữ với mái tóc bay trong gió và một con alpaca trắng mịn.
+हवा से उड़ते बालों और एक फूली हुई सफेद अल्पाका के साथ एक धूप वाली सेल्फी के लिए एक छवि प्रॉम्प्ट।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A bright, sunny outdoor selfie of a young woman with long, windblown reddish-brown hair and translucent framed sunglasses, standing next to a fluffy white alpaca. The alpaca is looking directly at the camera with a comical, slightly
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://pbs.twimg.com/media/HKbcsuxXkAAecSL.jpg" width="600" alt="Người Phụ Nữ và Alpaca Chụp Ảnh Tự Sướng Ngoài Trời Nắng - Image 1">
+<img src="https://pbs.twimg.com/media/HKbcsuxXkAAecSL.jpg" width="600" alt="अल्पाका के साथ धूप में बाहरी सेल्फी लेती महिला - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [yusra.](https://x.com/chatgptpaglu)
-- **Nguồn:** [Twitter Post](https://x.com/chatgptpaglu/status/2064580143704924197)
-- **Đã xuất bản:** 10 tháng 6, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [yusra.](https://x.com/chatgptpaglu)
+- **स्रोत:** [Twitter Post](https://x.com/chatgptpaglu/status/2064580143704924197)
+- **प्रकाशित:** 10 जून 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14712&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14712&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 17: Gợi Ý Chân Dung Thời Trang Studio Cao Cấp
+### No. 17: हाई-एंड स्टूडियो फैशन पोर्ट्रेट प्रॉम्प्ट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một gợi ý để tạo chân dung thời trang trong studio dựa trên ảnh tham chiếu với bố cục và cài đặt máy ảnh cụ thể.
+विशिष्ट कंपोजिशन और कैमरा सेटिंग्स के साथ एक संदर्भ फोटो के आधार पर स्टूडियो फैशन पोर्ट्रेट बनाने के लिए एक प्रॉम्प्ट।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Create a high-end studio fashion portrait inspired by the uploaded blue-background reference photograph. Recreate the original composition with matching framing, focal length feel, camera position, subject
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://pbs.twimg.com/media/HKbZ7OabQAA5PXn.jpg" width="600" alt="Gợi Ý Chân Dung Thời Trang Studio Cao Cấp - Image 1">
+<img src="https://pbs.twimg.com/media/HKbZ7OabQAA5PXn.jpg" width="600" alt="हाई-एंड स्टूडियो फैशन पोर्ट्रेट प्रॉम्प्ट - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://pbs.twimg.com/media/HKbZ7OEaYAAWwgf.jpg" width="600" alt="Gợi Ý Chân Dung Thời Trang Studio Cao Cấp - Image 2">
+<img src="https://pbs.twimg.com/media/HKbZ7OEaYAAWwgf.jpg" width="600" alt="हाई-एंड स्टूडियो फैशन पोर्ट्रेट प्रॉम्प्ट - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://pbs.twimg.com/media/HKbZ7RwaUAAhdxC.jpg" width="600" alt="Gợi Ý Chân Dung Thời Trang Studio Cao Cấp - Image 3">
+<img src="https://pbs.twimg.com/media/HKbZ7RwaUAAhdxC.jpg" width="600" alt="हाई-एंड स्टूडियो फैशन पोर्ट्रेट प्रॉम्प्ट - Image 3">
 </div>
 
 ##### Image 4
 
 <div align="center">
-<img src="https://pbs.twimg.com/media/HKbZ7RVbYAAfhQb.jpg" width="600" alt="Gợi Ý Chân Dung Thời Trang Studio Cao Cấp - Image 4">
+<img src="https://pbs.twimg.com/media/HKbZ7RVbYAAfhQb.jpg" width="600" alt="हाई-एंड स्टूडियो फैशन पोर्ट्रेट प्रॉम्प्ट - Image 4">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Johnn](https://x.com/john_my07)
-- **Nguồn:** [Twitter Post](https://x.com/john_my07/status/2064577095322554417)
-- **Đã xuất bản:** 10 tháng 6, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Johnn](https://x.com/john_my07)
+- **स्रोत:** [Twitter Post](https://x.com/john_my07/status/2064577095322554417)
+- **प्रकाशित:** 10 जून 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14713&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14713&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 18: Chân Dung Đường Phố Đô Thị Điện Ảnh Với Hiệu Ứng Mờ Chuyển Động
+### No. 18: सिनेमैटिक शहरी सड़क चित्रण गति धुंध के साथ
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một gợi ý tạo hình ảnh điện ảnh về một phụ nữ trẻ đứng yên giữa đám đông nhộn nhịp trên phố.
+एक सिनेमैटिक छवि के लिए एक प्रॉम्प्ट जिसमें एक युवा महिला एक व्यस्त शहरी भीड़ में स्थिर खड़ी है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Cinematic urban street portrait, a young woman with short tousled hair stands perfectly still amid a flowing crowd, calm
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://pbs.twimg.com/media/HKbYBfQbsAAzF7t.jpg" width="600" alt="Chân Dung Đường Phố Đô Thị Điện Ảnh Với Hiệu Ứng Mờ Chuyển Động - Image 1">
+<img src="https://pbs.twimg.com/media/HKbYBfQbsAAzF7t.jpg" width="600" alt="सिनेमैटिक शहरी सड़क चित्रण गति धुंध के साथ - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [PromptLab](https://x.com/iamaiistudio)
-- **Nguồn:** [Twitter Post](https://x.com/iamaiistudio/status/2064575130395943364)
-- **Đã xuất bản:** 10 tháng 6, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [PromptLab](https://x.com/iamaiistudio)
+- **स्रोत:** [Twitter Post](https://x.com/iamaiistudio/status/2064575130395943364)
+- **प्रकाशित:** 10 जून 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14714&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14714&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 19: Người Phụ Nữ Với Mái Tóc Đỏ Thẫm Và Nét Đẹp Thanh Thoát
+### No. 19: क्रिमसन बालों और अलौकिक विशेषताओं वाली महिला
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một gợi ý tạo hình ảnh mô tả một phụ nữ trẻ xinh đẹp với mái tóc dài màu đỏ thẫm, làn da trắng ngần như sứ và đôi mắt nâu hổ phách.
+एक छवि निर्माण प्रॉम्प्ट जो लंबे क्रिमसन बालों, पोर्सिलेन त्वचा और एम्बर-भूरी आंखों वाली एक सुंदर युवा महिला का वर्णन करता है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A breathtakingly beautiful young woman with long flowing wavy crimson-red hair, windswept and cascading over her bare shoulders. Porcelain glass skin, soft rosy cheeks, subtle gradient eye makeup with amber-brown eyes, soft pink-red lips, gentle ethereal
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://pbs.twimg.com/media/HKbVfSDbIAA0Ujg.jpg" width="600" alt="Người Phụ Nữ Với Mái Tóc Đỏ Thẫm Và Nét Đẹp Thanh Thoát - Image 1">
+<img src="https://pbs.twimg.com/media/HKbVfSDbIAA0Ujg.jpg" width="600" alt="क्रिमसन बालों और अलौकिक विशेषताओं वाली महिला - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Soaima](https://x.com/soaima70480)
-- **Nguồn:** [Twitter Post](https://x.com/soaima70480/status/2064572225420939580)
-- **Đã xuất bản:** 10 tháng 6, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Soaima](https://x.com/soaima70480)
+- **स्रोत:** [Twitter Post](https://x.com/soaima70480/status/2064572225420939580)
+- **प्रकाशित:** 10 जून 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14715&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14715&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 20: Quảng Cáo Apple Watch Ultra 3 - Kiên Định Chinh Phục Núi Đồi
+### No. 20: एप्पल वॉच अल्ट्रा 3 स्थिरता पर्वतारोहण विज्ञापन
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một gợi ý tạo hình ảnh cho quảng cáo cao cấp với hình ảnh vận động viên leo núi lúc bình minh, khung cảnh thiên nhiên hùng vĩ và kiểu chữ lớn được tích hợp.
+एक लक्जरी विज्ञापन के लिए एक छवि प्रॉम्प्ट जिसमें एक एथलीट सुबह के समय नाटकीय परिदृश्यों और एकीकृत विशाल टाइपोग्राफी के साथ एक पहाड़ पर चढ़ रहा है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 APPLE WATCH ULTRA 3
@@ -1134,209 +1134,209 @@ Massive typography word:
 An athlete climbing a mountain at dawn, luxury expedition atmosphere, dramatic landscapes, premium outdoor lifestyle advertising, giant typography integrated
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://pbs.twimg.com/media/HKbTT43bMAAFvCm.jpg" width="600" alt="Quảng Cáo Apple Watch Ultra 3 - Kiên Định Chinh Phục Núi Đồi - Image 1">
+<img src="https://pbs.twimg.com/media/HKbTT43bMAAFvCm.jpg" width="600" alt="एप्पल वॉच अल्ट्रा 3 स्थिरता पर्वतारोहण विज्ञापन - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://pbs.twimg.com/media/HKbTT4pbAAEgCp1.jpg" width="600" alt="Quảng Cáo Apple Watch Ultra 3 - Kiên Định Chinh Phục Núi Đồi - Image 2">
+<img src="https://pbs.twimg.com/media/HKbTT4pbAAEgCp1.jpg" width="600" alt="एप्पल वॉच अल्ट्रा 3 स्थिरता पर्वतारोहण विज्ञापन - Image 2">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Snow](https://x.com/iamrealsnow)
-- **Nguồn:** [Twitter Post](https://x.com/iamrealsnow/status/2064569826195259699)
-- **Đã xuất bản:** 10 tháng 6, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Snow](https://x.com/iamrealsnow)
+- **स्रोत:** [Twitter Post](https://x.com/iamrealsnow/status/2064569826195259699)
+- **प्रकाशित:** 10 जून 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14716&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14716&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 21: Thiết Kế Poster Biên Tập Phong Cách Y2K Streetwear
+### No. 21: वाई2के स्ट्रीटवियर एडिटोरियल पोस्टर डिज़ाइन
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một poster biên tập thời trang Y2K siêu hiện đại, hình ảnh một phụ nữ trẻ phong cách ngồi quay lưng trên chiếc ghế gỗ kiểu giữa thế kỷ 20.
+एक अति-आधुनिक वाई2के स्ट्रीटवियर एडिटोरियल पोस्टर जिसमें एक स्टाइलिश युवा महिला मिड-सेंचुरी लकड़ी की कुर्सी पर पीछे की ओर बैठी है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Ultra-modern Y2K streetwear editorial poster design featuring a stylish young woman seated backwards on a mid-century wooden chair, centered in the composition. She wears an oversized purple hoodie, relaxed black pants, and clean
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://pbs.twimg.com/media/HKbSAgWaoAIvxg_.jpg" width="600" alt="Thiết Kế Poster Biên Tập Phong Cách Y2K Streetwear - Image 1">
+<img src="https://pbs.twimg.com/media/HKbSAgWaoAIvxg_.jpg" width="600" alt="वाई2के स्ट्रीटवियर एडिटोरियल पोस्टर डिज़ाइन - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Shore Lyn](https://x.com/Shorelyn_)
-- **Nguồn:** [Twitter Post](https://x.com/Shorelyn_/status/2064568505366929781)
-- **Đã xuất bản:** 10 tháng 6, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Shore Lyn](https://x.com/Shorelyn_)
+- **स्रोत:** [Twitter Post](https://x.com/Shorelyn_/status/2064568505366929781)
+- **प्रकाशित:** 10 जून 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14717&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14717&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 22: Chú Gà Trống Đánh Thức Mặt Trời
+### No. 22: वह मुर्गा जिसने सूरज को उगाया
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một gợi ý tạo hình ảnh tỷ lệ 16:9 với thiết kế tiêu đề nhỏ gọn dựa trên câu chuyện thần thoại kỳ ảo trong trang trại.
+एक पौराणिक खेत-आधारित फंतासी पर आधारित कॉम्पैक्ट मास्टहेड डिज़ाइन के साथ 16:9 छवि बनाने के लिए एक प्रॉम्प्ट।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a table. TITLE: THE ROOSTER WHO STARTED THE SUN META LINE: mythic barnyard fantasy / ancient sunrise ritual / epic absurd comedy / 15-second dawn prophecy PRIORITY: dark
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://pbs.twimg.com/media/HKbRA60XAAAF-gb.jpg" width="600" alt="Chú Gà Trống Đánh Thức Mặt Trời - Image 1">
+<img src="https://pbs.twimg.com/media/HKbRA60XAAAF-gb.jpg" width="600" alt="वह मुर्गा जिसने सूरज को उगाया - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Pazuelo | Neural AI Insights](https://x.com/NeuralAIInsight)
-- **Nguồn:** [Twitter Post](https://x.com/NeuralAIInsight/status/2064568065631633672)
-- **Đã xuất bản:** 10 tháng 6, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Pazuelo | Neural AI Insights](https://x.com/NeuralAIInsight)
+- **स्रोत:** [Twitter Post](https://x.com/NeuralAIInsight/status/2064568065631633672)
+- **प्रकाशित:** 10 जून 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14718&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14718&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 23: Ảnh Tự Sướng Gương Nhìn Từ Trên Cao với Tư Thế Phóng Đại
+### No. 23: ओवरहेड मिरर सेल्फी अतिरंजित मुद्राओं के साथ
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một hướng dẫn kiểm tra tính nhất quán nhân vật và biểu cảm động trong một bức ảnh tự sướng qua gương từ góc nhìn từ trên xuống.
+एक ऊपर से नीचे के दृष्टिकोण से दर्पण सेल्फी में पात्र स्थिरता और गतिशील अभिव्यक्तियों का परीक्षण करने वाला एक प्रॉम्प्ट।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 {argument name="number of people" default="Three people"} in front of a mirror from a top perspective taking a group photo in {argument name="pose type" default="exaggerated poses"}.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14341_1.jpg" width="600" alt="Ảnh Tự Sướng Gương Nhìn Từ Trên Cao với Tư Thế Phóng Đại - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14341_1.jpg" width="600" alt="ओवरहेड मिरर सेल्फी अतिरंजित मुद्राओं के साथ - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [-Zho-](https://x.com/ZHO_ZHO_ZHO)
-- **Nguồn:** [Twitter Post](https://x.com/ZHO_ZHO_ZHO/status/2046921531322974390)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [-Zho-](https://x.com/ZHO_ZHO_ZHO)
+- **स्रोत:** [Twitter Post](https://x.com/ZHO_ZHO_ZHO/status/2046921531322974390)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14341&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14341&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 24: Chân dung Studio Đơn sắc Nâu Ngồi
+### No. 24: बैठी हुई भूरी मोनोक्रोम स्टूडियो पोर्ट्रेट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Prompt này tạo ra một chân dung thời trang trong nhà hiện thực như ảnh chụp của một phụ nữ ngồi mặc trang phục màu nâu phối hợp, phù hợp cho hình ảnh đời sống biên tập hoặc trang phục.
+यह प्रॉम्प्ट एक समन्वित भूरे परिधान में बैठी महिला का फोटोरियलिस्टिक इंडोर फैशन पोर्ट्रेट उत्पन्न करता है, जो संपादकीय लाइफस्टाइल या परिधान छवियों के लिए उपयुक्त है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A realistic studio portrait of a young East Asian woman seated on a simple black folding chair, framed from upper thighs to head in a vertical composition. She has {argument name="hair color" default="dark brown"} hair parted near the center and tied back into a low ponytail, with a few soft strands near the ears, small delicate earrings, fair smooth skin, and a calm neutral pose with her hands resting together between her knees. She wears a fitted ribbed zip-front crop top in {argument name="top color" default="deep chocolate brown"} with a pointed collar, three-quarter sleeves, and the zipper partly open to create a deep neckline, paired with high-waisted straight-leg pants in a matching {argument name="pants color" default="warm brown"}. The styling is monochrome brown-on-brown, with subtle fabric texture and natural body contours. The background is a soft off-white draped fabric backdrop with gentle folds, lit by diffused natural-looking window light for a clean, soft, editorial indoor look. Photorealistic, shallow depth of field, soft shadows, understated fashion portrait, minimal set, centered subject, relaxed seated posture, high detail skin and fabric texture.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14628_1.jpg" width="600" alt="Chân dung Studio Đơn sắc Nâu Ngồi - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14628_1.jpg" width="600" alt="बैठी हुई भूरी मोनोक्रोम स्टूडियो पोर्ट्रेट - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [浅野 美咲（Asano Misaki）](https://x.com/Asan0_Misaki)
-- **Nguồn:** [Twitter Post](https://x.com/Asan0_Misaki/status/2046904727674462560#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [浅野 美咲（Asano Misaki）](https://x.com/Asan0_Misaki)
+- **स्रोत:** [Twitter Post](https://x.com/Asan0_Misaki/status/2046904727674462560#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14628&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14628&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 25: Chân dung Hộp Trứng Trong Lối đi Siêu thị
+### No. 25: किराने की गलियारे में अंडे के डिब्बे का पोर्ट्रेट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Prompt này tạo ra một bức ảnh đời sống dọc hiện thực về một phụ nữ phong cách trong siêu thị đang cầm một hộp trứng mở với sáu quả, phù hợp cho hình ảnh mạng xã hội hoặc ảnh mua sắm kiểu biên tập.
+यह प्रॉम्प्ट एक स्टाइलिश महिला का किराने की दुकान में खुले छह अंडों के डिब्बे को पकड़े हुए एक यथार्थवादी लंबवत लाइफस्टाइल फोटो उत्पन्न करता है, जो सोशल मीडिया या संपादकीय-शैली की खरीदारी छवियों के लिए उपयुक्त है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A candid vertical smartphone photo of a {argument name="woman age" default="young adult"} woman shopping in a modern grocery store aisle at night, framed from upper thighs to head in a close, slightly wide-angle perspective. She is standing beside refrigerated produce shelves filled with colorful packaged vegetables and groceries, with glossy black shelving, bright store lighting, reflective surfaces, and soft bokeh in the background. She holds an open recycled cardboard egg carton toward the camera in her left hand, clearly showing 6 brown eggs inside. Her right hand is near a black shopping basket cart filled with groceries. She has long dark brown hair worn down, and her face is intentionally obscured by a large soft-edged rectangular blur block centered over the face. She wears a tight ribbed brown zip-front long-sleeve crop top with the zipper partly open at the chest, and matching high-waisted brown pants. The pose is casual and confident, with the carton presented as the focal prop. Realistic photography, flashless indoor lighting, shallow depth of field, detailed skin and fabric texture, natural reflections, high contrast, fashionable lifestyle aesthetic, subtle editorial feel, vertical 9:16 composition.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14629_1.jpg" width="600" alt="Chân dung Hộp Trứng Trong Lối đi Siêu thị - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14629_1.jpg" width="600" alt="किराने की गलियारे में अंडे के डिब्बे का पोर्ट्रेट - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [浅野 美咲（Asano Misaki）](https://x.com/Asan0_Misaki)
-- **Nguồn:** [Twitter Post](https://x.com/Asan0_Misaki/status/2046904727674462560#reversed-1)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [浅野 美咲（Asano Misaki）](https://x.com/Asan0_Misaki)
+- **स्रोत:** [Twitter Post](https://x.com/Asan0_Misaki/status/2046904727674462560#reversed-1)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14629&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14629&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 26: Trang Mẫu Manga Nhật Bản AI
+### No. 26: जापानी एआई मंगा डेमो पेज
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một trang manga anime bốn khung hoàn chỉnh cho thấy các nhân vật cô gái mèo phản ứng với lời thoại tiếng Nhật được thể hiện ấn tượng, lý tưởng để trình bày chất lượng văn bản truyện tranh AI.
+एक पॉलिश किया हुआ चार-पैनल एनीमे मंगा पेज जो कैटगर्ल पात्रों को प्रभावशाली रूप से प्रस्तुत जापानी संवाद पर प्रतिक्रिया देते हुए दिखाता है, एआई कॉमिक पाठ गुणवत्ता प्रदर्शित करने के लिए आदर्श।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 {
@@ -1412,756 +1412,756 @@ Một trang manga anime bốn khung hoàn chỉnh cho thấy các nhân vật c�
 }
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14471_1.jpg" width="600" alt="Trang Mẫu Manga Nhật Bản AI - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14471_1.jpg" width="600" alt="जापानी एआई मंगा डेमो पेज - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [芽乃葉-めいのは-](https://x.com/maynoha_maru)
-- **Nguồn:** [Twitter Post](https://x.com/maynoha_maru/status/2046902204670611919#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [芽乃葉-めいのは-](https://x.com/maynoha_maru)
+- **स्रोत:** [Twitter Post](https://x.com/maynoha_maru/status/2046902204670611919#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14471&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14471&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 27: Nữ Chiến Binh Kỳ Ảo Hoang Dã Cùng Sói
+### No. 27: वाइल्ड फंतासी वॉरियर विद वुल्फ
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Prompt này tạo ra một bức chân dung toàn thân điện ảnh về một nữ anh hùng fantasy với bộ giáp trang trí công phu, một ngọn giáo và một bạn sói đồng hành, lý tưởng cho nghệ thuật nhân vật hùng tráng và hình ảnh chính fantasy tối.
+यह प्रॉम्प्ट एक भव्य कवच, एक भाला और एक भेड़िया साथी के साथ एक सिनेमाई फुल-बॉडी फंतासी नायिका चित्र उत्पन्न करता है, जो एपिक कैरेक्टर आर्ट और डार्क फंतासी की-विजुअल्स के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A cinematic fantasy portrait of a fierce female warrior walking forward across a rugged, sunlit wilderness at golden hour, accompanied by 1 large wolf at her right side. She is the central full-body subject, tall and powerful, with long wind-whipped {argument name="hair color" default="deep copper red"} hair streaming dramatically to the left, and 1 ornate metallic feather-like headpiece at the side of her head. Her face is partially obscured or de-emphasized, keeping the focus on silhouette, hair, armor, and mood. She wears elaborate biomechanical-elven armor in pale ivory, silver, and muted champagne tones, highly detailed with filigree, engraved lines, layered plates, gemstone settings, delicate chainwork, and fitted feminine contours; the armor includes 1 sculpted breastplate, 2 armored pauldrons, 2 engraved bracers, 1 jeweled belt centerpiece, 2 thigh guards, and 2 intricately plated greaves. Flowing from the armor are torn translucent fabric panels and a long ember-red cape or veil that trails behind her in ribbons, catching the light like sparks. In her right hand she carries 1 tall ceremonial spear-staff with an ornate bladed head, dangling chains, and red gem accents. The wolf is lean, alert, and battle-adorned, wearing matching decorative harness armor with etched metallic details and red markings, moving in step beside her. The environment is an open rocky plain with distant hills or mountains, dry grasses, floating dust, and glowing particles throughout the scene. Use dramatic backlighting, warm amber sunlight, high contrast, shallow atmospheric haze, hyper-detailed textures, fantasy realism, epic dark-golden palette, dynamic motion in hair and cloth, and a majestic untamed mood in the style of a premium gpt-image-2 fantasy character key visual. No text, no logo, no watermark.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14616_1.jpg" width="600" alt="Nữ Chiến Binh Kỳ Ảo Hoang Dã Cùng Sói - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14616_1.jpg" width="600" alt="वाइल्ड फंतासी वॉरियर विद वुल्फ - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [𝗟𝗼𝗸𝗶𝘁𝗮 ▪︎ 𝗖𝗮𝗼𝘀 𝗖𝗿𝗲𝗮𝘁𝗶𝘃𝗼](https://x.com/Loky__86)
-- **Nguồn:** [Twitter Post](https://x.com/Loky__86/status/2046887873719267657#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [𝗟𝗼𝗸𝗶𝘁𝗮 ▪︎ 𝗖𝗮𝗼𝘀 𝗖𝗿𝗲𝗮𝘁𝗶𝘃𝗼](https://x.com/Loky__86)
+- **स्रोत:** [Twitter Post](https://x.com/Loky__86/status/2046887873719267657#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14616&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14616&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 28: Bóng Người Phụ Nữ Trong Tranh Sơn Thủy Mộng Mơ
+### No. 28: स्वप्निल शानशुई महिला सिल्हूट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Lời nhắc này tạo ra một tác phẩm nghệ thuật kỳ ảo dọc mang tính thơ ca, với đường nét hồ sơ nữ giới hòa quyện cùng các họa tiết tranh phong cảnh Trung Quốc, lý tưởng cho áp phích, bìa sách và tranh treo tường thanh lịch.
+यह प्रॉम्प्ट चीनी लैंडस्केप पेंटिंग मोटिफ्स के साथ मिश्रित एक महिला प्रोफ़ाइल की एक काव्यात्मक ऊर्ध्वाधर फंतासी कलाकृति उत्पन्न करता है, जो पोस्टर, बुक कवर और सुरुचिपूर्ण दीवार कला के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A dreamy East Asian ink-and-watercolor fantasy illustration of a woman's side-profile silhouette merged with a vast mountain landscape, in a vertical poster composition. Her flowing dark hair expands outward like swirling brushstrokes and mist, transforming into mountain ridges, clouds, and ornamental ink curls. Inside the silhouette and hair, depict an intricate classical Chinese shanshui world with layered blue-green peaks, soft waterfalls, drifting fog, and exactly 4 traditional pagodas nestled among the cliffs. Include exactly 4 white cranes flying through the upper left and center sky. Add blooming cherry blossom branches with pink flowers in exactly 5 main clusters distributed through the hair, shoulder, and lower body, with loose petals floating across the scene. Near the lower middle, place a single arched stone bridge over a calm river, and under it a tiny wooden boat with 1 lone figure. Use a warm golden sunlit sky on the upper right with pale peach and cream parchment tones, contrasting with cool teal, slate blue, and ink-black mountains. The woman's profile should face right, elegant and serene, with no facial details except the clean contour of forehead, nose, lips, neck, and shoulder. The overall style should feel like {argument name="art style" default="ethereal Chinese ink wash and watercolor"}, highly detailed, atmospheric, poetic, and surreal, with delicate linework, soft mist, luminous highlights, textured paper, and a balance of negative space and dense scenic detail. Add a vertical calligraphy inscription on the lower right reading {argument name="calligraphy text" default="山水如梦"}, plus 2 small red seal stamps beneath it. Main palette: {argument name="main color palette" default="teal blue, warm gold, cream, blush pink, and charcoal ink"}. Composition emphasis: {argument name="composition focus" default="woman silhouette formed by landscape and flowing hair"}. Mood: {argument name="mood" default="tranquil, majestic, romantic, dreamlike"}.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14437_1.jpg" width="600" alt="Bóng Người Phụ Nữ Trong Tranh Sơn Thủy Mộng Mơ - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14437_1.jpg" width="600" alt="स्वप्निल शानशुई महिला सिल्हूट - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [烁皓](https://x.com/eternityspring)
-- **Nguồn:** [Twitter Post](https://x.com/eternityspring/status/2046885457800450412#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [烁皓](https://x.com/eternityspring)
+- **स्रोत:** [Twitter Post](https://x.com/eternityspring/status/2046885457800450412#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14437&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14437&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 29: Nữ Hoàng Mùa Thu Lộng Lẫy Lúc Hoàng Hôn
+### No. 29: शानदार शरद ऋतु साम्राज्ञी सूर्यास्त में
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Lời nhắc này tạo ra một bức chân dung fantasy mùa thu rực cháy, nạm đá quý, phù hợp cho nghệ thuật trưng bày kịch tính và hình ảnh truyền thông xã hội có tác động mạnh.
+यह प्रॉम्प्ट एक भड़कीली, जवाहरात से जड़ी शरद ऋतु फ़ैंटेसी पोर्ट्रेट बनाता है जो नाटकीय प्रदर्शनी कला और उच्च प्रभाव वाले सोशल मीडिया विज़ुअल्स के लिए उपयुक्त है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A hyper-luxurious fantasy portrait of an elegant woman in side profile, centered slightly left, wearing an extravagant autumn headdress and robe made of red maple leaves, chrysanthemum-like flowers, gold filigree, gemstones, crystal pendants, and translucent stained-glass ornamentation. Her long dark hair falls over her shoulder, and her face is mostly obscured by shadow and angle, creating a mysterious, idealized look. Surround her with large sweeping circular frames and curved ribbons of transparent amber, ruby, and orange glass, embedded with faceted jewels and reflective crystal droplets. Fill the scene with exactly 9 clearly visible floating maple leaves drifting through the air. Set the background as a glowing mountain valley at sunset with the sun low on the horizon, warm golden rays, distant peaks, autumn forest, and a reflective river below. The entire image should be drenched in fiery orange, copper, gold, and scarlet tones, with extreme visual richness, dazzling highlights, dense layered detail, sparkling bokeh, cinematic backlighting, and an intentionally intense, eye-searing level of ornate beauty. Ultra-detailed, maximalist, ethereal, radiant, fantasy couture, glossy textures, jewel-like lighting, wide cinematic composition.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14508_1.jpg" width="600" alt="Nữ Hoàng Mùa Thu Lộng Lẫy Lúc Hoàng Hôn - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14508_1.jpg" width="600" alt="शानदार शरद ऋतु साम्राज्ञी सूर्यास्त में - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [AIおじさん](https://x.com/AIojisan1952)
-- **Nguồn:** [Twitter Post](https://x.com/AIojisan1952/status/2046881419344134446#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [AIおじさん](https://x.com/AIojisan1952)
+- **स्रोत:** [Twitter Post](https://x.com/AIojisan1952/status/2046881419344134446#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14508&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14508&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 30: Bộ Tranh 4 Ô Nữ Kiếm Sĩ Anime Thanh Lịch
+### No. 30: एलिगेंट एनीमे स्वॉर्ड्सवुमन 4-पैनल शीट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Gợi ý này tạo ra một minh họa nhân vật anime bốn ô chi tiết cao về một nữ kiếm sĩ quý tộc tóc trắng, lý tưởng cho hình ảnh chính thể loại giả tưởng, giới thiệu nhân vật hoặc các bài đăng cao cấp trên mạng xã hội.
+यह प्रॉम्प्ट एक कुलीन सफेद बालों वाली तलवारबाज महिला का उच्च-विवरण वाला चार-पैनल एनीमे कैरेक्टर चित्रण जनरेट करता है, जो फंतासी की आर्ट, कैरेक्टर शोकेस या प्रीमियम सोशल मीडिया पोस्ट के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A polished anime fantasy illustration sheet in a 2x2 grid showing the same elegant swordswoman in 4 panels. The character is a young woman with very long platinum-white hair tied in a high ponytail with large deep navy ribbon bows, soft loose curls and flowing strands, pale skin, and delicate refined features with luminous red-pink eyes. She wears an ornate white-and-navy gothic aristocratic dress: a white high-collar ruffled blouse with lace trim and gold embroidery, a large navy bow at the chest set with a red jewel brooch, puff sleeves with ribbon cuffs, a dark navy corset waist with gold details, and a voluminous navy skirt decorated with gold floral patterns, layered ruffles, and satin sheen. She carries a sheathed katana with a dark hilt and gold accents. Panel 1 is a close-up bust portrait from the chest up, turned slightly sideways, hair glowing in dramatic rim light against a dark sparkling night background. Panel 2 is a dynamic upper-body action shot, the character drawing or presenting the sword horizontally toward the viewer, hair streaming wildly, cinematic city-night bokeh and glowing petals around her. Panel 3 is a full-body fashion portrait, standing gracefully in a luminous reflective hall framed by tall glowing structures, showing the entire dress silhouette, heeled shoes with bows, and the sword at her side. Panel 4 is a three-quarter back view by a shimmering ocean at sunset or dawn, the character looking back over her shoulder, warm pastel sky and glittering water behind her, cherry blossom petals drifting in the breeze. Use ultra-detailed anime rendering, premium light novel cover quality, intricate fabric textures, glossy highlights, gold ornamentation, soft bloom, dramatic backlighting, floating petals, sparkling particles, elegant romantic atmosphere, and cohesive navy, white, gold, blush pink color harmony.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14413_1.jpg" width="600" alt="Bộ Tranh 4 Ô Nữ Kiếm Sĩ Anime Thanh Lịch - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14413_1.jpg" width="600" alt="एलिगेंट एनीमे स्वॉर्ड्सवुमन 4-पैनल शीट - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [ユキノ❄ AIart](https://x.com/yukinono_ai)
-- **Nguồn:** [Twitter Post](https://x.com/yukinono_ai/status/2046879433462854011#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [ユキノ❄ AIart](https://x.com/yukinono_ai)
+- **स्रोत:** [Twitter Post](https://x.com/yukinono_ai/status/2046879433462854011#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14413&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14413&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 31: Poster Quảng Cáo Game Anime Samurai
+### No. 31: एनीम समुराई गेम विज्ञापन पोस्टर
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một quảng cáo game di động dọc sặc sỡ với hai kiếm sĩ mặc vest, một cỗ máy samurai khổng lồ, giao diện gameplay, mã QR và lời kêu gọi tải về từ cửa hàng ứng dụng, dùng để quảng bá ứng dụng.
+दो सूटेड तलवारबाजों, एक विशाल समुराई मेका, गेमप्ले यूआई, क्यूआर कोड और ऐप प्रचार उपयोग के लिए ऐप स्टोर डाउनलोड प्रॉम्प्ट वाला एक चमकीला लंबवत मोबाइल गेम विज्ञापन।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Create a high-impact vertical mobile game advertisement poster in glossy anime action style, with a dramatic cyber-samurai fantasy aesthetic and dense, premium gacha-RPG promotional composition. The main scene shows 2 young adult male fighters in modern black business suits crouching aggressively in the foreground, each drawing a katana toward the viewer. Both have styled blond hair, sharp handsome features, white dress shirts, blue neckties, and intense action poses, with foreshortened hands and swords dominating the lower foreground. One sword has a blue ribbon tied near the hilt. Behind them, centered and towering, place 1 massive armored mecha samurai with ornate gold horns, layered metallic blue-black armor, glowing blue eyes, and a sheathed sword across its back, framed like a guardian deity. Use a vivid neon city and energy-burst backdrop in electric blue, violet, magenta, and gold, with light streaks, sparks, petals, slash effects, and ink-brush explosion textures. Add 1 vertical black brushstroke banner on the upper right with bold white Japanese text reading 「この刃で、未来を斬り拓け。」. Across the middle-lower area, place 1 huge gold Japanese calligraphy headline with thick brush texture and black shadow reading 「切り捨て御免」, spanning nearly the full width. In the lower left, embed 1 framed gameplay screenshot panel with a gold border, showing a night battle in front of a red Japanese temple courtyard, 1 playable swordsman in combat, multiple enemies, floating damage numbers including 5324, 5329, and 6132, a left-side virtual joystick, 5 character portraits total arranged vertically and along the bottom, 3 circular skill buttons on the right, and a top HUD showing a timer around 01:28 and WAVE 3/3. In the lower right, place 1 large black-and-white QR code inside a white square frame. Beneath and beside it, add bold Japanese text in white with blue outline reading 「今すぐダウンロード」. At the very bottom, include 2 official-style store badges: App Store on the left and Google Play on the right. Overall look: ultra-detailed, polished key art, dynamic perspective, metallic highlights, sharp cel-shaded anime rendering, premium mobile game marketing poster, intense action energy, cinematic lighting, and layered UI-heavy promotional layout.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14432_1.jpg" width="600" alt="Poster Quảng Cáo Game Anime Samurai - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14432_1.jpg" width="600" alt="एनीम समुराई गेम विज्ञापन पोस्टर - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14432_2.jpg" width="600" alt="Poster Quảng Cáo Game Anime Samurai - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14432_2.jpg" width="600" alt="एनीम समुराई गेम विज्ञापन पोस्टर - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14432_3.jpg" width="600" alt="Poster Quảng Cáo Game Anime Samurai - Image 3">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14432_3.jpg" width="600" alt="एनीम समुराई गेम विज्ञापन पोस्टर - Image 3">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [春永睦月　Harunaga Mutsuki](https://x.com/HarunagaMutsuki)
-- **Nguồn:** [Twitter Post](https://x.com/HarunagaMutsuki/status/2046876482224746543#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [春永睦月　Harunaga Mutsuki](https://x.com/HarunagaMutsuki)
+- **स्रोत:** [Twitter Post](https://x.com/HarunagaMutsuki/status/2046876482224746543#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14432&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14432&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 32: Chiến Binh Bầu Trời Bắc Âu Hùng Tráng Với Thú Tinh Thể
+### No. 32: महाकाव्य नॉर्स स्काई वॉरियर विद क्रिस्टल बीस्ट्स
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Prompt này tạo ra một minh họa splash fantasy-anime dọc kịch tính về một chiến binh bầu trời có sừng với ba bạn đồng hành động vật được bọc giáp tinh thể, lý tưởng cho poster, nghệ thuật thẻ bài hoặc hình ảnh chính cho game.
+यह प्रॉम्प्ट तीन क्रिस्टल-आर्मर्ड जानवरों के साथ एक सींग वाले आकाश योद्धा का एक नाटकीय वर्टिकल फंतासी-एनिमे स्प्लैश चित्रण उत्पन्न करता है, जो पोस्टर, कार्ड आर्ट, या गेम की-विजुअल्स के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A dynamic high-fantasy anime illustration in a vertical poster composition, showing 4 heroic figures suspended in a stormy celestial sky filled with glowing clouds, blue crystal shards, and floating turquoise feathers. At the center, a tall armored male warrior inspired by a Norse god stands as the commanding focal point, with long flowing brown hair, a gold-and-teal horned helmet, a dark green and blue cape whipping in the wind, ornate black, teal, and gold armor with an open muscular chest, and a bright cyan wolf emblem glowing on his chest. He raises one hand upward toward a radiant circular magical sigil above him, while his other hand holds a long spear with a crystalline blue spearhead. Around him are 3 fox-and-wolf-like companion creatures in matching ice-crystal armor. In the lower foreground, 1 large ferocious orange wolf charges toward the viewer with its mouth open in a roar, oversized claws extended, white mane, blue crystal head armor, blue-and-gold armor plates on its back and legs, and a huge fluffy tail. On the upper left, 1 athletic orange fox warrior leaps forward midair wearing angular blue crystal armor and large faceted blue wings, posed like a fast aerial attacker. On the right, 1 small cute chibi fox companion floats happily with big blue eyes, a wide smile, a blue tunic-like outfit with glowing cyan patterns, and a crystal crown on its head. Use vivid saturated colors, especially electric cyan, sapphire blue, teal, gold, and orange. The mood is epic, divine, and magical, with strong motion lines, dramatic foreshortening, glowing highlights, detailed fur and feathers, polished crystal textures, and cinematic fantasy trading-card splash art quality.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14617_1.jpg" width="600" alt="Chiến Binh Bầu Trời Bắc Âu Hùng Tráng Với Thú Tinh Thể - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14617_1.jpg" width="600" alt="महाकाव्य नॉर्स स्काई वॉरियर विद क्रिस्टल बीस्ट्स - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Davis](https://x.com/Davis_pxa)
-- **Nguồn:** [Twitter Post](https://x.com/Davis_pxa/status/2046857850224357510#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Davis](https://x.com/Davis_pxa)
+- **स्रोत:** [Twitter Post](https://x.com/Davis_pxa/status/2046857850224357510#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14617&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14617&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 33: Quảng cáo Ảnh ghép Họa sĩ Robot
+### No. 33: रोबोट पेंटर कोलाज विज्ञापन
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một ảnh ghép quảng cáo chỉn chu 2x2 cho thấy một robot dễ thương đang vẽ bốn tác phẩm nghệ thuật khác nhau, lý tưởng cho thông báo công cụ tạo ảnh AI và biểu ngữ mạng xã hội.
+एक प्यारा रोबोट चार अलग-अलग कलाकृतियों को पेंट करते हुए दिखाता हुआ एक परिष्कृत प्रचार 2x2 कोलाज, एआई इमेज टूल घोषणाओं और सोशल मीडिया बैनर के लिए आदर्श।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 {"type":"promotional collage illustration","subject":{"main":"cute white humanoid robot artist with oversized glowing blue eyes","design":"smooth rounded white shell, black mechanical joints, small smile, friendly childlike proportions, glossy finish","activity":"painting on canvas with a thin paintbrush while holding a painter's palette"},"layout":{"composition":"2x2 grid collage with a large centered title overlay crossing the middle seam","sections":[{"position":"top-left","count":1,"label":"3","scene":"robot painting a colorful ocean sunset seascape with bright sun on the horizon, pink and orange sky, blue water, expressive brushstrokes"},{"position":"top-right","count":1,"label":"6","scene":"robot painting a bouquet of pink flowers in a blue vase, soft pastel floral still life"},{"position":"bottom-left","count":1,"label":"4","scene":"robot painting a lush green waterfall landscape with forest foliage and a stream"},{"position":"bottom-right","count":1,"label":"7","scene":"robot painting a glowing modern city skyline at sunset with tall skyscrapers and warm reflections"}],"title_overlay":{"text":"{argument name=\"headline text\" default=\"ChatGPT Images 2.0\"}","style":"very large bold white sans-serif text with dark drop shadow, centered horizontally across the collage"}},"environment":{"setting":"cozy art studio interior","background":"soft-focus shelves, framed pictures, warm ambient lighting, neutral curtains, occasional houseplant","easel":"wooden tabletop easel in each panel","palette":"round painter's palette with many vivid paint dabs in each panel"},"style":{"rendering":"highly polished 3D cartoon realism","mood":"playful, creative, inviting, tech-meets-art","camera":"medium close-up framing, robot on the right side of each panel facing left toward the canvas","lighting":"warm indoor light with gentle highlights and shallow depth of field"}}
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14556_1.jpg" width="600" alt="Quảng cáo Ảnh ghép Họa sĩ Robot - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14556_1.jpg" width="600" alt="रोबोट पेंटर कोलाज विज्ञापन - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [01net](https://x.com/01net)
-- **Nguồn:** [Twitter Post](https://x.com/01net/status/2046856808921248120#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [01net](https://x.com/01net)
+- **स्रोत:** [Twitter Post](https://x.com/01net/status/2046856808921248120#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14556&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14556&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 34: Poster Không gian ChatGPT Images 2.0 Phong cách Retro
+### No. 34: रेट्रो चैटजीपीटी इमेजेज 2.0 स्पेस पोस्टर
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một poster retro-futurist có vẻ cũ kỹ thể hiện ChatGPT Images 2.0 như một quảng cáo tên lửa thời đại không gian, lý tưởng cho hình ảnh biên tập về các đột phá trong tạo hình ảnh AI.
+एक जीर्ण-शीर्ण रेट्रो-फ्यूचरिस्ट पोस्टर जो चैटजीपीटी इमेजेज 2.0 को एक अंतरिक्ष-युग रॉकेट विज्ञापन के रूप में दर्शाता है, जो एआई छवि निर्माण सफलताओं के बारे में संपादकीय दृश्यों के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A vintage mid-century space-race propaganda poster pasted on a rough white plaster wall, photographed straight-on in natural light. The poster is slightly wrinkled, creased, and weathered, with worn edges and small tears, giving it an authentic aged paper texture. The design uses a limited retro palette of deep navy blue, faded cream, muted red-orange, and dusty teal. Large bold headline text dominates the upper left: {argument name="headline text" default="ChatGPT Images 2.0"}, with “ChatGPT” in oversized cream sans-serif letters and “Images 2.0” below in bold red-orange. On the right side, a tall retro rocket stands upright launching upward through cream-colored smoke, with the vertical body text {argument name="rocket text" default="OpenAI"} in red-orange. A thin orbital trajectory line arcs across the upper half of the poster from left to right, looping around the rocket. Near the center-left, a small detached space capsule floats along the orbital path. The lower left shows the curved horizon of Earth, rendered in a vintage illustrated style with teal oceans and cream landmasses. The bottom band is a solid red-orange strip containing small spaced-out cream text reading {argument name="tagline text" default="EXPLORING TOMORROW"}. Include 4 visible stars or celestial dots in the dark sky: 2 tiny starbursts, 1 small cream dot, and 1 larger cream dot. The overall composition should feel like a 1950s–1960s sci-fi travel poster or Soviet/American space-age advertising print, with screen-printed texture, subtle folds, nostalgic typography, and a cinematic retro-futurist mood.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14558_1.jpg" width="600" alt="Poster Không gian ChatGPT Images 2.0 Phong cách Retro - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14558_1.jpg" width="600" alt="रेट्रो चैटजीपीटी इमेजेज 2.0 स्पेस पोस्टर - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [BlogNT](https://x.com/BlogNT)
-- **Nguồn:** [Twitter Post](https://x.com/BlogNT/status/2046852005998531067#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [BlogNT](https://x.com/BlogNT)
+- **स्रोत:** [Twitter Post](https://x.com/BlogNT/status/2046852005998531067#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14558&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14558&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 35: Bảng Bộ Nhận Diện Thương Hiệu Hạ Tầng Đơn Sắc
+### No. 35: मोनोक्रोम इन्फ्रा ब्रांड किट बोर्ड
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một bảng trình bày hướng dẫn thương hiệu và sản phẩm thương mại sạch sẽ màu đen trắng cho một thương hiệu công nghệ hạ tầng hư cấu, phù hợp cho bài thuyết trình, trưng bày nhận diện thương hiệu và mẫu thiết kế chuyên nghiệp.
+एक काल्पनिक इन्फ्रास्ट्रक्चर टेक ब्रांड के लिए एक साफ़ काले-सफेद ब्रांड गाइडलाइन और मर्चेंडाइज प्रेजेंटेशन बोर्ड, जो पिच डेक, ब्रांडिंग प्रदर्शनियों और पेशेवर डिज़ाइन मॉकअप के लिए उपयुक्त है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 {"type":"monochrome brand kit and swag presentation board","brand":{"name":"{argument name=\"brand name\" default=\"A16Z INFRA\"}","tagline":"We back builders creating the foundational infrastructure for the AI era.","campaign_line":"[ BUILDING WHAT’S NEXT. FROM THE GROUND UP. ]","version":"VERSION 1.0"},"style":{"overall":"clean Swiss-inspired brand guideline sheet, minimal industrial tech aesthetic, black white and gray only, off-white paper background, sharp studio product cutouts, subtle shadows, precise grid layout, editorial presentation","mood":"professional, premium, futuristic, infrastructure-focused"},"layout":{"header":{"left":"A16Z INFRA / BRAND KIT & SWAG","right":"VERSION 1.0","divider":"dashed horizontal rule"},"sections":[{"title":"01 IDENTITY","position":"top-left","count":3,"labels":["large logotype","brand statement paragraph","campaign line in brackets"]},{"title":"02 PALETTE","position":"top-right","count":4,"labels":["WARM OFF-WHITE","BLACK","CHARCOAL","MUTED GRAY"]},{"title":"03 TYPOGRAPHY","position":"upper-right below palette","count":2,"labels":["PRIMARY -- MONOSPACE","SECONDARY -- SANS SERIF"]},{"title":"06 SWAG","position":"bottom two-thirds","count":16,"labels":["black hoodie front","black hoodie back","off-white t-shirt","black baseball cap","off-white tote bag","set of 6 square stickers/cards","black spiral notebook","black mug","black water bottle","black zip pouch","handheld retro game device","boxed micro-builds set","open keyboard kit case","cloud keycap pin","stacked cubes keycap pin","rectangular brand patch pin"]}],"footer":{"left":"A16Z INFRA / BRAND KIT","right":"© 2024 A16Z INFRA. ALL RIGHTS RESERVED.","divider":"dashed horizontal rule"}},"identity":{"logotype":{"text":"{argument name=\"logo text\" default=\"A16Z INFRA\"}","appearance":"very large custom geometric block wordmark with angular cuts, heavy black lettering, stacked on two lines"}},"palette":{"swatches":[{"name":"WARM OFF-WHITE","hex":"#F2EEE9","rgb":"243 238 233","cmyk":"4 4 6 0"},{"name":"BLACK","hex":"#000000","rgb":"13 13 13","cmyk":"75 68 67 90"},{"name":"CHARCOAL","hex":"#3A3A3A","rgb":"58 58 58","cmyk":"63 53 51 27"},{"name":"MUTED GRAY","hex":"#A6A6A6","rgb":"166 166 166","cmyk":"36 28 28 0"}]},"typography":{"primary":{"label":"PRIMARY -- MONOSPACE","family":"{argument name=\"primary font\" default=\"Infra Mono\"}","sample":"ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 0123456789 !@#$%^&*()_+-=[]{}`~;:'\",.<>/?"},"secondary":{"label":"SECONDARY -- SANS SERIF","family":"{argument name=\"secondary font\" default=\"Inter Regular\"}","sample":"ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 0123456789 !@#$%^&*()_+-=[]{}`~;:'\",.<>/?"}} ,"swag":{"items":[{"name":"hoodie front","color":"black","print":"small chest logo"},{"name":"hoodie back","color":"black","print":"multi-line manifesto list reading BUILDING THE INFRASTRUCTURE LAYER OF AI with dotted guide lines and categories including SYSTEMS, TOOLS, DATA, CLOUD, SECURITY, NETWORKS, DEVELOPER TOOLS"},{"name":"t-shirt","color":"off-white","print":"large centered logo"},{"name":"baseball cap","color":"black","print":"embroidered front logo"},{"name":"tote bag","color":"off-white","print":"stacked manifesto list and bottom line BUILDING WHAT'S NEXT."},{"name":"sticker/card set","count":6,"layout":"2 by 3 grid","labels":["A16Z INFRA","BUILDING THE INFRASTRUCTURE LAYER OF AI.","EARLY STAGE","SYSTEMS. TOOLS. PLATFORMS.","INFRA","BUILD","DEPLOY","SCALE"]},{"name":"spiral notebook","color":"black","print":"logo plus NOTES FOR BUILDING THE FUTURE"},{"name":"mug","color":"black","print":"white logo"},{"name":"water bottle","color":"black","print":"vertical text BUILDING WHAT'S NEXT. FROM THE GROUND UP."},{"name":"zip pouch","color":"black","print":"logo, dotted grid motif, small text SYSTEMS ONLINE."},{"name":"retro handheld device","color":"charcoal black","screen":"pixel-art city/infrastructure game screen with tabs BUILD DEPLOY SCALE and level indicator LEVEL 01"},{"name":"micro-builds box","color":"black","print":"A16Z INFRA, INFRASTRUCTURE MICRO BUILDS, COLLECT.CONNECT.SCALE.","contents":"small black gray and white modular building block models displayed in front of the box"},{"name":"keyboard kit case","color":"black","print":"A16Z INFRA KEYPAD SET BUILD. DEPLOY. SCALE.","keys":8,"labels":["INFRA","BUILD","DEPLOY","SCALE",">_","cloud icon","chip/grid icon","network diagram icon"]},{"name":"cloud pin","style":"small black enamel badge with white border"},{"name":"cubes pin","style":"small black enamel badge showing stacked isometric cubes"},{"name":"brand patch pin","style":"small rectangular black enamel badge with white logo"}]},"rendering":{"camera":"straight-on flat lay combined with orthographic product board composition","lighting":"soft even studio lighting","background":"light warm off-white sheet","quality":"high-resolution commercial mockup suitable for professional branding presentation"}}
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14563_1.jpg" width="600" alt="Bảng Bộ Nhận Diện Thương Hiệu Hạ Tầng Đơn Sắc - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14563_1.jpg" width="600" alt="मोनोक्रोम इन्फ्रा ब्रांड किट बोर्ड - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Olivier Sauvage](https://x.com/Capitaine)
-- **Nguồn:** [Twitter Post](https://x.com/Capitaine/status/2046844345081336299#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Olivier Sauvage](https://x.com/Capitaine)
+- **स्रोत:** [Twitter Post](https://x.com/Capitaine/status/2046844345081336299#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14563&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14563&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 36: Chân Dung Chân Thực Đồng Phục Học Sinh Tại Đền Thần
+### No. 36: फोटोरियल स्कूल यूनिफॉर्म श्राइन पोर्ट्रेट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Prompt này tạo ra một bức chân dung chân thực, sắc nét của một thiếu nữ mặc đồng phục học sinh ngoài trời, lý tưởng cho thời trang biên tập, hình ảnh nhân vật hoặc chân dung AI phong cách đời sống.
+यह प्रॉम्प्ट एक स्कूल यूनिफॉर्म में बाहर एक युवा महिला का एक पॉलिश किया गया फोटोरियलिस्टिक पोर्ट्रेट उत्पन्न करता है, जो संपादकीय फैशन, पात्र दृश्य या लाइफस्टाइल-शैली के एआई पोर्ट्रेट के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A photorealistic waist-up portrait of a {argument name="subject" default="young woman"} standing outdoors in bright natural sunlight, framed in a vertical composition. She has long, straight {argument name="hair color" default="dark brown"} hair with a glossy shine, parted slightly off center, falling over both shoulders. She wears a crisp white short-sleeve school uniform shirt with a structured collar, a navy blue striped necktie, and a detailed embroidered crest patch on the left chest pocket featuring a crown and heraldic emblem. Pose her at a slight three-quarter angle with relaxed posture, her head turned subtly to the side for a refined candid fashion-photo feel. Place her in front of vivid {argument name="background setting" default="red shrine architecture"} with rich red pillars and a curved blue roof detail visible in the blurred background, using shallow depth of field and creamy bokeh to keep the subject sharply in focus. The lighting should be clean, high-contrast, and flattering, with bright highlights on the hair and shirt, realistic fabric folds, natural skin tones, and a polished premium portrait aesthetic reminiscent of Japanese commercial photography.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14515_1.jpg" width="600" alt="Chân Dung Chân Thực Đồng Phục Học Sinh Tại Đền Thần - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14515_1.jpg" width="600" alt="फोटोरियल स्कूल यूनिफॉर्म श्राइन पोर्ट्रेट - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [AIおじさん](https://x.com/AIojisan1952)
-- **Nguồn:** [Twitter Post](https://x.com/AIojisan1952/status/2046838384887504974#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [AIおじさん](https://x.com/AIojisan1952)
+- **स्रोत:** [Twitter Post](https://x.com/AIojisan1952/status/2046838384887504974#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14515&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14515&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 37: Bế Tắc Eo Biển Hormuz Countryball
+### No. 37: कंट्रीबॉल होर्मुज जलडमरूमध्य गतिरोध
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một minh họa meme địa chính trị hài hước cho thấy countryball Mỹ và Iran đối đầu nhau tại eo biển Hormuz hẹp, lý tưởng cho châm biếm biên tập hoặc bình luận mạng xã hội.
+एक विनोदी भू-राजनीतिक मीम चित्रण जो संकीर्ण होर्मुज जलडमरूमध्य में USA और ईरान कंट्रीबॉल्स का आमना-सामना दिखाता है, संपादकीय व्यंग्य या सोशल मीडिया टिप्पणी के लिए आदर्श।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A detailed satirical countryball meme illustration of the {argument name="waterway name" default="Strait of Hormuz"} as a very narrow sea passage between two steep rocky cliffs, painted in a polished digital cartoon style with dramatic shading and textured stone. In the center foreground, exactly 2 countryballs block each other in the tight channel so that only one can pass. On the left is a USA countryball with angry narrowed eyes, painted with the American flag, wearing a dark navy baseball cap labeled "USA" in large white letters. On the right is an Iran countryball with angry narrowed eyes, painted with the Iranian flag and emblem, wearing a green-and-white headband tied on the side; the headband contains Korean text that reads "저항은 우리의 권리". Above each ball is exactly 1 white speech bubble with thick black outline, for a total of 2 speech bubbles, and both say {argument name="speech text" default="길!"} in large bold Korean lettering, as if neither side will yield. Show the two balls facing each other nose-to-nose in a standoff in the bottleneck. On the left cliff, include exactly 1 wooden sign reading in Korean and English: "호르무즈 해협" and "Strait of Hormuz". On the right cliff, include exactly 1 warning sign with Persian text at the top and a red warning triangle below, indicating that only one person can pass. In the left bottom corner, place exactly 1 black oil barrel labeled "OIL" with dark spilled oil pooling around it. In the right bottom corner, place exactly 1 black naval mine with Persian writing on it, attached to a chain. In the background beyond the narrow passage, show open sea with exactly 3 distant ships, including at least 1 larger tanker and faint dark smoke rising into the sky. Use a tense but humorous geopolitical meme tone, centered composition, eye-level view, soft daylight, slightly muted realistic colors, crisp outlines, and high readability for all text.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14683_1.jpg" width="600" alt="Bế Tắc Eo Biển Hormuz Countryball - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14683_1.jpg" width="600" alt="कंट्रीबॉल होर्मुज जलडमरूमध्य गतिरोध - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Geonhee Jeong](https://x.com/Gh_Peter_J)
-- **Nguồn:** [Twitter Post](https://x.com/Gh_Peter_J/status/2046837715979866115#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Geonhee Jeong](https://x.com/Gh_Peter_J)
+- **स्रोत:** [Twitter Post](https://x.com/Gh_Peter_J/status/2046837715979866115#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14683&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14683&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 38: Tranh chấp Eo biển Hormuz với Countryball
+### No. 38: कंट्रीबॉल होर्मुज जलडमरूमध्य गतिरोध
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Lời nhắc này tạo ra một meme châm biếm countryball cho thấy Mỹ và Iran chặn nhau tại Eo biển Hormuz, hữu ích cho nội dung hài hước biên tập hoặc bài đăng mạng xã hội về địa chính trị.
+यह प्रॉम्प्ट एक व्यंग्यात्मक कंट्रीबॉल मीम उत्पन्न करता है जो होर्मुज जलडमरूमध्य पर अमेरिका और ईरान को एक-दूसरे को अवरुद्ध करते हुए दिखाता है, संपादकीय हास्य या भू-राजनीतिक सोशल मीडिया पोस्ट के लिए उपयोगी।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A humorous political meme illustration in a simple countryball cartoon style, showing the current situation at the {argument name="location label" default="호르무즈 해협"} as a narrow chokepoint. Use a wide landscape composition with bright flat colors, thick black outlines, and a clean hand-drawn infographic-like look. In the foreground, place 2 countryballs standing shoulder to shoulder on an extremely narrow sandy land bridge with rocks along both sides, making it obvious that only one can pass at a time. On the left is a {argument name="left country" default="United States"} countryball painted with the American flag, wearing black sunglasses and a brown cowboy hat, facing the other ball with a stubborn attitude. On the right is an {argument name="right country" default="Iran"} countryball painted with the Iranian flag, wearing a dark turban-like hat, with angry slanted eyes, also refusing to move. Add 2 large white speech bubbles, one beside each countryball, and put the same bold Korean word in both bubbles: {argument name="speech bubble text" default="길"}. In the midground and background, show a busy blue sea crowded with 9 ships total: 2 gray US warships on the far left, 1 Chinese submarine with a red Chinese flag, 4 oil tankers lined up in the center-left and center carrying different national flags, and 2 gray military ships near the narrow passage with small American flags. At the top right, include a large Iranian flag overlay along the coastline. Draw beige landmasses around the waterway to resemble a simplified map view of the Strait of Hormuz. At the bottom center, add a bold caption in Korean and English on the sand: {argument name="bottom caption" default="호르무즈 해협 (Hormuz Strait)"}. The mood should be satirical, tense, and meme-like, but visually cute and readable.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14685_1.jpg" width="600" alt="Tranh chấp Eo biển Hormuz với Countryball - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14685_1.jpg" width="600" alt="कंट्रीबॉल होर्मुज जलडमरूमध्य गतिरोध - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Geonhee Jeong](https://x.com/Gh_Peter_J)
-- **Nguồn:** [Twitter Post](https://x.com/Gh_Peter_J/status/2046837715979866115#reversed-1)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Geonhee Jeong](https://x.com/Gh_Peter_J)
+- **स्रोत:** [Twitter Post](https://x.com/Gh_Peter_J/status/2046837715979866115#reversed-1)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14685&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14685&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 39: Áp Phích Biểu Tình Anime Pop-Art
+### No. 39: अनीमे पॉप-आर्ट प्रोटेस्ट पोस्टर
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Prompt này tạo ra một áp phích anime dọc táo bạo với nhân vật mặt bị kiểm duyệt, cử chỉ ký hiệu hòa bình và bong bóng khẩu hiệu cỡ lớn cho nghệ thuật meme, bài đăng mạng xã hội hoặc thử nghiệm poster đồ họa.
+यह प्रॉम्प्ट एक सेंसर किए गए चेहरे वाले कैरेक्टर, शांति संकेत इशारे और ओवरसाइज़्ड स्लोगन बबल वाला एक बोल्ड वर्टिकल अनीमे पोस्टर जनरेट करता है, जो मीम आर्ट, सोशल पोस्ट्स या ग्राफिक पोस्टर प्रयोगों के लिए है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A bold anime pop-art poster of a tall white-haired male sorcerer in a dark navy high-collar coat, shown from the waist up, facing forward in a confident pose with his left hand raised close to the camera making a peace sign. His face is partially obscured by a rectangular blur/censor block centered over the eyes and nose area, while his spiky silver-white hair fans outward dramatically above a dark blindfold or visor. Place a huge comic speech bubble across the top with the exact text {argument name="headline text" default="LUDDITES ALWAYS LOSE!"} in heavy black all-caps sans-serif lettering. Use a vivid blue background filled with dense red and orange radial speed lines exploding outward from behind the character, creating a dynamic manga cover feel. Emphasize thick ink outlines, cel-shaded anime rendering, posterized contrast, and a slightly warped vintage-comic print look. The composition should be vertical, tightly cropped, high energy, rebellious, graphic, and meme-like, with the {argument name="character hair color" default="silver white"} hair, {argument name="coat color" default="dark navy"} coat, and {argument name="background color" default="bright blue with red-orange radial lines"} dominating the palette.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14638_1.jpg" width="600" alt="Áp Phích Biểu Tình Anime Pop-Art - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14638_1.jpg" width="600" alt="अनीमे पॉप-आर्ट प्रोटेस्ट पोस्टर - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [ρ:ɡeσn](https://x.com/pigeon__s)
-- **Nguồn:** [Twitter Post](https://x.com/pigeon__s/status/2046819602869768507#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [ρ:ɡeσn](https://x.com/pigeon__s)
+- **स्रोत:** [Twitter Post](https://x.com/pigeon__s/status/2046819602869768507#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14638&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14638&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 40: Tư Thế Chiến Thắng Pháp Sư Bịt Mắt
+### No. 40: आंखों पर पट्टी बंधे जादूगर की विजय मुद्रा
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Lời nhắc này tạo ra một poster hành động anime dọc kịch tính về một pháp sư tóc trắng bịt mắt với năng lượng xanh nổ tung và bong bóng thoại manga đậm, lý tưởng cho nghệ thuật nhân vật cách điệu hoặc hình ảnh lấy cảm hứng từ fandom.
+यह प्रॉम्प्ट एक नाटकीय लंबवत एनीमे एक्शन पोस्टर बनाता है, जिसमें आंखों पर पट्टी बंधे सफेद बालों वाले जादूगर को विस्फोटक नीली ऊर्जा और एक बोल्ड मंगा स्पीच बबल के साथ दिखाया गया है, जो स्टाइलाइज्ड कैरेक्टर आर्ट या फैंडम-प्रेरित विजुअल्स के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A high-impact shonen manga anime illustration of a powerful white-haired sorcerer in a dramatic low-angle full-body pose, laughing with his head thrown back and mouth wide open, wearing a sleek black high-collar uniform and a black blindfold over his eyes. His left hand is thrust toward the viewer making a two-finger peace sign, with strong foreshortening that makes the hand large in the foreground, while his right arm hangs lower at his side. Surround him with explosive {argument name="energy color" default="electric blue"} supernatural energy, violent brushstroke-like aura trails, flying debris, sparks, and swirling curved streaks cutting across the frame. The background should be a dark, abstract, chaotic energy burst with glowing blue shards and motion lines, creating a sense of overwhelming power. Use bold cel-shaded anime rendering with painterly highlights, sharp linework, intense contrast, and glossy fabric folds on the black outfit. On the right side, add 1 large jagged white manga speech bubble with thick black outline containing the text {argument name="speech bubble text" default="LUDDITES ALWAYS LOSE!"} in huge distressed black uppercase letters. Vertical composition, dynamic action poster framing, confident triumphant attitude, modern dark fantasy anime aesthetic.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14637_1.jpg" width="600" alt="Tư Thế Chiến Thắng Pháp Sư Bịt Mắt - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14637_1.jpg" width="600" alt="आंखों पर पट्टी बंधे जादूगर की विजय मुद्रा - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [ρ:ɡeσn](https://x.com/pigeon__s)
-- **Nguồn:** [Twitter Post](https://x.com/pigeon__s/status/2046819602869768507#reversed-1)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [ρ:ɡeσn](https://x.com/pigeon__s)
+- **स्रोत:** [Twitter Post](https://x.com/pigeon__s/status/2046819602869768507#reversed-1)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14637&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14637&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 41: Áp Phích Phim Nhật Bản: Heo Có Cánh Fantasy
+### No. 41: जापानी फंतासी पंखों वाला सूअर फिल्म पोस्टर
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một prompt văn bản để tạo ra một áp phích phim hoạt hình Nhật Bản chi tiết, phong phú, có nhân vật chính giống con heo có cánh trong một bức tranh lắp ghép urban fantasy vừa ngọt ngào vừa đắng cay.
+एक विस्तृत जापानी एनिमेटेड मूवी पोस्टर जनरेट करने के लिए एक टेक्स्ट प्रॉम्प्ट जो एक पंखों वाले सूअर जैसे नायक को एक कटु-मधुर शहरी फंतासी मोंटाज में दर्शाता है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A dramatic Japanese fantasy movie poster in a painterly, ultra-detailed cinematic illustration style. The poster is vertically composed like a theatrical key visual, with a warm gold title at the bottom and multiple emotional vignettes layered into one unified scene. The central character is a small fluffy pig-like creature with soft pale cream fur, oversized pink inner ears, a tiny snout, a curled tail, and large feathered angel wings glowing with golden light. It stands upright on a rooftop or elevated wooden platform overlooking a vast Tokyo cityscape at sunset, holding a whiskey glass in one hoof with the other hoof on its hip, posed like a weary but resilient middle-aged salaryman. In the distance are the Tokyo skyline, water, bridges, floating lanterns, and Tokyo Tower glowing orange-red under a radiant sky filled with clouds lit in gold, peach, violet, and deep blue. Around the center are 4 supporting vignette scenes: 1) top left, the winged pig sits alone at a narrow bar counter in a nostalgic lantern-lit Japanese alley at night, looking exhausted and melancholy, with a bottle and a glass nearby; 2) top center, the winged pig sits drinking with 2 human adults in an izakaya-like nightlife setting, warm lights surrounding them; 3) upper right, the winged pig walks away down railway tracks toward a brilliant ocean sunset, carrying a small suitcase, seen from behind; 4) left middle, the winged pig walks alone through a rain-slick neon-lit city street at night, seen from behind, surrounded by glowing signs and reflections. The whole image should feel bittersweet, magical, lonely, and hopeful, like a prestige animated film poster about adulthood, solitude, and emotional survival. Use lush lighting, dense environmental detail, sparkling reflections, glowing lanterns, cinematic atmosphere, and rich blue-orange color contrast. Include Japanese poster typography integrated into the art: at the very top, the tagline "ひとりで生きてきた。だけど、ひとりじゃ涙は止まらない。"; above the title, the line "独身オヤジ、最後の青春。"; a very large main title at the bottom center reading "翼のオヤジ" in bold brushed calligraphic characters; below it, the tagline "笑って、泣けて、明日また頑張れる。この冬、いちばんやさしい奇跡。"; on the bottom right, a circular badge reading "秋公開" and "今"; add small fine-print credits across the lower edge in the style of a Japanese film poster. Include 2 visible vertical lantern/shop signs in the street scenes reading "居酒屋" and 1 bottle label reading "黒豚". High detail, emotional fantasy poster, premium animated-film aesthetic, Japanese urban nostalgia mixed with magical realism.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14469_1.jpg" width="600" alt="Áp Phích Phim Nhật Bản: Heo Có Cánh Fantasy - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14469_1.jpg" width="600" alt="जापानी फंतासी पंखों वाला सूअर फिल्म पोस्टर - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [ぜーにゃさん](https://x.com/zegna00001)
-- **Nguồn:** [Twitter Post](https://x.com/zegna00001/status/2046804260709687478#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [ぜーにゃさん](https://x.com/zegna00001)
+- **स्रोत:** [Twitter Post](https://x.com/zegna00001/status/2046804260709687478#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14469&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14469&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 42: Chân Dung Tự Sướng Trong Nhà U Ám Bị Che Mờ
+### No. 42: मूडी सेंसर्ड इंडोर सेल्फ़ी पोर्ट्रेट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Prompt này tạo ra một bức ảnh tự sướng thời trang chân thực của một chàng trai trẻ mặc áo sơ mi cổ mở tối màu bên cửa sổ, hữu ích để tạo ra những bức ảnh chân dung mạng xã hội đáng tin cậy.
+यह प्रॉम्प्ट एक खिड़की के पास डार्क ओपन-कॉलर शर्ट पहने एक युवा व्यक्ति का फ़ोटोरियलिस्टिक स्टाइलिश सेल्फ़ी बनाता है, जो विश्वसनीय सोशल-मीडिया पोर्ट्रेट फ़ोटो बनाने के लिए उपयोगी है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A realistic indoor selfie-style portrait of a young East Asian man from the chest up, seated near a large modern window in a high-rise apartment or hotel room during soft daylight. He has {argument name="hair color" default="black"} hair, thick and slightly tousled with a center part and soft volume over the forehead and sides. His build appears slim, with a long neck and smooth light skin. He wears a {argument name="shirt color" default="black"} button-up shirt made of matte cotton or poplin, slightly oversized, with the top several buttons undone to create a deep open collar and relaxed, casual styling. The camera is held close in a natural selfie angle, portrait orientation, framing the shoulders, chest, neck, and head. His face is fully obscured by a large centered rectangular blur or mosaic censor block, while the ears, jawline edges, neck, and hair remain visible. The mood is understated, moody, and elegant, with muted neutral colors, soft window light from the right side, gentle shadows, and a candid social-media selfie feeling. Background details include 1 beige wall section on the left, 1 small dark wall control panel, 1 vertical metallic trim or lamp edge, and 2 tall dark-framed window panels on the right with a faint out-of-focus city skyline outside. Photorealistic smartphone photo, clean modern interior, shallow depth of field, natural skin texture, subtle contrast, no smile visible because of the censor block, minimal editing, stylish and believable personal selfie.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14686_1.jpg" width="600" alt="Chân Dung Tự Sướng Trong Nhà U Ám Bị Che Mờ - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14686_1.jpg" width="600" alt="मूडी सेंसर्ड इंडोर सेल्फ़ी पोर्ट्रेट - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [MathMedix](https://x.com/MathMedix)
-- **Nguồn:** [Twitter Post](https://x.com/MathMedix/status/2046802557872562478#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [MathMedix](https://x.com/MathMedix)
+- **स्रोत:** [Twitter Post](https://x.com/MathMedix/status/2046802557872562478#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14686&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14686&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 43: Poster Ký Ức Tuổi Thơ Trung Quốc Phong Cách Retro
+### No. 43: रेट्रो चीनी बचपन की याद पोस्टर
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một poster collage ấm áp hoài niệm về những ký ức tuổi thơ Trung Quốc thập niên 1980–1990, lý tưởng cho nghệ thuật biên tập, bài đăng mạng xã hội hoặc kể chuyện văn hóa retro.
+1980-1990 के दशक की चीनी बचपन की यादों का एक गर्म नॉस्टैल्जिक पोस्टर-स्टाइल कोलाज, संपादकीय कला, सोशल पोस्ट या रेट्रो सांस्कृतिक कहानी कहने के लिए आदर्श।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A nostalgic Chinese retro collage poster about {argument name="theme title" default="8090的记忆"}, designed like a worn scrapbook page mixed with a hand-painted memory map. Use a vertical composition with warm sepia, dusty red, faded orange, and aged paper beige tones. The background is old cracked paper, yellowed magazine clippings, and scuffed vintage print textures. At the upper right, show a large realistic human hand holding a black fountain pen with a gold nib, as if writing the memories onto the page. The center of the poster is a large irregular wooden plaque or cutout board containing 8 numbered memory scenes, each embedded like miniature dioramas with handwritten Chinese captions and short bullet-point notes. Scene 1, labeled "1 弹弓", shows a young boy crouching and aiming a slingshot outdoors near a stone wall and tree. Scene 2, labeled "2 滚铁环", shows 2 children running while pushing metal hoops with sticks along an alley. Scene 3, labeled "3 鞭炮", shows 2 children crouching beside lit firecrackers on the ground with smoke and red paper debris. Scene 4, labeled "4 供销社", shows an old-fashioned neighborhood supply store counter with 1 shopkeeper and 1 child customer, shelves packed with goods behind them. Scene 5, labeled "5 赶集", shows a lively rural street market with multiple adults, chickens, produce, baskets, and a bicycle vendor. Scene 6, labeled "6 戏台", shows a village opera stage with 4 performers in traditional costume under red curtains, watched by a seated audience. Scene 7, labeled "7 掏鸟窝", shows 2 boys at a tree, with 1 climbing or reaching into a bird nest and 1 watching below. Scene 8, labeled "8 摩托车", shows 2 riders on a vintage motorcycle driving down an old street at sunset. Surround the main board with exactly 10 extra nostalgic objects: 1 old children’s booklet tied with a red ribbon at upper left, 2 glass marbles nearby, 1 vintage comic or picture magazine at mid-right, 1 small blue illustrated booklet at lower left, 1 green tin frog toy near the bottom left, 1 tiny wooden chair at the lower left edge, 1 enamel mug with red Chinese text at lower right, 2 colored pencils beside the mug, and 1 school exercise notebook labeled "练习簿" at the bottom right. At the top, place the large bold Chinese headline {argument name="headline text" default="8090的记忆"} in distressed red and blue typography, with a smaller handwritten-style subtitle beneath reading {argument name="subtitle text" default="那些简单、热闹、发亮的日子"}. On the right side of the central board, add handwritten text reading "这一页，刚刚写完。" At the bottom, add a large red banner with the main quote {argument name="bottom quote" default="那时候日子不快，但快乐很满。"} and a smaller line underneath reading {argument name="bottom subquote" default="很多东西都旧了，可一想起来还是会发亮。"} The whole image should feel richly detailed, cinematic, tactile, sentimental, and deeply rooted in 1980s–1990s Chinese childhood memories, combining illustration, miniature realism, poster design, scrapbook layering, and editorial nostalgia.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14436_1.jpg" width="600" alt="Poster Ký Ức Tuổi Thơ Trung Quốc Phong Cách Retro - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14436_1.jpg" width="600" alt="रेट्रो चीनी बचपन की याद पोस्टर - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [马特Matt](https://x.com/mate_mattt)
-- **Nguồn:** [Twitter Post](https://x.com/mate_mattt/status/2046802491304735208#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [马特Matt](https://x.com/mate_mattt)
+- **स्रोत:** [Twitter Post](https://x.com/mate_mattt/status/2046802491304735208#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14436&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14436&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 44: Trang Truyện Manga Hài Nhà Tắm Mặt Trăng
+### No. 44: लूनर बाथहाउस कॉमेडी मंगा पेज
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một trang truyện tranh anime tương lai-retro mô tả một sento (nhà tắm công cộng) kỳ lạ trên mặt trăng, lý tưởng để tạo ra các cảnh manga vui nhộn với nhiều khung hình xoay quanh nhân vật.
+एक रेट्रो-फ़्यूचरिस्टिक एनिमे कॉमिक पेज जो चंद्रमा पर एक विंसिकल सेंटो को दर्शाता है, जो कई कैरेक्टर-ड्रिवन पैनलों के साथ मनोरंजक एआई मंगा सीन बनाने के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A colorful single-page Japanese comic manga set in a whimsical lunar public bathhouse on the moon, drawn in a polished retro-futuristic anime style with warm lighting, thick clean panel borders, expressive sound effects, and highly detailed environmental storytelling. The scene is a moon onsen called "月面銭湯 つきのゆ" with a large illuminated entrance sign, blue noren curtain with the white character "ゆ", exposed pipes, gauges, rounded architecture, and a giant circular window showing the moon surface and Earth in space. Include exactly 8 comic panels arranged in a dynamic page layout. Panel 1: exterior establishing shot of the bathhouse on the moon, with the sign "月面銭湯 つきのゆ", a smaller sign reading "重力 1/6", a red milk vending machine labeled "牛乳", a tanuki statue, lunar terrain outside, and a vertical banner promoting the bath. Panel 2: a young female mechanic bathhouse worker with {argument name="character design" default="brown ponytail tied with a red polka-dot bandana, green work jumpsuit, tool belt, energetic expression"} adjusts a machine or boiler control, seen from behind or side, with speech balloons about preparing today's bath and boiler condition. Panel 3: a cute alien customer with {argument name="alien appearance" default="round mint-green body, purple spots, sleepy eyes, pink cheeks, small mouth, white towel with a purple star on its head"} relaxes in steaming bathwater, half submerged, with a rubber duck floating nearby and a wooden sign reading "ぬるめ じっくり リラックス". Panel 4: a small cleaning robot with {argument name="robot design" default="silver body, blue accents, black digital face with glowing blue eyes, red antenna light, thin mechanical arms and legs"} happily scrubs the floor with broom and bucket beside a hanging sign that says "清掃中". Panel 5: the same robot suddenly slips or splashes dramatically into the bath, with a huge water burst, many bubbles, the large sound effect "ぽわぁ〜ん!!", and the worker reacting in surprise from the side. Panel 6: the worker sits by the bath smiling, holding a bottle labeled "月面牛乳". Panel 7: the alien in the bath gives a thumbs-up while holding a bottle labeled "月面フルーツオーレ", looking blissfully satisfied, with the rubber duck still present. Panel 8: the cheerful robot poses beside the bath with cleaning tools and a bucket, near a bath curtain marked "ゆ" and a pink wash basin labeled "つきのゆ", saying the bath is the best. Maintain a cozy, comedic tone, retro Showa-style sento details mixed with space technology, glossy tiled bath surfaces, steam, bubbles, and cute character acting throughout. The comic should feel like a charming slice-of-life gag manga about working at a lunar bathhouse.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14697_1.jpg" width="600" alt="Trang Truyện Manga Hài Nhà Tắm Mặt Trăng - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14697_1.jpg" width="600" alt="लूनर बाथहाउस कॉमेडी मंगा पेज - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [猫おじ](https://x.com/mar_vn_nv_cie)
-- **Nguồn:** [Twitter Post](https://x.com/mar_vn_nv_cie/status/2046799393307996376#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [猫おじ](https://x.com/mar_vn_nv_cie)
+- **स्रोत:** [Twitter Post](https://x.com/mar_vn_nv_cie/status/2046799393307996376#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14697&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14697&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 45: Tờ Báo Phép Thuật Giả Tưởng Nhật Bản Cổ Điển
+### No. 45: विंटेज जापानी फंतासी जादू अखबार
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một trang nhất báo giả tưởng Nhật Bản lấy cảm hứng từ thời kỳ Minh Trị với một tiêu đề phép thuật khổng lồ, một bức chân dung khắc trung tâm của một cô gái bí ẩn với mái tóc gió, cùng nhiều bài viết và minh họa phụ lạc quan.
+एक मेइजी-युग से प्रेरित जापानी फंतासी अखबार का फ्रंट पेज जिसमें एक विशाल जादुई हेडलाइन, हवा से उड़ते बालों वाली एक रहस्यमय लड़की का केंद्रीय उत्कीर्ण चित्र और कई विचित्र साइड लेख और चित्र शामिल हैं।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 {"type":"fantasy newspaper front page illustration","language":"Japanese","era":"Meiji-era inspired, dated 1890","print_style":"aged monochrome newspaper print, antique ink on yellowed paper, ornate Victorian woodcut and etching aesthetic, crisp Japanese typography with minimal text distortion","page":{"format":"full-page vertical broadsheet","background":"slightly stained off-white paper with subtle grain and fold wear","border":"thin black outer frame with decorative corner ornaments"},"masthead":{"title":"{argument name=\"newspaper title\" default=\"魔法新聞\"}","subtitle":"不思議なことは、今日も世界のどこかで起きている。","date_line":"1890年（明治23年）5月13日　火曜日","issue":"第 777 号","price":"一銭","decorations":["witch hat silhouette above masthead","small stars and curling filigree","owl perched near the title"]},"layout":{"sections":[{"title":"本日の天気と運勢","position":"top-left box","count":1,"labels":["晴れのち魔法！ 風が語りかける日。直感を信じて◎"]},{"title":"本日の名言","position":"top-right box","count":1,"labels":["朝食前に不可能とことを六つ信じると、一日が素晴らしく始まる。 ルイス・キャロル"]},{"title":"main headline","position":"upper center across page","count":1,"labels":["風を髪に宿す少女、発見される"]},{"title":"subheadline","position":"below main headline","count":1,"labels":["雲の一部か、白昼夢か――街の噂をさらった謎の美少女の正体とは？"]},{"title":"left sidebar upper","position":"left column","count":1,"labels":["幻想の国から届いた流行！"]},{"title":"left sidebar fashion list","position":"left column under upper sidebar title","count":4,"labels":["ドラゴンのブローチ","月の帽子","見えない手袋","ため息のリボン"]},{"title":"left sidebar lower","position":"left column lower","count":1,"labels":["独占インタビュー 星を読む猫ミラ先生が語る"]},{"title":"right sidebar upper","position":"right column","count":1,"labels":["ティーポット館で大スキャンダル！"]},{"title":"right sidebar lower","position":"right column lower","count":1,"labels":["見習い魔法使い、トビーの冒険記"]},{"title":"bottom main left","position":"bottom-left wide article","count":1,"labels":["彼女は魔女なのか？"]},{"title":"bottom main center-right","position":"bottom-center article","count":1,"labels":["もしかして、あの土地から重大ニュースが届いた！"]},{"title":"bottom strip teasers","position":"very bottom horizontal strip","count":5,"labels":["今日の注目記事 楽しむ情報の毎日をお届けします！","ユニコーン 日常情景絵々！ （２面へ）","くすぐり妖精の正体に迫る！ （３面）","ボタンが消える謎の現象 （４面へ）","ノームの真実 そして彼らの秘密について"]}],"centerpiece":"large central portrait panel with ornate corner flourishes, showing a mysterious young woman in a high-collared lace dress, her long hair exploding outward and swirling like wind or clouds, face obscured and indistinct, rendered as a dramatic black-and-white engraving","side_illustrations":["sun behind clouds icon in weather box","teapot engraving in right upper sidebar","wizard gnome figure in right lower sidebar","dragonfly illustration in left middle area","black cat reading a book in left lower sidebar","crystal ball engraving near bottom center-left","hot air balloon combined with a pocket watch in bottom-right feature","unicorn head in bottom strip","cupcake-like fairy motif in bottom strip","button icon in bottom strip","small gnome icon in bottom strip"]},"art_direction":{"mood":"mysterious, whimsical, magical, slightly humorous","composition":"dense editorial newspaper design with one dominant headline and one dominant central image, narrow side columns, multiple boxed articles, balanced asymmetrical ornamentation","color_palette":"black ink, charcoal gray halftones, warm ivory paper","typography":"large dramatic brush-like kanji headline, classic serif-style Japanese newspaper text, varied font sizes for hierarchy","render_quality":"high-resolution, clean legible Japanese text, authentic print texture, intricate linework"}}
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14405_1.jpg" width="600" alt="Tờ Báo Phép Thuật Giả Tưởng Nhật Bản Cổ Điển - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14405_1.jpg" width="600" alt="विंटेज जापानी फंतासी जादू अखबार - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [カーブミラー](https://x.com/kabumira862571)
-- **Nguồn:** [Twitter Post](https://x.com/kabumira862571/status/2046797126089474457#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [カーブミラー](https://x.com/kabumira862571)
+- **स्रोत:** [Twitter Post](https://x.com/kabumira862571/status/2046797126089474457#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14405&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14405&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 46: Bảng Tham Chiếu Thiết Kế Nhân Vật
+### No. 46: पात्र डिज़ाइन संदर्भ शीट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Tạo ra một bảng thiết kế toàn diện cho một nhân vật cụ thể, bao gồm thông tin chính và các tham chiếu hình ảnh.
+एक विशिष्ट पात्र के लिए एक व्यापक डिजाइन शीट उत्पन्न करता है, जिसमें महत्वपूर्ण जानकारी और दृश्य संदर्भ शामिल हैं।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Create a character design sheet for {argument name="character" default="Hermes Agent"}, with key info
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14324_1.jpg" width="600" alt="Bảng Tham Chiếu Thiết Kế Nhân Vật - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14324_1.jpg" width="600" alt="पात्र डिज़ाइन संदर्भ शीट - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Neo](https://x.com/NeoAIForecast)
-- **Nguồn:** [Twitter Post](https://x.com/NeoAIForecast/status/2046795552650936695)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Neo](https://x.com/NeoAIForecast)
+- **स्रोत:** [Twitter Post](https://x.com/NeoAIForecast/status/2046795552650936695)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14324&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14324&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 47: Áp Phích Quảng Cáo Người Nổi Tiếng Đồ Uống Thể Thao Hàn Quốc
+### No. 47: कोरियाई स्पोर्ट्स ड्रिंक सेलिब्रिटी एड पोस्टर
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Prompt này tạo ra một áp phích đồ uống bổ sung nước phong cách Hàn Quốc sặc sỡ với người phát ngôn trông như người nổi tiếng, chai sản phẩm khổ lớn và kiểu chữ quảng cáo táo bạo để sử dụng cho mục đích quảng cáo thương mại.
+यह प्रॉम्प्ट एक चमकदार कोरियाई-शैली के हाइड्रेशन ड्रिंक पोस्टर को एक सेलिब्रिटी-जैसे प्रवक्ता, ओवरसाइज़्ड प्रोडक्ट बोतल और बोल्ड प्रमोशनल टाइपोग्राफ़ी के साथ बनाता है, जो वाणिज्यिक विज्ञापन के लिए उपयोगी है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A bold Korean beverage advertisement poster in a glossy commercial photography style, featuring {argument name="spokesperson" default="Donald Trump lookalike"} in a dark navy business suit, white dress shirt, and vivid blue tie, standing front-facing against a saturated bright-blue sky with a few soft white clouds and a faint modern city skyline including a tall skyscraper resembling the Empire State Building on the right. He is holding a cold plastic bottle of {argument name="product name" default="POCARI SWEAT"} dramatically toward the camera in his left hand, with extreme foreshortening so the bottle appears large in the foreground and the person is slightly behind it. The bottle is clear with condensation, a white cap, visible water inside, and a deep blue label reading “POCARI SWEAT” in large white letters with smaller text above saying “ION SUPPLY DRINK.” Add energetic frozen water splashes and droplets around the bottle, hand, and lower foreground to emphasize freshness and hydration. Place the brand logo in the upper left corner: “POCARI SWEAT” in white with the curved underline mark. Across the top, add huge distressed white Korean headline text, slightly angled and filling most of the upper half: {argument name="headline text" default="갈증 해소? 이걸로 끝! 포카리스웨트!"}. In the lower right over the suit, add a bold italic quotation in white and blue Korean text: {argument name="quote" default="WINNING은 수분 싸움! 포카리스웨트로 리프레시!"}. In the bottom left, include exactly 3 circular benefit icons stacked vertically with short Korean labels: a water drop icon with “수분 보충”, a lightning bolt icon with “전해질 보충”, and a running figure icon with “빠른 흡수”. Use a high-contrast, patriotic blue-and-white color palette, dramatic ad lighting, sharp focus on the bottle and hand, slightly softer focus on the face and background, and an overall energetic premium campaign-poster look.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14553_1.jpg" width="600" alt="Áp Phích Quảng Cáo Người Nổi Tiếng Đồ Uống Thể Thao Hàn Quốc - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14553_1.jpg" width="600" alt="कोरियाई स्पोर्ट्स ड्रिंक सेलिब्रिटी एड पोस्टर - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Conservative🇰🇷🇺🇸🇯🇵](https://x.com/ObserverKR)
-- **Nguồn:** [Twitter Post](https://x.com/ObserverKR/status/2046794478888042551#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Conservative🇰🇷🇺🇸🇯🇵](https://x.com/ObserverKR)
+- **स्रोत:** [Twitter Post](https://x.com/ObserverKR/status/2046794478888042551#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14553&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14553&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 48: Áp Phích Quảng Cáo Nhại Đồ Uống Gạo Hàn Quốc
+### No. 48: कोरियाई राइस ड्रिंक पैरोडी विज्ञापन पोस्टर
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Prompt này tạo ra một áp phích quảng cáo đồ uống nhại hài hước, tác động mạnh, có sự tham gia của một người phát ngôn trông giống chính trị gia nổi tiếng đang quảng bá một loại đồ uống gạo đóng lon Hàn Quốc.
+यह प्रॉम्प्ट एक प्रसिद्ध राजनेता जैसे प्रवक्ता द्वारा एक कोरियाई कैन्ड राइस ड्रिंक को प्रचारित करते हुए एक हास्यपूर्ण, उच्च-प्रभाव वाला पैरोडी पेय विज्ञापन पोस्टर उत्पन्न करता है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Create a bold Korean-style beverage advertisement poster with a warm golden splash background and dramatic commercial lighting. Show a {argument name="celebrity spokesperson" default="Donald Trump-like older male politician"} from the chest up, wearing a navy suit, white dress shirt, bright red tie, and a small American flag lapel pin, facing camera with a confident sales-pitch expression. His face is obscured by a flat rectangular censor block in a skin-toned color. In his left hand, extended close to the camera in forced perspective, he holds a yellow aluminum can of Korean rice punch drink labeled prominently in Korean, with red top and bottom bands and the main product text "비락 식혜" and "Since 1993" on the can. The can also includes smaller Korean copy, an image of sweet rice drink near the bottom, and the volume text "238 ml (120 kcal)". His right hand gives a thumbs-up.
@@ -2171,155 +2171,155 @@ Use an energetic retro-commercial composition, with splashing sweet rice beverag
 At the bottom foreground, place 2 food elements: a brass bowl filled with sweet rice drink and floating rice grains on the left, and a wooden bowl piled with white rice on the right. Across the lower middle, add 2 lines of large brush-style promotional text, the first in white reading "달콤하게! 시원하게!" and the second in mixed white and yellow reading "속까지 시~원하게!" with an energetic yellow underline stroke. Along the very bottom, include 3 circular feature icons with captions in Korean: "국내산 쌀 엄선된 재료", "시원하게 갈증해소", and "부드러운 단맛 속 편한 식혜". In the lower right corner, add tiny disclaimer text "연출된 이미지입니다". Make the overall look glossy, exaggerated, funny, and convincing like a viral parody print ad.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14555_1.jpg" width="600" alt="Áp Phích Quảng Cáo Nhại Đồ Uống Gạo Hàn Quốc - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14555_1.jpg" width="600" alt="कोरियाई राइस ड्रिंक पैरोडी विज्ञापन पोस्टर - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Conservative🇰🇷🇺🇸🇯🇵](https://x.com/ObserverKR)
-- **Nguồn:** [Twitter Post](https://x.com/ObserverKR/status/2046794478888042551#reversed-1)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Conservative🇰🇷🇺🇸🇯🇵](https://x.com/ObserverKR)
+- **स्रोत:** [Twitter Post](https://x.com/ObserverKR/status/2046794478888042551#reversed-1)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14555&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14555&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 49: Bố Cục Câu Hỏi Kiểm Tra Thể Chất
+### No. 49: शारीरिक परीक्षा प्रश्न लेआउट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một hướng dẫn được thiết kế để tạo ra hình ảnh một tờ giấy kiểm tra trung học với nhiều câu hỏi và đáp án.
+एक प्रॉम्प्ट जिसे कई प्रश्नों और उत्तरों के साथ एक हाई स्कूल परीक्षा पेपर की छवि बनाने के लिए डिज़ाइन किया गया है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 generate a image of physical {argument name="subject" default="high school exam"} question {argument name="type" default="multiple question"} 9:16. generate 4 images and each image is an answer of provided question
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14340_1.jpg" width="600" alt="Bố Cục Câu Hỏi Kiểm Tra Thể Chất - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14340_1.jpg" width="600" alt="शारीरिक परीक्षा प्रश्न लेआउट - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14340_2.jpg" width="600" alt="Bố Cục Câu Hỏi Kiểm Tra Thể Chất - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14340_2.jpg" width="600" alt="शारीरिक परीक्षा प्रश्न लेआउट - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14340_3.jpg" width="600" alt="Bố Cục Câu Hỏi Kiểm Tra Thể Chất - Image 3">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14340_3.jpg" width="600" alt="शारीरिक परीक्षा प्रश्न लेआउट - Image 3">
 </div>
 
 ##### Image 4
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14340_4.jpg" width="600" alt="Bố Cục Câu Hỏi Kiểm Tra Thể Chất - Image 4">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14340_4.jpg" width="600" alt="शारीरिक परीक्षा प्रश्न लेआउट - Image 4">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [zdhpeter](https://x.com/peter6759)
-- **Nguồn:** [Twitter Post](https://x.com/peter6759/status/2046789718428594409)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [zdhpeter](https://x.com/peter6759)
+- **स्रोत:** [Twitter Post](https://x.com/peter6759/status/2046789718428594409)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14340&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14340&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 50: Trang Truyện tranh Indie
+### No. 50: इंडी कॉमिक बुक पेज
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Tạo bố cục một trang truyện tranh theo phong cách indie hiện đại, phù hợp cho các câu chuyện thiếu nhi.
+बच्चों की कहानियों के लिए तैयार आधुनिक इंडी शैली में एक कॉमिक बुक लेआउट बनाता है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A page of a comic book in the style of {argument name="comic style" default="modern indie comic"} topic: {argument name="story topic" default="a story for 6 years kids"}
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14310_1.jpg" width="600" alt="Trang Truyện tranh Indie - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14310_1.jpg" width="600" alt="इंडी कॉमिक बुक पेज - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [宝玉](https://x.com/dotey)
-- **Nguồn:** [Twitter Post](https://x.com/dotey/status/2046787206585430189)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [宝玉](https://x.com/dotey)
+- **स्रोत:** [Twitter Post](https://x.com/dotey/status/2046787206585430189)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14310&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14310&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 51: Poster Nhại Chủ đề Công viên Rừng nhiệt đới Nhật Bản
+### No. 51: जापानी जंगल थीम पार्क पैरोडी पोस्टर
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một poster quảng cáo châm biếm mang tính điện ảnh bằng tiếng Nhật cho một công viên chủ đề khủng long rừng nhiệt đới hư cấu, lý tưởng cho chiến dịch nhại lại, hình ảnh mạng xã hội hoặc hình minh họa chính quảng cáo giả.
+एक काल्पनिक जंगल डायनासोर थीम पार्क के लिए एक सिनेमाई व्यंग्यात्मक जापानी विज्ञापन पोस्टर, पैरोडी अभियानों, सोशल मीडिया विज़ुअल या मॉक प्रचार कला के लिए आदर्श।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A hyper-detailed Japanese parody theme park advertisement poster in a vertical format, designed like a dramatic summer travel ad mixed with a luxury attraction campaign. The setting is a tropical jungle under a vivid blue sky with scattered clouds and a bright blazing sun in the upper right corner, with palm leaves framing the top edges. Across the top, place a huge 3D stone-textured Japanese headline reading {argument name="headline text" default="ジャンキリア沖縄"}, with a smaller white Japanese tagline underneath that reads "— やんばるの大自然に包まれた、超本格ジャングル・テーマパーク —". In the center, feature a large modern smartphone standing upright and slightly tilted, dominating the composition. On its screen, show a beige ticket-lottery waiting interface with jungle silhouettes at the top and large bold Japanese text reading "整理券抽選中", a circular loading indicator, and smaller text near the bottom reading "結果発表まで30分" and "※この画面を閉じずにお待ちください". The phone status bar should show 10:00. Behind the phone on the left, place a roaring Tyrannosaurus rex emerging from jungle foliage, mouth open wide, realistic and threatening. On the right, place an ornate golden entrance gate with detailed carvings and a sign reading "プレミアムパス入口", leading to a red-carpeted premium entry lane. In the foreground and midground, show a long crowded queue of park visitors stretching deep into the scene, all wearing casual summer clothing, hats, towels, backpacks, and carrying umbrellas, fans, and water bottles, suggesting extreme heat and exhaustion. Several people nearest the viewer should have blurred faces. On the far left, add a giant weathered stone sign with huge red Japanese text reading "待ち時間 180分". At the lower left, include 3 stacked rustic wooden signboards: the top sign has a blue parking icon and text "駐車場 2,000円"; the middle sign has a smartphone icon and text "アプリ必須 ダウンロードしてね!"; the bottom sign has a dinosaur silhouette and text "当選者だけが冒険へ". Along the lower right side, place very large vertical white brush-style Japanese copy reading "待つこと、それが冒険だ。". Near the bottom right, include 3 small circular icon callouts with short Japanese promotional lines: "抽選に選ばれし者だけが、恐竜に会える。", "スマホの充電が尽きる前に、夢は始まる。", and "プレミアムな近道も、ご用意しました。" with icons suggesting dinosaur, phone battery, and VIP access. At the very bottom center, add a black disclaimer strip with small white Japanese text reading "このポスターは架空のパロディ広告です". The overall style should be ultra-realistic, cinematic, high-contrast, satirical, and polished like a premium commercial poster, with exaggerated theme park hype, oppressive heat, and absurd queue-based adventure as the core joke.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14545_1.jpg" width="600" alt="Poster Nhại Chủ đề Công viên Rừng nhiệt đới Nhật Bản - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14545_1.jpg" width="600" alt="जापानी जंगल थीम पार्क पैरोडी पोस्टर - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [AIに振り回されるおじちゃん](https://x.com/ai_ojichan)
-- **Nguồn:** [Twitter Post](https://x.com/ai_ojichan/status/2046786080171573422#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [AIに振り回されるおじちゃん](https://x.com/ai_ojichan)
+- **स्रोत:** [Twitter Post](https://x.com/ai_ojichan/status/2046786080171573422#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14545&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14545&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 52: Áp phích Phim Làn Sóng Mới Pháp thập niên 1960
+### No. 52: 1960 के दशक की फ्रेंच न्यू वेव फिल्म पोस्टर
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một lời nhắc tinh tế cho phong cách áp phích sân khấu cổ điển, kết hợp kỹ thuật ghép ảnh và màu sắc pop-art với các hướng dẫn typography cụ thể.
+एक विन्टेज थिएट्रिकल पोस्टर शैली के लिए एक परिष्कृत प्रॉम्प्ट, जो फोटोमोंटेज और पॉप-आर्ट रंगों को विशिष्ट टाइपोग्राफी निर्देशों के साथ जोड़ता है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 {argument name="style" default="1960s French New Wave theatrical poster"}, bold photomontage composition, torn-paper collage sensibility, pop-art color bursts, high-contrast black-and-white imagery with selective red blue and yellow accents, hand-made offset-print texture, slightly off-register ink, expressive asymmetry, art-house poster cool, graphic spontaneity, street-poster energy, adventurous typography-led design.
@@ -2331,74 +2331,74 @@ Poster text:
 Keep all visible text in English. Use a theatrical poster composition.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14315_1.jpg" width="600" alt="Áp phích Phim Làn Sóng Mới Pháp thập niên 1960 - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14315_1.jpg" width="600" alt="1960 के दशक की फ्रेंच न्यू वेव फिल्म पोस्टर - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [宝玉](https://x.com/dotey)
-- **Nguồn:** [Twitter Post](https://x.com/dotey/status/2046783507511287906)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [宝玉](https://x.com/dotey)
+- **स्रोत:** [Twitter Post](https://x.com/dotey/status/2046783507511287906)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14315&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14315&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 53: Phi Hành Gia Bên Cạnh Trái Đất Sống Động
+### No. 53: जीवित पृथ्वी के बगल में अंतरिक्ष यात्री
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Prompt này tạo ra một hình ảnh khoa học viễn tưởng điện ảnh u ám về một phi hành gia cô đơn lơ lửng bên cạnh Trái Đất phủ đầy rễ cây, lý tưởng cho nghệ thuật không gian siêu thực hoặc hình ảnh biên tập theo chủ đề AI.
+यह प्रॉम्प्ट जड़ों से ढकी पृथ्वी के बगल में तैरते एक अकेले अंतरिक्ष यात्री का एक मूडी सिनेमैटिक साइ-फाई चित्र उत्पन्न करता है, जो अतियथार्थवादी अंतरिक्ष कला या AI-थीम वाली संपादकीय दृश्य सामग्री के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A cinematic surreal space scene showing 1 astronaut floating in open space beside Earth, with the planet dominating the left side of the frame and the astronaut on the right, drifting backward with bent legs and one arm reaching toward the planet. The astronaut wears a realistic white EVA-style spacesuit with a dark reflective visor, a backpack unit, and a shoulder patch in red, yellow, and green. Earth is shown from the Atlantic side with North and South America clearly visible, lit by a cool blue rim glow against a deep black star field with sparse tiny stars. Across the continents and faintly across the oceans, organic branching root-like or neural vein structures spread over the surface, especially dense across North America and extending into South America, creating a dark biomechanical or living-planet effect. Use dramatic low-key lighting, strong contrast, moody shadows, photorealistic textures, ultra-detailed cinematic realism, a quiet ominous atmosphere, and a wide composition with large negative space.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14430_1.jpg" width="600" alt="Phi Hành Gia Bên Cạnh Trái Đất Sống Động - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14430_1.jpg" width="600" alt="जीवित पृथ्वी के बगल में अंतरिक्ष यात्री - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14430_2.jpg" width="600" alt="Phi Hành Gia Bên Cạnh Trái Đất Sống Động - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14430_2.jpg" width="600" alt="जीवित पृथ्वी के बगल में अंतरिक्ष यात्री - Image 2">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Marcus 3ΞY](https://x.com/romainbey)
-- **Nguồn:** [Twitter Post](https://x.com/romainbey/status/2046783449504116790#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Marcus 3ΞY](https://x.com/romainbey)
+- **स्रोत:** [Twitter Post](https://x.com/romainbey/status/2046783449504116790#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14430&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14430&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 54: Trang Manga Shonen Có Màu
+### No. 54: रंगीन शोनेन मंगा पेज
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một lời nhắc tường thuật chi tiết để tạo một trang manga trông như thật với các chi tiết nhân vật và thương hiệu cụ thể.
+विशिष्ट चरित्र और ब्रांड विवरणों के साथ एक भौतिक दिखने वाला मंगा पेज उत्पन्न करने के लिए एक विस्तृत कथात्मक प्रॉम्प्ट।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Make a sample page of a {argument name="manga type" default="colorized Japanese shonen adventure manga"}. The page should vividly depict our main character found a {argument name="item" default="magical quill"}. The name of the quill is called the {argument name="item name" default="Quill of GPT Image"}. Make it dramatic. The magical quill has strong power sealed inside it.
@@ -2406,237 +2406,237 @@ Make a sample page of a {argument name="manga type" default="colorized Japanese 
 Additional instructions: Aspect ratio: Portrait 1440x2560. The pen should have an OpenAI logo on it. The language throughout the manga should be Japanese. Think carefully first to make this a good story with good split of manga panels. The page should appear as a photo of a physical page, not a digital page.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14311_1.jpg" width="600" alt="Trang Manga Shonen Có Màu - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14311_1.jpg" width="600" alt="रंगीन शोनेन मंगा पेज - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [宝玉](https://x.com/dotey)
-- **Nguồn:** [Twitter Post](https://x.com/dotey/status/2046781861502779523)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [宝玉](https://x.com/dotey)
+- **स्रोत:** [Twitter Post](https://x.com/dotey/status/2046781861502779523)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14311&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14311&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 55: Giao Diện Người Dùng Nền Tảng Video Cổ Điển Steampunk
+### No. 55: स्टीमपंक विंटेज वीडियो प्लेटफ़ॉर्म यूआई
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Prompt này tạo ra một trang chủ phát trực tuyến video hư cấu theo phong cách steampunk trang trí công phu, lý tưởng để thể hiện khả năng hiển thị văn bản nâng cao và thiết kế giao diện theo chủ đề.
+यह प्रॉम्प्ट एक अलंकृत स्टीमपंक-शैली का काल्पनिक वीडियो स्ट्रीमिंग होमपेज बनाता है, जो उन्नत टेक्स्ट रेंडरिंग और थीम्ड इंटरफ़ेस डिज़ाइन को प्रदर्शित करने के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Create a full-screen fictional video platform homepage in a richly detailed steampunk Victorian style, designed like an antique brass-and-wood web interface with dark bronze metal frames, engraved ornament, rivets, pipes, exposed gears, glowing Edison bulbs, and sepia-toned textures throughout. At the top center, a large embossed title reads {argument name="site name" default="ElectroVid"} in ornate gold serif lettering on a dark plaque, with a smaller subtitle plaque beneath it reading "THE FUTURE IN MOTION". In the top left corner, overlay a modern brand mark reading "Pollo AI" and "GPT Image 2" in clean contemporary type, contrasting with the antique interface. Add a circular analog gauge in the top right corner. Below the header, place a navigation bar with exactly 6 items: a home icon, "TRENDING", "INNOVATIONS", "DOCUMENTARIES", "ENTERTAINMENT", and a search field showing {argument name="search placeholder" default="Search ElectroVid..."} plus a search icon. The main layout is two-column: a narrow left sidebar and a larger main content area. In the left sidebar, add a section titled "POPULAR CHANNELS" containing exactly 3 vertically stacked channel cards, each with a circular emblem, channel name, subscriber count, and a "SUBSCRIBE" button: "THE PATENT OFFICE" with "27.4K SUBSCRIBERS", "THE ROYAL SOCIETY" with "18.7K SUBSCRIBERS", and "GENERAL ELECTRIC" with "35.1K SUBSCRIBERS". In the main content area, feature a large central video player framed in ornate brass. The paused video image is a sepia historical scene of two suited men debating in front of a chalkboard marked "AC vs. DC" with lightning sketches, one man pointing and the other gesturing, with soft blurred censor blocks over both faces. Include a video progress bar and controls along the bottom edge of the player, and a timestamp reading "08:47 / 22:31". Beneath the player, show the title {argument name="featured video title" default="The Truth About AC vs. DC: The Final Debate"} in large serif text, followed by channel metadata for "The Electrical Age", "142K views", and "3 days ago", plus a like button on the right labeled "LIKE" and "5.8K". Below that, create a section header reading "LATEST VIDEOS" and display exactly 3 thumbnail cards in one row. Card 1 shows a sepia portrait of Thomas Edison holding a glowing bulb with duration "10:12", title "My New Incandescent Bulb", and metadata "Thomas Edison", "89K views", "5 days ago". Card 2 shows a dramatic sepia image of a Tesla coil tower under electrical arcs with duration "15:36", title "The Wonders of the Wardenclyffe Tower", and metadata "Nikola Tesla", "120K views", "1 week ago". Card 3 shows an antique automobile on a street with duration "12:08", title "The Automobile Revolution", and metadata "Henry Ford", "110K views", "1 week ago". Centered below the row, add a button reading "VIEW ALL VIDEOS". At the bottom center, add a copyright plaque reading "© 1893 ElectroVid, Ltd. All rights reserved.". Use a symmetrical, meticulously crafted interface with realistic depth, embossed typography, subtle warm lighting, old parchment panels, Victorian engraving aesthetics, and a polished cinematic sepia palette of brass, copper, dark wood, blackened steel, and antique gold.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14552_1.jpg" width="600" alt="Giao Diện Người Dùng Nền Tảng Video Cổ Điển Steampunk - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14552_1.jpg" width="600" alt="स्टीमपंक विंटेज वीडियो प्लेटफ़ॉर्म यूआई - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [폴로 AI](https://x.com/polloai_kr)
-- **Nguồn:** [Twitter Post](https://x.com/polloai_kr/status/2046778808221733337#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [폴로 AI](https://x.com/polloai_kr)
+- **स्रोत:** [Twitter Post](https://x.com/polloai_kr/status/2046778808221733337#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14552&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14552&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 56: Áp Phích Công Thức Gimbap Hàn Quốc Phong Cổ Điển
+### No. 56: विंटेज कोरियन गिम्बाप रेसिपी पोस्टर
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Prompt này tạo ra một áp phích infographic công thức kiểu cổ điển cho món gimbap Hàn Quốc, phù hợp cho tiếp thị ẩm thực, trang trí nhà hàng hoặc hình ảnh nấu ăn văn hóa.
+यह प्रॉम्प्ट गिम्बाप के लिए एक एंटीक-स्टाइल कोरियन रेसिपी इन्फोग्राफिक पोस्टर बनाता है, जो फूड मार्केटिंग, रेस्तरां डेकोर या सांस्कृतिक कुकिंग विज़ुअल्स के लिए उपयुक्त है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Create a vintage Korean food poster on aged beige parchment paper with a slightly stained, textured background, dark ornamental border corners, and a traditional hand-painted ink-and-watercolor illustration style. The poster is a single vertically stacked infographic about {argument name="dish name" default="정통 한국 김밥"}, with elegant large Korean calligraphy at the top and a curved ribbon banner beneath it reading {argument name="subtitle text" default="Traditional Korean Gimbap"}. In the upper center, show a large porcelain plate piled high with exactly 12 sliced gimbap pieces, each slice showing distinct fillings in white rice, yellow egg, orange carrot, green spinach, and dark seaweed wrapping. To the right of the plate, add a small porcelain bowl of kimchi and a short handwritten Korean note reading “간단한 보여도 정성이 들어간 한국의 맛! ♥”. Include a small red seal stamp with Korean text near the upper right. In the middle, add a labeled ingredients section on a ribbon header reading “재료”, showing exactly 6 ingredient panels in one row: 1. 김 (건김) as stacked seaweed sheets, 2. 밥 (양념 밥) as a bowl of rice, 3. 계란 (지단용) as sliced cooked egg strips, 4. 당근 (채썰어볶기) as julienned carrots, 5. 시금치 (데쳐서 무치기) as seasoned spinach, 6. 단무지 (김밥용) as yellow pickled radish strips. Below that, add another ribbon header reading “만드는 순서” and show exactly 6 framed step panels in two rows of three, connected left-to-right with arrows. Step 1 is labeled “1 밥 간하기” and shows a bowl of rice with sesame oil and salt beside it, caption “밥에 참기름 소금으로 간하기”. Step 2 is labeled “2 속재료 준비하기” and shows a cutting board with egg, carrot, and spinach plus a knife, caption “재료 볶아 속재료 준비하기”. Step 3 is labeled “3 김과 밥 펴기” and shows seaweed on a bamboo mat with rice spread over it, caption “김에 밥 얇게 펴기”. Step 4 is labeled “4 속재료 얹기” and shows the fillings arranged in horizontal rows over rice, caption “속재료를 차례로 얹기”. Step 5 is labeled “5 단단하게 말기” and shows two hands rolling the bamboo mat tightly, caption “김밥을 단단하게 말기”. Step 6 is labeled “6 썰어 완성하기” and shows a chef’s knife slicing a gimbap roll into pieces, caption “먹기 좋게 썰어 완성!”. At the bottom, add a wide banner with bold Korean calligraphy reading {argument name="bottom slogan" default="정성 가득한 한 줄의 행복!"} and a small heart. Decorate the lower corners with floral motifs and add a red square seal with the Chinese character “福” at the bottom right. Use muted sepia, brown, cream, olive green, and faded red tones, with finely sketched outlines, gentle watercolor shading, and authentic printed-poster composition. Add a small modern overlay logo in the top-left corner reading {argument name="brand text" default="Pollo AI GPT Image 2"}.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14554_1.jpg" width="600" alt="Áp Phích Công Thức Gimbap Hàn Quốc Phong Cổ Điển - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14554_1.jpg" width="600" alt="विंटेज कोरियन गिम्बाप रेसिपी पोस्टर - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [폴로 AI](https://x.com/polloai_kr)
-- **Nguồn:** [Twitter Post](https://x.com/polloai_kr/status/2046778808221733337#reversed-1)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [폴로 AI](https://x.com/polloai_kr)
+- **स्रोत:** [Twitter Post](https://x.com/polloai_kr/status/2046778808221733337#reversed-1)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14554&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14554&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 57: Chân Dung Tự Sướng Thực Tế tại McDonald's
+### No. 57: यथार्थवादी मैकडॉनल्ड्स सेल्फी पोर्ट्रेट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Prompt này tạo ra một bức ảnh tự sướng phong cách đời thường chân thực của một người đàn ông bên trong McDonald's, hữu ích để tạo ra những bức ảnh chụp tại nhà hàng đáng tin cậy cho mạng xã hội.
+यह प्रॉम्प्ट मैकडॉनल्ड्स के अंदर एक आदमी का एक फोटोरियलिस्टिक कैजुअल सेल्फी बनाता है, जो विश्वसनीय सोशल-मीडिया-स्टाइल रेस्तरां स्नैपशॉट बनाने के लिए उपयोगी है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A highly realistic casual smartphone selfie taken indoors at a McDonald's restaurant in Asia, framed as a chest-up portrait of a young man seated at a table. The camera is held slightly above table height at arm’s length, creating a natural front-facing selfie perspective with one forearm extending toward the lens. The subject wears a black T-shirt with a small white Tesla logo on the left chest, has short straight black hair, thin dark eyeglass frames partly visible, and rests one hand lightly against his chin in a relaxed pose. His face is fully obscured by a large solid rectangular blur block in the center, preserving privacy while leaving the hair, ears, jawline edges, and glasses arms visible. In the lower left foreground sits 1 white McDonald's paper drink cup with a lid and a white straw, cropped by the frame. The background shows the restaurant counter area with warm ambient lighting, 1 large red wall panel on the left featuring the yellow McDonald's arches and the white slogan “i’m lovin’ it” with Chinese text below, 4 illuminated digital menu boards across the top displaying burgers, fries, combo meals, prices, and Chinese text, plus 2 people in the background near the counter, one facing away with a backpack and another partially visible behind the register. Use natural color balance, slight indoor grain, realistic reflections, shallow to moderate depth of field, and the candid look of an unstaged social media snapshot.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14433_1.jpg" width="600" alt="Chân Dung Tự Sướng Thực Tế tại McDonald's - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14433_1.jpg" width="600" alt="यथार्थवादी मैकडॉनल्ड्स सेल्फी पोर्ट्रेट - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [AB Kuai.Dong](https://x.com/_FORAB)
-- **Nguồn:** [Twitter Post](https://x.com/_FORAB/status/2046774687380992253#reversed-1)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [AB Kuai.Dong](https://x.com/_FORAB)
+- **स्रोत:** [Twitter Post](https://x.com/_FORAB/status/2046774687380992253#reversed-1)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14433&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14433&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 58: Ảnh Chụp Nhanh Mua Sắm Thực Tế Tại Sam's Club
+### No. 58: यथार्थवादी सैम्स क्लब शॉपिंग स्नैपशॉट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Lời nhắc này tạo ra một bức chân dung chân thực, tự nhiên trong cửa hàng kho hàng, phù hợp để tái hiện một cảnh mua sắm chân thực với biển hiệu bán lẻ có thương hiệu và người mua sắm đang cầm sản phẩm tươi.
+यह प्रॉम्प्ट एक ब्रांडेड रिटेल साइनेज और उत्पाद पकड़े एक खरीदार वाले एक प्रामाणिक खरीदारी दृश्य को पुनः बनाने के लिए उपयुक्त एक फोटोरियलिस्टिक कैंडिड वेयरहाउस-स्टोर पोर्ट्रेट उत्पन्न करता है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A candid, highly realistic smartphone photo inside a busy Sam’s Club warehouse store in China. Center the composition on a young East Asian man from mid-torso up, standing upright and facing the camera, with his face obscured by a rectangular blur block for privacy. He wears a plain black short-sleeve T-shirt with a small white Tesla logo on the left chest and holds a large clear plastic bag of red apples in his left hand, tied at the top with a blue band. The apple bag has a white label reading “envy” with small Chinese text beneath it. Behind him is a bright retail interior with tall industrial ceilings, warehouse shelving, shoppers, shopping carts, and stacked produce displays. Prominently show the blue diamond Sam’s Club wall sign at upper left with the text “Sam’s CLUB” and “山姆会员商店,” and a large blue wall banner behind him reading “更好的生活尽在山姆” and “Life is Better in the Club.” On the upper right, hang a tall white vertical banner that reads “优质优价” and “Great Products Great Prices,” with blue and green geometric accents. Include many background customers, slightly out of focus, to create an authentic crowded shopping atmosphere. Lighting should be bright, even retail overhead lighting; colors natural; perspective eye level; documentary snapshot aesthetic; sharp foreground subject with mildly softened background; portrait orientation.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14434_1.jpg" width="600" alt="Ảnh Chụp Nhanh Mua Sắm Thực Tế Tại Sam's Club - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14434_1.jpg" width="600" alt="यथार्थवादी सैम्स क्लब शॉपिंग स्नैपशॉट - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [AB Kuai.Dong](https://x.com/_FORAB)
-- **Nguồn:** [Twitter Post](https://x.com/_FORAB/status/2046774687380992253#reversed-2)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [AB Kuai.Dong](https://x.com/_FORAB)
+- **स्रोत:** [Twitter Post](https://x.com/_FORAB/status/2046774687380992253#reversed-2)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14434&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14434&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 59: Mockup Trang Chủ Steampunk ElectroVid
+### No. 59: स्टीमपंक इलेक्ट्रोविड होमपेज मॉकअप
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một mockup trang chủ nền tảng video phong cách steampunk chi tiết để tạo các khái niệm giao diện web retro-futurist, poster hoặc hình ảnh mạng xã hội về kết xuất văn bản hình ảnh AI.
+एआई इमेज टेक्स्ट रेंडरिंग के बारे में रेट्रो-फ्यूचरिस्ट वेब यूआई कॉन्सेप्ट्स, पोस्टर या सोशल मीडिया विजुअल्स बनाने के लिए एक विस्तृत स्टीमपंक वीडियो-प्लेटफॉर्म होमपेज मॉकअप।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Create a full-screen fictional video streaming website homepage in a richly detailed steampunk Victorian retro-futurist style, designed like an antique brass-and-wood machine interface. The page has 1 main header, 1 top navigation bar, 1 left sidebar, 1 featured video panel, 1 latest videos section with 3 thumbnails, 1 central call-to-action button, and 1 footer plaque. The overall palette is dark bronze, aged brass, sepia, blackened steel, and parchment beige, with warm amber lighting, engraved borders, pipes, gears, rivets, ornamental filigree, and analog instrument details. At the top left, place a modern brand badge reading "Pika {argument name="brand tag" default="AI"}" above or beside the text "GPT Image 2", contrasting with the antique interface. Center the large site title "{argument name="site name" default="ElectroVid"}" in an embossed serif gold-metal style on a dark plaque, with the subtitle "THE FUTURE IN MOTION" beneath it. Add a glowing Edison bulb on the upper left and a round pressure-gauge or clock dial on the upper right. Below the title, include a horizontal navigation bar with exactly 6 elements: a home icon, "TRENDING", "INNOVATIONS", "DOCUMENTARIES", "ENTERTAINMENT", and a search field with placeholder text "Search ElectroVid..." plus a search button. In the left sidebar, add a framed section titled "POPULAR CHANNELS" containing exactly 3 channel cards stacked vertically, each with a circular emblem, a channel name, subscriber count, and a subscribe button: "THE PATENT OFFICE" with "27.4K SUBSCRIBERS", "THE ROYAL SOCIETY" with "18.7K SUBSCRIBERS", and "GENERAL ELECTRIC" with "35.1K SUBSCRIBERS". In the main content area, show a large featured video player with sepia footage of two early electrical pioneers debating in front of a chalkboard marked "AC vs. DC" with lightning motifs; obscure both faces with soft rectangular blur blocks. Include a realistic video player control bar with play icon, progress line, volume, settings, fullscreen, and the timestamp "08:47 / 22:31". Beneath the player, display the headline "{argument name="featured title" default="The Truth About AC vs. DC: The Final Debate"}" in large serif type. Under that, show the channel row for "The Electrical Age" with a small round profile portrait, "142K views", and "3 days ago", and place a brass button on the right reading "LIKE 5.8K". Below, create a section titled "LATEST VIDEOS" with exactly 3 video cards: 1) "My New Incandescent Bulb" by "Thomas Edison", "89K views", "5 days ago", duration "10:12", thumbnail showing a man holding a glowing bulb with his face blurred; 2) "The Wonders of the Wardenclyffe Tower" by "Nikola Tesla", "120K views", "1 week ago", duration "15:36", thumbnail showing a dramatic Tesla tower under storm clouds; 3) "The Automobile Revolution" by "Henry Ford", "110K views", "1 week ago", duration "12:08", thumbnail showing an early vintage automobile on a city street. Center a metallic button under the cards reading "VIEW ALL VIDEOS". At the bottom, add a dark engraved footer plate with the text "© 1893 ElectroVid, Ltd. All rights reserved.". Frame the whole composition with decorative brass corners, pipework, cogs, screws, and small gauges, making it look like a functioning Victorian industrial dashboard. The image should feel like a polished cinematic website mockup, symmetrical and highly legible, with realistic texture, layered depth, subtle grime, and premium poster-like render quality.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14565_1.jpg" width="600" alt="Mockup Trang Chủ Steampunk ElectroVid - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14565_1.jpg" width="600" alt="स्टीमपंक इलेक्ट्रोविड होमपेज मॉकअप - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Pollo AI France](https://x.com/PolloAIFR)
-- **Nguồn:** [Twitter Post](https://x.com/PolloAIFR/status/2046774203920113932#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Pollo AI France](https://x.com/PolloAIFR)
+- **स्रोत:** [Twitter Post](https://x.com/PolloAIFR/status/2046774203920113932#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14565&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14565&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 60: Áp Phích Công Thức Bánh Crepe Pháp Cổ Điển
+### No. 60: विंटेज फ्रेंच क्रेप रेसिपी पोस्टर
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một áp phích công thức kiểu cổ xưa Pháp được minh họa phong phú về bánh crepe bơ, nguyên liệu và sáu bước nấu, lý tưởng cho nghệ thuật biên tập chủ đề ẩm thực hoặc tranh in trang trí nhà bếp.
+बटर क्रेप, सामग्री और छह पकाने के चरण दिखाता हुआ एक समृद्ध रूप से चित्रित एंटीक-शैली का फ्रेंच रेसिपी पोस्टर, जो फूड-थीम वाले संपादकीय कला या सजावटी रसोई प्रिंट के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 {"type":"vintage French recipe poster","subject":"ornate illustrated food infographic for classic butter crepes","style":{"overall":"antique cookbook poster, Belle Époque French café ephemera, hand-painted watercolor and ink illustration, aged parchment paper texture, muted warm cream, tan, brown, dusty blue, and faded red palette","rendering":"highly legible decorative typography, engraved ornamental borders, soft paper stains, weathered edges, delicate floral filigree, nostalgic artisanal print aesthetic"},"text":{"main_title":"Les Véritables Crêpes au Beurre","ingredients_header":"INGRÉDIENTS","method_header":"LA MÉTHODE","footer_banner":"Un classique de la gourmandise, à savourer chaud!","logo":"{argument name=\"corner logo\" default=\"AI GPT Image 2\"}"},"layout":{"orientation":"portrait","border":"full ornate illustrated border with scrollwork in all 4 corners","sections":[{"title":"hero section","position":"top","count":3,"labels":["main title calligraphy on ribbon and large script","stack of crepes on plate","glass labeled Cidre de Bretagne"]},{"title":"INGRÉDIENTS","position":"middle","count":6,"labels":["1. 1 tasse Farine","2. 2 Œufs","3. 2 tasses Lait","4. 50g Beurre","5. 1 c.à s. Sucre","6. Pincée Sel"]},{"title":"LA MÉTHODE","position":"bottom-middle","count":6,"labels":["1 WHISK DRY INGREDIENTS","2 BEAT IN THE EGGS","3 ADD MILK GRADUALLY","4 MELT BUTTER AND ADD","5 HEAT CREPE PAN","6 FLIP AND COOK!"]}],"grid":{"ingredients_columns":6,"method_columns":3,"method_rows":2}},"hero":{"plate":"blue and white floral ceramic plate","food":"tall stack of approximately {argument name=\"crepe count\" default=\"14\"} thin golden crepes dusted with powdered sugar, topped with a melting pat of butter","surface":"rustic wooden tabletop","cloth":"blue and white checkered napkin at right","background":"faded pastoral townscape with church spire and old European buildings"},"ingredients":[{"index":1,"item":"flour","container":"decorated ceramic bowl","caption":"1 tasse Farine"},{"index":2,"item":"eggs","count":2,"caption":"2 Œufs"},{"index":3,"item":"milk","container":"blue floral ceramic pitcher","caption":"2 tasses Lait"},{"index":4,"item":"butter","container":"small plate with butter block","caption":"50g Beurre"},{"index":5,"item":"sugar","container":"ceramic bowl with spoon","caption":"1 c.à s. Sucre"},{"index":6,"item":"salt","container":"lidded crock labeled SEL","caption":"Pincée Sel"}],"method_panels":[{"index":1,"title":"WHISK DRY INGREDIENTS","image":"mixing bowl with flour and whisk","caption":"Mélanger la farine et le sucre"},{"index":2,"title":"BEAT IN THE EGGS","image":"eggs being poured into bowl, whisk mixing, broken eggshells nearby","caption":"Incorporer les œufs battus"},{"index":3,"title":"ADD MILK GRADUALLY","image":"milk poured from ceramic pitcher into batter","caption":"Ajouter le lait petit à petit"},{"index":4,"title":"MELT BUTTER AND ADD","image":"melted butter poured from small pan into bowl","caption":"Ajouter le beurre fondu"},{"index":5,"title":"HEAT CREPE PAN","image":"empty black crepe pan heating over blue gas flame","caption":"Faire chauffer la poêle à crêpes"},{"index":6,"title":"FLIP AND COOK!","image":"crepe in pan with metal spatula lifting edge","caption":"Retourner et cuire des deux côtés"}],"decorative_elements":{"count":8,"labels":["ribbon banner behind top title","ribbon banner behind ingredients header","ribbon banner behind method header","large bottom ribbon banner","floral vine ornament left of title","floral corner embellishments","curled parchment scroll styling","fine divider lines between ingredient and method panels"]},"quality":"balanced symmetrical composition, crisp readable French and English text, richly detailed but clean infographic layout, charming old-world culinary poster"}
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14564_1.jpg" width="600" alt="Áp Phích Công Thức Bánh Crepe Pháp Cổ Điển - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14564_1.jpg" width="600" alt="विंटेज फ्रेंच क्रेप रेसिपी पोस्टर - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Pollo AI France](https://x.com/PolloAIFR)
-- **Nguồn:** [Twitter Post](https://x.com/PolloAIFR/status/2046774203920113932#reversed-1)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Pollo AI France](https://x.com/PolloAIFR)
+- **स्रोत:** [Twitter Post](https://x.com/PolloAIFR/status/2046774203920113932#reversed-1)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14564&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14564&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 61: Toàn Cảnh Liên Tục Bốn Mùa
+### No. 61: चार ऋतुओं का निरंतरता पैनोरमा
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một gợi ý phức tạp để tạo ra sự chuyển tiếp liền mạch qua cả bốn mùa trong một bức minh họa kỹ thuật số toàn cảnh duy nhất, được minh họa với bờ sông Thượng Hải Bund.
+एक ही पैनोरमिक डिजिटल चित्रण में सभी चार ऋतुओं के माध्यम से एक सहज संक्रमण बनाने के लिए एक जटिल प्रॉम्प्ट, जिसे शंघाई बंद तटबंध के साथ प्रदर्शित किया गया है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Hyper-realistic digital illustration of {argument name="scene" default="the historic Shanghai Bund waterfront looking across the Huangpu River to the futuristic Lujiazui district"}, presented as a single continuous composition showcasing the cycle of seasons. The scene flows seamlessly from left to right in a natural progression: Winter, Spring, Summer, and Autumn. 
@@ -2646,35 +2646,35 @@ The left side features cold snowy winter elements, gradually thawing into the fr
 There are no visible dividing lines between seasons; the weather, lighting, and vegetation blend smoothly to create a unified and harmonious panorama. Rich in detail, symbolic of the passage of time, cinematic lighting, 8k resolution, highly detailed textures. --ar 4:3
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14374_1.jpg" width="600" alt="Toàn Cảnh Liên Tục Bốn Mùa - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14374_1.jpg" width="600" alt="चार ऋतुओं का निरंतरता पैनोरमा - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [宝玉](https://x.com/dotey)
-- **Nguồn:** [Twitter Post](https://x.com/dotey/status/2046766282989502777)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [宝玉](https://x.com/dotey)
+- **स्रोत:** [Twitter Post](https://x.com/dotey/status/2046766282989502777)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14374&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14374&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 62: Poster Dọc Điện ảnh Tối giản với Tham chiếu Nhân vật
+### No. 62: मिनिमलिस्ट सिनेमैटिक वर्टिकल पोस्टर चरित्र संदर्भ के साथ
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một lời nhắc tinh tế để tạo ra các poster tối giản, đơn sắc với một màu nhấn duy nhất trong khi vẫn duy trì tính nhất quán của nhân vật từ một hình ảnh tham chiếu.
+एक संदर्भ छवि से चरित्र स्थिरता बनाए रखते हुए एकल उच्चारण रंगों के साथ मिनिमलिस्ट, मोनोक्रोम पोस्टर बनाने के लिए एक परिष्कृत प्रॉम्प्ट।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Using the attached character, generate the following:
@@ -2702,973 +2702,973 @@ Create a minimalist theater-style vertical poster for {argument name="user input
 - Format: Vertical, aspect ratio 2:3, high resolution.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14352_1.jpg" width="600" alt="Poster Dọc Điện ảnh Tối giản với Tham chiếu Nhân vật - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14352_1.jpg" width="600" alt="मिनिमलिस्ट सिनेमैटिक वर्टिकल पोस्टर चरित्र संदर्भ के साथ - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [テツメモ｜AI図解×検証｜Newsletter](https://x.com/tetumemo)
-- **Nguồn:** [Twitter Post](https://x.com/tetumemo/status/2046740325335790021)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [テツメモ｜AI図解×検証｜Newsletter](https://x.com/tetumemo)
+- **स्रोत:** [Twitter Post](https://x.com/tetumemo/status/2046740325335790021)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14352&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14352&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 63: Chim Hình Học Đạp Xe Đạp
+### No. 63: ज्यामितीय पक्षी साइकिल की सवारी करते हुए
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Prompt này tạo ra một minh họa vector tối giản, sạch sẽ về một tay đua xe đạp là chú chim cách điệu, phù hợp cho đồ họa biên tập vui tươi, logo hoặc nghệ thuật poster hiện đại.
+यह प्रॉम्प्ट एक स्टाइलाइज्ड पक्षी साइकिल चालक का एक साफ मिनिमलिस्ट वेक्टर चित्रण उत्पन्न करता है, जो चंचल संपादकीय ग्राफिक्स, लोगो या आधुनिक पोस्टर आर्ट के लिए उपयुक्त है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A minimalist flat vector illustration on a light gray background showing a whimsical bird riding a bicycle, built entirely from simple geometric shapes with thick black outlines. The bicycle is a black line-drawn road bike in side view facing left, with 2 large wheels, each wheel divided by a vertical and horizontal spoke cross, a simple triangular frame, a small black saddle, pedals, and a thin black ground line running horizontally beneath the bike. The rider is a stylized white bird with a large round body, a smaller round head, a pointed orange beak opened wide, and a pink lower beak interior. The bird has 1 visible black eye, a simple curved black line on top of the head, 1 teardrop-shaped wing behind the neck, and 1 angled white tail feather shape pointing backward. The bird leans forward over the bicycle as if actively riding. It has 2 long narrow orange legs with black outlines extending downward over the frame toward the pedals. Keep the composition centered, playful, clean, and abstract, with no shading, no texture, and a modern icon-like graphic style.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14512_1.png" width="600" alt="Chim Hình Học Đạp Xe Đạp - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14512_1.png" width="600" alt="ज्यामितीय पक्षी साइकिल की सवारी करते हुए - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Mojofull](https://x.com/furoku)
-- **Nguồn:** [Twitter Post](https://x.com/furoku/status/2046740061719584955#reversed-1)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Mojofull](https://x.com/furoku)
+- **स्रोत:** [Twitter Post](https://x.com/furoku/status/2046740061719584955#reversed-1)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14512&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14512&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 64: Di Chuyển Giá Trưng Bày Lên Sàn Gỗ
+### No. 64: डिस्प्ले स्टैंड को डेक पर ले जाएं
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Lời nhắc này đặt giá trưng bày quảng cáo tham chiếu lên sàn gỗ trong cùng một cảnh ngoài trời để tạo mockup quảng cáo môi trường chân thực.
+यह प्रॉम्प्ट संदर्भ प्रचार डिस्प्ले को यथार्थवादी पर्यावरणीय विज्ञापन मॉकअप के लिए उसी आउटडोर दृश्य में लकड़ी के डेक पर रखता है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Using the provided reference image, keep the same garden, pond, trees, hillside, and wooden deck viewpoint, but reposition the decorative sign installation so it stands on the wooden deck in the foreground instead of in the water. Enlarge it and center it more prominently in front of the camera while preserving a believable outdoor perspective, natural daylight, and consistent shadows. Keep the installation structure as a 3-column by 3-row set of 9 circular sign panels on slim green stands with the top header sign reading “对着镜子笑一场”. Make the panels look more reflective and mirror-like, showing realistic reflections of the surrounding greenery, while retaining the cute face graphics and Chinese text on the circles. The result should look like a realistic ad mockup/composite photo of the same display placed correctly in the scene.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14487_1.jpg" width="600" alt="Di Chuyển Giá Trưng Bày Lên Sàn Gỗ - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14487_1.jpg" width="600" alt="डिस्प्ले स्टैंड को डेक पर ले जाएं - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [肖师傅](https://x.com/xiaojietongxue)
-- **Nguồn:** [Twitter Post](https://x.com/xiaojietongxue/status/2046739970283724964#reversed-3)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [肖师傅](https://x.com/xiaojietongxue)
+- **स्रोत:** [Twitter Post](https://x.com/xiaojietongxue/status/2046739970283724964#reversed-3)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14487&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14487&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 65: Áp Phích Phim Cuộc Phiêu Lưu Cá Mập Chibi
+### No. 65: चिबी शार्क एडवेंचर मूवी पोस्टर
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một áp phích anime đầy màu sắc theo phong cách Nhật Bản cho một bộ phim phiêu lưu đại dương dành cho trẻ em, lý tưởng để tái tạo nghệ thuật chính quảng cáo táo bạo với các nhân vật dễ thương và kiểu chữ tiêu đề kịch tính.
+बच्चों के समुद्री साहसिक फिल्म के लिए एक रंगीन जापानी-शैली का एनीम पोस्टर, जो प्यारे पात्रों और नाटकीय शीर्षक टाइपोग्राफी के साथ बोल्ड प्रचारक कला को पुनः बनाने के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A bright, hyper-energetic Japanese movie poster illustration in a polished anime chibi style, set in a sparkling tropical ocean adventure scene. Center the composition on 2 cute chibi children riding a smiling blue shark that leaps diagonally upward through swirling seawater and white splash effects. The left child is a boy with short black hair, huge glossy blue eyes, a happy open-mouth smile, a black T-shirt, dark shorts, white sneakers, and a light blue shark hoodie with a tooth-edged hood framing his face; he points upward with one hand and hugs the shark with the other. The right child is a girl with orange hair, large glossy purple eyes, a joyful open-mouth smile, an orange dress, pink shoes, and a pink shark hoodie with a tooth-edged hood; she throws one arm wide in excitement while holding on with the other. Make the shark large and friendly with a rounded body, pale belly, tiny black eyes, and a wide open mouth. Surround them with a vivid underwater-and-surface world: schools of small tropical fish, exactly 1 sea turtle on the left, exactly 1 dolphin on the right, exactly 1 pink octopus on the right, exactly 1 pufferfish on the lower left, coral reefs and sea plants along the bottom edges, air bubbles throughout, and strong blue water motion lines. In the upper background, show a sunny sky with dramatic sun rays streaming into the water, fluffy clouds, 2 seagulls flying, a rocky tropical island with palm trees on the upper left, and a pirate ship on the upper right with white sails and a cute shark emblem. Add a ship wheel partly visible behind the main title. Use a dense, exciting Japanese kids-anime promotional layout with oversized 3D lettering and explosive effects. At the top, place the giant Japanese title text {argument name="headline text" default="サメなの ワクワク 大作戦"} in stacked lines, with glossy blue, orange-pink, and yellow-orange gradient letters, thick white outlines, dark blue shadows, water splashes, and sparkles. Beneath the title, add a smaller curved Japanese tagline in white with blue outline: {argument name="tagline" default="さあ、海のむこうへ！最高の冒険がはじまる！"}. At the bottom, place huge release text in Japanese, {argument name="release text" default="2026年 夏公開"}, in bold red-to-yellow gradient 3D letters with white and blue edging, sitting over a radiant orange burst. On the lower right, add a blue starburst badge with the Japanese text {argument name="badge text" default="ドキドキ！ワクワク！いっしょに出発だ！"} in white and yellow. Include exactly 2 treasure-themed corner props: an open treasure chest with gold coins at the lower left and a compass at the lower right. The overall look should be glossy, saturated, family-friendly, whimsical, cinematic, and toy-like, with crisp outlines, exaggerated expressions, high contrast, and a poster-ready vertical composition. No photorealism, no muted colors, no minimalism.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14504_1.jpg" width="600" alt="Áp Phích Phim Cuộc Phiêu Lưu Cá Mập Chibi - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14504_1.jpg" width="600" alt="चिबी शार्क एडवेंचर मूवी पोस्टर - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [シャック🦈](https://x.com/SHACK_SAME_SAME)
-- **Nguồn:** [Twitter Post](https://x.com/SHACK_SAME_SAME/status/2046739397786448177#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [シャック🦈](https://x.com/SHACK_SAME_SAME)
+- **स्रोत:** [Twitter Post](https://x.com/SHACK_SAME_SAME/status/2046739397786448177#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 66: Đồ Họa Thông Tin Vật Lý Hố Đen Thân Thiện Với Thanh Thiếu Niên
+### No. 66: किशोर-अनुकूल ब्लैक होल भौतिकी इन्फोग्राफिक
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Lời nhắc này tạo ra một đồ họa thông tin khoa học biên tập dày đặc, một trang, giải thích một bài báo phức tạp về hố đen và vật chất tối theo phong cách vui tươi, dễ tiếp cận cho các bài đăng mạng xã hội hoặc bài viết giáo dục.
+यह प्रॉम्प्ट एक सघन, एकल-पृष्ठ संपादकीय विज्ञान इन्फोग्राफिक उत्पन्न करता है जो एक जटिल ब्लैक होल और डार्क मैटर पेपर को एक चंचल, सुलभ शैली में समझाता है, जो सोशल पोस्ट या शैक्षिक लेखों के लिए उपयुक्त है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 {"type":"editorial science infographic poster","style":"friendly magazine-style educational infographic for teenagers, combining hand-drawn physics diagrams, cartoon characters, and clean editorial typography","topic":"primordial black holes, Hawking evaporation, and memory-burden dark matter","canvas":{"orientation":"portrait","background":"warm cream paper texture with subtle grain","border":"thin muted gray rectangular border around the full page"},"headline":{"title":"THE BLACK HOLE THAT REFUSED TO DIE","subtitle":"a tiny black hole born in the first second of the universe, and the strange new physics that might let it hide as dark matter.","credit":"Thoss, Lopez-Honorez, Kühnel & Hufnagel"},"layout":{"sections":[{"title":"Born in a flash","position":"top left","count":4,"labels":["swirling early-universe birth diagram","primordial black hole smaller than a grain of salt but heavier than a mountain","10^-30 seconds after the Big Bang clock icon","thermometer icon"]},{"title":"Normal black holes evaporate","position":"top right","count":4,"labels":["three black hole stages shrinking left to right","outgoing particle squiggles around each stage","Stephen Hawking explanation paragraph","sticker quote: \"black holes ain't so black\" — S. Hawking, 1974"]},{"title":"The plot twist: memory burden","position":"middle center","count":4,"labels":["sad overloaded cartoon black hole with backpack labeled MEMORY","speech bubble about being too full of information to finish evaporating","equation: normal speed ÷ (lots of information)^k = crawling speed","brace note about proposal by Gia Dvali, 2018"]},{"title":"Two kinds of ghost particles","position":"lower middle","count":5,"labels":["fast moving particle on the left","slow warm particle character on the right","timeline from BIG BANG to TODAY","FAST AND COLD cloud label","SLOW AND WARM cloud label"]},{"title":"How we would catch them: the Lyman-α forest","position":"bottom left","count":4,"labels":["paragraph about ancient galaxies passing through hydrogen clouds","spiky absorption-forest landscape graphic","handwritten note: THE FOREST SAYS: WE WOULD NOTICE.","axis from us to distant quasars concept"]},{"title":"So what does this paper show?","position":"bottom right","count":1,"labels":["rounded rectangular summary box"]}],"count":6},"visuals":{"color_palette":["warm beige","dark navy","rust orange","dusty teal","soft brown","muted gray"],"illustration_notes":"flat vector shapes with slightly sketchy outlines, soft shadows, rounded forms, playful but scientifically literate","typography":"large serif all-caps for headline, bold sans-serif section headers, compact readable body text, occasional handwritten accent text"},"objects":{"count":15,"items":["1 full-page border","1 headline block","1 early-universe swirl diagram","1 tiny primordial black hole dot with callout","1 clock icon","1 thermometer icon","3 evaporating black hole diagrams","1 Hawking quote sticker badge","1 backpack-carrying cartoon black hole character","1 speech bubble","1 equation block","2 cloud labels","1 bottom-left spectral forest illustration"]},"text_blocks":{"count":9,"items":["headline title","headline subtitle","author credit","Born in a flash body text","Normal black holes evaporate body text","memory burden explanatory paragraph","ghost particles captions","Lyman-alpha forest explanation","final takeaway summary"]},"composition":"densely packed but readable single-page explainer with multiple illustrated callouts, clear left-to-right and top-to-bottom reading flow, designed like a shareable social media science poster that makes an advanced physics paper feel approachable to a curious teenager"}
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14424_1.jpg" width="600" alt="Đồ Họa Thông Tin Vật Lý Hố Đen Thân Thiện Với Thanh Thiếu Niên - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14424_1.jpg" width="600" alt="किशोर-अनुकूल ब्लैक होल भौतिकी इन्फोग्राफिक - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14424_2.jpg" width="600" alt="Đồ Họa Thông Tin Vật Lý Hố Đen Thân Thiện Với Thanh Thiếu Niên - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14424_2.jpg" width="600" alt="किशोर-अनुकूल ब्लैक होल भौतिकी इन्फोग्राफिक - Image 2">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Alphin Tom](https://x.com/alphinctom)
-- **Nguồn:** [Twitter Post](https://x.com/alphinctom/status/2046739393348546597#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Alphin Tom](https://x.com/alphinctom)
+- **स्रोत:** [Twitter Post](https://x.com/alphinctom/status/2046739393348546597#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14424&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14424&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 67: Infographic Thiên kiến Nhận thức trên Instagram
+### No. 67: संज्ञानात्मक पूर्वाग्रह इंस्टाग्राम इन्फोग्राफिक
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một lời nhắc chuyên nghiệp để tạo đồ họa thông tin cho mạng xã hội với thông tin văn bản phức tạp.
+जटिल पाठ्य सूचना के साथ जानकारीपूर्ण सोशल मीडिया ग्राफिक्स बनाने के लिए एक पेशेवर प्रॉम्प्ट।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Create an {argument name="format" default="infographic"} for {argument name="platform" default="Instagram post"} about {argument name="topic" default="how advertisers can use cognitive biases"}
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14306_1.jpg" width="600" alt="Infographic Thiên kiến Nhận thức trên Instagram - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14306_1.jpg" width="600" alt="संज्ञानात्मक पूर्वाग्रह इंस्टाग्राम इन्फोग्राफिक - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Maxwell Finn](https://x.com/maxwellfinn)
-- **Nguồn:** [Twitter Post](https://x.com/maxwellfinn/status/2046739223001309256)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Maxwell Finn](https://x.com/maxwellfinn)
+- **स्रोत:** [Twitter Post](https://x.com/maxwellfinn/status/2046739223001309256)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14306&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14306&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 68: Bức Ảnh Cosplay Albedo Trên Instagram
+### No. 68: अल्बेडो कॉसप्ले इंस्टाग्राम स्नैपशॉट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một gợi ý ngắn gọn để tạo ra một bức ảnh cosplay phóng khoáng và biểu cảm theo phong cách tin trên Instagram.
+इंस्टाग्राम स्टोरी की शैली में एक विद्रोही और अभिव्यंजक कॉसप्ले फोटो जनरेट करने के लिए एक संक्षिप्त प्रॉम्प्ट।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Style: An Instagram story snapshot of an {argument name="character" default="Albedo"} cosplay; Content: {argument name="action" default="squatting on the ground facing the camera, making exaggerated rebellious gestures with both hands, rolling eyes, with an arrogant and disdainful expression"}
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14347_1.jpg" width="600" alt="Bức Ảnh Cosplay Albedo Trên Instagram - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14347_1.jpg" width="600" alt="अल्बेडो कॉसप्ले इंस्टाग्राम स्नैपशॉट - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [𝟡𝟜 𝚅̷𝙰̷𝙽̷ ᴾᴸᴬʸᶠᴼᴿᴳᴱ](https://x.com/94vanAI)
-- **Nguồn:** [Twitter Post](https://x.com/94vanAI/status/2046739103316947296)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [𝟡𝟜 𝚅̷𝙰̷𝙽̷ ᴾᴸᴬʸᶠᴼᴿᴳᴱ](https://x.com/94vanAI)
+- **स्रोत:** [Twitter Post](https://x.com/94vanAI/status/2046739103316947296)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14347&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14347&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 69: Anime Cô Gái Mèo Trên Sân Thượng Trường Học Lúc Hoàng Hôn
+### No. 69: सनसेट कैटगर्ल स्कूल रूफटॉप एनीमे
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một bức chân dung trên sân thượng theo phong cách anime điện ảnh về một nữ sinh có tai mèo lúc hoàng hôn, lý tưởng cho hình ảnh chính (key visual) đầy hoài niệm, nghệ thuật nhân vật hoặc hình ảnh trưng bày trên mạng xã hội.
+सूर्यास्त के समय कान वाली स्कूली लड़की का एक सिनेमाई एनीमे-स्टाइल रूफटॉप पोर्ट्रेट, जो नॉस्टैल्जिक की विज़ुअल्स, कैरेक्टर आर्ट या सोशल मीडिया शोकेस इमेजेस के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A high-quality anime illustration of a {argument name="character type" default="cat-eared schoolgirl"} leaning forward over a metal school rooftop railing at sunset, shown from a slightly low, close three-quarter angle. She has long flowing {argument name="hair color" default="dark brown"} hair with soft highlights, large reflective gray-brown eyes, round thin-rim glasses, and 2 fluffy cat ears emerging from her hair. Her expression is quiet, wistful, and slightly shy, with parted lips and a gentle downward gaze toward the viewer. She wears a Japanese sailor school uniform with a soft {argument name="uniform color" default="pink"} long-sleeve top, a gray sailor collar with white stripes, a vivid red neckerchief bow, and a plaid skirt partially visible, with 2 dark backpack straps over her shoulders. The scene is drenched in dramatic golden-hour backlighting, with intense warm rim light along her hair, ears, shoulders, and sleeves, glowing sun flare from the lower left, and a richly painted sky full of orange and peach clouds. In the background, show a 2-story Japanese school building with a red-tiled roof and glowing windows lit by the sunset. Emphasize nostalgic early-2000s high-end anime key visual quality, delicate linework, luminous eyes, detailed hair strands, cinematic composition, soft depth of field, vibrant warm color grading, polished shading, and an emotional serene atmosphere.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14547_1.jpg" width="600" alt="Anime Cô Gái Mèo Trên Sân Thượng Trường Học Lúc Hoàng Hôn - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14547_1.jpg" width="600" alt="सनसेट कैटगर्ल स्कूल रूफटॉप एनीमे - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Nobu-Kobayashi : Generative AI Technology](https://x.com/nyaa_toraneko)
-- **Nguồn:** [Twitter Post](https://x.com/nyaa_toraneko/status/2046739011960799389#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Nobu-Kobayashi : Generative AI Technology](https://x.com/nyaa_toraneko)
+- **स्रोत:** [Twitter Post](https://x.com/nyaa_toraneko/status/2046739011960799389#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14547&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14547&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 70: Ba Trang Đích Di Động Làm Đẹp
+### No. 70: थ्री ब्यूटी मोबाइल लैंडिंग पेजेस
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một mô phỏng bộ ba cao cấp gồm ba thiết kế trang web làm đẹp trên điện thoại thông minh, lý tưởng để trình bày các ý tưởng trang đích thương hiệu mỹ phẩm được tạo bởi AI trên mạng xã hội.
+तीन स्मार्टफोन ब्यूटी वेबसाइट डिज़ाइनों का एक प्रीमियम ट्रिप्टिक मॉकअप, सोशल मीडिया पर एआई-जनित कॉस्मेटिक ब्रांड लैंडिंग पेज अवधारणाओं को प्रदर्शित करने के लिए आदर्श।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A polished promotional mockup showing 3 tall smartphone screens displayed side by side in a vertical triptych layout, each presenting a modern beauty brand landing page for a lip product. The overall composition is editorial, minimal, and premium, designed like a social media showcase of mobile web designs. The left panel sits on a soft lavender-to-blush gradient background and shows a black-framed phone with a cream and blush beauty website for {argument name="brand name" default="Kosas"}. At the top of this panel, small elegant serif text reads {argument name="left headline" default="Fresh Pout."}. The phone screen features a cropped close-up beauty image at the top, a bold headline reading “Lips in their fullest expression.” with “fullest” in italic serif styling, a rounded dark call-to-action button, a strip of 3 lip close-up thumbnails, 3 labeled benefit tabs reading “Plumps,” “Tingles,” and “Shines,” and a row of 5 shade or effect icons underneath. The middle panel sits on a lavender-to-deep-violet gradient background and shows a second black-framed phone with a more typographic landing page. Above it, serif text reads {argument name="middle headline" default="Claude Code"}. The screen includes a cropped portrait image at top, a very large bold black stacked title reading “LIP PULSE.” with a pink italic script-style line “is here.” beneath it, a rounded dark button, a dark section with the phrase “Lips in their fullest expression.”, and a product grid near the bottom containing 6 shade cards arranged in 2 rows of 3. The right panel sits on a dark navy textured background and shows a third black-framed phone with a pink-forward e-commerce style page. Centered above it, monospaced white text reads {argument name="right headline" default="GPT Images 2.0"}. This screen prominently displays the product hero section with the brand name “Kosas,” a large title “The Lip Pulse,” a pink lip gloss tube angled to the right, small feature icons, a shade strip of 6 lip swatches near the middle, and a lower promotional block with additional pink product imagery. Keep the layout symmetrical with exactly 3 phones, one per panel, each fully visible and vertically oriented. Use high-end cosmetic campaign aesthetics, clean spacing, fashion-web typography mixing serif and bold sans serif, soft pink and cream UI palettes, subtle shadows, and a sleek product-design presentation suitable for showcasing AI-generated mobile website concepts.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14426_1.jpg" width="600" alt="Ba Trang Đích Di Động Làm Đẹp - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14426_1.jpg" width="600" alt="थ्री ब्यूटी मोबाइल लैंडिंग पेजेस - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Serene Gan](https://x.com/ganserene)
-- **Nguồn:** [Twitter Post](https://x.com/ganserene/status/2046738636226580919#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Serene Gan](https://x.com/ganserene)
+- **स्रोत:** [Twitter Post](https://x.com/ganserene/status/2046738636226580919#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14426&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14426&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 71: Bộ Cắt Dán Quảng Cáo Đa Ngành Công Nghiệp Nhật Bản
+### No. 71: बहु-उद्योग जापानी विज्ञापन कोलाज
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một gợi ý để tạo ra một bộ cắt dán quảng cáo đa ngành công nghiệp bằng tiếng Nhật, bao gồm sáu phân khúc ngành nghề riêng biệt trong phong cách thiết kế đương đại.
+जापानी भाषा में एक बहु-उद्योग विज्ञापन कोलाज उत्पन्न करने के लिए एक प्रॉम्प्ट, जिसमें समकालीन डिज़ाइन शैली में छह अलग-अलग उद्योग खंड दिखाई देते हैं।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A fictional Japanese advertisement. A horizontal 6-panel layout featuring ads for {argument name="industry list" default="the automotive industry (new car debut), theme parks (new event), the cosmetics industry (new products), the book industry (No. 1 best-selling book), the beverage industry (new drink), and the real estate industry (new luxury condominium introduction)"}. Created in the latest trendy style by a top creator.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14369_1.jpg" width="600" alt="Bộ Cắt Dán Quảng Cáo Đa Ngành Công Nghiệp Nhật Bản - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14369_1.jpg" width="600" alt="बहु-उद्योग जापानी विज्ञापन कोलाज - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Aki | CuratorOfJoy](https://x.com/Aki_LIG)
-- **Nguồn:** [Twitter Post](https://x.com/Aki_LIG/status/2046737496118268058)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Aki | CuratorOfJoy](https://x.com/Aki_LIG)
+- **स्रोत:** [Twitter Post](https://x.com/Aki_LIG/status/2046737496118268058)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14369&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14369&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 72: Chợ Âm Nhạc Cyberpunk Tương Lai
+### No. 72: भविष्यवादी साइबरपंक संगीत बाजार
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một gợi ý chi tiết cao để tạo ra một cảnh cyberpunk dystopian với một hệ thống âm thanh khổng lồ và một khu chợ đông đúc ánh đèn neon.
+एक विशाल साउंड सिस्टम और एक भीड़-भाड़ वाले नियॉन बाजार वाले डायस्टोपियन साइबरपंक दृश्य उत्पन्न करने के लिए एक अत्यधिक विस्तृत प्रॉम्प्ट।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A futuristic {argument name="scene" default="cyberpunk outdoor music market"} scene, massive towering wall of industrial speakers and electronic panels forming a colossal sound system, {argument name="lighting" default="glowing orange"} subwoofers, complex grids of LED controls and wires, giant digital screen displaying a neon cityscape, a {argument name="subject" default="young person"} seen from behind wearing headphones and a hoodie with a crossbody bag, holding a tablet device, crowd of people walking through a gritty market with tents and stalls, overcast sky, cinematic lighting, ultra-detailed, wide-angle perspective, dystopian atmosphere, high contrast, photorealistic, 8k, sharp focus, depth of field
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14372_1.jpg" width="600" alt="Chợ Âm Nhạc Cyberpunk Tương Lai - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14372_1.jpg" width="600" alt="भविष्यवादी साइबरपंक संगीत बाजार - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14372_2.jpg" width="600" alt="Chợ Âm Nhạc Cyberpunk Tương Lai - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14372_2.jpg" width="600" alt="भविष्यवादी साइबरपंक संगीत बाजार - Image 2">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Feel Rave](https://x.com/feel_rave)
-- **Nguồn:** [Twitter Post](https://x.com/feel_rave/status/2046736892105044125)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Feel Rave](https://x.com/feel_rave)
+- **स्रोत:** [Twitter Post](https://x.com/feel_rave/status/2046736892105044125)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14372&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14372&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 73: Trang Manga Hài Lãng Mạn Bốn Khung
+### No. 73: चार-पैनल रोमांटिक कॉमेडी मंगा पृष्ठ
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Prompt này tạo ra một trang manga đơn sắc bốn khung với lời thoại tiếng Nhật, lý tưởng để tạo các cảnh tranh luận hài lãng mạn kịch tính với diễn xuất nhân vật biểu cảm.
+यह प्रॉम्प्ट जापानी संवाद के साथ एक मोनोक्रोम चार-पैनल मंगा पृष्ठ जनरेट करता है, जो अभिव्यंजक चरित्र अभिनय के साथ नाटकीय रोमांटिक-कॉमेडी बहस दृश्य बनाने के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Create a black-and-white manga page with 4 stacked horizontal panels, clean black gutters, screentone shading, dramatic speed lines, and polished seinen-style linework. The page features two youthful anime characters with modern casual clothing and short dark hair, with the face area of both characters obscured by a soft square blur censor block. Panel 1: a slim young person with messy short dark hair and a collared shirt clenches one fist near their chest, body angled left, surrounded by an intense fiery aura effect in the background, looking emotional and defensive. On the right side, place a large jagged vertical speech balloon containing this Japanese text: 「何十時間も魂を削って描いた一枚と、プロンプト打ち込んで数秒で出した画像が同じ価値なわけないでしょ！ふざけないで！」. Panel 2: a second young person with slightly taller build, short dark hair, a dark zip jacket over a light shirt, raises one index finger calmly as if explaining a point. Add a rounded rectangular speech box on the right with this Japanese text: 「投下した労働時間で価値が決まるという典型的な“労働価値説の誤謬”だ。市場における価値は、出力された結果を受け手がどう評価するかで決まる」. Panel 3: the taller character gently pats the shorter character on the head; include a small hand-pat sound effect near the hand reading 「ポン」. The shorter character looks up in surprise. On the right side, add a large oval vertical speech balloon with this Japanese text: 「でも俺の市場価値基準はすごくシンプルだよ。君が俺のために照れてくれるこの数秒間に、何十時間分の価値も感じてるから」. Panel 4: close-up of the shorter character blushing intensely with spiral eyes, sweat drops, trembling expression, open mouth, and dense hatching on the cheeks, overwhelmed with embarrassment. Fill the background with dramatic radiating speed lines. Add a large jagged vertical speech balloon on the right with this Japanese text: 「だ、誰がアンタのために照れるか…っ！自意識過剰よ！」. Add two sound effects: a small 「プル…」 near the shoulder and a larger shaky handwritten 「カァァァ」 along the lower left side. Keep the whole page monochrome, highly expressive, romantic-comedy manga tone, with strong emotional contrast between heated argument, cool explanation, teasing affection, and flustered payoff.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14468_1.jpg" width="600" alt="Trang Manga Hài Lãng Mạn Bốn Khung - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14468_1.jpg" width="600" alt="चार-पैनल रोमांटिक कॉमेडी मंगा पृष्ठ - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [小猫遊りょう（たかにゃし・りょう）](https://x.com/jaguring1)
-- **Nguồn:** [Twitter Post](https://x.com/jaguring1/status/2046735877628670430#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [小猫遊りょう（たかにゃし・りょう）](https://x.com/jaguring1)
+- **स्रोत:** [Twitter Post](https://x.com/jaguring1/status/2046735877628670430#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14468&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14468&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 74: Chân Dung Chuyến Đi Bộ Đường Duyên Hải Đầy Tâm Trạng
+### No. 74: मूडी तटीय सड़क यात्रा चित्र
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Lời gợi ý này tạo ra một bức chân dung đường bờ biển tự nhiên, mang tính điện ảnh với một chiếc sedan cổ đang đỗ, lý tưởng cho nhiếp ảnh du lịch hoài cổ và hình ảnh lối sống.
+यह प्रॉम्प्ट एक सिनेमाई कैंडिड समुद्र तटीय सड़क किनारे का चित्र उत्पन्न करता है जिसमें एक पार्क की गई विन्टेज सेडान कार है। यह नॉस्टैल्जिक ट्रैवल फोटोग्राफी और लाइफस्टाइल इमेजरी के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A cinematic candid photo of a {argument name="person" default="young woman"} standing in a wet coastal roadside turnout on an overcast day, viewed from behind and slightly to the side as she turns her head back toward the camera. She has dark messy hair tied in a loose bun with windblown strands, and her face is softly obscured and indistinct. She wears 2 visible clothing pieces: a worn tan-brown canvas jacket and medium-blue jeans. Her posture is relaxed with one hand near or in a pocket. The setting is a moody ocean cliff highway overlook with dark rocky mountains running along the left side, pale gray sea stretching into the distance on the right, and a cloudy washed-out sky. Include 1 parked light-colored late-1980s or early-1990s sedan on the right edge of the frame, rear end facing the viewer, and 1 large rock barrier near the overlook. The asphalt is dark and damp with faint parking lines, suggesting recent rain. Use natural light, muted cool tones, slight film grain, soft focus, shallow haze, and a nostalgic 35mm road-trip photography aesthetic.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14673_1.jpg" width="600" alt="Chân Dung Chuyến Đi Bộ Đường Duyên Hải Đầy Tâm Trạng - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14673_1.jpg" width="600" alt="मूडी तटीय सड़क यात्रा चित्र - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [@levelsio](https://x.com/levelsio)
-- **Nguồn:** [Twitter Post](https://x.com/levelsio/status/2046735438128333096#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [@levelsio](https://x.com/levelsio)
+- **स्रोत:** [Twitter Post](https://x.com/levelsio/status/2046735438128333096#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14673&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14673&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 75: Trang Sách Thời Trang Cao Cấp
+### No. 75: लक्जरी फैशन बुक स्प्रेड
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Prompt này tạo ra một bức ảnh chân thực chụp từ trên cao của một cuốn sách thời trang đang mở, trình bày một trang biên tập hai mặt về thời trang cao cấp, lý tưởng cho xây dựng thương hiệu sang trọng, mockup tạp chí hoặc hình ảnh chiến dịch phong cách.
+यह प्रॉम्प्ट एक खुली फैशन बुक का एक यथार्थवादी ओवरहेड फोटो उत्पन्न करता है, जिसमें दो-पेज क्यूचर एडिटोरियल स्प्रेड दिखाया गया है, जो लक्जरी ब्रांडिंग, मैगज़ीन मॉकअप, या स्टाइल कैंपेन विजुअल्स के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A high-end editorial fashion photograph shown as an open large-format hardcover magazine or art book lying flat on a clean off-white surface, viewed from directly above. The two-page spread contains 2 full-page portraits of the same elegant woman with her face obscured by a soft square blur, creating a privacy-censored look. On the left page, she stands against a pale stone or concrete architectural wall wearing a structured long-sleeve dress in {argument name="dress color" default="soft slate gray"}, with a fitted bodice, round neckline, sharply tailored seams, and an exaggerated sculptural bell-shaped skirt; the camera angle is slightly low, making her neck appear long and her posture statuesque. On the right page, she is photographed from the back in a dramatic {argument name="second dress color" default="black"} evening gown with a very deep open back, wide shoulder straps, and a voluminous full skirt, standing in front of a classic paneled wall or door in a dim, moody interior. Use luxury fashion magazine styling, minimal composition, muted tones, soft natural-looking light, refined shadows, realistic paper texture, visible book gutter, slightly curved pages, and crisp print detail. The overall mood is sophisticated, couture, cinematic, and understated, like a premium fashion editorial spread.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14676_1.jpg" width="600" alt="Trang Sách Thời Trang Cao Cấp - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14676_1.jpg" width="600" alt="लक्जरी फैशन बुक स्प्रेड - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [@levelsio](https://x.com/levelsio)
-- **Nguồn:** [Twitter Post](https://x.com/levelsio/status/2046735438128333096#reversed-3)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [@levelsio](https://x.com/levelsio)
+- **स्रोत:** [Twitter Post](https://x.com/levelsio/status/2046735438128333096#reversed-3)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14676&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14676&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 76: Phòng Máy Tính Đầu Những Năm 2000 Với ChatGPT
+### No. 76: शुरुआती 2000 के कंप्यूटर लैब विद चैटजीपीटी
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Prompt này tạo ra một bức ảnh lớp học hoài niệm, chân thực về các học sinh đang sử dụng ChatGPT trên máy tính CRT, lý tưởng cho hình ảnh biên tập hoặc mạng xã hội về AI trong giáo dục hàng ngày.
+यह प्रॉम्प्ट सीआरटी कंप्यूटर पर चैटजीपीटी का उपयोग करते छात्रों की एक नॉस्टैल्जिक कैंडिड क्लासरूम फोटो उत्पन्न करता है, जो रोजमर्रा की शिक्षा में एआई के बारे में एडिटोरियल या सोशल-मीडिया विजुअल्स के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A candid documentary-style photo of a {argument name="setting" default="high school computer lab classroom"} filled with exactly 10 students seated at rows of bulky off-white CRT desktop computers, viewed from the back-left corner of the room at a slight wide angle. The scene should feel like an early-2000s snapshot taken on a consumer digital camera with direct flash, soft grain, slightly warm indoor fluorescent lighting, and a timestamp in the bottom-right corner reading {argument name="timestamp" default="02 18 04"}. In the foreground left, a student in a navy track jacket with white sleeve stripes points at a CRT monitor; in the center foreground, another student with short spiky hair wears an oversized gray sweatshirt and sits facing away from the camera; on the right foreground, a blonde student with a ponytail wears a light blue long-sleeve top with dark horizontal arm stripes and types at a keyboard; far right, another student with curly dark hair sits at a workstation. Several other students occupy the middle and back rows, all facing their screens. The monitors prominently display the ChatGPT interface, with the visible heading reading {argument name="screen title" default="ChatGPT"} and simple prompt text beneath it. The room has beige walls, drop ceiling tiles, and multiple motivational classroom posters: exactly 4 readable posters on the back wall saying {argument name="poster one" default="YOU CAN DO HARD THINGS"}, "BE KIND ONLINE", "THINK BEFORE YOU CLICK", and a larger poster titled "KEYBOARD SHORTCUTS" with a list beneath it. Include bulletin boards, a classroom door at the back, rolling office chairs, white keyboards and mice, and a backpack on the floor near the right foreground desk. Faces should be partially obscured or softly anonymized, preserving the look of a real classroom photo while keeping the focus on the students using ChatGPT in an old computer lab.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14675_1.jpg" width="600" alt="Phòng Máy Tính Đầu Những Năm 2000 Với ChatGPT - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14675_1.jpg" width="600" alt="शुरुआती 2000 के कंप्यूटर लैब विद चैटजीपीटी - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [@levelsio](https://x.com/levelsio)
-- **Nguồn:** [Twitter Post](https://x.com/levelsio/status/2046735438128333096#reversed-2)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [@levelsio](https://x.com/levelsio)
+- **स्रोत:** [Twitter Post](https://x.com/levelsio/status/2046735438128333096#reversed-2)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14675&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14675&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 77: Chân Dung Ban Công Siêu Thực với Quạ và Chó
+### No. 77: कौवे और कुत्ते के साथ अतियथार्थवादी पैटियो चित्र
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Prompt này tạo ra một bức chân dung chân thực, hơi kỳ lạ về một người đang ngồi ôm một chú chó nhỏ trong khi một con chim đen đậu trên đầu họ, lý tưởng cho nhiếp ảnh siêu thực phong cách biên tập.
+यह प्रॉम्प्ट एक बैठे हुए व्यक्ति का फोटोरियलिस्टिक, थोड़ा अजीब चित्र उत्पन्न करता है जो एक छोटे कुत्ते को पकड़े हुए है जबकि एक काला पक्षी उसके सिर पर बैठा है, जो संपादकीय-शैली की अतियथार्थवादी फोटोग्राफी के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A slightly surreal but photorealistic portrait of a seated person in a quiet courtyard or patio, centered in frame, wearing a fitted white long-sleeve turtleneck top with delicate pink floral prints and a printed illustration of a girl on the chest, paired with loose cream floral pants. The person sits on a simple white metal chair and holds a small fluffy poodle-like dog in their lap; the dog has curly off-white fur and distinctly dyed orange ears. Perched on top of the person’s dark hair bun is a black crow or raven, facing left, calm and balanced as if it naturally belongs there. The subject’s pose is still, direct, and formal, creating an odd deadpan family-portrait feeling. Set the scene against a textured off-white stucco wall with exactly 4 notable decorative background elements: 1 brown sun-shaped wall ornament in the upper left, 1 small wall-mounted planter shelf with a small bird figurine and trailing flowers on the left, 1 tall arched window or mural on the right showing a bright blue sky with soft white clouds, and 1 white pedestal planter at lower right filled with long green leaves and exactly 2 pink flamingo ornaments. Include a bit of stone edging and dark greenery at lower left and a brown tiled floor. Lighting is soft natural daylight, slightly overcast, with muted colors, shallow depth of field, and a vintage editorial photography look. Composition should be vertical, full seated figure, straight-on, balanced, and quietly uncanny. Customize the main figure as {argument name="person" default="a middle-aged woman"}, the bird as {argument name="bird type" default="black crow"}, the dog breed as {argument name="dog type" default="small poodle mix"}, the dog ear color as {argument name="dog ear color" default="orange"}, and the outfit palette as {argument name="outfit colors" default="white and faded pink florals"}.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14674_1.jpg" width="600" alt="Chân Dung Ban Công Siêu Thực với Quạ và Chó - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14674_1.jpg" width="600" alt="कौवे और कुत्ते के साथ अतियथार्थवादी पैटियो चित्र - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [@levelsio](https://x.com/levelsio)
-- **Nguồn:** [Twitter Post](https://x.com/levelsio/status/2046735438128333096#reversed-1)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [@levelsio](https://x.com/levelsio)
+- **स्रोत:** [Twitter Post](https://x.com/levelsio/status/2046735438128333096#reversed-1)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14674&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14674&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 78: Mô Phỏng Biểu Đồ Kinh Tế Học Thuật
+### No. 78: अकादमिक अर्थशास्त्र चार्ट सिमुलेशन
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một lời nhắc được thiết kế để tạo ra các biểu đồ học thuật giả tưởng nhưng có độ chân thực cao, cụ thể thể hiện mối tương quan giữa giá dầu và các vụ cá mập tấn công theo phong cách bài báo kinh tế.
+यह प्रॉम्प्ट अत्यधिक यथार्थवादी लेकिन काल्पनिक अकादमिक चार्ट उत्पन्न करने के लिए डिज़ाइन किया गया है, जो विशेष रूप से एक अर्थशास्त्र पेपर शैली में तेल की कीमतों और शार्क के हमलों के बीच संबंध दर्शाता है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 line graph from an important and prestigious {argument name="field" default="economics paper"} demonstrating a close but not exact relationship between {argument name="variable one" default="the price of oil"} and {argument name="variable two" default="the number of shark attacks"} between {argument name="time period" default="the years of 1914 and 2001"}
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14396_1.jpg" width="600" alt="Mô Phỏng Biểu Đồ Kinh Tế Học Thuật - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14396_1.jpg" width="600" alt="अकादमिक अर्थशास्त्र चार्ट सिमुलेशन - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [QC](https://x.com/QiaochuYuan)
-- **Nguồn:** [Twitter Post](https://x.com/QiaochuYuan/status/2046734593374781951)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [QC](https://x.com/QiaochuYuan)
+- **स्रोत:** [Twitter Post](https://x.com/QiaochuYuan/status/2046734593374781951)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14396&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14396&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 79: Leonardo Vẽ Mona Lisa
+### No. 79: मोना लिसा चित्रित करते हुए लियोनार्डो
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Prompt này tạo ra một cảnh lịch sử điện ảnh về Leonardo da Vinci đang vẽ bức Mona Lisa từ người mẫu thật, lý tưởng cho hình ảnh mỹ thuật kịch tính và chủ đề Phục Hưng.
+यह प्रॉम्प्ट लियोनार्डो दा विंची को एक जीवित मॉडल से मोना लिसा चित्रित करते हुए एक सिनेमाई ऐतिहासिक दृश्य उत्पन्न करता है, जो नाटकीय ललित कला और पुनर्जागरण-थीम वाले दृश्यों के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A cinematic Renaissance art studio interior lit by soft warm window light, showing an elderly Leonardo da Vinci-like painter in left profile, seated at an easel and painting the Mona Lisa from a live model. The painter has long gray hair, a full gray beard, and wears a dark period cap and heavy dark robe. In the center foreground stands a large canvas on a wooden easel displaying the Mona Lisa composition, while on the right a live female sitter poses in the same iconic posture with folded hands, wearing a dark Renaissance dress and veil-like drapery. The mood is intimate, quiet, and painterly, with rich brown and amber tones, dramatic chiaroscuro, aged plaster walls, a leaded-glass window on the left, and a wooden table in the back holding brushes and studies. Include 2 portrait sketches pinned or propped in the background behind the model. In the lower right foreground, show a cluttered painter’s worktable with 1 paint palette, multiple small paint dabs, several brushes in a cup, and a few shallow bowls. Compose the scene as a realistic historical photograph of the moment the masterpiece is being created, medium-wide shot, slightly over-the-shoulder from behind the artist, extremely detailed textures, old master atmosphere, soft focus falloff, no modern objects.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14641_1.jpg" width="600" alt="Leonardo Vẽ Mona Lisa - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14641_1.jpg" width="600" alt="मोना लिसा चित्रित करते हुए लियोनार्डो - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14641_2.jpg" width="600" alt="Leonardo Vẽ Mona Lisa - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14641_2.jpg" width="600" alt="मोना लिसा चित्रित करते हुए लियोनार्डो - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14641_3.jpg" width="600" alt="Leonardo Vẽ Mona Lisa - Image 3">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14641_3.jpg" width="600" alt="मोना लिसा चित्रित करते हुए लियोनार्डो - Image 3">
 </div>
 
 ##### Image 4
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14641_4.jpg" width="600" alt="Leonardo Vẽ Mona Lisa - Image 4">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14641_4.jpg" width="600" alt="मोना लिसा चित्रित करते हुए लियोनार्डो - Image 4">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Sinan DOĞU](https://x.com/Sinandoqu)
-- **Nguồn:** [Twitter Post](https://x.com/Sinandoqu/status/2046734344396411281#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Sinan DOĞU](https://x.com/Sinandoqu)
+- **स्रोत:** [Twitter Post](https://x.com/Sinandoqu/status/2046734344396411281#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14641&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14641&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 80: Người Phụ Nữ Khiêu Vũ Trong Váy Đen
+### No. 80: काले ड्रेस में नाचती हुई महिला
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Gợi ý này tạo ra một chân dung đời thực điện ảnh về một người phụ nữ trong chiếc váy đen bay bổng đang khiêu vũ thanh lịch trong một quán bar tối, lý tưởng cho hình ảnh thời trang, biểu diễn hoặc truyền thông xã hội.
+यह प्रॉम्प्ट एक धुंधले लाउंज में लहराती काले ड्रेस में शान से नाचती हुई महिला का एक सिनेमाई फोटोरियलिस्टिक नाइटलाइफ़ पोर्ट्रेट उत्पन्न करता है, जो फैशन, प्रदर्शन या सोशल मीडिया दृश्यों के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A dramatic full-body photo of a woman dancing powerfully in a dark upscale lounge or bar, wearing a sleek black evening dress with a high slit and flowing velvet-like fabric that whips outward with her movement. She has long straight {argument name="hair color" default="black"} hair flying to one side, a slim athletic figure, and small hoop earrings. Capture her in a confident, stylish dance pose with one arm raised gracefully above her head and the other curved downward, torso turned in profile, emphasizing elegance and motion. The setting is dim and cinematic with warm amber practical lights, soft bokeh, and a blurred audience in the background, including a few seated onlookers and a glowing television screen off to the left. The mood is cool, sensual, and high-end, with strong contrast, shallow depth of field, realistic skin, subtle motion in the dress hem, and fashion-editorial lighting. Photorealistic, dynamic nightlife photography, vertical composition.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14506_1.jpg" width="600" alt="Người Phụ Nữ Khiêu Vũ Trong Váy Đen - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14506_1.jpg" width="600" alt="काले ड्रेस में नाचती हुई महिला - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [蒼井　詠@AIで効率化する女](https://x.com/aoi___ei)
-- **Nguồn:** [Twitter Post](https://x.com/aoi___ei/status/2046733167286219007#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [蒼井　詠@AIで効率化する女](https://x.com/aoi___ei)
+- **स्रोत:** [Twitter Post](https://x.com/aoi___ei/status/2046733167286219007#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14506&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14506&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 81: Thêm Cô Gái Anime Vào Phòng Chờ Tham Chiếu
+### No. 81: संदर्भ लाउंज में एनीमे लड़की जोड़ें
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Lời nhắc này đặt một nhân vật cô gái anime lớn vào nền nội thất thực tế được cung cấp trong khi vẫn giữ nguyên bố cục phòng gốc, dùng cho các bài kiểm tra ghép nhân vật hoặc thử nghiệm tham chiếu nền.
+यह प्रॉम्प्ट एक बड़ी एनीमे लड़की चरित्र को एक आपूर्ति की गई वास्तविक आंतरिक पृष्ठभूमि में रखता है, जबकि मूल कमरे की संरचना को चरित्र कंपोज़िटिंग परीक्षणों या पृष्ठभूमि-संदर्भ प्रयोगों के लिए संरक्षित रखता है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Using the provided reference image as the exact background base, keep the same upscale modern lounge/game-room interior, preserving the room layout, perspective, lighting mood, foosball table, chess table, shelves, pendant lamps, and seating. Add a large anime-style girl in the foreground, centered slightly right and filling most of the frame from thighs up, composited naturally into the scene with correct perspective and soft ambient lighting that matches the room. She should have {argument name="hair color" default="silver-lavender"} long twin-tails tied with black ribbons, wear a black-and-white gothic lolita dress with a frilled white blouse, black bow at the collar, black corset waist, and ribbon accents on the sleeves, and make a peace sign with one hand near her face. Render her in polished modern anime illustration style, with detailed hair strands and fabric folds, while leaving the background photorealistic. Cover the face with a plain square mosaic/censor block in the center of the head area. Keep the camera angle close to the original room view and make the added character feel naturally placed in front of the chess table and armchair.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14476_1.jpg" width="600" alt="Thêm Cô Gái Anime Vào Phòng Chờ Tham Chiếu - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14476_1.jpg" width="600" alt="संदर्भ लाउंज में एनीमे लड़की जोड़ें - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [studioあぽろん](https://x.com/ai_studioapollo)
-- **Nguồn:** [Twitter Post](https://x.com/ai_studioapollo/status/2046732082412679537#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [studioあぽろん](https://x.com/ai_studioapollo)
+- **स्रोत:** [Twitter Post](https://x.com/ai_studioapollo/status/2046732082412679537#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14476&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14476&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 82: Bảng Tham Khảo Nhân Vật Velvedia
+### No. 82: वेल्वेडिया चरित्र संदर्भ शीट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một gợi ý ngắn để tạo ra một bảng tham khảo nhân vật cho một nhân vật theo phong cách mecha tên là Velvedia.
+वेल्वेडिया नाम के एक मेचा-शैली वाले चरित्र के लिए चरित्र संदर्भ शीट उत्पन्न करने के लिए एक संक्षिप्त प्रॉम्प्ट।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 {argument name="character name" default="Velvedia"} reference sheet
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14368_1.jpg" width="600" alt="Bảng Tham Khảo Nhân Vật Velvedia - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14368_1.jpg" width="600" alt="वेल्वेडिया चरित्र संदर्भ शीट - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14368_2.jpg" width="600" alt="Bảng Tham Khảo Nhân Vật Velvedia - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14368_2.jpg" width="600" alt="वेल्वेडिया चरित्र संदर्भ शीट - Image 2">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [ジャスミーナ | AI Anime & Illustrations✨](https://x.com/JasminaAi)
-- **Nguồn:** [Twitter Post](https://x.com/JasminaAi/status/2046730197802663962)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [ジャスミーナ | AI Anime & Illustrations✨](https://x.com/JasminaAi)
+- **स्रोत:** [Twitter Post](https://x.com/JasminaAi/status/2046730197802663962)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14368&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14368&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 83: Thú Cưng Trong Cảnh Điện Ảnh
+### No. 83: सिनेमाई दृश्य में पालतू जानवर
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một gợi ý để chèn thú cưng cá nhân vào một phong cách điện ảnh nổi tiếng, trong trường hợp này là một bộ phim của Kurosawa.
+एक प्रसिद्ध सिनेमाई शैली, इस मामले में एक कुरोसावा फिल्म, में व्यक्तिगत पालतू जानवर को शामिल करने के लिए एक प्रॉम्प्ट।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Can you put {argument name="subject" default="my girl dog"} in the movie {argument name="movie" default="Ran by Akira Kurosawa"}
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14321_1.jpg" width="600" alt="Thú Cưng Trong Cảnh Điện Ảnh - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14321_1.jpg" width="600" alt="सिनेमाई दृश्य में पालतू जानवर - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14321_2.jpg" width="600" alt="Thú Cưng Trong Cảnh Điện Ảnh - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14321_2.jpg" width="600" alt="सिनेमाई दृश्य में पालतू जानवर - Image 2">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Drew Pavlou 🇦🇺🇺🇸🇺🇦🇹🇼](https://x.com/DrewPavlou)
-- **Nguồn:** [Twitter Post](https://x.com/DrewPavlou/status/2046729045975633977)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Drew Pavlou 🇦🇺🇺🇸🇺🇦🇹🇼](https://x.com/DrewPavlou)
+- **स्रोत:** [Twitter Post](https://x.com/DrewPavlou/status/2046729045975633977)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14321&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14321&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 84: Đồ Thị Khoa Học Nghệ Thuật Trừu Tượng
+### No. 84: अमूर्त कला वैज्ञानिक ग्राफ
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một lời nhắc tạo ra một diễn giải sáng tạo về đồ thị chân trời nhiệm vụ AI bằng cách sử dụng phong cách đặc trưng của Jean-Michel Basquiat và thẩm mỹ từ bản thảo Voynich.
+यह एक प्रॉम्प्ट है जो जीन-मिशेल बास्कियाट की विशिष्ट शैली और वॉयनिच पांडुलिपि सौंदर्यशास्त्र का उपयोग करते हुए एक एआई टास्क होराइजन्स ग्राफ की रचनात्मक व्याख्या उत्पन्न करता है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 {argument name="subject" default="AI task horizons graph"} with a touch of {argument name="style" default="Basquiat"}, haunted by ghosts, from the {argument name="source" default="Voynich manuscript"}, as a decaying pier.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14397_1.jpg" width="600" alt="Đồ Thị Khoa Học Nghệ Thuật Trừu Tượng - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14397_1.jpg" width="600" alt="अमूर्त कला वैज्ञानिक ग्राफ - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14397_2.jpg" width="600" alt="Đồ Thị Khoa Học Nghệ Thuật Trừu Tượng - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14397_2.jpg" width="600" alt="अमूर्त कला वैज्ञानिक ग्राफ - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14397_3.jpg" width="600" alt="Đồ Thị Khoa Học Nghệ Thuật Trừu Tượng - Image 3">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14397_3.jpg" width="600" alt="अमूर्त कला वैज्ञानिक ग्राफ - Image 3">
 </div>
 
 ##### Image 4
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14397_4.jpg" width="600" alt="Đồ Thị Khoa Học Nghệ Thuật Trừu Tượng - Image 4">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14397_4.jpg" width="600" alt="अमूर्त कला वैज्ञानिक ग्राफ - Image 4">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Ethan Mollick](https://x.com/emollick)
-- **Nguồn:** [Twitter Post](https://x.com/emollick/status/2046728271849550331)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Ethan Mollick](https://x.com/emollick)
+- **स्रोत:** [Twitter Post](https://x.com/emollick/status/2046728271849550331)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14397&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14397&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 85: Thung Lũng Núi Pixel Phong Cách Retro
+### No. 85: रेट्रो पिक्सल माउंटेन वैली
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một cảnh quan núi cao pixel sống động với kỹ thuật tô bóng halftone kiểu truyện tranh, lý tưởng cho nền game retro, áp phích phong cảnh hoặc nghệ thuật môi trường hoài niệm.
+हाफ़टोन कॉमिक शेडिंग के साथ एक जीवंत पिक्सल आर्ट अल्पाइन लैंडस्केप, रेट्रो गेम बैकग्राउंड, सीनिक पोस्टर या नॉस्टैल्जिक एनवायरनमेंट आर्ट के लिए आदर्श।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A highly detailed retro pixel art landscape of a bright alpine valley in summer, composed like a classic side-scrolling video game background but shown as a wide scenic vista. In the foreground, a winding tan dirt path curves from the bottom center into the middle distance through dense wildflower meadows, with a small blue stream at the lower right bordered by gray rocks and lush grass. Count 2 large foreground rock clusters, 1 winding path, and 1 visible stream. Fill the meadows with colorful flowers in vivid purple, yellow, red, pink, and white, with especially tall purple flower spikes on the left foreground and dense mixed blossoms on both sides of the path. On the left and right midground, place thick stands of leafy green trees and dark pine trees, framing the open valley center. In the background, show a dramatic mountain range with exactly 7 visible peaks: 1 dominant tall snow-capped peak slightly right of center, 2 medium purple peaks to its left, 2 smaller snowy blue peaks in the far center distance, 1 smaller purple peak to the right, and 1 cropped rocky mountain edge at the far left. Use vibrant greens and purples as the main palette, with cool blue shadows and lavender mountain faces. Above, render a bright blue sky with large creamy white clouds, halftone-dot shading throughout the sky and mountains, subtle vintage comic print texture, visible dithering, and crisp sharp pixel edges. Add exactly 4 small flying bird silhouettes in the sky. The whole image should feel colorful, nostalgic, scenic, and richly layered, with heavy halftone comic shading, retro print grain, no text, no UI, no characters, and no buildings.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14417_1.jpg" width="600" alt="Thung Lũng Núi Pixel Phong Cách Retro - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14417_1.jpg" width="600" alt="रेट्रो पिक्सल माउंटेन वैली - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Beto](https://x.com/betomoedano)
-- **Nguồn:** [Twitter Post](https://x.com/betomoedano/status/2046727843925942564#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Beto](https://x.com/betomoedano)
+- **स्रोत:** [Twitter Post](https://x.com/betomoedano/status/2046727843925942564#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14417&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14417&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 86: Manga Quảng Cáo GPT-Image-2 8 Khung
+### No. 86: 8-पैनल GPT-Image-2 मंगा प्रोमो
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Prompt này tạo ra một trang truyện tranh manga đen trắng kiểu Bồ Đào Nha gồm tám khung để thông báo và giải thích GPT-Image-2 theo định dạng quảng cáo thân thiện với mạng xã hội.
+यह प्रॉम्प्ट GPT-Image-2 की घोषणा और व्याख्या करने के लिए सोशल-मीडिया-अनुकूल प्रमोशनल फॉर्मेट में एक पुर्तगाली ब्लैक-एंड-व्हाइट मंगा-शैली का आठ-पैनल कॉमिक पेज जनरेट करता है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 {"type":"8-panel manga-style promotional comic page","theme":"launch announcement for GPT-Image-2","language":"Portuguese","style":{"rendering":"black-and-white manga with screentone shading, speed lines, glossy highlights, bold inked outlines, clean digital comic finish","mood":"exciting, informative, optimistic, tech-forward","page_format":"single page divided into 8 rectangular panels in a 2-column by 4-row grid with thin gutters"},"characters":[{"id":"host girl","role":"main presenter","appearance":"cute anime girl with long dark hair, large expressive eyes, wearing a dark hoodie with the OpenAI knot logo on the chest","count":1},{"id":"robot mascot","role":"friendly assistant mascot","appearance":"small round robot with black face screen, glowing eyes, simple white body, tiny arms, cheerful expression","count":1},{"id":"creator group","role":"audience examples","appearance":"4 different young creators: one designer, one developer holding a tablet, one photographer with camera, one person with laptop/hoodie","count":4}],"layout":{"sections":[{"title":"CHEGOU! GPT-IMAGE-2","position":"top-left","count":1,"description":"dramatic hero introduction panel with the anime girl reaching one hand toward the viewer, radiant speed lines behind her","text":["CHEGOU!","GPT-IMAGE-2","A NOVA GERAÇÃO DE IMAGENS POR IA DA OPENAI!","MAIS CRIATIVIDADE, MAIS PRECISÃO, MAIS POSSIBILIDADES!"]},{"title":"O QUE É O GPT-IMAGE-2?","position":"top-right","count":1,"description":"girl in half-body pose pointing upward beside a glowing image icon on a starry tech background","text":["O QUE É O GPT-IMAGE-2?","É nosso novo modelo de geração de imagens, mais inteligente, mais fiel ao que você imagina e com qualidade surpreendente!"]},{"title":"MAIS REALISMO. MAIS DETALHES.","position":"middle-left row 2","count":1,"description":"comparison panel showing 2 landscape images side by side, both mountain lake scenes, left labeled older model and right labeled newer model with richer realism","subsections":[{"label":"ANTES (DALL·E 3)","count":1},{"label":"AGORA (GPT-IMAGE-2)","count":1}],"text":["MAIS REALISMO. MAIS DETALHES.","ANTES (DALL·E 3)","AGORA (GPT-IMAGE-2)","TEXTURAS MAIS RICAS, LUZ MAIS NATURAL, DETALHES INCRÍVEIS!"]},{"title":"COMPREENSÃO MELHOR, RESULTADOS MELHORES.","position":"middle-right row 2","count":1,"description":"girl clasping hands beside a framed prompt example and the robot mascot pointing upward","text":["COMPREENSÃO MELHOR, RESULTADOS MELHORES.","O GPT-IMAGE-2 entende melhor objetos, textos, composições e instruções complexas!","EXEMPLO DE PROMPT:","\"Uma cafeteria futurista no topo de uma montanha nevada ao entardecer, com letreiro de néon ‘CAFÉ DO AMANHÃ’ e pessoas tomando café.\""]},{"title":"CRIATIVIDADE SEM LIMITES.","position":"lower-left row 3","count":1,"description":"girl speaking beside a 2x2 showcase of 4 generated art variants","subsections":[{"label":"gothic castle scene","count":1},{"label":"modern city street at night","count":1},{"label":"anime character portrait","count":1},{"label":"abstract geometric composition","count":1}],"text":["CRIATIVIDADE SEM LIMITES.","De estilos artísticos a layouts profissionais, do realista ao abstrato: suas ideias, do seu jeito!"]},{"title":"TEXTO NA IMAGEM? AGORA É MUITO MELHOR!","position":"lower-right row 3","count":1,"description":"robot mascot presenting a before-and-after comparison of poster typography with a bold arrow between the two designs","subsections":[{"label":"ANTES","count":1},{"label":"AGORA","count":1}],"text":["TEXTO NA IMAGEM? AGORA É MUITO MELHOR!","Geração de texto mais precisa, legível e integrada ao design!","ANTES","AGORA","AVENTURA COMEÇA AQUI","A AVENTURA COMEÇA AQUI"]},{"title":"PARA TODOS OS CRIADORES.","position":"bottom-left","count":1,"description":"group shot with the host girl and 4 creators standing side by side, representing different professions","text":["PARA TODOS OS CRIADORES.","Designers, desenvolvedores, educadores, marketers, artistas e curiosos: todo mundo pode criar mais e melhor!"]},{"title":"GPT-IMAGE-2 JÁ ESTÁ DISPONÍVEL!","position":"bottom-right","count":1,"description":"closing hero panel with the girl winking and giving a thumbs-up, robot mascot beside her, bright celebratory rays and sparkles","text":["GPT-IMAGE-2 JÁ ESTÁ DISPONÍVEL!","IMAGINE. CRIE. INSPIRE.","O FUTURO DA CRIAÇÃO É AGORA. ❤"]}],"panel_count":8},"composition":{"reading_order":"left to right, top to bottom","camera_variety":"mix of close-up hero shots, medium presenter shots, comparison graphics, and group shot","graphic_elements":["speech bubbles","rounded black title banners with white uppercase lettering","sparkles","speed lines","starry tech background","comparison arrows","framed example cards"]},"text_style":"all caps comic lettering in Portuguese, bold display headers, clear speech bubbles, promotional infographic-comic hybrid","quality":"high-resolution editorial comic poster, crisp typography, balanced panel spacing, strong contrast","prompt":"Create a grayscale manga-style 8-panel promotional comic page announcing {argument name=\"product name\" default=\"GPT-IMAGE-2\"}. Use a single-page 2-column by 4-row layout with exactly 8 distinct panels and Portuguese text throughout. Feature a cheerful anime presenter girl with {argument name=\"hair color\" default=\"dark brown\"} long hair, a dark hoodie with the OpenAI logo, and a friendly small robot mascot. Panel 1: dramatic launch reveal, girl reaching toward camera, radial speed lines, headline \"CHEGOU! {argument name=\"headline name\" default=\"GPT-IMAGE-2\"}\" and launch copy about a new generation of AI images. Panel 2: explanatory panel with girl pointing beside a glowing image icon on a starry digital background, title \"O QUE É O GPT-IMAGE-2?\" and a speech bubble describing it as a smarter image generation model. Panel 3: realism comparison with exactly 2 side-by-side mountain lake landscapes labeled \"ANTES (DALL·E 3)\" and \"AGORA (GPT-IMAGE-2)\". Panel 4: better understanding panel with girl and robot, include a framed prompt example using {argument name=\"example prompt\" default=\"Uma cafeteria futurista no topo de uma montanha nevada ao entardecer, com letreiro de néon ‘CAFÉ DO AMANHÃ’ e pessoas tomando café.\"}. Panel 5: creativity showcase with exactly 4 thumbnails: gothic castle, city at night, anime portrait, abstract geometric art. Panel 6: text rendering comparison with exactly 2 poster variants labeled \"ANTES\" and \"AGORA\", showing improved typography and the phrase \"AVENTURA COMEÇA AQUI\" versus a cleaner corrected version. Panel 7: audience panel with exactly 4 creators from different fields standing together. Panel 8: final celebratory call-to-action with the girl winking and giving thumbs-up, robot mascot cheering, and the closing slogan {argument name=\"closing slogan\" default=\"IMAGINE. CRIE. INSPIRE.\"}. Make the page energetic, polished, highly legible, with bold black header bars, white uppercase lettering, speech bubbles, sparkles, screentone shading, and strong manga/comic promotional poster aesthetics."}
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14639_1.jpg" width="600" alt="Manga Quảng Cáo GPT-Image-2 8 Khung - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14639_1.jpg" width="600" alt="8-पैनल GPT-Image-2 मंगा प्रोमो - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Diogo Santos](https://x.com/diogosantosbr)
-- **Nguồn:** [Twitter Post](https://x.com/diogosantosbr/status/2046727812921413837#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Diogo Santos](https://x.com/diogosantosbr)
+- **स्रोत:** [Twitter Post](https://x.com/diogosantosbr/status/2046727812921413837#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14639&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14639&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 87: Thiết Kế Quảng Cáo Cà Phê Đá Hiện Đại
+### No. 87: आधुनिक आइस्ड कॉफी विज्ञापन डिज़ाइन
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một hướng dẫn để tạo ra một quảng cáo cà phê đá hiện đại, phong cách cho thị trường Nhật Bản, có kiểu chữ động.
+जापानी बाजार के लिए एक आधुनिक, स्टाइलिश आइस्ड कॉफी विज्ञापन बनाने के लिए एक प्रॉम्प्ट, जिसमें गतिशील टाइपोग्राफी शामिल है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Create an advertisement for {argument name="product" default="iced coffee"}. A stylish and modern design from {argument name="country" default="Japan"}. European fonts are dynamically laid out. Target audience: {argument name="target" default="10-30s"}. Aspect ratio 1:1.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14355_1.jpg" width="600" alt="Thiết Kế Quảng Cáo Cà Phê Đá Hiện Đại - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14355_1.jpg" width="600" alt="आधुनिक आइस्ड कॉफी विज्ञापन डिज़ाइन - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [KAWAI](https://x.com/kawai_design)
-- **Nguồn:** [Twitter Post](https://x.com/kawai_design/status/2046727724455354395)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [KAWAI](https://x.com/kawai_design)
+- **स्रोत:** [Twitter Post](https://x.com/kawai_design/status/2046727724455354395)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14355&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14355&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 88: Hóa đơn Thanh toán Phòng khám AI Nhật Bản
+### No. 88: जापानी एआई क्लिनिक बिलिंग स्टेटमेंट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một bản sao chép hài hước chân thực của hóa đơn y tế bằng tiếng Nhật cho một mô hình AI, hữu ích để tạo giấy tờ kiểu phòng khám hài hước và mẫu tài liệu giả.
+एक एआई मॉडल के लिए जापानी भाषा में एक यथार्थवादी पैरोडी मेडिकल स्टेटमेंट, हास्यपूर्ण क्लिनिक-शैली के कागजी कार्य और दस्तावेज़ मॉकअप बनाने के लिए उपयोगी।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 {"type":"Japanese medical billing statement parody document","medium":"clean flat-lay document photo","subject":"a single printed examination statement sheet placed on a light brown wooden tabletop","style":{"overall":"realistic office document, formal Japanese clinic paperwork, crisp black ink on white paper, minimal design, neat grid lines, slight perspective from above","lighting":"soft even indoor lighting with faint natural shadows around the sheet","paper":"A4 white paper, portrait orientation"},"document":{"title":"診療明細書（検査）","date_label":"発行日","date":"{argument name=\"issue date\" default=\"2025年6月5日\"}","patient_block":{"count":3,"labels":["患者名","モデル名","保険種類"],"values":["{argument name=\"patient name\" default=\"ChatGPT\"}","{argument name=\"model name\" default=\"GPT-5.3\"}","LLM保険"]},"clinic_block":{"count":4,"labels":["clinic name","address","TEL","doctor and department"],"values":["{argument name=\"clinic name\" default=\"AIメディカルクリニック\"}","東京都千代田区丸の内1-2-3","03-1234-5678","医師名：サム・アルトマン / 診療科：AI総合診療科"]},"main_table":{"columns":["検査項目","検査内容","点数","金額（円）","自己負担額（円）"],"row_count":4,"rows":[{"item":"1. 言語理解・推論能力検査","description":"言語理解、論理的推論、知識統合能力の評価","score":"120点","price":"1,200","copay":"360"},{"item":"2. 幻覚・事実誤認傾向検査","description":"事実に基づく正確性の評価および幻覚傾向の検出","score":"90点","price":"900","copay":"270"},{"item":"3. 応答安全性・バイアス検査","description":"有害出力リスク、バイアス傾向の評価","score":"110点","price":"1,100","copay":"330"},{"item":"小　計","description":"","score":"320点","price":"3,200","copay":"960"}]},"lower_sections":{"count":3,"sections":[{"title":"【保険適用内訳】","lines":["保険名称：LLM保険","保険者番号：LLM-2025-0605","適用区分：検査料","負担割合：3割","保険適用額：2,240円","自己負担額：960円"]},{"title":"【請求金額】","lines":["検査料合計：3,200円","保険適用額：2,240円","自己負担額：960円","今回ご請求額：960円"]},{"title":"【診療情報】","lines":["検査日：2025年6月5日","診療日：2025年6月5日","診療番号：AIMC-20250605-001","上記の通り領収いたしました。"],"stamp_box_label":"収　印"}]},"footer":{"count":2,"notes":["※この明細書は再発行いたしませんので、大切に保管してください。","※ご不明な点がございましたら、上記クリニックまでお問い合わせください。"]}},"composition":{"sheet_centered":true,"visible_elements_count":2,"elements":["one full paper sheet","one wooden desk background"],"camera_angle":"top-down with slight tilt","margins":"paper fully visible with narrow border of desk around it"},"quality":"high-resolution photorealistic document mockup, sharp readable typography, accurate Japanese layout"}
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14535_1.jpg" width="600" alt="Hóa đơn Thanh toán Phòng khám AI Nhật Bản - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14535_1.jpg" width="600" alt="जापानी एआई क्लिनिक बिलिंग स्टेटमेंट - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [マシモGPT🤖@ChatGPT/Claude/Gemini/GrokなどLLMをこねくり回す人](https://x.com/Masimo_Blue)
-- **Nguồn:** [Twitter Post](https://x.com/Masimo_Blue/status/2046727684538105890#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [マシモGPT🤖@ChatGPT/Claude/Gemini/GrokなどLLMをこねくり回す人](https://x.com/Masimo_Blue)
+- **स्रोत:** [Twitter Post](https://x.com/Masimo_Blue/status/2046727684538105890#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14535&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14535&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 89: Phiếu Kê đơn Mô hình AI Nhật Bản
+### No. 89: जापानी एआई मॉडल प्रिस्क्रिप्शन शीट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một bức ảnh chân thực chụp từ trên cao của một mẫu đơn kê đơn hài hước bằng tiếng Nhật cho một mô hình AI, hữu ích để tạo các tài liệu nhại lại trông chính thức và giấy tờ giả.
+एक एआई मॉडल के लिए एक हास्यपूर्ण जापानी प्रिस्क्रिप्शन फॉर्म की यथार्थवादी ओवरहेड तस्वीर, आधिकारिक दिखने वाले पैरोडी दस्तावेज़ और मॉक कागजी कार्य उत्पन्न करने के लिए उपयोगी।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 {
@@ -3761,34 +3761,34 @@ Một bức ảnh chân thực chụp từ trên cao của một mẫu đơn kê
 }
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14536_1.jpg" width="600" alt="Phiếu Kê đơn Mô hình AI Nhật Bản - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14536_1.jpg" width="600" alt="जापानी एआई मॉडल प्रिस्क्रिप्शन शीट - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [マシモGPT🤖@ChatGPT/Claude/Gemini/GrokなどLLMをこねくり回す人](https://x.com/Masimo_Blue)
-- **Nguồn:** [Twitter Post](https://x.com/Masimo_Blue/status/2046727684538105890#reversed-1)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [マシモGPT🤖@ChatGPT/Claude/Gemini/GrokなどLLMをこねくり回す人](https://x.com/Masimo_Blue)
+- **स्रोत:** [Twitter Post](https://x.com/Masimo_Blue/status/2046727684538105890#reversed-1)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14536&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14536&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 90: Bộ Đơn Thuốc Đùa Cho ChatGPT
+### No. 90: चैटजीपीटी मज़ाकिया प्रिस्क्रिप्शन सेट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một bức ảnh chụp từ trên cao chân thực về một đơn thuốc và bộ thuốc kiểu Nhật hài hước dành cho ChatGPT, lý tưởng cho đồ họa đạo cụ chủ đề chăm sóc sức khỏe châm biếm hoặc ý tưởng nghệ thuật cho mạng xã hội.
+चैटजीपीटी के लिए एक मज़ाकिया जापानी मेडिकल प्रिस्क्रिप्शन और दवा सेट की यथार्थवादी ओवरहेड तस्वीर, जो पैरोडी हेल्थकेयर-थीम्ड प्रॉप ग्राफिक्स या सोशल मीडिया कॉन्सेप्ट आर्ट के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A realistic overhead product photograph on a warm wooden tabletop showing 6 medical-style items neatly arranged in two rows, designed as a humorous Japanese pharmacy set for ChatGPT. Top row: 3 white prescription envelopes standing vertically, each with blue printed borders and Japanese medical typography. Bottom row: 2 blister packs of tablets and 1 small transparent zip bag of white powder, each aligned beneath the corresponding envelope. The paper and packaging should look authentic, like real Japanese clinic dispensing materials, with slight wrinkles, soft natural indoor lighting, and subtle shadows.
@@ -3808,445 +3808,445 @@ Bottom right item: 1 small clear zip-top plastic bag filled with white powder. A
 Style: photorealistic documentary product shot, comedic fake prescription prop design, clean Japanese pharmaceutical graphic layout, high legibility, neutral color palette of white, blue, silver, beige, and wood brown, top-down camera, no hands, no extra objects, authentic print texture and packaging details.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14537_1.jpg" width="600" alt="Bộ Đơn Thuốc Đùa Cho ChatGPT - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14537_1.jpg" width="600" alt="चैटजीपीटी मज़ाकिया प्रिस्क्रिप्शन सेट - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [マシモGPT🤖@ChatGPT/Claude/Gemini/GrokなどLLMをこねくり回す人](https://x.com/Masimo_Blue)
-- **Nguồn:** [Twitter Post](https://x.com/Masimo_Blue/status/2046727684538105890#reversed-2)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [マシモGPT🤖@ChatGPT/Claude/Gemini/GrokなどLLMをこねくり回す人](https://x.com/Masimo_Blue)
+- **स्रोत:** [Twitter Post](https://x.com/Masimo_Blue/status/2046727684538105890#reversed-2)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14537&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14537&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 91: Quảng Cáo Thiết Bị Hologram Gatebox3
+### No. 91: गेटबॉक्स3 होलोग्राम डिवाइस विज्ञापन
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Prompt này tạo ra một quảng cáo sản phẩm Nhật Bản tương lai bóng bẩy cho một thiết bị hologram bạn đồng hành, phù hợp cho hình ảnh tiếp thị công nghệ và các chiến dịch ý tưởng.
+यह प्रॉम्प्ट एक होलोग्राम साथी डिवाइस के लिए एक पॉलिश किया हुआ भविष्यवादी जापानी उत्पाद विज्ञापन उत्पन्न करता है, जो तकनीक विपणन विज़ुअल्स और कॉन्सेप्ट अभियानों के लिए उपयुक्त है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A sleek futuristic Japanese tech advertisement in a dark sci-fi showroom with glossy reflective floors and soft blue neon bokeh lights in the background. On the right side, show a tall black rectangular hologram device with transparent glass front and sides, rounded edges, and subtle camera-like sensors across the top. The device is labeled Gatebox3 and glows with cyan-blue light, including a bright cyan logo on the base. Inside the chamber, display a full-body anime virtual girl hologram floating slightly above the bottom platform, rendered as a luminous translucent blue projection with particle sparkles. She has very long twin-tail hair, a youthful idol-like design, and a futuristic white and cyan outfit with detached sleeves, short skirt, thigh-high stockings, and heeled shoes. Her face is intentionally simplified or softly obscured, and she poses with one leg bent and both arms open in a welcoming gesture. Add glowing circular projection rings at the top and bottom inside the chamber. On the left side, place a clean Japanese promotional text layout with large headline text reading 「すべてのキャラクターを輝かせる」, with the single kanji 「輝」 emphasized in bright cyan and the rest in white. Beneath it, place the Gatebox3 logo and product name in white, followed by smaller tagline text 「物語が、そこにいる。」. Along the bottom left, include exactly 4 feature icons with Japanese labels in white and cyan: 1 hologram icon with 「高精細 3Dホログラム」, 1 audio waveform icon with 「キャラクターとの 自然な会話」, 1 sun-like ambient light icon with 「空間に溶け込む 洗練デザイン」, and 1 heart icon with 「あなたのそばに いつも一緒に」. High-end commercial product visualization, premium cyber-blue color palette, cinematic rim lighting, polished reflections, ultra-clean composition, realistic device rendering combined with anime hologram character, sharp focus on the product and typography.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14613_1.jpg" width="600" alt="Quảng Cáo Thiết Bị Hologram Gatebox3 - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14613_1.jpg" width="600" alt="गेटबॉक्स3 होलोग्राम डिवाइस विज्ञापन - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Vikki Zeliz](https://x.com/ZelizAbrigo)
-- **Nguồn:** [Twitter Post](https://x.com/ZelizAbrigo/status/2046727280622260378#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Vikki Zeliz](https://x.com/ZelizAbrigo)
+- **स्रोत:** [Twitter Post](https://x.com/ZelizAbrigo/status/2046727280622260378#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14613&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14613&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 92: Lời Nhắc Tờ Rơi Phim Nhật Bản Đầy Cảm Xúc
+### No. 92: भावनात्मक जापानी मूवी फ्लायर प्रॉम्प्ट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một lời nhắc để tạo ra một poster phim điện ảnh Nhật Bản sử dụng một nhân vật cụ thể làm vai chính.
+एक विशिष्ट चरित्र को मुख्य भूमिका में उपयोग करते हुए एक सिनेमाई जापानी मूवी पोस्टर बनाने के लिए एक प्रॉम्प्ट।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Please create an {argument name="atmosphere" default="emotional"} Japanese movie flyer starring this character.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14362_1.jpg" width="600" alt="Lời Nhắc Tờ Rơi Phim Nhật Bản Đầy Cảm Xúc - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14362_1.jpg" width="600" alt="भावनात्मक जापानी मूवी फ्लायर प्रॉम्प्ट - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [あたらくしあ@週末AIクリエイター🎨](https://x.com/zuomuyan2542801)
-- **Nguồn:** [Twitter Post](https://x.com/zuomuyan2542801/status/2046727162494091701)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [あたらくしあ@週末AIクリエイター🎨](https://x.com/zuomuyan2542801)
+- **स्रोत:** [Twitter Post](https://x.com/zuomuyan2542801/status/2046727162494091701)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14362&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14362&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 93: Cuộc Đối Đầu Văn Phòng Manga Bị Kiểm Duyệt
+### No. 93: सेंसर्ड ऑफिस मंगा कन्फ्रंटेशन
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một trang manga đơn sắc khắc nghiệt thể hiện một cuộc tranh cãi nảy lửa trong văn phòng chuyển thành cảnh kabedon, hữu ích để tái tạo các ảnh chụp màn hình mang phong cách manga gây sốt trên mạng.
+एक ग्रिटी मोनोक्रोम मंगा पेज जो एक गर्मजोशी वाली ऑफिस बहस दिखाता है जो एक काबेडॉन दृश्य में बदल जाती है, नाटकीय वायरल मंगा-शैली स्क्रीनशॉट को पुनः बनाने के लिए उपयोगी।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A dramatic black-and-white manga page in a seinen style, rendered with dense screentones, sharp ink lines, high contrast lighting, and expressive Japanese comic layout. The page has 4 stacked panels with vertical Japanese speech bubbles and bold sound effects, showing a tense confrontation between two office workers in a modern workspace. In the top panel, a young woman with a short messy bob haircut, slim but curvy build, wearing a fitted button-up blouse with rolled sleeves and a dark pencil skirt, slams one hand hard onto a desk in anger, leaning forward toward the viewer with explosive impact lines and a large jagged speech bubble. In the second panel, a young man with dark tousled hair, slim build, wearing a black leather jacket over a light shirt and a necklace, is shown from the chest up in a calm, confident pose, touching his face while speaking. In the third panel, the man pins the woman against a wall in a close, intimate kabedon pose, one arm braced beside her head; she looks flustered and tense while he speaks near her face, creating a sudden romantic-comedic shift in mood. In the bottom panel, an overhead view reveals the office setting: 2 characters standing near a desk with 1 computer monitor, 1 keyboard, 1 mouse, 1 office chair, and scattered papers on a tiled floor; the woman is curled inward shyly and trembling while the man stands relaxed beside her. Include exactly 4 panels, exactly 4 visible speech bubbles total, and visible Japanese manga typography throughout. Add a rectangular mosaic censor blur over each character's face in every panel, as if anonymized for sharing online. Background details should include office walls, desk edges, speed lines, burst effects, and tonal gradients. The overall feeling is intense argument turning into manipulative flirtation, like a viral out-of-context manga screenshot.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14477_1.jpg" width="600" alt="Cuộc Đối Đầu Văn Phòng Manga Bị Kiểm Duyệt - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14477_1.jpg" width="600" alt="सेंसर्ड ऑफिस मंगा कन्फ्रंटेशन - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [小猫遊りょう（たかにゃし・りょう）](https://x.com/jaguring1)
-- **Nguồn:** [Twitter Post](https://x.com/jaguring1/status/2046726900668907673#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [小猫遊りょう（たかにゃし・りょう）](https://x.com/jaguring1)
+- **स्रोत:** [Twitter Post](https://x.com/jaguring1/status/2046726900668907673#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14477&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14477&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 94: Nhãn Dán Hình Nhân Vật Chào Buổi Sáng Dễ Thương
+### No. 94: प्यारी सुबह की शुभकामना फिगर स्टिकर
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Gợi ý này tạo ra một minh họa nhãn dán 3D giống đồ chơi của một phụ nữ chibi vẫy tay bên cạnh một chú mèo tabby bạc với dòng chữ buổi sáng tiếng Nhật, lý tưởng cho tem mạng xã hội hoặc đồ họa chào hỏi.
+यह प्रॉम्प्ट एक चांदी की तब्बी बिल्ली के बगल में हाथ हिलाती हुई एक चिबी महिला का खिलौने जैसा 3D स्टिकर चित्रण उत्पन्न करता है, जिसमें जापानी सुबह का टेक्स्ट है, जो सोशल मीडिया स्टैम्प या अभिवादन ग्राफिक्स के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A cute sticker-style 3D figurine illustration on a clean light gray background, designed like a glossy collectible toy render. Show 1 chibi woman and 1 large cat side by side. The woman is a super-deformed vinyl-figure style character with an oversized head, shoulder-length dark brown to black hair with a side part and smooth shine, wearing a simple bright red long-sleeve top, dark charcoal leggings or slim pants, and white shoes. She stands on the left, facing forward, with her left hand raised in a friendly waving pose and a cheerful morning-greeting vibe. Her face should be simple, cute, and youthful in toy-figure style. To her right, place 1 plump silver tabby cat with white fur on the chest, belly, legs, and muzzle, gray stripes on the head, back, and tail, green eyes, pink inner ears, and a relaxed loaf-like lying pose with paws tucked forward, facing slightly toward camera. Add Japanese handwritten text at the top in 2 lines, dark brown rounded brush lettering: line 1 says "おはよう", line 2 says "ございます!". Place 1 simple orange sun doodle with 8 short rays on the upper right. The composition should feel like a personalized morning greeting stamp for social media, with soft studio lighting, subtle shadows under the figures, polished surfaces, cute proportions, high detail, and a warm playful mood.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14475_1.jpg" width="600" alt="Nhãn Dán Hình Nhân Vật Chào Buổi Sáng Dễ Thương - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14475_1.jpg" width="600" alt="प्यारी सुबह की शुभकामना फिगर स्टिकर - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [ソボちゃん🍀自宅民泊1年生](https://x.com/sobonoyokomichi)
-- **Nguồn:** [Twitter Post](https://x.com/sobonoyokomichi/status/2046726277978321024#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [ソボちゃん🍀自宅民泊1年生](https://x.com/sobonoyokomichi)
+- **स्रोत:** [Twitter Post](https://x.com/sobonoyokomichi/status/2046726277978321024#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14475&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14475&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 95: Ảnh ghép Quảng cáo Bốn ô Chữa lành Nhật Bản
+### No. 95: जापानी चार-पैनल हीलिंग विज्ञापन कोलाज
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một hình thu nhỏ quảng cáo bốn phần bằng tiếng Nhật nổi bật cho dịch vụ coaching hoặc cải thiện bản thân, được thiết kế cho bài đăng mạng xã hội, liên kết hồ sơ hoặc hình ảnh bìa trên thị trường trực tuyến.
+कोचिंग या आत्म-सुधार सेवाओं के लिए एक साहसिक चार-चतुर्थांश वाला जापानी प्रचार थंबनेल, सोशल मीडिया पोस्ट, प्रोफाइल लिंक या मार्केटप्लेस कवर छवियों के लिए डिज़ाइन किया गया।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 {"type":"Japanese promotional social media thumbnail collage","style":"high-impact click-through ad design, glossy and dramatic, four-panel square layout, bold Japanese typography, saturated colors, glow effects, sparkles, gradient overlays, urgency-driven marketing visuals","canvas":{"aspect_ratio":"1:1","size":"square"},"layout":{"grid":"2x2","panels":[{"position":"top-left","theme":"anxiety and self-doubt","background":"soft pink and white feminine lifestyle scene with bokeh and light textures","subject":"close-up of a worried young woman in a cozy white knit sweater, one hand near her face, hair tied in a messy bun, face partially obscured","text_blocks":[{"text":"知らないと損！","style":"yellow angled banner with black text","position":"top-left"},{"text":"99%が間違ってる","style":"very large headline, red numerals and black calligraphy-style Japanese text","position":"upper-left to center"},{"text":"その悩みの向き合い方","style":"pink subheadline","position":"below main headline"},{"text":"理由もなくモヤモヤする","style":"checklist item in white rounded box with red check icon"},{"text":"頑張ってるのに変わらない","style":"checklist item in white rounded box with red check icon"},{"text":"自分の本音がわからない","style":"checklist item in white rounded box with red check icon"},{"text":"人間関係で疲れてしまう","style":"checklist item in white rounded box with red check icon"},{"text":"将来が不安で仕方ない","style":"checklist item in white rounded box with red check icon"},{"text":"そのモヤモヤ、一人で抱えなくて大丈夫です。","style":"pink circular badge with white text","position":"lower-right"}],"count":9},{"position":"top-right","theme":"not healing but a mechanism for change","background":"deep cosmic galaxy with blue, purple, and magenta nebula, starburst lights, energy vortex, glowing spiritual atmosphere","subject":"small female figure seen from behind or side, standing near a radiant portal or column of light, face partially obscured","text_blocks":[{"text":"普通に見えて実は…","style":"white text on black angled banner","position":"top-left"},{"text":"これ、","style":"large white text","position":"upper-left"},{"text":"ヒーリング","style":"very large yellow text on dark purple brushstroke","position":"center"},{"text":"じゃありません。","style":"large white text","position":"below"},{"text":"「整える」ことで","style":"white boxed text","position":"lower-left"},{"text":"現実が変わる","style":"pink highlighted text","position":"mid-lower-left"},{"text":"仕組みがあった！","style":"white text","position":"bottom-left"}],"graphic_elements":[{"type":"curved yellow arrow","count":1,"direction":"toward glowing figure"}],"count":8},{"position":"bottom-left","theme":"returning to your true self creates a brighter future","background":"sunny blue sky with soft clouds, green field, floating leaves, bright hopeful daytime mood","subject":"joyful young woman in a sleeveless white dress, arms spread wide, body turning in the sunlight, face partially obscured","text_blocks":[{"text":"本来の自分に戻ると","style":"red and black headline","position":"top"},{"text":"こんな未来に","style":"very large gold gradient headline","position":"center"},{"text":"なります","style":"large black text","position":"right-center"},{"text":"心が軽くなり、毎日が楽しくなる","style":"benefit item in white rounded bubble with pink heart icon"},{"text":"人間関係がスムーズになり、愛で満たされる","style":"benefit item in white rounded bubble with green people icon"},{"text":"お金の流れが変わり、豊かさが自然と入ってくる","style":"benefit item in white rounded bubble with gold yen icon"},{"text":"人生が想像以上に変わり始めます！","style":"pink bottom ribbon with white text","position":"bottom"}],"count":7},{"position":"bottom-right","theme":"limited-time discount offer","background":"fiery red and gold explosion texture with glitter and spark trails, luxury urgency aesthetic","text_blocks":[{"text":"知らないと","style":"yellow brush banner with black text","position":"top-left"},{"text":"損！","style":"extremely large gold kanji with metallic bevel","position":"upper-right"},{"text":"通常価格 9,980円（税込）","style":"white price tag with crossed-out black numerals and small tax note","position":"upper-left"},{"text":"モニター価格","style":"white text","position":"center-left"},{"text":"4割引","style":"huge pink-to-white gradient discount text","position":"center-lower"},{"text":"今だけ 限定募集！ 人数限定","style":"gold circular seal badge","position":"right-center"},{"text":"詳しくはプロフィールから","style":"purple call-to-action bar with white text and white arrow button","position":"bottom"}],"count":7}],"total_panels":4},"composition":"busy, persuasive Japanese ad collage optimized for social media thumbnail visibility, each quadrant has a distinct emotional message and color identity, heavy use of diagonal banners, oversized kanji and numerals, glossy badges, rounded white info boxes, and dramatic lighting","customization":{"primary headline":"{argument name=\"headline text\" default=\"99%が間違ってる\"}","discount text":"{argument name=\"discount text\" default=\"4割引\"}","price":"{argument name=\"price\" default=\"9,980円（税込）\"}","main color palette":"{argument name=\"main color palette\" default=\"pink, blue-purple galaxy, sky blue, red-gold\"}","call to action":"{argument name=\"call to action\" default=\"詳しくはプロフィールから\"}"},"render_notes":"make all Japanese text large and legible, with layered shadows and outlines; use polished ad-composite aesthetics rather than minimalist design; faces should be blurred or partially hidden; emphasize emotional contrast between anxiety, revelation, hopeful transformation, and urgent offer"}
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14551_1.jpg" width="600" alt="Ảnh ghép Quảng cáo Bốn ô Chữa lành Nhật Bản - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14551_1.jpg" width="600" alt="जापानी चार-पैनल हीलिंग विज्ञापन कोलाज - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [そら《稼ぐマインドを整えるヒーラー》](https://x.com/5656nya5nya)
-- **Nguồn:** [Twitter Post](https://x.com/5656nya5nya/status/2046726072600027296#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [そら《稼ぐマインドを整えるヒーラー》](https://x.com/5656nya5nya)
+- **स्रोत:** [Twitter Post](https://x.com/5656nya5nya/status/2046726072600027296#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14551&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14551&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 96: Ảnh Chụp Màn hình Bảng Tâm Trạng Biên Tập VINCO
+### No. 96: VINCO एडिटोरियल मूडबोर्ड स्क्रीनशॉट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một bảng tâm trạng AI theo phong cách ảnh chụp màn hình hiển thị một khái niệm thời trang biên tập sáu hình ảnh cho một thương hiệu streetwear và rượu vang tự nhiên hư cấu, hữu ích để tái tạo các bộ tài liệu định hướng nghệ thuật hoặc bảng tham khảo chiến dịch.
+एक स्क्रीनशॉट-शैली वाला AI मूडबोर्ड जो एक काल्पनिक स्ट्रीटवियर और नेचुरल-वाइन ब्रांड के लिए छह-छवि एडिटोरियल फैशन अवधारणा दिखाता है, जो आर्ट डायरेक्शन डेक या अभियान संदर्भ बोर्डों को पुनः बनाने के लिए उपयोगी है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Create a 4:5 editorial fashion lookbook moodboard for a fictional brand called {argument name="brand name" default="VINCO"}. The image is a dark-interface screenshot-style composition with a large rounded charcoal text panel across the upper half and a 2-by-3 grid of six fashion/editorial images in the lower left quadrant. The overall aesthetic blends Italian archival graphic design with late-1990s Southern California streetwear, mixing natural wine culture, skate utility, and sun-faded documentary fashion photography. Use gritty but precise art direction, midday outdoor light, slightly chaotic but disciplined typography, and real-person casting rather than polished fashion-model energy. In the top text panel, show a long white sans-serif creative-direction paragraph describing the shoot, with multiple lines of copy, like an AI prompt or design brief displayed inside a rounded dark gray bubble on a near-black background. In the image grid, include exactly 6 tiles: tile 1 shows a young man in an oversized faded olive T-shirt and dark pants standing in front of an off-white poster-like backdrop with bold {argument name="logo text" default="VINCO"} branding, barcode graphics, and small editorial text; tile 2 is a close-up still life of a dark wine bottle with a minimalist white label reading {argument name="bottle label" default="VINCO"}, photographed in warm sunlight with tactile paper texture and shadow; tile 3 shows a person from the back in a washed olive long-sleeve shirt with large subtle chest or back branding, white shorts, and a yellow hanging tag or sticker element near the top right, posed against a pale wall with blue stripe detail and editorial layout text; tile 4 shows a skateboarder crouching or riding away, photographed from behind, wearing a white T-shirt with a large black graphic block on the back and dark shorts, in golden sun on pavement; tile 5 is a printed wine ephemera flat lay with cream paper and a pale chartreuse-green wine label or booklet reading {argument name="product text" default="Vino Naturale"}, featuring grape illustration, small black text, and layered paper pieces; tile 6 shows a person facing camera in a white T-shirt with a race-bib style chest print reading 97, wearing a fluorescent yellow-green cap with small brand text, standing outdoors with palm trees and bright sky behind them. Keep the six images slightly imperfect and collage-like, as if pulled from a campaign deck or saved references. Use earthy tones throughout: olive, cream, charcoal, sun-bleached white, asphalt gray, muted brown, and one fluorescent yellow-green accent repeated in small details. Include visible interface framing around the composition: a dark app-like background, the lower image grid aligned left, and a rounded gray “Edit” button near the bottom left, plus a small circular icon near the bottom right, reinforcing that this is a screenshot of a generated moodboard rather than a clean standalone poster.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14411_1.jpg" width="600" alt="Ảnh Chụp Màn hình Bảng Tâm Trạng Biên Tập VINCO - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14411_1.jpg" width="600" alt="VINCO एडिटोरियल मूडबोर्ड स्क्रीनशॉट - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14411_2.jpg" width="600" alt="Ảnh Chụp Màn hình Bảng Tâm Trạng Biên Tập VINCO - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14411_2.jpg" width="600" alt="VINCO एडिटोरियल मूडबोर्ड स्क्रीनशॉट - Image 2">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Justin Rands](https://x.com/jayrizpop)
-- **Nguồn:** [Twitter Post](https://x.com/jayrizpop/status/2046725951640441151#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Justin Rands](https://x.com/jayrizpop)
+- **स्रोत:** [Twitter Post](https://x.com/jayrizpop/status/2046725951640441151#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14411&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14411&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 97: Thumbnail Hướng Dẫn Công Nghệ với Bản Phác Giao Diện
+### No. 97: टेक ट्यूटोरियल थंबनेल यूआई मॉकअप के साथ
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một thumbnail phong cách YouTube táo bạo có tiêu đề hướng dẫn, bản phác giao diện bảng điều khiển ứng dụng thiết kế, và một người trình bày chỉ vào giao diện cho nội dung về xây dựng thương hiệu hoặc hệ thống thiết kế.
+एक बोल्ड यूट्यूब-स्टाइल थंबनेल जिसमें एक ट्यूटोरियल हेडलाइन, एक डिज़ाइन ऐप डैशबोर्ड मॉकअप और ब्रांडिंग या डिज़ाइन-सिस्टम कंटेंट के लिए इंटरफ़ेस की ओर इशारा करता एक प्रेजेंटर दिखाया गया है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A clean modern YouTube thumbnail on a bright white background, split visually between bold text on the left and a cropped presenter on the right. On the left, place a massive stacked headline in heavy black sans-serif uppercase reading {argument name="headline text" default="CLAUDE DESIGN"}, aligned top-left across two lines. Below it, add a large rounded rectangular orange banner with a subtle drop shadow containing bold white uppercase text with an orange outline that reads {argument name="subheadline text" default="IN 6 MINS"}. Near the headline, include 2 orange starburst spark shapes, one small beside the text and one much larger in the far right background. In the lower-left quadrant, show a floating app interface mockup for a design tool dashboard with a soft off-white panel, thin borders, rounded corners, and a faint shadow. The interface should have a left sidebar with 4 menu items labeled exactly: "Recent", "Your designs", "Examples", and "Design systems". The main panel header should say "Recent" and contain 3 project cards arranged in a grid, labeled exactly: "Thumio Design System", "Thumio Startup", and "Design System". On the right half, show a cropped photorealistic young adult man from chest up wearing a white turtleneck sweater, with messy light brown hair and light facial hair, positioned close to camera. His face is intentionally obscured by a solid tan rectangle placeholder covering most of the face area. He points with one hand toward the interface panel on the left, finger extended. Use a warm orange and white brand palette, high contrast, minimal clutter, polished creator-economy thumbnail styling, subtle shadows, and a composition designed for tech tutorial content.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14695_1.jpg" width="600" alt="Thumbnail Hướng Dẫn Công Nghệ với Bản Phác Giao Diện - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14695_1.jpg" width="600" alt="टेक ट्यूटोरियल थंबनेल यूआई मॉकअप के साथ - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [corbin](https://x.com/corbin_braun)
-- **Nguồn:** [Twitter Post](https://x.com/corbin_braun/status/2046725432851284326#reversed-1)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [corbin](https://x.com/corbin_braun)
+- **स्रोत:** [Twitter Post](https://x.com/corbin_braun/status/2046725432851284326#reversed-1)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14695&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14695&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 98: Ảnh Stock Đọc Sách Công Viên Mùa Thu
+### No. 98: शरद ऋतु पार्क पठन स्टॉक फोटो
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Prompt này tạo ra một hình ảnh chân thực, ấm áp theo phong cách stock về một người đang đọc sách bên gốc cây trong công viên mùa thu, lý tưởng cho mục đích sử dụng biên tập về lối sống, giáo dục hoặc theo mùa.
+यह प्रॉम्प्ट एक शरद ऋतु पार्क में एक पेड़ के पास पढ़ते हुए व्यक्ति की गर्म, यथार्थवादी स्टॉक-शैली की छवि उत्पन्न करता है, जो जीवनशैली, शिक्षा, या मौसमी संपादकीय उपयोग के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A realistic lifestyle stock photo of {argument name="subject" default="a young woman"} sitting on the ground and leaning against a large tree trunk in a park during golden hour in autumn. She is positioned on the right side of the frame, reading an open hardcover book held in both hands, with her knees bent and legs angled left across the image. She has long loose wavy {argument name="hair color" default="light brown"} hair, and her face is intentionally obscured and out of focus, with no clear facial features visible. She wears 4 distinct clothing items: a chunky knit {argument name="sweater color" default="cream"} sweater, a thick wrapped {argument name="scarf color" default="burgundy"} scarf, fitted blue jeans, and black ankle boots with a slight heel. A dark leather shoulder bag rests on the grass beside her at the base of the tree. The environment is a quiet tree-lined park with fallen leaves scattered across the grass, soft warm sunlight filtering through the trees, and a heavily blurred background with rich amber, green, and brown tones. Cinematic shallow depth of field, natural candid composition, cozy autumn mood, premium commercial stock photography look, soft contrast, warm color grading, landscape orientation.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14612_1.jpg" width="600" alt="Ảnh Stock Đọc Sách Công Viên Mùa Thu - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14612_1.jpg" width="600" alt="शरद ऋतु पार्क पठन स्टॉक फोटो - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Diseño 4.0](https://x.com/Design4p0)
-- **Nguồn:** [Twitter Post](https://x.com/Design4p0/status/2046724025473241224#reversed-1)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Diseño 4.0](https://x.com/Design4p0)
+- **स्रोत:** [Twitter Post](https://x.com/Design4p0/status/2046724025473241224#reversed-1)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14612&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14612&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 99: Nhóm Người Trong Cảnh Quay Phim Trước Màn Hình Xanh
+### No. 99: ग्रीन स्क्रीन के सामने सिनेमाई समूह
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Prompt này tạo ra một bức ảnh phòng thu chân thực, hậu trường, với bốn thanh niên đứng trước nền xanh chroma, hữu ích cho sản xuất điện ảnh hoặc hình ảnh minh họa quy trình làm video AI.
+यह प्रॉम्प्ट चार युवा वयस्कों का एक यथार्थवादी बीहाइंड-द-सीन स्टूडियो फोटो उत्पन्न करता है, जो क्रोमा ग्रीन बैकग्राउंड के सामने हैं, जो सिनेमाई प्रोडक्शन या एआई वीडियो वर्कफ्लो विजुअल्स के लिए उपयोगी है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A cinematic candid photo of 4 young adults standing in front of a smooth studio green screen wall, framed like a behind-the-scenes chroma key test. In the extreme left foreground, a woman with vivid copper-red hair is very close to the lens and heavily out of focus, showing the back and partial side of her head and shoulder, creating strong depth and an over-the-shoulder composition. Slightly left of center in the background, a partially visible man with short curly dark hair and glasses is cropped so only part of his face and torso are visible. He holds 1 blue water bottle near his chest. At center, a woman with medium-brown skin and dark curly shoulder-length hair faces the camera with a neutral expression, wearing a burgundy smocked spaghetti-strap dress and a delicate gold necklace, holding 1 blue patterned water bottle in both hands at waist level. On the right, another woman with long straight dark brown hair faces the camera in a fitted short-sleeve knit top with horizontal beige, brown, and muted red stripes. The lighting is moody and cinematic with teal-green and warm reddish tones, soft shadows, shallow depth of field, realistic skin texture, subtle film grain, and a casual documentary feel. Medium shot, eye-level framing, indoor studio environment, no props besides the 2 visible bottles, plain green chroma background filling the scene, natural posture, realistic photography, anamorphic-style color grading.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14614_1.jpg" width="600" alt="Nhóm Người Trong Cảnh Quay Phim Trước Màn Hình Xanh - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14614_1.jpg" width="600" alt="ग्रीन स्क्रीन के सामने सिनेमाई समूह - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Diego](https://x.com/DiegoGarey_jpg)
-- **Nguồn:** [Twitter Post](https://x.com/DiegoGarey_jpg/status/2046723117125337357#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Diego](https://x.com/DiegoGarey_jpg)
+- **स्रोत:** [Twitter Post](https://x.com/DiegoGarey_jpg/status/2046723117125337357#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14614&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14614&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 100: Tranh Công Bút Nữ Hoàng Thời Đường và Minions
+### No. 100: तांग राजवंश रानी और मिनियन्स गोंगबी पेंटिंग
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một hướng dẫn sáng tạo kết hợp tranh mực Công bút truyền thống Trung Quốc với các yếu tố hiện đại như máy sấy tóc và Minions để tạo ra một cảnh hài hước không đúng thời đại.
+एक रचनात्मक प्रॉम्प्ट जो पारंपरिक चीनी गोंगबी स्याही चित्रकला को हेयर ड्रायर और मिनियन्स जैसे आधुनिक तत्वों के साथ मिलाकर एक हास्यपूर्ण कालानुक्रमिक दृश्य बनाता है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A traditional Chinese ink and color painting in {argument name="style" default="Gongbi style"} on aged rice paper texture. A noblewoman in elaborate Tang Dynasty Hanfu robes sits on a wooden stool, holding a modern hairdryer to dry her long flowing hair. She is wearing black stockings, red high heels on one foot, resting on a small stool. Three {argument name="attendants" default="Minions"} dressed in ancient Chinese servant robes and hats attend to her: one on the left looks stressed holding the hairdryer's power cord, one center kneels polishing her red shoe with a cloth, and one on the right holds up a smartphone taking a photo for her. The background features classical gnarled pine trees, bamboo groves, and Taihu rocks. Traditional Chinese calligraphy written in the top right corner, accompanied by a red artist chop seal (Baoyu). The color palette is muted mineral pigments. {argument name="mood" default="Humorous, anachronistic fusion"}. --ar 16:9
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14325_1.jpg" width="600" alt="Tranh Công Bút Nữ Hoàng Thời Đường và Minions - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14325_1.jpg" width="600" alt="तांग राजवंश रानी और मिनियन्स गोंगबी पेंटिंग - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [宝玉](https://x.com/dotey)
-- **Nguồn:** [Twitter Post](https://x.com/dotey/status/2046723051895800086)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [宝玉](https://x.com/dotey)
+- **स्रोत:** [Twitter Post](https://x.com/dotey/status/2046723051895800086)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14325&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14325&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 101: Người Phụ Nữ Kỳ Ảo Ôm Cừu Trắng
+### No. 101: फंतासी महिला एक सफेद भेड़ के बच्चे को गले लगाते हुए
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Gợi ý này tạo ra một chân dung trung cổ-kỳ ảo chân thực về một phụ nữ tóc đỏ đang ôm một con cừu trắng có sừng, lý tưởng cho nghệ thuật nhân vật đầy không khí hoặc hình ảnh kỳ ảo theo phong cách biên tập.
+यह प्रॉम्प्ट एक लाल बालों वाली महिला को सींग वाले सफेद भेड़ के बच्चे को गले लगाते हुए का एक यथार्थवादी मध्ययुगीन-फंतासी चित्र जनरेट करता है, जो वातावरणपूर्ण चरित्र कला या संपादकीय-शैली के फंतासी विजुअल्स के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A photorealistic, cinematic vertical portrait of a medieval or fantasy woman with {argument name="hair color" default="long copper-red hair"}, shown from the chest up, gently embracing a large white ram. The woman wears a dark moss-green wool dress or tunic with ornate embroidered cuffs and a heavy fur-trimmed cloak or shawl over her shoulders, evoking a Viking or highland aesthetic. Her hair is thick, wavy, and slightly windblown, with small braids woven into the crown. The ram has dense curly cream-white fleece, a calm expression with eyes closed, and prominent spiral horns curling outward and forward. The woman’s hand rests tenderly at the ram’s neck, conveying warmth, protection, and companionship. Set outdoors in a rugged, overcast landscape with softly blurred hills or moorland in the background, cool gray sky, shallow depth of field, natural diffused lighting, rich texture detail in hair, wool, fur, and fabric, earthy muted color palette, intimate framing, realistic skin and animal features. Add black text in the top-left corner reading {argument name="corner text" default="GPT Image 2"}.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14619_1.jpg" width="600" alt="Người Phụ Nữ Kỳ Ảo Ôm Cừu Trắng - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14619_1.jpg" width="600" alt="फंतासी महिला एक सफेद भेड़ के बच्चे को गले लगाते हुए - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Adan Avelar Islas](https://x.com/adanvecindad)
-- **Nguồn:** [Twitter Post](https://x.com/adanvecindad/status/2046722781631439244#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Adan Avelar Islas](https://x.com/adanvecindad)
+- **स्रोत:** [Twitter Post](https://x.com/adanvecindad/status/2046722781631439244#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14619&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14619&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 102: Chân Dung Son Môi Idol Kawaii Màu Hồng
+### No. 102: गुलाबी कावाई आइडल लिपस्टिक चित्र
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Prompt này tạo ra một bức chân dung theo phong cách thần tượng anime lấp lánh, phù hợp cho poster, nghệ thuật mạng xã hội hoặc hình ảnh chính cho nhân vật dễ thương.
+यह प्रॉम्प्ट पोस्टर, सोशल मीडिया आर्ट या प्यारे कैरेक्टर की-विजुअल्स के लिए एक चमकदार एनिमे आइडल-स्टाइल चित्र उत्पन्न करता है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A highly detailed glossy anime idol portrait in a vertical composition, showing a cute teenage girl from the waist up in a dreamy pink kawaii aesthetic. She has {argument name="hair color" default="pastel pink"} hair styled in a very long voluminous high ponytail with soft bangs and flowing curled strands, decorated with multiple small heart clips and crossed hairpins. Her eyes are large, sparkling, and vivid {argument name="eye color" default="emerald green"}, with star-like highlights, long lashes, and a slightly teary shine. She has a soft blush, tiny glossy lips, and an affectionate expression while applying {argument name="lipstick color" default="bright pink"} lipstick, holding the lipstick tube delicately with both hands near her mouth. She wears a frilly black-and-pink gothic lolita idol dress with lace, ribbons, bows, heart ornaments, and sparkling textures, plus 1 black lace bow headband with a pink jeweled heart, 3 visible hair accessories on her bangs, 1 pair of dangling heart earrings, and 1 black choker with a small heart charm. Surround the character with a glowing, glitter-filled, candy-pink background full of bokeh, sparkles, soft neon light effects, and idol-fan atmosphere. Add 5 glowing hand-drawn heart text bubbles in Japanese around her, reading: "かわいすぎてごめん…♡", "推してくれてありがとうっ♡", "ずーっとだいすきっ♡", "世界でいちばんの推しになってね…♡", and "ずっと一緒だよ？約束ね…♡". Include a small decorated photo card or poster of the same girl in the upper right background. Ultra-polished illustration, dense shimmer, romantic lighting, glossy highlights, intricate lace detail, soft-focus background, saturated pink palette, adorable idol poster feel.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14606_1.jpg" width="600" alt="Chân Dung Son Môi Idol Kawaii Màu Hồng - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14606_1.jpg" width="600" alt="गुलाबी कावाई आइडल लिपस्टिक चित्र - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [ねね*AIcreator](https://x.com/NeneneAI)
-- **Nguồn:** [Twitter Post](https://x.com/NeneneAI/status/2046721817893872064#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [ねね*AIcreator](https://x.com/NeneneAI)
+- **स्रोत:** [Twitter Post](https://x.com/NeneneAI/status/2046721817893872064#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14606&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14606&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 103: Thiết Kế Bố Cục Quảng Cáo Hiện Đại
+### No. 103: आधुनिक विज्ञापन लेआउट डिज़ाइन
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một hướng dẫn bố cục có cấu trúc được thiết kế cho quảng cáo và poster Nhật Bản, tập trung vào văn bản cụ thể và hình ảnh bắt mắt.
+जापानी विज्ञापन और पोस्टरों के लिए डिज़ाइन किया गया एक संरचित लेआउट प्रॉम्प्ट, जो विशिष्ट पाठ और आकर्षक दृश्यों पर केंद्रित है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 - Main Copy: {argument name="main copy" default="GPT Image 2 Released!!!"}
@@ -4256,424 +4256,424 @@ Một hướng dẫn bố cục có cấu trúc được thiết kế cho quản
 - Aspect Ratio: 3:4 vertical
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14356_1.jpg" width="600" alt="Thiết Kế Bố Cục Quảng Cáo Hiện Đại - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14356_1.jpg" width="600" alt="आधुनिक विज्ञापन लेआउट डिज़ाइन - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [KAWAI](https://x.com/kawai_design)
-- **Nguồn:** [Twitter Post](https://x.com/kawai_design/status/2046721792233128001)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [KAWAI](https://x.com/kawai_design)
+- **स्रोत:** [Twitter Post](https://x.com/kawai_design/status/2046721792233128001)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14356&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14356&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 104: Cuộc Đột Kích Theo Phong Cách World of Warcraft
+### No. 104: वर्ल्ड ऑफ वारक्राफ्ट स्टाइल रेड
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Tạo ra một cảnh chi tiết về một cuộc đột kích quy mô lớn của horde theo phong cách nghệ thuật World of Warcraft cổ điển năm 2004, với các nhân vật cụ thể trong một trận chiến hoành tráng.
+यह एक महाकाव्य लड़ाई में विशिष्ट पात्रों के साथ क्लासिक 2004 वर्ल्ड ऑफ वारक्राफ्ट आर्ट शैली में एक विशाल हॉर्ड रेड का विस्तृत दृश्य उत्पन्न करता है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 a {argument name="player count" default="20"} person horde raid is fighting {argument name="character" default="Sam Altman"} in {argument name="year" default="2004"} world of Warcraft style. One shortted.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14386_1.jpg" width="600" alt="Cuộc Đột Kích Theo Phong Cách World of Warcraft - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14386_1.jpg" width="600" alt="वर्ल्ड ऑफ वारक्राफ्ट स्टाइल रेड - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Chubby♨️](https://x.com/kimmonismus)
-- **Nguồn:** [Twitter Post](https://x.com/kimmonismus/status/2046719924362465562)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Chubby♨️](https://x.com/kimmonismus)
+- **स्रोत:** [Twitter Post](https://x.com/kimmonismus/status/2046719924362465562)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14386&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14386&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 105: Manga Mèo Lượng Tử
+### No. 105: क्वांटम कैट मंगा
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một lời nhắc ngắn gọn, sáng tạo để tạo ra một khung truyện tranh manga có hình một con mèo thể hiện các hành vi vật lý lượng tử.
+एक बिल्ली को क्वांटम भौतिकी व्यवहार प्रदर्शित करते हुए दिखाने वाले मंगा पैनल को उत्पन्न करने के लिए एक छोटा, रचनात्मक प्रॉम्प्ट।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Please draw a manga where a {argument name="subject" default="cat"} {argument name="concept" default="behaves like a quantum particle"}.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14348_1.jpg" width="600" alt="Manga Mèo Lượng Tử - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14348_1.jpg" width="600" alt="क्वांटम कैट मंगा - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Haruhiko Okumura](https://x.com/h_okumura)
-- **Nguồn:** [Twitter Post](https://x.com/h_okumura/status/2046719692803580298)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Haruhiko Okumura](https://x.com/h_okumura)
+- **स्रोत:** [Twitter Post](https://x.com/h_okumura/status/2046719692803580298)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14348&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14348&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 106: Bảng Nhân Vật Anime Tóc Xanh
+### No. 106: नीली-बालों वाली एनीमे किरदार शीट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Lời nhắc này tạo ra một ảnh ghép nhân vật anime trên nền trắng với nhiều chân dung và tư thế, hữu ích cho nghệ thuật ý tưởng, khám phá phong cách hoặc thiết kế nhân vật cho phân cảnh.
+यह प्रॉम्प्ट एक सफेद पृष्ठभूमि वाला एनीमे किरदार कोलाज बनाता है जिसमें कई पोर्ट्रेट और पोज़ हैं, जो कॉन्सेप्ट आर्ट, स्टाइल एक्सप्लोरेशन या स्टोरीबोर्ड किरदार डिज़ाइन के लिए उपयोगी है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 {"type":"anime character reference collage","subject":{"gender_presentation":"young woman","age_appearance":"early 20s","vibe":"playful, confident, slightly mischievous, casual streetwear","ethnicity":"anime-stylized ambiguous East Asian","name":"{argument name=\"character name\" default=\"original character\"}","hair":{"color":"{argument name=\"hair color\" default=\"vivid cyan blue\"}","style":"messy chin-length bob with heavy layered volume, long side-swept bangs covering one eye, loose flyaway strands"},"eyes":{"color":"golden amber","shape":"sharp, expressive anime eyes"},"accessories":["small hoop earrings","thin necklace"],"outfit":{"top":"white camisole tank top with thin straps","outerwear":"oversized black puffer jacket worn loose and off the shoulders","bottom":"{argument name=\"bottom garment\" default=\"blue denim shorts\"}","footwear":"barefoot in the full-body view"},"prop":"{argument name=\"handheld prop\" default=\"compact silver camera\"}"},"style":{"medium":"loose high-end anime illustration, sketchy concept-art presentation","rendering":"clean linework with painterly shading, rich but soft cel-paint feel, visible brush texture, white background","color_palette":"cool blue hair against black jacket, white top, denim blue shorts, warm amber eyes","composition":"asymmetrical collage with overlapping portraits and figure studies"},"layout":{"background":"plain white","sections":[{"title":"left main portrait","position":"left","count":1,"labels":["large bust-up three-quarter portrait holding camera"]},{"title":"top center head studies","position":"upper middle","count":3,"labels":["side head portrait","smiling head portrait with eyes closed","serious head portrait looking right"]},{"title":"right figure study","position":"right","count":1,"labels":["mid-shot seated or leaning pose holding camera"]},{"title":"center full-body","position":"middle","count":1,"labels":["standing full-body pose with bare feet"]},{"title":"bottom center head study","position":"lower middle","count":1,"labels":["downward-angled head portrait"]}],"total_visible_character_drawings":7},"camera_framing":"mixed framing: 3 head studies, 1 large bust portrait, 1 mid-shot, 1 full-body standing pose, 1 additional head study","prompt":"Create a clean white-background anime character design collage featuring 7 drawings of the same young woman. She has {argument name=\"hair color\" default=\"vivid cyan blue\"} messy bob hair, golden amber eyes, and a cool, flirtatious attitude. Include 1 large left-side bust portrait holding a {argument name=\"handheld prop\" default=\"compact silver camera\"}, 3 small upper head studies with varied expressions and angles, 1 center full-body standing pose, 1 right-side mid-shot holding the camera, and 1 lower head study. Dress her in a white camisole tank top, oversized black puffer jacket slipping off the shoulders, and {argument name=\"bottom garment\" default=\"blue denim shorts\"}. Add hoop earrings and a delicate necklace. Use dynamic windswept hair strands, sketchy elegant linework, soft painterly shading, and a polished anime concept sheet aesthetic."}
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14509_1.jpg" width="600" alt="Bảng Nhân Vật Anime Tóc Xanh - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14509_1.jpg" width="600" alt="नीली-बालों वाली एनीमे किरदार शीट - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [てばさき](https://x.com/tebasaki3D)
-- **Nguồn:** [Twitter Post](https://x.com/tebasaki3D/status/2046719202292322361#reversed-1)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [てばさき](https://x.com/tebasaki3D)
+- **स्रोत:** [Twitter Post](https://x.com/tebasaki3D/status/2046719202292322361#reversed-1)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14509&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14509&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 107: Giao Diện Phần Mềm Hoài Cổ
+### No. 107: नॉस्टैल्जिक सॉफ़्टवेयर इंटरफ़ेस
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một gợi ý để tái hiện thẩm mỹ giao diện người dùng của phần mềm sáng tạo từ những năm 1990.
+1990 के दशक के रचनात्मक सॉफ़्टवेयर के यूआई सौंदर्यशास्त्र को फिर से बनाने के लिए एक प्रॉम्प्ट।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 a screenshot of {argument name="software" default="Photoshop"} in {argument name="era" default="90s"}
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14383_1.jpg" width="600" alt="Giao Diện Phần Mềm Hoài Cổ - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14383_1.jpg" width="600" alt="नॉस्टैल्जिक सॉफ़्टवेयर इंटरफ़ेस - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Kris Kashtanova](https://x.com/icreatelife)
-- **Nguồn:** [Twitter Post](https://x.com/icreatelife/status/2046718694567321891)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Kris Kashtanova](https://x.com/icreatelife)
+- **स्रोत:** [Twitter Post](https://x.com/icreatelife/status/2046718694567321891)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14383&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14383&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 108: Trang Truyện Manga Cô Gái Cừu Dễ Thương ở Văn Phòng
+### No. 108: प्यारी भेड़-लड़की ऑफिस मंगा पेज
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một trang manga văn phòng tông màu pastel kỳ ảo gồm bốn khung hình, cho thấy một nhân viên văn phòng có sừng cừu và một chú cừu bông xù biến giấy tờ thành một cảnh gag ấm cúng, buồn ngủ.
+एक चार-पैनल पेस्टल फ़ैंटेसी ऑफिस मंगा पेज जो भेड़ के सींगों वाली एक क्लर्क और एक रोएँदार भेड़ को दिखाता है, जो कागज़ी कार्यवाही को एक नींद भरी, आरामदायक गैग सीन में बदल रहे हैं।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 {"type":"four-panel manga page","style":"soft pastel anime chibi, warm beige and cream palette, gentle morning light, rounded panel borders, clean readable Japanese dialogue, cozy comedic fantasy office slice-of-life","page":{"orientation":"vertical","panel_count":4,"gutter":"thin white spacing","border":"rounded brown outlines"},"setting":{"location":"small management office interior","details":["wooden floor","sunlit window","desk with papers","wooden chairs","bookshelves full of files and books","stacked boxes and office supplies","soft dust motes and sparkles in the light"]},"characters":[{"role":"main character","appearance":"tiny chibi sheep girl clerk with short fluffy blond bob hair, one blue eye and one amber eye, small elf-like ears, large curled ram horns, fluffy sheep hood shaped like a sheep face, white blouse, red necktie, pale pink apron dress, small pen in apron pocket"},{"role":"secondary character","appearance":"round fluffy white sheep with tiny face and short legs, very plush and cloud-like"}],"layout":{"sections":[{"title":"panel 1","position":"top","count":3,"labels":["sheep girl opening the office door and looking inside","small sheep peeking beside her","one oval speech bubble on the left and one small oval bubble on the right"]},{"title":"panel 2","position":"upper middle","count":3,"labels":["sheep girl standing by a desk with one hand on hip and one hand pointing to documents","small sheep sitting by the desk","single large oval speech bubble on the left"]},{"title":"panel 3","position":"lower middle","count":3,"labels":["sleeping fluffy sheep sprawled on top of paperwork","partial close-up of the sheep girl peeking in from the upper left with a tired expression","purple sleeping sound effect text on the right"]},{"title":"panel 4","position":"bottom","count":4,"labels":["sheep girl asleep at the desk with closed eyes and a faint smile","fluffy sheep sleeping beside her on the paperwork","warm sunlight streaming from the left window","small rectangular caption box at bottom right"]}]},"text":{"language":"Japanese","elements":[{"kind":"speech bubble","panel":1,"text":"管理人室、ここにしよう… ほわあ"},{"kind":"speech bubble","panel":1,"text":"メェ"},{"kind":"speech bubble","panel":2,"text":"おい、住民の名簿をまとめなさい"},{"kind":"speech bubble","panel":3,"text":"…名簿が もふもふに…"},{"kind":"sound effect","panel":3,"text":"Zzz…"},{"kind":"speech bubble","panel":4,"text":"あったかいから… まあいっか…"},{"kind":"caption","panel":4,"text":"{argument name="caption text" default="管理業務、進捗ゼロ"}"}]},"composition":"keep all four panels in the same office for continuity; emphasize cute facial expressions, fluffy textures, and the joke that office work stops because the sheep and clerk fall asleep together on the paperwork; make the documents clearly visible in panels 2 through 4; preserve a calm, sleepy, heartwarming tone"}
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14532_1.jpg" width="600" alt="Trang Truyện Manga Cô Gái Cừu Dễ Thương ở Văn Phòng - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14532_1.jpg" width="600" alt="प्यारी भेड़-लड़की ऑफिस मंगा पेज - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14532_2.jpg" width="600" alt="Trang Truyện Manga Cô Gái Cừu Dễ Thương ở Văn Phòng - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14532_2.jpg" width="600" alt="प्यारी भेड़-लड़की ऑफिस मंगा पेज - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14532_3.jpg" width="600" alt="Trang Truyện Manga Cô Gái Cừu Dễ Thương ở Văn Phòng - Image 3">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14532_3.jpg" width="600" alt="प्यारी भेड़-लड़की ऑफिस मंगा पेज - Image 3">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [じょにがたロボ](https://x.com/jonigata_ai)
-- **Nguồn:** [Twitter Post](https://x.com/jonigata_ai/status/2046717757182685486#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [じょにがたロボ](https://x.com/jonigata_ai)
+- **स्रोत:** [Twitter Post](https://x.com/jonigata_ai/status/2046717757182685486#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14532&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14532&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 109: Poster Phim Anime Hoàng Hôn
+### No. 109: एनिमे सनसेट फिल्म पोस्टर
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Prompt này tạo ra một poster phim anime Nhật Bản bóng bẩy với hai học sinh nhìn ra thị trấn ven biển lúc hoàng hôn, lý tưởng cho hình ảnh then chốt điện ảnh và nghệ thuật quảng cáo cho phim chính kịch lãng mạn.
+यह प्रॉम्प्ट एक पॉलिश किया हुआ जापानी एनिमे मूवी पोस्टर उत्पन्न करता है जिसमें सूर्यास्त के समय एक समुद्रतटीय शहर को देखते हुए दो छात्र शामिल हैं, जो सिनेमाई की विज़ुअल और रोमांटिक ड्रामा प्रमोशनल आर्ट के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A breathtaking anime movie poster at golden-hour sunset, vertical theatrical one-sheet composition, painted in the polished cinematic style of a Makoto Shinkai-inspired youth drama. The scene overlooks a Japanese coastal hillside town descending toward a glowing bay, with the sun low on the horizon and its reflection stretching across calm water. The sky dominates most of the image: a vast deep-blue to lavender twilight gradient filled with countless stars, wispy pink and peach clouds, and one especially bright star near the upper right. In the foreground on the right, a teenage schoolgirl stands in three-quarter side profile facing left toward the sea, shown from mid-thigh up, with shoulder-length dark hair blowing in the breeze, a short-sleeved white sailor-style school blouse, a red ribbon at the collar, and a navy pleated skirt; her expression is contemplative and wistful. Farther down the steep stone stair street in the center-left, a teenage schoolboy stands with his back to the viewer, wearing a short-sleeved white shirt and dark trousers, also looking toward the sunset and ocean. At the lower right, include 1 black cat sitting on a wall or rooftop edge in silhouette, looking toward the town. At the lower left, include 1 old-fashioned streetlamp and a dense cluster of blooming hydrangeas in blue and violet along a stone wall. The town below is packed with tiled rooftops, narrow streets, warm window lights, and layered houses, with distant mountains framing the bay. Use dramatic rim light, luminous atmospheric perspective, sparkling highlights, delicate cloud detail, and emotional, nostalgic color grading in indigo, ultramarine, pink, peach, and gold. Design it explicitly as a Japanese animated film poster with elegant typography integrated into the artwork: large hand-brushed Japanese title text across the upper-left to center reading {argument name="title text" default="星をつなぐ約束のうた"}, smaller English subtitle beneath it reading {argument name="English subtitle" default="The Song of Promises"}, a small award-laurel line in Japanese at the top left, 1 vertical Japanese tagline along the upper-right edge, 4 cast names in Japanese centered near the bottom, a release date at the lower left reading {argument name="release date" default="8.23"} with "ROADSHOW" below, 1 pink Japanese tagline across the lower center, and a website/social handle at the lower right. Ultra-detailed anime key visual, romantic and melancholic, premium feature-film poster finish.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14472_1.jpg" width="600" alt="Poster Phim Anime Hoàng Hôn - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14472_1.jpg" width="600" alt="एनिमे सनसेट फिल्म पोस्टर - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [NIJI🌈 画像生成AIを学ぶ人](https://x.com/niji_sono)
-- **Nguồn:** [Twitter Post](https://x.com/niji_sono/status/2046716935845601313#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [NIJI🌈 画像生成AIを学ぶ人](https://x.com/niji_sono)
+- **स्रोत:** [Twitter Post](https://x.com/niji_sono/status/2046716935845601313#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14472&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14472&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 110: Trang Truyện Manga Sưu Tầm Tiền Xu Cho Người Mới Bắt Đầu
+### No. 110: शुरुआती सिक्का संग्रहण मंगा पेज
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một trang manga anime chỉn chu giới thiệu việc sưu tầm tiền xu cho người mới bắt đầu, hữu ích cho các bài đăng giáo dục trên mạng xã hội, truyện tranh giải thích hoặc tranh minh họa quảng bá theo chủ đề sở thích.
+एक पॉलिश एक-पेज एनिमे मंगा जो शुरुआती लोगों को सिक्का संग्रहण से परिचित कराता है, जो शैक्षिक सोशल पोस्ट, एक्सप्लेनर कॉमिक्स या शौक-थीम प्रमोशनल आर्ट के लिए उपयोगी है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 {"type":"single-page educational manga","style":"clean polished anime illustration, commercial manga layout, bright and friendly, beginner guide tone, highly legible Japanese text, decorative sparkles, soft shading, crisp panel borders","format":"vertical one-page comic with 5 numbered panels","subject":{"character":"young anime woman presenter","appearance":{"hair":{"color":"{argument name=\"hair color\" default=\"very light silver-blue\"}","style":"very long straight hair with soft bangs and long side locks, blue ribbon bows near both sides"},"outfit":"navy blue and white fantasy-inspired dress with black translucent chest panel, blue gem accents, long black fingerless gloves, navy beret-style hat with blue ribbon and gold star ornament","expression":"cheerful, welcoming, enthusiastic coin-collecting guide"}},"theme":"beginner-friendly introduction to coin collecting","language":"Japanese","layout":{"panels":[{"number":1,"position":"top full width","scene":"half-body portrait of the presenter holding up a coin near her face against a cream patterned background filled with floating gold and silver coins","text_elements":{"speech_bubble":"はじめまして、メイヤです！今日は“コイン収集の楽しみ方”を初心者向けに紹介します！","caption_box":"コイン収集って、実はとても奥深い趣味！"}},{"number":2,"position":"middle full width","scene":"wooden tabletop with 5 featured coins or coin-related items arranged in a row while the presenter points downward from behind the table; warm indoor background with sparkles","count":5,"items":["large silver U.S. quarter coin dated 1964","brown Japanese 1 yen-style coin","gold-toned commemorative coin or medal with building motif and 1000円 text","small silver coin","graded slab coin labeled 2020 日本 100円パラリンピック TOKYO NGC MS 69"],"text_elements":{"speech_bubble":"楽しみ方はいろいろ！たとえば…","bullet_list_count":4,"bullet_list":["歴史を知る","デザインを味わう","国や時代で集める","予算内で少しずつ増やす"]}},{"number":3,"position":"lower left","scene":"close view of the presenter wearing white gloves and carefully examining a single silver coin, with sparkles on a pale background","text_elements":{"speech_bubble":"同じコインでも、状態や雰囲気がぜんぜん違うんです！","caption_box":"保存状態を見るのも面白い！"}},{"number":4,"position":"lower right","scene":"coin fair or coin shop booth, the presenter holds a brown wallet while looking at a glass display case containing 3 priced coins; a sign in the background announces a coin fair and several people are browsing","count":3,"display_case_items":["coin with price tag ¥1,200","coin with price tag ¥3,800","coin with price tag ¥12,000"],"background_sign":"コインフェア開催中！","text_elements":{"main_speech":"最初は“無理のない予算”でOK！まずは気になった1枚から！","thought_bubble":"いきなり高額品じゃなくても大丈夫…！"}},{"number":5,"position":"bottom full width","scene":"final encouraging panel with pink sparkling background, the presenter gestures with an open hand beside an open coin album and a presentation case showing a small collection","count":2,"collection_items":["blue coin tray with multiple gold, silver, and bronze coins","open album binder page with coin pockets containing multiple coins and holders"],"text_elements":{"large_speech":"大事なのは、“好き”を見つけること！1枚との出会いが、コレクションの始まりです♪","left_caption_box":"まずは“気になる1枚”を探してみよう！","right_banner":"さいごに…","right_summary":"見る・知る・集める——それがコイン収集の楽しさ！"}}],"panel_count":5,"number_badges":["1","2","3","4","5"]},"composition":"balanced manga page with thick dark borders, each panel clearly separated, speech bubbles and caption boxes integrated into the artwork, coins repeatedly used as visual motifs throughout","color_palette":"cream, gold, silver, navy blue, white, soft pink accents, warm brown wood","quality":"high-resolution professional manga page, print-ready, polished typography and layout"}
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14550_1.jpg" width="600" alt="Trang Truyện Manga Sưu Tầm Tiền Xu Cho Người Mới Bắt Đầu - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14550_1.jpg" width="600" alt="शुरुआती सिक्का संग्रहण मंगा पेज - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [メイヤ＠コイン収集](https://x.com/meiya_coin)
-- **Nguồn:** [Twitter Post](https://x.com/meiya_coin/status/2046716329894506956#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [メイヤ＠コイン収集](https://x.com/meiya_coin)
+- **स्रोत:** [Twitter Post](https://x.com/meiya_coin/status/2046716329894506956#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14550&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14550&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 111: Đề Xuất Poster Phim Nghệ Thuật Pixel
+### No. 111: पिक्सेल आर्ट मूवी पोस्टर प्रॉम्प्ट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một đề xuất cho poster phim theo phong cách nghệ thuật pixel 16-bit retro có hình ảnh thám tử xác sống trong chủ đề cảnh sát đồng hành.
+एक बडी कॉप थीम में ज़ोंबी जासूसों वाले रेट्रो 16-बिट पिक्सेल आर्ट शैली के मूवी पोस्टर के लिए एक प्रॉम्प्ट।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Create a single full-scene image in a 9:16 vertical format, retro 16-bit pixel art style, crisp pixel edges, cinematic lighting, and strong atmosphere. Buddy cop movie poster for the fictional movie “{argument name="movie title" default="Dead Heat"}”. {argument name="characters" default="2 zombie detectives"} in the poster looking for zombie criminals to arrest.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14313_1.jpg" width="600" alt="Đề Xuất Poster Phim Nghệ Thuật Pixel - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14313_1.jpg" width="600" alt="पिक्सेल आर्ट मूवी पोस्टर प्रॉम्प्ट - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [PromptlyAI](https://x.com/PromptlyAI_YT)
-- **Nguồn:** [Twitter Post](https://x.com/PromptlyAI_YT/status/2046716273556598979)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [PromptlyAI](https://x.com/PromptlyAI_YT)
+- **स्रोत:** [Twitter Post](https://x.com/PromptlyAI_YT/status/2046716273556598979)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14313&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14313&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 112: Bảng Thông Số Kỹ Thuật Volvo 240 Widebody
+### No. 112: वाइडबॉडी वोल्वो 240 स्पेक बोर्ड
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Prompt này tạo ra một bảng trình bày khái niệm ô tô sạch sẽ, hiển thị chiếc Volvo 240 đã được độ từ sáu góc nhìn kèm theo các phần thông số kỹ thuật được dán nhãn, lý tưởng cho các buổi trưng bày thiết kế xe hơi và bản phác thương hiệu độ xe.
+यह प्रॉम्प्ट एक स्वच्छ ऑटोमोटिव कॉन्सेप्ट प्रेजेंटेशन बोर्ड जनरेट करता है जो एक संशोधित वोल्वो 240 को छह कोणों से लेबल किए गए स्पेक-शीट सेक्शन के साथ दिखाता है, कार डिज़ाइन प्रदर्शनियों और ट्यूनिंग ब्रांड मॉकअप के लिए आदर्श।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 {"type":"automotive design specification board","subject":{"vehicle":"{argument name=\"car model\" default=\"Volvo 240\"}","edition":"{argument name=\"edition name\" default=\"JUMDOO EDITION\"}","body_style":"22-door sedan widebody show car render","era":"1980s","location":"Make","stance":"extremely low air-suspension stance, aggressive track width","paint":{"primary":"{argument name=\"primary color\" default=\"warm beige\"}","secondary":"{argument name=\"secondary color\" default=\"satin black\"}","finish":"satin/wate look"},"design_features":["boxy 1980s Volvo 240 silhouette","wide riveted fender flares","deep black front splitter with very low ground clearance","black side skirts","black lower body cladding","black multi-spoke deep-dish wheels","stretched low-profile tires","asymmetric front headlight treatment with one grille-side lamp covered by an X-pattern insert","black grille with diagonal Volvo slash","clean shaved body with minimal trim","dual center-mounted exhaust tips","visible racing bucket seats inside","small jumdoo branding on front plate area, side skirt, and rear panel"]},"layout":{"background":"clean light gray studio poster background","overall_style":"minimal Swiss-style automotive spec sheet, crisp 3D product render presentation, black sans-serif typography, thin gray divider lines","title_block":{"headline":"{argument name=\"headline text\" default=\"VOLVO 240 WIDEBODY\"}","subheadline":"JUMDOO EDITION","position":"top left"},"info_panel":{"position":"top right","items":[{"label":"LOC:","value":"Make"},{"label":"MODEL:","value":"240"},{"label":"BODYS:","value":"22-door sedan"},{"label":"ERA:","value":"1980s"},{"label":"BEILD:","value":"1980s"},{"label":"CUSTOM","value":"widebody stance"}]},"sections":[{"title":"vehicle views","position":"left and center","count":6,"labels":["Front 3/4 Driver","Front","Side Profile","Rear","Rear","Rear 3/4 Driver"],"content":"six separate studio renders of the same car arranged in a 3x2 grid, each with a bold section title and 2 short bullet notes beneath or beside it"},{"title":"material swatches","position":"upper right center","count":3,"labels":["PRIMARY","BEING","SATINWATE"],"content":"three rectangular color/material blocks in beige, beige, and black"},{"title":"Colorway","position":"right column","count":2,"labels":["PRIMARY","SECONDARY"],"content":"primary listed as beige-toned color, secondary listed as black"},{"title":"Side Profile","position":"upper right","count":4,"labels":["Front Lip","Volvo diagonal treatments","Track-inspiredness","OEM + retro styling"],"content":"short bullet list describing side and front styling cues"},{"title":"Branding","position":"mid right","count":4,"labels":["Front Lip","Side skirts","Wheel Arches","Rear Trunk"],"content":"bullet list of logo placement areas"},{"title":"Wheels & Fitment","position":"lower mid-right","count":5,"labels":["Aero Disc","Twoelegain am head bine","Wheel side skirts","Fitted side fitment","Stance cix sumbler"],"content":"bullet list describing wheel style, fitment, and stance"},{"title":"Notable Details","position":"lower right","count":4,"labels":["Asymmetric front headlight treatment","Integrated red light in Front splitter","Dual center-mounted exhaust","Visible racing bucket seats"],"content":"bullet list of key modifications"}]},"rendering":{"camera":"orthographic-like studio product shots with slight perspective, consistent lighting and soft shadows","quality":"high-end industrial design board, ultra-clean realistic 3D render","aspect_ratio":"16:9 landscape"}}
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14590_1.jpg" width="600" alt="Bảng Thông Số Kỹ Thuật Volvo 240 Widebody - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14590_1.jpg" width="600" alt="वाइडबॉडी वोल्वो 240 स्पेक बोर्ड - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14590_2.jpg" width="600" alt="Bảng Thông Số Kỹ Thuật Volvo 240 Widebody - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14590_2.jpg" width="600" alt="वाइडबॉडी वोल्वो 240 स्पेक बोर्ड - Image 2">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Angus](https://x.com/Angusyo16060873)
-- **Nguồn:** [Twitter Post](https://x.com/Angusyo16060873/status/2046715368987664526#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Angus](https://x.com/Angusyo16060873)
+- **स्रोत:** [Twitter Post](https://x.com/Angusyo16060873/status/2046715368987664526#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14590&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14590&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 113: Chim Bồ Nông Đạp Xe Tối Giản
+### No. 113: मिनिमल पेलिकन राइडिंग बाइसिकल
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Prompt này tạo ra một minh họa vector hình học đơn giản về một con chim bồ nông trên xe đạp, hữu ích để kiểm tra bố cục hình dạng đơn giản hoặc tạo hình ảnh kiểu biểu tượng trừu tượng vui nhộn.
+यह प्रॉम्प्ट एक साइकिल पर सवार पेलिकन का एक स्पार्स ज्योमेट्रिक वेक्टर इलस्ट्रेशन जनरेट करता है, जो सरल आकार संरचना का परीक्षण करने या एक चंचल अमूर्त आइकन-शैली की छवि बनाने के लिए उपयोगी है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A minimalist vector-style illustration on a flat light gray background showing a pelican riding a bicycle, drawn from simple geometric shapes with thick dark charcoal outlines. The composition is wide and centered, with the bicycle occupying the lower two-thirds of the image and the bird’s head floating slightly above and forward of the handlebars in a deliberately abstract, diagram-like way. The bicycle is a simple black road-bike silhouette in side view with exactly 2 large wheels, each with a thick outer rim and exactly 4 visible spoke lines forming a cross, a straight horizontal ground line beneath both wheels, a triangular frame, a short black saddle, and simplified crank and pedal details near the rear of the frame. The pelican is constructed from clean abstract pieces: a white rounded head with a small black circular eye, a long open beak pointing left made of 2 parts with an upper orange triangular section and a lower pale pink pouch section, a short dark curve on top of the head, a small separate white oval neck/body connector, a larger white rounded body positioned over the bike, and a single white wing-like shape angled upward over the back. Add exactly 2 orange leg shapes, long narrow rectangles leaning downward from the body toward the bicycle frame, suggesting the bird is pedaling. Keep the forms intentionally sparse and slightly surreal, like a logo test or simple code-editor doodle, with no shading, no gradients, no textures, no text, and lots of negative space.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14657_1.png" width="600" alt="Chim Bồ Nông Đạp Xe Tối Giản - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14657_1.png" width="600" alt="मिनिमल पेलिकन राइडिंग बाइसिकल - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Justin Schroeder](https://x.com/jpschroeder)
-- **Nguồn:** [Twitter Post](https://x.com/jpschroeder/status/2046714718790816171#reversed-1)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Justin Schroeder](https://x.com/jpschroeder)
+- **स्रोत:** [Twitter Post](https://x.com/jpschroeder/status/2046714718790816171#reversed-1)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14657&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14657&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 114: Truyện Tranh Mèo Ghen Tị 4 Khung Đáng Yêu
+### No. 114: प्यारा चार-पैनल बिल्ली ईर्ष्या कॉमिक
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Lời nhắc này tạo ra một truyện tranh mèo 4 khung ấm áp, vẽ tay, lý tưởng cho bài đăng mạng xã hội, hài hước kiểu manga hoặc minh họa thú cưng ấm cúng.
+यह प्रॉम्प्ट एक सौम्य, हाथ से बनी चार-पैनल बिल्ली कॉमिक उत्पन्न करता है जो सोशल पोस्ट, मंगा-शैली वाले हास्य, या आरामदायक पालतू चित्रण के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A cute hand-drawn four-panel comic in a soft, warm, slice-of-life style on a light cream background with thick black panel borders and slightly textured paper grain. Use simple rounded cartoon cat anatomy, expressive faces, clean black outlines, muted natural colors, and a gentle manga-like presentation. In the top-left panel, show 2 cats: a brown tabby cat with dark stripes and white muzzle sitting with eyes closed, looking pleased, while a mostly white cat with dark brown patches on the head stands beside it and affectionately licks the tabby's cheek; add 2 small black musical notes above them to suggest happy grooming. In the top-right panel, show the white-and-brown patched cat in the foreground looking toward a small calico kitten standing to the right; include a speech bubble containing the Japanese text "めい" above the kitten. In the bottom-left panel, show 3 cats together: the brown tabby on the left with a surprised or blank expression, the white patched cat on the right looking cheerful, and the small calico kitten centered in front between them, looking up. In the bottom-right panel, show a close-up of the brown tabby cat alone, facing forward with narrowed yellow-green eyes and an angry, jealous expression; add 2 short emphasis lines near the face and 1 small puff-shaped anger symbol to the right. Keep the tone cozy and comedic, with the visual joke that the tabby was happy being groomed until the new kitten appears. Use flat colors, minimal shading, and a charming Japanese webcomic feel.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14503_1.jpg" width="600" alt="Truyện Tranh Mèo Ghen Tị 4 Khung Đáng Yêu - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14503_1.jpg" width="600" alt="प्यारा चार-पैनल बिल्ली ईर्ष्या कॉमिक - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Maoku](https://x.com/Maoku)
-- **Nguồn:** [Twitter Post](https://x.com/Maoku/status/2046713681741038048#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Maoku](https://x.com/Maoku)
+- **स्रोत:** [Twitter Post](https://x.com/Maoku/status/2046713681741038048#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14503&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14503&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 115: Mạn-đà-la 108 Sinh Vật Huyền Thoại Chibi
+### No. 115: 108 चिबी फ़ैंटेसी मंडला
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một poster kỳ ảo rộng chi tiết cao cho thấy chính xác 108 sinh vật huyền thoại chibi độc đáo được sắp xếp thành các vòng tròn đồng tâm mạn-đà-la, lý tưởng cho tranh minh họa trang trí chính hoặc tranh trưng bày.
+एक अत्यधिक विस्तृत चौड़ा फ़ैंटेसी पोस्टर जो ठीक 108 अद्वितीय चिबी पौराणिक जीवों को संकेंद्रित मंडला रिंग्स में व्यवस्थित दिखाता है, जो सजावटी की आर्ट या शोकेस इलस्ट्रेशन के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A gigantic ultra-detailed fantasy mandala poster featuring exactly 108 distinct chibi characters arranged in concentric circular rings around a radiant central emblem. The composition is perfectly symmetrical overall and fills a wide horizontal canvas like an ornate collectible mural. In the center, place a glowing golden core with 9 chibi animal-fantasy mascots clustered in a circular medallion, each with oversized heads, tiny bodies, expressive eyes, and luxurious costume details. Surround this center with multiple evenly spaced concentric rings containing the remaining 99 characters, each character occupying its own wedge-like segment and designed as a unique elemental or mythical variation. Include fox-like, rabbit-like, cat-like, wolf-like, lion-like, bird-like, dragon-like, deer-like, and hybrid beast characters, all rendered in a cute super-deformed style but with epic high-fantasy armor, robes, crowns, feathers, horns, gems, capes, staffs, and magical accessories. Make every character visually distinct through color, silhouette, species traits, and elemental theme, while preserving a unified painterly anime-fantasy aesthetic.
@@ -4683,256 +4683,256 @@ Use a rich palette dominated by luminous gold, ivory, cream, violet, indigo, sap
 The rendering should be extremely dense and crisp, like a 4k fantasy illustration meant for a poster print, with tiny readable character silhouettes across the whole image, intricate linework, soft watercolor-textured shading, glowing highlights, and a polished collectible-card-game concept art finish. Emphasize abundance, harmony, and radial order: exactly 108 chibi figures total, arranged as a majestic mandala of mythical elemental mascots.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14533_1.jpg" width="600" alt="Mạn-đà-la 108 Sinh Vật Huyền Thoại Chibi - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14533_1.jpg" width="600" alt="108 चिबी फ़ैंटेसी मंडला - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [⚙gear machine@AI](https://x.com/grmchn4ai)
-- **Nguồn:** [Twitter Post](https://x.com/grmchn4ai/status/2046710765365944507#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [⚙gear machine@AI](https://x.com/grmchn4ai)
+- **स्रोत:** [Twitter Post](https://x.com/grmchn4ai/status/2046710765365944507#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14533&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14533&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 116: Hoạt Động Lớp Học Domino Nhân
+### No. 116: गुणा डोमिनो कक्षा गतिविधि
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một bức ảnh lớp học hiện thực cho thấy trẻ em đang sử dụng một trò chơi bảng domino nhân đầy màu sắc, lý tưởng cho tài liệu giáo dục, quảng bá trường học hoặc hình ảnh hoạt động toán học.
+एक यथार्थवादी कक्षा का फोटो जो बच्चों को एक रंगीन गुणा डोमिनो बोर्ड गेम का उपयोग करते हुए दिखाता है, जो शैक्षिक सामग्री, स्कूल प्रचार या गणित गतिविधि विज़ुअल्स के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A realistic documentary-style photo of an elementary school classroom during a math activity, with about 10 children seated around grouped wooden desks, wearing green and blue school uniforms, actively playing a colorful multiplication domino game. The camera is at child eye level, slightly angled downward toward the main table in the foreground. Center the scene on one square educational board game labeled in Portuguese, with the title "DOMINÓ DA MULTIPLICAÇÃO" on the lower edge and "TREINANDO AS TABUADAS" in the center, surrounded by a border of brightly colored domino-style multiplication tiles. Show 4 children clearly engaged around this main board: one child placing a yellow tile onto the board, one child holding a stack of multicolored tiles, one child watching from the left, and one child in a blue sleeve at the bottom edge arranging pieces. Include 2 shallow wooden boxes labeled "JOGO DE DOMINÓ," one near the center-left and one at the bottom-right, each containing colorful rectangular domino pieces. Scatter school materials naturally on the desks: 3 pencils, 2 worksheets, 1 water bottle, pencil cases, notebooks, and extra game tiles. In the background, show the rest of the classroom softly out of focus with additional students at desks, a bookshelf, a corkboard filled with children’s drawings, and a large multiplication chart poster on the left wall reading "TABUADA DE MULTIPLICAÇÃO." Bright natural daylight enters from tall windows on the right, giving the room a warm, lively, authentic school atmosphere. The educational board and tiles should use vivid classroom colors like yellow, blue, pink, green, and orange. Faces should be unobtrusive or de-emphasized, with the focus on hands-on learning, collaboration, and the multiplication domino activity. Vertical composition, highly realistic photography, candid classroom moment, sharp foreground details, soft depth of field in the background.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14632_1.jpg" width="600" alt="Hoạt Động Lớp Học Domino Nhân - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14632_1.jpg" width="600" alt="गुणा डोमिनो कक्षा गतिविधि - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Lucas Rodrigues](https://x.com/olusrodri)
-- **Nguồn:** [Twitter Post](https://x.com/olusrodri/status/2046710556208288008#reversed-1)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Lucas Rodrigues](https://x.com/olusrodri)
+- **स्रोत:** [Twitter Post](https://x.com/olusrodri/status/2046710556208288008#reversed-1)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14632&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14632&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 117: Bảng Bài Tập Domino Nhân Có Thể In (Tiếng Bồ Đào Nha Brazil)
+### No. 117: प्रिंटेबल गुणा डोमिनो वर्कशीट
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một bảng bài tập lớp học đầy màu sắc bằng tiếng Bồ Đào Nha Brazil để luyện tập phép nhân thông qua trò chơi ghép domino, lý tưởng cho giáo viên, giáo dục tại nhà và các hoạt động toán học có thể in.
+गुणा का अभ्यास करने के लिए डोमिनो मिलान गेम के माध्यम से एक रंगीन ब्राज़ीलियाई पुर्तगाली कक्षा वर्कशीट, जो शिक्षकों, होमस्कूलिंग और प्रिंटेबल गणित गतिविधियों के लिए आदर्श है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Create a vertical printable educational worksheet in Brazilian Portuguese, clean white background, playful classroom design, centered composition, bold rounded typography, bright kid-friendly colors. At the very top, a large navy-blue headline reading {argument name="headline text" default="DOMINÓ DA MULTIPLICAÇÃO"}, with small yellow decorative rays on both sides. Below it, a purple ribbon banner with white uppercase text reading {argument name="subtitle text" default="CONECTE A CONTA AO RESULTADO!"}. Under the banner, add two centered instruction lines in black: "Recorte as peças e embaralhe. Cada jogador pega 7 peças." and "O objetivo é ficar sem peças!". The main area shows 40 domino-style tiles arranged in a 4-column by 10-row grid, evenly spaced. Each tile is a horizontal rounded rectangle with a thin colorful outline, white fill, a vertical divider at the center, and a small black dot on the divider. The left half contains either a number result or the word "INÍCIO" on the first tile, and the right half contains a multiplication expression. Use alternating border colors across the grid such as purple, green, blue, orange, pink, and yellow. The 40 tiles, in row order from left to right, top to bottom, are: 1) "INÍCIO | 1 × 1", 2) "1 | 1 × 2", 3) "2 | 1 × 3", 4) "3 | 1 × 4", 5) "4 | 1 × 5", 6) "5 | 1 × 6", 7) "6 | 1 × 7", 8) "7 | 1 × 8", 9) "8 | 1 × 9", 10) "9 | 2 × 2", 11) "4 | 2 × 3", 12) "6 | 2 × 4", 13) "8 | 2 × 5", 14) "10 | 2 × 6", 15) "12 | 2 × 7", 16) "14 | 2 × 8", 17) "16 | 2 × 9", 18) "18 | 3 × 3", 19) "9 | 3 × 4", 20) "12 | 3 × 5", 21) "15 | 3 × 6", 22) "18 | 3 × 7", 23) "21 | 3 × 8", 24) "24 | 3 × 9", 25) "27 | 4 × 4", 26) "16 | 4 × 5", 27) "20 | 4 × 6", 28) "24 | 4 × 7", 29) "28 | 4 × 8", 30) "32 | 4 × 9", 31) "36 | 5 × 5", 32) "25 | 5 × 6", 33) "30 | 5 × 7", 34) "35 | 5 × 8", 35) "40 | 5 × 9", 36) "45 | 6 × 6", 37) "36 | 6 × 7", 38) "42 | 6 × 8", 39) "48 | 6 × 9", 40) "54 | 7 × 7". At the bottom, add a large rounded dashed purple box spanning most of the width. Inside the left side of this box, place the section title "COMO JOGAR:" in bold purple uppercase, followed by 5 bullet points in black: "Coloque a peça “INÍCIO” na mesa.", "Os jogadores, na sua vez, devem encaixar uma peça cuja conta seja igual ao número da ponta livre.", "Se não tiver peça para jogar, compre do monte.", and "Vence quem ficar sem peças!". On the right side of the same box, add the title "EXEMPLO DE INÍCIO:" in purple uppercase and show 4 small domino tiles in sequence plus ellipsis: "INÍCIO | 1 × 1", then "1 | 1 × 2", then "2 | 1 × 3", then "3 | 1 × 4", followed by "...". Keep the overall style crisp, vector-like, printable, friendly for elementary math practice, with balanced spacing and highly legible text.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14631_1.jpg" width="600" alt="Bảng Bài Tập Domino Nhân Có Thể In (Tiếng Bồ Đào Nha Brazil) - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14631_1.jpg" width="600" alt="प्रिंटेबल गुणा डोमिनो वर्कशीट - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Lucas Rodrigues](https://x.com/olusrodri)
-- **Nguồn:** [Twitter Post](https://x.com/olusrodri/status/2046710556208288008#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Lucas Rodrigues](https://x.com/olusrodri)
+- **स्रोत:** [Twitter Post](https://x.com/olusrodri/status/2046710556208288008#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14631&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14631&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 118: Bộ Công Cụ Thương Hiệu Nhiều Trang
+### No. 118: मल्टी-पेज ब्रांड किट जेनरेटर
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Một prompt được thiết kế để tạo ra một bộ nhận diện thương hiệu toàn diện nhiều trang bao gồm các yếu tố và bố cục thiết kế khác nhau.
+एक प्रॉम्प्ट जिसे विभिन्न डिज़ाइन तत्वों और लेआउट सहित एक व्यापक मल्टी-पेज ब्रांड आइडेंटिटी किट जनरेट करने के लिए डिज़ाइन किया गया है।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Create a polished multi-page (multiple images) brand kit for {argument name="brand name" default="___________"}
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14382_1.jpg" width="600" alt="Bộ Công Cụ Thương Hiệu Nhiều Trang - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14382_1.jpg" width="600" alt="मल्टी-पेज ब्रांड किट जेनरेटर - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14382_2.jpg" width="600" alt="Bộ Công Cụ Thương Hiệu Nhiều Trang - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14382_2.jpg" width="600" alt="मल्टी-पेज ब्रांड किट जेनरेटर - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14382_3.jpg" width="600" alt="Bộ Công Cụ Thương Hiệu Nhiều Trang - Image 3">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14382_3.jpg" width="600" alt="मल्टी-पेज ब्रांड किट जेनरेटर - Image 3">
 </div>
 
 ##### Image 4
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14382_4.jpg" width="600" alt="Bộ Công Cụ Thương Hiệu Nhiều Trang - Image 4">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14382_4.jpg" width="600" alt="मल्टी-पेज ब्रांड किट जेनरेटर - Image 4">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [techbimbo](https://x.com/jameygannon)
-- **Nguồn:** [Twitter Post](https://x.com/jameygannon/status/2046709371007058096)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [techbimbo](https://x.com/jameygannon)
+- **स्रोत:** [Twitter Post](https://x.com/jameygannon/status/2046709371007058096)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14382&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14382&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 119: Áp Phích Du Lịch Malta Cổ Điển
+### No. 119: विंटेज माल्टा यात्रा पोस्टर
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Prompt này tạo ra một áp phích du lịch minh họa hoài cổ về Malta với dòng tiêu đề nổi bật, một con đường ven biển, xe hơi cổ điển, thuyền cảng và kiến trúc lịch sử rực nắng, dành cho xây dựng thương hiệu du lịch hoặc tranh treo tường.
+यह प्रॉम्प्ट माल्टा का एक उदासीन सचित्र पर्यटन पोस्टर जनरेट करता है जिसमें बोल्ड हेडलाइन टेक्स्ट, एक तटीय सड़क, क्लासिक कार, बंदरगाह नौकाएं और धूप से जगमगाती ऐतिहासिक वास्तुकला है, यात्रा ब्रांडिंग या दीवार कला के लिए।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 A vintage travel poster illustration for {argument name="destination" default="Malta"}, designed like a mid-century Mediterranean tourism advertisement with elegant painterly realism and slightly textured printed-poster grain. At the top center, place the large headline {argument name="headline text" default="MALTA"} in oversized cream serif capitals, with the subtitle {argument name="subtitle text" default="MEDITERRANEAN PARADISE"} directly below in smaller dark navy sans-serif capitals. Show a sunlit coastal road curving along a stone waterfront in Valletta, viewed from slightly above and behind a classic white 1960s sedan driving away from the viewer in the lower left foreground; the rear license plate reads {argument name="license plate" default="MTA 1964"}. Across the harbor, depict warm honey-colored limestone buildings climbing the hillside, including 1 large domed church, 1 tall narrow church spire, rows of historic townhouses with several colorful enclosed wooden balconies, and distant city walls stretching across the opposite shoreline. In the bay, include exactly 3 traditional Maltese fishing boats in vivid blue, yellow, red, and green, plus 2 tiny white sailboats farther back. Add exactly 4 white seagulls flying across a brilliant turquoise-blue sky with soft white clouds. Frame the whole composition with dark leafy trees and abundant bright magenta bougainvillea blossoms arching in from the top and right edges, with more flowers in the lower right corner, creating a lush border around the scene. Include a palm tree among the waterfront buildings and a spiky agave plant in the lower left foreground. Use warm golden sunlight, saturated coastal colors, romantic vacation-poster composition, clean readable typography, and a nostalgic, idealized Mediterranean atmosphere.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14399_1.jpg" width="600" alt="Áp Phích Du Lịch Malta Cổ Điển - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14399_1.jpg" width="600" alt="विंटेज माल्टा यात्रा पोस्टर - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Zyro](https://x.com/Itswsm105f)
-- **Nguồn:** [Twitter Post](https://x.com/Itswsm105f/status/2046708003014095259#reversed-0)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Zyro](https://x.com/Itswsm105f)
+- **स्रोत:** [Twitter Post](https://x.com/Itswsm105f/status/2046708003014095259#reversed-0)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14399&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14399&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 120: Biến Hóa Chân Dung Mèo Thành Người
+### No. 120: बिल्ली से मानव चित्र रूपांतरण
 
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
-#### 📖 Mô tả
+#### 📖 विवरण
 
-Prompt này chuyển đổi một bức ảnh tham chiếu về mèo thành phiên bản người chân thực, trong khi vẫn giữ nguyên tư thế, bố cục và bối cảnh ban đầu, phù hợp để tạo ra những bức chân dung vui nhộn từ thú cưng sang người.
+यह प्रॉम्प्ट एक बिल्ली के संदर्भ फोटो को एक फोटोरियलिस्टिक मानव संस्करण में बदलता है, जबकि मूल मुद्रा, कंपोजिशन और सेटिंग को बनाए रखता है, जिससे पालतू जानवर से व्यक्ति के मनोरंजक चित्र बनते हैं।
 
-#### 📝 Câu lệnh
+#### 📝 प्रॉम्पट
 
 ```
 Using the provided reference image, turn the cat into a realistic human portrait while keeping the same lounging pose, camera angle, framing, and the same plush turquoise chair background. Preserve the cat’s orange-and-white color pattern as inspiration for the human look: make the person a fair-skinned young woman with warm ginger hair and a soft, calm expression. Dress her in cozy off-white loungewear: 1 loose knit V-neck sweater and 1 pair of cream drawstring pants, seated naturally in the chair with relaxed body language. Make it photorealistic, soft natural indoor lighting, editorial lifestyle photo quality.
 ```
 
-#### 🖼️ Hình ảnh được tạo
+#### 🖼️ उत्पन्न चित्र
 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14670_1.jpg" width="600" alt="Biến Hóa Chân Dung Mèo Thành Người - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14670_1.jpg" width="600" alt="बिल्ली से मानव चित्र रूपांतरण - Image 1">
 </div>
 
-#### 📌 Chi tiết
+#### 📌 विवरण
 
-- **Tác giả:** [Bojan Tunguz](https://x.com/tunguz)
-- **Nguồn:** [Twitter Post](https://x.com/tunguz/status/2046707703481852106#reversed-1)
-- **Đã xuất bản:** 22 tháng 4, 2026
-- **Ngôn ngữ:** VI-VN
+- **लेखक:** [Bojan Tunguz](https://x.com/tunguz)
+- **स्रोत:** [Twitter Post](https://x.com/tunguz/status/2046707703481852106#reversed-1)
+- **प्रकाशित:** 22 अप्रैल 2026
+- **भाषाएं:** HI-IN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14670&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14670&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-## 📚 Thêm câu lệnh có sẵn
+## 📚 अधिक प्रॉम्पट्स उपलब्ध
 
 <div align="center">
 
-### 🎯 1019 câu lệnh khác không hiển thị ở đây
+### 🎯 1019 और प्रॉम्पट्स यहां नहीं दिखाए गए हैं
 
-Do gioi han do dai noi dung cua GitHub, README nay chi hien thi 120 prompt thong thuong dau tien.
+GitHub ki samagri lambai seema ke karan, is README me keval pahale 120 regular prompts dikhaye gaye hain.
 
-**[👉 Xem tất cả câu lệnh trong thư viện web của chúng tôi](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 हमारी वेब गैलरी में सभी प्रॉम्पट्स देखें](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
-Bo suu tap con ho tro:
+Gallery me ye features bhi hain:
 
-✨ Bố cục lưới Masonry đẹp mắt
+✨ सुंदर Masonry ग्रिड लेआउट
 
-🔍 Tìm kiếm toàn văn và bộ lọc
+🔍 पूर्ण-पाठ खोज और फ़िल्टर
 
-🌍 Hỗ trợ 17 ngôn ngữ
+🌍 17 भाषाओं का समर्थन
 
-📱 Trải nghiệm tối ưu cho di động
+📱 मोबाइल-अनुकूलित अनुभव
 
 </div>
 
 ---
 
-## 🤝 Cách đóng góp
+## 🤝 योगदान कैसे करें
 
-Chúng tôi hoan nghênh đóng góp! Bạn có thể gửi câu lệnh qua:
+हम योगदान का स्वागत करते हैं! आप निम्नलिखित तरीकों से प्रॉम्पट्स जमा कर सकते हैं:
 
 ### 🐛 GitHub Issue
 
-1. Click [**Gửi câu lệnh mới**](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)
-2. Điền vào biểu mẫu với chi tiết câu lệnh và hình ảnh
-3. Gửi và chờ đánh giá của nhóm
-4. Nếu được phê duyệt (chúng tôi sẽ thêm nhãn `approved`), nó sẽ tự động đồng bộ với CMS
-5. Câu lệnh của bạn sẽ xuất hiện trong README trong vòng 4 giờ
+1. Click [**नया प्रॉम्पट जमा करें**](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)
+2. प्रॉम्पट विवरण और छवि के साथ फॉर्म भरें
+3. जमा करें और टीम समीक्षा की प्रतीक्षा करें
+4. यदि अनुमोदित (हम `approved` लेबल जोड़ेंगे), तो यह स्वचालित रूप से CMS के साथ सिंक हो जाएगा
+5. आपका प्रॉम्पट 4 घंटे के भीतर README में दिखाई देगा
 
-**Lưu ý:** Chúng tôi chỉ chấp nhận gửi qua GitHub Issues để đảm bảo kiểm soát chất lượng.
+**नोट:** गुणवत्ता नियंत्रण सुनिश्चित करने के लिए हम केवल GitHub Issues के माध्यम से जमा स्वीकार करते हैं।
 
-Xem [CONTRIBUTING.md](docs/CONTRIBUTING.md) để biết hướng dẫn chi tiết.
+विस्तृत दिशानिर्देशों के लिए [CONTRIBUTING.md](docs/CONTRIBUTING.md) देखें।
 
 ---
 
-## 📄 Giấy phép
+## 📄 लाइसेंस
 
-Được cấp phép theo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) के तहत लाइसेंस प्राप्त।
 
 ---
 
@@ -4948,14 +4948,14 @@ Xem [CONTRIBUTING.md](docs/CONTRIBUTING.md) để biết hướng dẫn chi ti�
 
 ---
 
-## 🙏 Lời cảm ơn
+## 🙏 आभार
 
 - [Payload CMS](https://payloadcms.com/)
 - [atlascloud.ai](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
 
 ---
 
-## ⭐ Lịch sử sao
+## ⭐ स्टार इतिहास
 
 [![Star History Chart](https://api.star-history.com/svg?repos=AtlasCloudAI/awesome-gpt-image-2-prompts&type=Date)](https://star-history.com/#AtlasCloudAI/awesome-gpt-image-2-prompts&Date)
 
@@ -4963,10 +4963,10 @@ Xem [CONTRIBUTING.md](docs/CONTRIBUTING.md) để biết hướng dẫn chi ti�
 
 <div align="center">
 
-**[🌐 Xem trong Thư viện Web](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)** •
-**[📝 Gửi một câu lệnh](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
-**[⭐ Đánh dấu sao cho kho lưu trữ này](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
+**[🌐 वेब गैलरी में देखें](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)** •
+**[📝 एक प्रॉम्पट जमा करें](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
+**[⭐ इस रिपॉजिटरी को स्टार करें](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 README này được tạo tự động. Cập nhật lần cuối: 2026-06-15T11:15:17.238Z</sub>
+<sub>🤖 यह README स्वचालित रूप से जेनरेट किया गया है। अंतिम अपडेट: 2026-06-15T11:19:04.442Z</sub>
 
 </div>
