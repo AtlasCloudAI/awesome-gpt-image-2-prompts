@@ -150,7 +150,7 @@ by {argument name="author" default="Steve Jobs"}
 |--------|-------|
 | 📝 คำสั่งทั้งหมด | **1492** |
 | ⭐ แนะนำ | **6** |
-| 🔄 อัปเดตล่าสุด | **วันจันทร์ที่ 29 มิถุนายน พ.ศ. 2569 เวลา 8 นาฬิกา 03 นาที 57 วินาที UTC** |
+| 🔄 อัปเดตล่าสุด | **วันอังคารที่ 30 มิถุนายน พ.ศ. 2569 เวลา 3 นาฬิกา 12 นาที 45 วินาที UTC** |
 
 </div>
 
@@ -4738,6 +4738,6 @@ A digital interface with a black screen displaying 'GPT image 2' and the OpenAI 
 **[📝 ส่งคำสั่ง](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ ให้ดาวกับที่เก็บนี้](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 README นี้ถูกสร้างขึ้นโดยอัตโนมัติ อัปเดตล่าสุด: 2026-06-29T08:03:57.732Z</sub>
+<sub>🤖 README นี้ถูกสร้างขึ้นโดยอัตโนมัติ อัปเดตล่าสุด: 2026-06-30T03:12:45.475Z</sub>
 
 </div>
