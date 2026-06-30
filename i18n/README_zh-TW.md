@@ -150,7 +150,7 @@ by {argument name="author" default="Steve Jobs"}
 |--------|-------|
 | 📝 提示詞總數 | **1492** |
 | ⭐ 精選 | **6** |
-| 🔄 最後更新 | **2026年6月30日 星期二 凌晨3:12:45 [UTC]** |
+| 🔄 最後更新 | **2026年6月30日 星期二 上午9:35:11 [UTC]** |
 
 </div>
 
@@ -4738,6 +4738,6 @@ A digital interface with a black screen displaying 'GPT image 2' and the OpenAI 
 **[📝 提交提示詞](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ 給倉庫點星](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 此 README 自動生成。最後更新： 2026-06-30T03:12:45.141Z</sub>
+<sub>🤖 此 README 自動生成。最後更新： 2026-06-30T09:35:11.558Z</sub>
 
 </div>

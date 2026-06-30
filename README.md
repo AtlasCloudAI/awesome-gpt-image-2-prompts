@@ -5,7 +5,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-gpt-image-2-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](docs/CONTRIBUTING.md)
-[![Prompts](https://img.shields.io/badge/prompts-1400%2B-blue.svg)](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-1600%2B-blue.svg)](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
 
 > 🎨 A curated collection of creative prompts for OpenAI's GPT Image 2 — with **real previews generated via Atlas Cloud**.
 
@@ -148,9 +148,9 @@ When used in Raycast, you can dynamically replace the arguments for quick iterat
 
 | Metric | Count |
 |--------|-------|
-| 📝 Total Prompts | **1492** |
+| 📝 Total Prompts | **1673** |
 | ⭐ Featured | **6** |
-| 🔄 Last Updated | **Tuesday, June 30, 2026 at 3:12:44 AM UTC** |
+| 🔄 Last Updated | **Tuesday, June 30, 2026 at 9:35:11 AM UTC** |
 
 </div>
 
@@ -372,18 +372,21 @@ A vertical reference poster showing the same Chinese phrase rendered in five fam
 
 > 📝 Sorted by publish date (newest first)
 
-### No. 1: Korean Style Sports Magazine Cover Photo
+### No. 1: Gpt Image 2 On Prompt: Accidental Candid Iphone
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
 #### 📖 Description
 
-A prompt for a high-quality Korean-style commercial photograph in the style of a sports magazine cover.
+GPT Image 2 on 
+
+Prompt:
+Accidental candid iPhone front-camera photo captured inside a small neighborhood convenience store.
 
 #### 📝 Prompt
 
 ```
-A high-quality Korean-style commercial photograph, mimicking the style of a sports magazine cover. [Composition and Pose] Half-body portrait (above chest), slightly angled frontal view, the subject slightly looking down at the camera. The left hand
+Accidental candid iPhone front-camera photo captured inside a small neighborhood convenience store. A young Korean woman stands in the checkout line, casually wiping a trace of sweat from her forehead while balancing a shopping basket. She looks https://t.co/A79O4HN3Hr
 ```
 
 #### 🖼️ Generated Images
@@ -391,604 +394,53 @@ A high-quality Korean-style commercial photograph, mimicking the style of a spor
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14967_0.jpg" width="600" alt="Korean Style Sports Magazine Cover Photo - Image 1">
+<img src="https://pbs.twimg.com/media/HMDSrmqWcAEsoct.jpg" width="600" alt="Gpt Image 2 On Prompt: Accidental Candid Iphone - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14967_1.jpg" width="600" alt="Korean Style Sports Magazine Cover Photo - Image 2">
+<img src="https://pbs.twimg.com/media/HMDSrpjW0AAfVtP.jpg" width="600" alt="Gpt Image 2 On Prompt: Accidental Candid Iphone - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14967_2.jpg" width="600" alt="Korean Style Sports Magazine Cover Photo - Image 3">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Kashberg](https://x.com/Kashberg_0)
-- **Source:** [Twitter Post](https://x.com/Kashberg_0/status/2066353763515047975)
-- **Published:** June 15, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14967&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 2: Ultra-realistic luxury mirror selfie photograph
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for generating a hyper-realistic mirror selfie that preserves a reference subject's exact facial identity and characteristics.
-
-#### 📝 Prompt
-
-```
-Ultra-realistic luxury mirror selfie photograph featuring the same young woman as the reference image, preserving her facial identity exactly, including facial structure, features, proportions, skin tone, hairstyle characteristics, and overall
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14968_0.jpg" width="600" alt="Ultra-realistic luxury mirror selfie photograph - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14968_1.jpg" width="600" alt="Ultra-realistic luxury mirror selfie photograph - Image 2">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Meem](https://x.com/mehvishs25)
-- **Source:** [Twitter Post](https://x.com/mehvishs25/status/2066353002781553130)
-- **Published:** June 15, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14968&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 3: Urban Fantasy Montage in Kuala Lumpur
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A cinematic live-action urban fantasy montage set in Kuala Lumpur with specific location references.
-
-#### 📝 Prompt
-
-```
-15-second ultra-cinematic live-action urban fantasy montage set in Kuala Lumpur, Malaysia use the exact face in the video as reference . Locations include KL Sentral ticket gates, MRT platforms, escalators, train interiors
-```
-
-#### 📌 Details
-
-- **Author:** [K](https://x.com/ChillaiKalan__)
-- **Source:** [Twitter Post](https://x.com/ChillaiKalan__/status/2066351934022574403)
-- **Published:** June 15, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14969&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 4: Cotton Candy Vendor Tricks Boy
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A scene of a cotton candy vendor tricking a boy on a sunny Mediterranean afternoon.
-
-#### 📝 Prompt
-
-```
-A cotton candy vendor keeps tricking a little boy during a sunny afternoon in a Mediterranean town.
-```
-
-#### 📌 Details
-
-- **Author:** [GPTProto Official](https://x.com/gptproto)
-- **Source:** [Twitter Post](https://x.com/gptproto/status/2066345538665300429)
-- **Published:** June 15, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14970&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 5: Director Style Storyboard Presentation Board
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for creating a premium 9-grid storyboard for a cinematic 3D animated commercial.
-
-#### 📝 Prompt
-
-```
-Create a premium director-style 9-grid storyboard presentation board for a short cinematic 3D animated commercial. The image should be a 16:9 horizontal creative pitch board with a professional black cinematic layout, a bold title area, a clean 3x3 grid of
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14971_0.jpg" width="600" alt="Director Style Storyboard Presentation Board - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [𝐌](https://x.com/Strength04_X)
-- **Source:** [Twitter Post](https://x.com/Strength04_X/status/2066343894112166052)
-- **Published:** June 15, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14971&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 6: Futuristic Anime Fashion Cover Illustration
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-An ultra-detailed anime-style illustration of a futuristic young woman with raven hair and amber eyes.
-
-#### 📝 Prompt
-
-```
-Ultra-detailed luxury anime fashion cover illustration of a futuristic trendsetting young woman with shoulder-length raven hair featuring electric cyan underlights, wispy face-framing strands, luminous amber eyes, smooth porcelain skin, subtle
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14972_0.jpg" width="600" alt="Futuristic Anime Fashion Cover Illustration - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14972_1.jpg" width="600" alt="Futuristic Anime Fashion Cover Illustration - Image 2">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Jack](https://x.com/j_smeaton99)
-- **Source:** [Twitter Post](https://x.com/j_smeaton99/status/2066343417278570610)
-- **Published:** June 15, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14972&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 7: Preserve Facial Identity from Uploaded Image
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt instructing an AI to use an uploaded face image as a reference to preserve exact facial features and details.
-
-#### 📝 Prompt
-
-```
-Use my uploaded face image as the primary identity reference. Preserve my exact facial identity, face shape, hairstyle, hair texture, beard style, skin tone, eye shape, eyebrows, and all facial details with maximum accuracy.
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14973_0.jpg" width="600" alt="Preserve Facial Identity from Uploaded Image - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [🐣](https://x.com/omnitrix204)
-- **Source:** [Twitter Post](https://x.com/omnitrix204/status/2066341082535973111)
-- **Published:** June 15, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14973&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 8: Cozy Study with Chibi Self Versions
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A peaceful young man meditates in a warm study surrounded by tiny chibi versions of himself engaged in various activities.
-
-#### 📝 Prompt
-
-```
-A cozy warm-lit study room with a young man sitting cross-legged on the floor, eyes closed and smiling peacefully. Around him are multiple tiny chibi mini versions of himself, each performing different activities: taking selfies,
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14974_0.jpg" width="600" alt="Cozy Study with Chibi Self Versions - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [ORHAN](https://x.com/OrhanGhazi65942)
-- **Source:** [Twitter Post](https://x.com/OrhanGhazi65942/status/2066338119604158704)
-- **Published:** June 15, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14974&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 9: Anime Poster of Character Listening to Music
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for generating a vertical anime poster featuring a character sitting cross-legged, wearing headphones and holding a smartphone.
-
-#### 📝 Prompt
-
-```
-Create a vertical anime poster of [character name] sitting cross-legged on the floor, calm and absorbed in music, wearing oversized headphones and holding a smartphone loosely in one hand. The pose should feel relaxed, iconic, and emotionally
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14975_0.jpg" width="600" alt="Anime Poster of Character Listening to Music - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14975_1.jpg" width="600" alt="Anime Poster of Character Listening to Music - Image 2">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Banana Prompts](https://x.com/bananaprompts)
-- **Source:** [Twitter Post](https://x.com/bananaprompts/status/2066327041314898068)
-- **Published:** June 15, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14975&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 10: Nighttime football match portrait
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-An ultra-realistic candid portrait of a young woman with long black hair at a nighttime football stadium.
-
-#### 📝 Prompt
-
-```
-Using the provided reference image, create an ultra-realistic candid portrait of a beautiful young woman attending a nighttime football match in a packed stadium. She has long, sleek jet-black hair with a center part,
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14976_0.jpg" width="600" alt="Nighttime football match portrait - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Zephyra Leigh](https://x.com/ZephyraLeigh)
-- **Source:** [Twitter Post](https://x.com/ZephyraLeigh/status/2066324607586717860)
-- **Published:** June 15, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14976&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 11: Monsoon Memories Multi Frame Portrait Poster
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for creating a dreamy multi-frame portrait poster with five cinematic shots using a facial reference image.
-
-#### 📝 Prompt
-
-```
-Use the attached image as the highest-priority facial reference and preserve the exact identity, hairstyle, facial features, and natural expression. Create a dreamy “Monsoon Memories” multi-frame portrait poster with five cinematic shots of the same
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15053_0.jpg" width="600" alt="Monsoon Memories Multi Frame Portrait Poster - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Aadil Maqbool](https://x.com/Aadilpktm)
-- **Source:** [Twitter Post](https://x.com/Aadilpktm/status/2066321422369325502)
-- **Published:** June 15, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15053&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 12: Kinder Joy Egg Swing Chair Scene
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A hyper-realistic 8k medium shot photograph with shallow depth of field, depicting a surreal indoor scene with cinematic lighting featuring a Kinder Joy egg swing chair.
-
-#### 📝 Prompt
-
-```
-Hyper-realistic 8k medium shot photograph with shallow depth of field, surreal indoor scene with cinematic lighting. A
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14977_0.jpg" width="600" alt="Kinder Joy Egg Swing Chair Scene - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [PromptLab](https://x.com/iamaiistudio)
-- **Source:** [Twitter Post](https://x.com/iamaiistudio/status/2066312771978092587)
-- **Published:** June 15, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14977&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 13: Tokyo Anime Urban Fantasy Crosswalk Scene
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A detailed anime-style illustration of a crowded Tokyo scramble crossing on a bright day.
-
-#### 📝 Prompt
-
-```
-Highly detailed anime urban fantasy illustration set at a crowded Tokyo-style scramble crossing on a bright clear day, street-level wide
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14978_0.jpg" width="600" alt="Tokyo Anime Urban Fantasy Crosswalk Scene - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [PromptLab](https://x.com/iamaiistudio)
-- **Source:** [Twitter Post](https://x.com/iamaiistudio/status/2066299269133504610)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14978&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 14: Cyberpunk Hoodie
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A person in a glowing circuit-board hoodie and neon sunglasses stands against an orange backdrop.
-
-#### 📝 Prompt
-
-```
-a person wearing a black hoodie with glowing orange circuit board patterns, neon sunglasses with horizontal lines, standing against a warm orange background, cyberpunk style, futuristic fashion
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14979_0.jpg" width="600" alt="Cyberpunk Hoodie - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14979_1.jpg" width="600" alt="Cyberpunk Hoodie - Image 2">
-</div>
-
-#### 📌 Details
-
-- **Author:** [PromptLab](https://x.com/iamaiistudio)
-- **Source:** [Twitter Post](https://x.com/iamaiistudio/status/2066281571641176455)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14979&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 15: GPTImage2Skill Artwork
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A fantasy illustration featuring diverse characters showcasing AI skills and tools with the title 'GPTImage2Skill'
-
-#### 📝 Prompt
-
-```
-A vibrant fantasy illustration of diverse characters gathered around a table, holding various AI-related items like code snippets, digital devices, and artwork, with the text 'GPTImage2Skill' prominently displayed in golden letters, set against a magical backdrop with glowing elements and mystical symbols, in a style reminiscent of anime and video game art, detailed and colorful, high-quality digital painting
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14980_0.jpg" width="600" alt="GPTImage2Skill Artwork - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Dan Kornas](https://x.com/DanKornas)
-- **Source:** [Twitter Post](https://x.com/DanKornas/status/2066279759613456395)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14980&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 16: Shanghai 1933 Art Deco Industrial Hall
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-An authentic daily life photography image capturing a candid moment inside a grand industrial hall of a 1933 Shanghai Art Deco complex.
-
-#### 📝 Prompt
-
-```
-This authentic daily life photography image captures a natural candid moment inside the grand industrial hall of a 1933 Shanghai Art Deco complex, the camera positioned at full-body distance behind
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14981_0.jpg" width="600" alt="Shanghai 1933 Art Deco Industrial Hall - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14981_1.jpg" width="600" alt="Shanghai 1933 Art Deco Industrial Hall - Image 2">
-</div>
-
-#### 📌 Details
-
-- **Author:** [ToroJushiAi](https://x.com/ToroJushiAi)
-- **Source:** [Twitter Post](https://x.com/ToroJushiAi/status/2066279524434948126)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14981&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 17: Abandoned Victorian Mansion Editorial Portrait
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A photorealistic editorial portrait set inside an abandoned Victorian mansion with peeling wallpaper.
-
-#### 📝 Prompt
-
-```
-Photorealistic editorial portrait set inside an abandoned Victorian mansion, peeling and torn wallpaper as backdrop. Subject: a
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14982_0.jpg" width="600" alt="Abandoned Victorian Mansion Editorial Portrait - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14982_1.jpg" width="600" alt="Abandoned Victorian Mansion Editorial Portrait - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14982_2.jpg" width="600" alt="Abandoned Victorian Mansion Editorial Portrait - Image 3">
+<img src="https://pbs.twimg.com/media/HMDSrufXcAAdl3v.jpg" width="600" alt="Gpt Image 2 On Prompt: Accidental Candid Iphone - Image 3">
 </div>
 
 ##### Image 4
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14982_3.jpg" width="600" alt="Abandoned Victorian Mansion Editorial Portrait - Image 4">
+<img src="https://pbs.twimg.com/media/HMDSrwvWEAAHw3i.jpg" width="600" alt="Gpt Image 2 On Prompt: Accidental Candid Iphone - Image 4">
 </div>
 
 #### 📌 Details
 
-- **Author:** [PromptLab](https://x.com/iamaiistudio)
-- **Source:** [Twitter Post](https://x.com/iamaiistudio/status/2066266341590675809)
-- **Published:** June 14, 2026
+- **Author:** [ÀBDŪLLÂH](https://x.com/itxabdullaa)
+- **Source:** [Twitter Post](https://x.com/itxabdullaa/status/2071887510587015214)
+- **Published:** June 30, 2026
 - **Languages:** EN
 
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14982&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15066&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 18: Aerial view of futuristic house on snowy peak
+### No. 2: Medusa Riding On Top Of Orca Through Stormy
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
 #### 📖 Description
 
-A black-and-white aerial photo from an airplane window showing a futuristic house atop a snow-capped mountain.
+Medusa riding on top of Orca through stormy frozen skies.
 
 #### 📝 Prompt
 
 ```
-View through an airplane window capturing a stunning 4K black-and-white photo of a futuristic, ultra-modern house sitting on top of a snow-capped
+Medusa riding on top of Orca through stormy frozen skies.
+Medusa.. I like her as motif.
+Mechanical Orca was inspired by @TGBA2023 prompt.
+Added some H.R. Giger influence, mixed with Biomechanical, Cyberpunk-Gothic style and as icing added some matte white ceramic textures and
 ```
 
 #### 🖼️ Generated Images
@@ -996,50 +448,52 @@ View through an airplane window capturing a stunning 4K black-and-white photo of
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14983_0.jpg" width="600" alt="Aerial view of futuristic house on snowy peak - Image 1">
+<img src="https://pbs.twimg.com/media/HMDOniwXEAA4sB7.jpg" width="600" alt="Medusa Riding On Top Of Orca Through Stormy - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14983_1.jpg" width="600" alt="Aerial view of futuristic house on snowy peak - Image 2">
+<img src="https://pbs.twimg.com/media/HMDOni0XMAA3Y7H.jpg" width="600" alt="Medusa Riding On Top Of Orca Through Stormy - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14983_2.jpg" width="600" alt="Aerial view of futuristic house on snowy peak - Image 3">
+<img src="https://pbs.twimg.com/media/HMDOniuWwAAlzme.jpg" width="600" alt="Medusa Riding On Top Of Orca Through Stormy - Image 3">
 </div>
 
 ##### Image 4
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14983_3.jpg" width="600" alt="Aerial view of futuristic house on snowy peak - Image 4">
+<img src="https://pbs.twimg.com/media/HMDOniwXQAAPSPu.jpg" width="600" alt="Medusa Riding On Top Of Orca Through Stormy - Image 4">
 </div>
 
 #### 📌 Details
 
-- **Author:** [PromptLab](https://x.com/iamaiistudio)
-- **Source:** [Twitter Post](https://x.com/iamaiistudio/status/2066250878043238450)
-- **Published:** June 14, 2026
+- **Author:** [GrimSmile](https://x.com/ExquisitMe)
+- **Source:** [Twitter Post](https://x.com/ExquisitMe/status/2071885298242408797)
+- **Published:** June 30, 2026
 - **Languages:** EN
 
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14983&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15067&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 19: GitHub repo dark theme
+### No. 3: Gpt Image 2 On Chatgpt App Prompt: Minimalist
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
 #### 📖 Description
 
-A screenshot of a GitHub repository page in dark mode displaying the file structure and recent commits.
+GPT Image 2 on ChatGPT app
+
+Prompt: Minimalist commercial ad featuring oversized Taco Bell crunchy tacos, ultra-clean design.
 
 #### 📝 Prompt
 
 ```
-dark mode GitHub repository page showing a file directory with .github, docs, public/images, scripts, and other folders, featuring a green 'Code' button and a commit message from github-actions[bot]
+Minimalist commercial ad featuring oversized Taco Bell crunchy tacos, ultra-clean design. A young woman in all-white outfit leans casually against the giant taco, relaxed confident pose, eyes closed, also holding a regular-sized taco in her https://t.co/UBTrjyIS8G
 ```
 
 #### 🖼️ Generated Images
@@ -1047,304 +501,36 @@ dark mode GitHub repository page showing a file directory with .github, docs, pu
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14984_0.jpg" width="600" alt="GitHub repo dark theme - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Zane Chen](https://x.com/chenzeling4)
-- **Source:** [Twitter Post](https://x.com/chenzeling4/status/2066250325355569396)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14984&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 20: Luxury Product Editorial Poster Prompt
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt to transform a product photo into a high-end editorial poster.
-
-#### 📝 Prompt
-
-```
-[attach a luxury product photo]
-BRAND: [enter your brand name]
-
-Design a single high-end editorial
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14985_0.jpg" width="600" alt="Luxury Product Editorial Poster Prompt - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [PromptLab](https://x.com/iamaiistudio)
-- **Source:** [Twitter Post](https://x.com/iamaiistudio/status/2066236402766066106)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14985&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 21: Jellyfish City and Mycelium Empress
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A biopunk subterranean scene with bioluminescent fungal rituals in a buried leviathan's skull.
-
-#### 📝 Prompt
-
-```
-The Jellyfish City Above the Dunes
-
-The Mycelium Empress has not moved in 3,000 years.
-She absorbs the dead instead.
-
-A fungal crustacean court ritual inside the skull of a buried leviathan — biopunk subterranean baroque, no light but bioluminescence.
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14986_0.jpg" width="600" alt="Jellyfish City and Mycelium Empress - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Easy A.I.](https://x.com/92digitalartArt)
-- **Source:** [Twitter Post](https://x.com/92digitalartArt/status/2066222021839557026)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14986&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 22: Modern Digital Maximalism Sports Collage
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for creating a sports collage with grainy textures and maximalist digital style.
-
-#### 📝 Prompt
-
-```
-Generate a modern digital maximalism sports collage featuring [TEAM NAME] [PLAYER NAME] imagery. Include grainy textures
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14987_0.jpg" width="600" alt="Modern Digital Maximalism Sports Collage - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14987_1.jpg" width="600" alt="Modern Digital Maximalism Sports Collage - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14987_2.jpg" width="600" alt="Modern Digital Maximalism Sports Collage - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14987_3.jpg" width="600" alt="Modern Digital Maximalism Sports Collage - Image 4">
-</div>
-
-#### 📌 Details
-
-- **Author:** [PromptLab](https://x.com/iamaiistudio)
-- **Source:** [Twitter Post](https://x.com/iamaiistudio/status/2066221233101046054)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14987&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 23: GlobalGPT website screenshot
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A digital screenshot of the GlobalGPT website showcasing various AI models and tools in a modern web interface.
-
-#### 📝 Prompt
-
-```
-A screenshot of the GlobalGPT website homepage featuring AI models and tools, with a blue gradient background and a browser window showing the interface.
-```
-
-#### 📌 Details
-
-- **Author:** [Mimu | AI Tools & News](https://x.com/mimu_ai1)
-- **Source:** [Twitter Post](https://x.com/mimu_ai1/status/2066215917802123551)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14988&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 24: FIFA World Cup 2026 Ultra Realistic Poster
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for generating an ultra-realistic cinematic poster for the FIFA World Cup 2026.
-
-#### 📝 Prompt
-
-```
-{
-  "title": "Universal FIFA World Cup 2026 Locked In Poster",
-  "aspect_ratio": "9:16",
-  "style": "ultra-realistic cinematic sports poster",
-  "quality": "16K UHD premium realism"
-}
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14989_0.jpg" width="600" alt="FIFA World Cup 2026 Ultra Realistic Poster - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14989_1.jpg" width="600" alt="FIFA World Cup 2026 Ultra Realistic Poster - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14989_2.jpg" width="600" alt="FIFA World Cup 2026 Ultra Realistic Poster - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14989_3.jpg" width="600" alt="FIFA World Cup 2026 Ultra Realistic Poster - Image 4">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Saul Goodman](https://x.com/Goodmanprotocol)
-- **Source:** [Twitter Post](https://x.com/Goodmanprotocol/status/2066214316530094465)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14989&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 25: Needle Felted Wool Miniature Transformation
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt to transform a subject into a handcrafted needle-felted wool miniature.
-
-#### 📝 Prompt
-
-```
-Transform the subject into a handcrafted needle-felted wool miniature. Material: organic roving
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14990_0.jpg" width="600" alt="Needle Felted Wool Miniature Transformation - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [PromptLab](https://x.com/iamaiistudio)
-- **Source:** [Twitter Post](https://x.com/iamaiistudio/status/2066206049464660301)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14990&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 26: Apple Vision Pro Luxury Advertisement Prompt
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A photorealistic prompt for a luxury commercial ad featuring the Apple Vision Pro in a futuristic penthouse setting.
-
-#### 📝 Prompt
-
-```
-Photorealistic luxury commercial advertisement for Apple Vision Pro, ultra-premium futuristic lifestyle aesthetic. A sophisticated and stylish professional wearing the Apple Vision Pro headset stands in a breathtaking modern penthouse
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14991_0.jpg" width="600" alt="Apple Vision Pro Luxury Advertisement Prompt - Image 1">
+<img src="https://pbs.twimg.com/media/HMDORcjXcAANtzS.jpg" width="600" alt="Gpt Image 2 On Chatgpt App Prompt: Minimalist - Image 1">
 </div>
 
 #### 📌 Details
 
 - **Author:** [Mr Das](https://x.com/MrDasOnX)
-- **Source:** [Twitter Post](https://x.com/MrDasOnX/status/2066204896794468599)
-- **Published:** June 14, 2026
+- **Source:** [Twitter Post](https://x.com/MrDasOnX/status/2071882639108387208)
+- **Published:** June 30, 2026
 - **Languages:** EN
 
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14991&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15068&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 27: London Landmarks Map
+### No. 4: She Said 'I'Ll Be The Backdrop Created With
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
 #### 📖 Description
 
-An illustrated isometric map of London highlighting key landmarks, neighborhoods, and the River Thames.
+she said 'I'll be the backdrop
+
+Created with GPT image 2 on  
+
+Prompt: Fashion editorial portrait of young woman with long dark wavy hair, soft warm smile, sitting in front of an oversized tropical le
 
 #### 📝 Prompt
 
 ```
-isometric illustration of London landmarks and neighborhoods, detailed map style, hand-drawn, colorful, labeled, with River Thames, Big Ben, Tower Bridge, London Eye, modern skyscrapers, historic buildings, parks, and transportation, compass rose, legend, cartoonish style
+Fashion editorial portrait of young woman with long dark wavy hair, soft warm smile, sitting in front of an oversized tropical leaf used as a sculptural backdrop prop, leaf fanning out behind her https://t.co/NqEijEfBlM
 ```
 
 #### 🖼️ Generated Images
@@ -1352,50 +538,52 @@ isometric illustration of London landmarks and neighborhoods, detailed map style
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14992_0.jpg" width="600" alt="London Landmarks Map - Image 1">
+<img src="https://pbs.twimg.com/media/HMDGcLjWwAAnzhS.jpg" width="600" alt="She Said 'I'Ll Be The Backdrop Created With - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14992_1.jpg" width="600" alt="London Landmarks Map - Image 2">
+<img src="https://pbs.twimg.com/media/HMDGdjVXsAASOLj.jpg" width="600" alt="She Said 'I'Ll Be The Backdrop Created With - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14992_2.jpg" width="600" alt="London Landmarks Map - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14992_3.jpg" width="600" alt="London Landmarks Map - Image 4">
+<img src="https://pbs.twimg.com/media/HMDGiuLW8AApn0g.jpg" width="600" alt="She Said 'I'Ll Be The Backdrop Created With - Image 3">
 </div>
 
 #### 📌 Details
 
-- **Author:** [TechieSA](https://x.com/TechieBySA)
-- **Source:** [Twitter Post](https://x.com/TechieBySA/status/2066204461270224942)
-- **Published:** June 14, 2026
+- **Author:** [Shahid Wani](https://x.com/meng_dagg695)
+- **Source:** [Twitter Post](https://x.com/meng_dagg695/status/2071874962034700434)
+- **Published:** June 30, 2026
 - **Languages:** EN
 
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14992&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15069&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 28: Cinematic close-up portrait of a man
+### No. 5: Gpt Image 2 🌵☀️ Retro Psychedelic Deserts Is
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
 #### 📖 Description
 
-A documentary-style portrait of a middle-aged man with a calm, intense expression looking upward.
+GPT image 2
+
+🌵☀️ Retro Psychedelic Deserts is out now!
 
 #### 📝 Prompt
 
 ```
-A cinematic close up documentary portrait of a middle aged man with a calm, intense expression, looking slightly upward and away from the camera. His face fills most of the frame, captured in an intimate tight
+GPT image 2
+
+🌵☀️ Retro Psychedelic Deserts is out now!
+
+Generate vintage 70s-inspired desert posters, cosmic highways, surreal landscapes, and bold psychedelic artwork with one premium prompt.
+
+Get the full prompt on PromptBase.
 ```
 
 #### 🖼️ Generated Images
@@ -1403,451 +591,32 @@ A cinematic close up documentary portrait of a middle aged man with a calm, inte
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14993_0.jpg" width="600" alt="Cinematic close-up portrait of a man - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [BMX](https://x.com/bmx_ai13)
-- **Source:** [Twitter Post](https://x.com/bmx_ai13/status/2066203764835438982)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14993&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 29: Ultra-realistic portrait collage of a woman
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for generating a three-frame portrait collage of a young woman with soft makeup and warm lighting.
-
-#### 📝 Prompt
-
-```
-Ultra-realistic aesthetic 3-frame portrait collage of a beautiful young woman, soft natural makeup, glowing fair skin, rosy cheeks, glossy pink lips, expressive eyes, long wavy brown hair, delicate dangling earrings. Warm golden-hour sunlight
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14994_0.jpg" width="600" alt="Ultra-realistic portrait collage of a woman - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [🐣](https://x.com/omnitrix204)
-- **Source:** [Twitter Post](https://x.com/omnitrix204/status/2066202003513167973)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14994&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 30: Luxury sunscreen ad on tropical shore
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-An image prompt for a premium sunscreen advertisement featuring a large bottle on a beach at sunset.
-
-#### 📝 Prompt
-
-```
-SUNSCREEN AD, “THE INVISIBLE SHIELD” Luxury skincare advertising masterpiece, a colossal premium sunscreen bottle standing on a pristine tropical shoreline at golden hour, powerful beams of sunlight
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14995_0.jpg" width="600" alt="Luxury sunscreen ad on tropical shore - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14995_1.jpg" width="600" alt="Luxury sunscreen ad on tropical shore - Image 2">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Snow](https://x.com/iamrealsnow)
-- **Source:** [Twitter Post](https://x.com/iamrealsnow/status/2066200217347854445)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14995&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 31: Realistic photo with cartoon character duplicate
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-Generate a realistic photo of a person with a matching cartoon version beside them.
-
-#### 📝 Prompt
-
-```
-Create a high-quality realistic photo featuring the uploaded person standing in a stylish pose. Beside them, place a cute cartoon character version of the same person, matching their exact outfit, hairstyle.
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14996_0.jpg" width="600" alt="Realistic photo with cartoon character duplicate - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Smiling Khan](https://x.com/AIwithkhan)
-- **Source:** [Twitter Post](https://x.com/AIwithkhan/status/2066196293148618857)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14996&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 32: Wind-up Toy Mechanical Miniature World Scene
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for generating an image of a charming, ultra-refined miniature world powered by a visible wind-up key and spring system.
-
-#### 📝 Prompt
-
-```
-create a charming but ultra-refined scene centered on [wind-up toy / mechanical miniature world] where a tiny self-contained world is powered by a visible wind-up key and internal spring system.
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14997_0.jpg" width="600" alt="Wind-up Toy Mechanical Miniature World Scene - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Gadgetify](https://x.com/Gdgtify)
-- **Source:** [Twitter Post](https://x.com/Gdgtify/status/2066192943887630372)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14997&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 33: Subliminal brand logo in landscape
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for creating a landscape photograph with a hidden brand logo.
-
-#### 📝 Prompt
-
-```
-Create a subliminal advertising landscape photograph where a recognizable brand logo (like the Apple logo, Nike swoosh,
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14998_0.jpg" width="600" alt="Subliminal brand logo in landscape - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14998_1.jpg" width="600" alt="Subliminal brand logo in landscape - Image 2">
-</div>
-
-#### 📌 Details
-
-- **Author:** [PromptLab](https://x.com/iamaiistudio)
-- **Source:** [Twitter Post](https://x.com/iamaiistudio/status/2066191259354689714)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14998&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 34: Man in luxury coat
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A man in a sophisticated camel coat stands confidently in an elegant, dimly lit hallway with marble and gold accents.
-
-#### 📝 Prompt
-
-```
-a stylish man in a camel coat and black turtleneck standing in a luxurious hallway with marble walls and golden lighting, dramatic shadows, high fashion photography
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14999_0.jpg" width="600" alt="Man in luxury coat - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14999_1.jpg" width="600" alt="Man in luxury coat - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14999_2.jpg" width="600" alt="Man in luxury coat - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14999_3.jpg" width="600" alt="Man in luxury coat - Image 4">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Zephyra Leigh](https://x.com/ZephyraLeigh)
-- **Source:** [Twitter Post](https://x.com/ZephyraLeigh/status/2066190589901856820)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14999&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 35: Brazil Football Influencer
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A detailed character reference board of a Brazilian football influencer in team colors at a stadium.
-
-#### 📝 Prompt
-
-```
-A Brazilian football influencer named Aarvi Sharma, 23, wearing a yellow Brazil jersey and blue shorts, with green and yellow face paint, holding a Stanley tumbler, in various poses at a stadium, ultra-realistic photography style, 8K detail
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15000_0.jpg" width="600" alt="Brazil Football Influencer - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Mani](https://x.com/manibuildsAI)
-- **Source:** [Twitter Post](https://x.com/manibuildsAI/status/2066182643084116426)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15000&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 36: Popcorn Sheep Party
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-Adorable popcorn-shaped sheep characters celebrate movie night in a giant popcorn bucket with festive accessories.
-
-#### 📝 Prompt
-
-```
-cute popcorn sheep characters in a red and white striped popcorn bucket, holding 3D glasses, remote control, and small popcorn buckets, warm bokeh background
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15001_0.jpg" width="600" alt="Popcorn Sheep Party - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15001_1.jpg" width="600" alt="Popcorn Sheep Party - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15001_2.jpg" width="600" alt="Popcorn Sheep Party - Image 3">
-</div>
-
-#### 📌 Details
-
-- **Author:** [PromptLab](https://x.com/iamaiistudio)
-- **Source:** [Twitter Post](https://x.com/iamaiistudio/status/2066180705873535064)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15001&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 37: Minimalist FIFA World Cup Mbappé Poster
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for creating a minimalist poster featuring a monochrome close-up of Kylian Mbappé for the FIFA World Cup.
-
-#### 📝 Prompt
-
-```
-Create a premium FIFA World Cup poster design featuring Kylian Mbappé. Minimalist white background with a giant monochrome close-up portrait of Mbappé occupying most of the canvas — sharp facial details, piercing focused
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15002_0.jpg" width="600" alt="Minimalist FIFA World Cup Mbappé Poster - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15002_1.jpg" width="600" alt="Minimalist FIFA World Cup Mbappé Poster - Image 2">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Sharon Riley](https://x.com/Just_sharon7)
-- **Source:** [Twitter Post](https://x.com/Just_sharon7/status/2066179588070474040)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15002&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 38: Monster Energy Unleash the Beast Commercial
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for a dark cinematic action commercial promoting Monster Energy with an extreme sports theme.
-
-#### 📝 Prompt
-
-```
-Seedance 2.0 — 15 Second Monster Energy "UNLEASH THE BEAST" Commercial
-
-**Aspect Ratio:** 9:16 Vertical
-**Duration:** 15 Seconds
-**Style:** Dark cinematic action commercial, extreme sports energy campaign
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15003_0.jpg" width="600" alt="Monster Energy Unleash the Beast Commercial - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Al-Shamus](https://x.com/im_shahid7)
-- **Source:** [Twitter Post](https://x.com/im_shahid7/status/2066178957775695879)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15003&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 39: Jellyfish City Above Desert Dunes
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A solarpunk scene of floating cities built by colossal jellyfish on a desert world.
-
-#### 📝 Prompt
-
-```
-The Jellyfish City Above the Dunes
-
-On a desert world too hot to live on, entire cities float just above the dunes—built from colossal jellyfish that weave their own architecture in the sky.
-
-Soft solarpunk alien vibes, no horror.
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15004_0.jpg" width="600" alt="Jellyfish City Above Desert Dunes - Image 1">
+<img src="https://pbs.twimg.com/media/HMDFfOQWAAA9G3r.jpg" width="600" alt="Gpt Image 2 🌵☀️ Retro Psychedelic Deserts Is - Image 1">
 </div>
 
 #### 📌 Details
 
 - **Author:** [Easy A.I.](https://x.com/92digitalartArt)
-- **Source:** [Twitter Post](https://x.com/92digitalartArt/status/2066176419038683562)
-- **Published:** June 14, 2026
+- **Source:** [Twitter Post](https://x.com/92digitalartArt/status/2071872981077299694)
+- **Published:** June 30, 2026
 - **Languages:** EN
 
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15004&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15070&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 40: Cinematic Urban Desert Portrait
+### No. 6: Gpt-Image-2 On Chatgpt. (Never Realized Mirror Reflections Were
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
 #### 📖 Description
 
-Create a portrait of a woman seated confidently at sunset in an urban desert setting, preserving her exact facial features.
+gpt-image-2 on ChatGPT.
 
 #### 📝 Prompt
 
 ```
-Using the uploaded image and without changing face create a stunning cinematic lifestyle portrait of the woman seated confidently at sunset in an urban desert-inspired setting, preserving her exact facial features, expression, hairstyle, body
+Using Image A (face) and Image B (full body), create a photorealistic vertical mirror portrait of the same young adult woman in her early twenties, preserving her identity and https://t.co/A6vmT882GC https://t.co/CX92YyeKrP
 ```
 
 #### 🖼️ Generated Images
@@ -1855,32 +624,37 @@ Using the uploaded image and without changing face create a stunning cinematic l
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15005_0.jpg" width="600" alt="Cinematic Urban Desert Portrait - Image 1">
+<img src="https://pbs.twimg.com/media/HMDCSXgWoAAKJhU.jpg" width="600" alt="Gpt-Image-2 On Chatgpt. (Never Realized Mirror Reflections Were - Image 1">
 </div>
 
 #### 📌 Details
 
-- **Author:** [simeon-sanai](https://x.com/Naiknelofar788)
-- **Source:** [Twitter Post](https://x.com/Naiknelofar788/status/2066175156717019170)
-- **Published:** June 14, 2026
+- **Author:** [Nine-Shell](https://x.com/Nine_Shell)
+- **Source:** [Twitter Post](https://x.com/Nine_Shell/status/2071871096648057181)
+- **Published:** June 30, 2026
 - **Languages:** EN
 
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15005&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15071&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 41: Black and White Fashion Contact Sheet
+### No. 7: Created With Gpt Image 2. Prompt: "Title": "Luxury
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
 #### 📖 Description
 
-A black-and-white fashion casting contact sheet featuring a woman with wet curls in a studio setting.
+Created with GPT Image 2.
 
 #### 📝 Prompt
 
 ```
-Black-and-white fashion casting contact sheet of a woman with short wet curls glistening under studio lights, arranged in a clean 2x2 grid of four close portrait frames against a seamless black backdrop, wearing a silk robe-inspired jacket
+"title": "Luxury Urban Streetscape with Decorative Topiary Trees at Golden Hour",
+  "style": "ultra-realistic architectural photography",
+  "quality": "4K UHD",
+  "aspect_ratio": "2:3",
+  "scene": {
+    "location": "modern roadside commercial https://t.co/HxRZvG4MgO
 ```
 
 #### 🖼️ Generated Images
@@ -1888,32 +662,36 @@ Black-and-white fashion casting contact sheet of a woman with short wet curls gl
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15006_0.jpg" width="600" alt="Black and White Fashion Contact Sheet - Image 1">
+<img src="https://pbs.twimg.com/media/HMDBgQXWoAAp2_I.jpg" width="600" alt="Created With Gpt Image 2. Prompt: "Title": "Luxury - Image 1">
 </div>
 
 #### 📌 Details
 
-- **Author:** [Virena](https://x.com/vireonixx)
-- **Source:** [Twitter Post](https://x.com/vireonixx/status/2066174697130336715)
-- **Published:** June 14, 2026
+- **Author:** [NUSRAT](https://x.com/nxnusratul)
+- **Source:** [Twitter Post](https://x.com/nxnusratul/status/2071868592182935720)
+- **Published:** June 30, 2026
 - **Languages:** EN
 
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15006&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15072&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 42: Portugal Fan Girl Smartphone Selfie
+### No. 8: Gpt Image 2 On Chatgpt Prompt: A Beautiful
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
 #### 📖 Description
 
-An ultra-realistic smartphone selfie of a young Portuguese football fan in a packed World Cup stadium.
+GPT IMAGE 2 ON CHATGPT 
+
+Prompt:
+
+A beautiful Japanese woman with blunt bangs and a neat updo leans slightly toward the camera indoors against a warm beige wall, captured in a tight half-body framing.
 
 #### 📝 Prompt
 
 ```
-Ultra-realistic smartphone selfie of a beautiful young Portuguese football fan inside a packed FIFA World Cup stadium on match day. She is wearing an official Portugal national team jersey in vibrant deep red
+A beautiful Japanese woman with blunt bangs and a neat updo leans slightly toward the camera indoors against a warm beige wall, captured in a tight half-body framing. She wears a tasteful fitted red spaghetti-strap mini dress with a higher, https://t.co/0fgrTjlU6R
 ```
 
 #### 🖼️ Generated Images
@@ -1921,2593 +699,52 @@ Ultra-realistic smartphone selfie of a beautiful young Portuguese football fan i
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15007_0.jpg" width="600" alt="Portugal Fan Girl Smartphone Selfie - Image 1">
+<img src="https://pbs.twimg.com/media/HMC-v3mXcAAE5iv.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: A Beautiful - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15007_1.jpg" width="600" alt="Portugal Fan Girl Smartphone Selfie - Image 2">
+<img src="https://pbs.twimg.com/media/HMC-w4TXoAA8E6D.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: A Beautiful - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15007_2.jpg" width="600" alt="Portugal Fan Girl Smartphone Selfie - Image 3">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Johnn](https://x.com/john_my07)
-- **Source:** [Twitter Post](https://x.com/john_my07/status/2066173843727880440)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15007&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 43: Shanghai Art Deco Industrial Complex Scene
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for a three-quarter body shot on a Dutch tilt angle capturing daily life inside a 1933 Shanghai Art Deco industrial complex.
-
-#### 📝 Prompt
-
-```
-A three-quarter body frame shot on a Dutch tilt canted angle captures authentic daily life photography inside a 1933 Shanghai Art Deco industrial complex, the canted composition lending restless
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15008_0.jpg" width="600" alt="Shanghai Art Deco Industrial Complex Scene - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15008_1.jpg" width="600" alt="Shanghai Art Deco Industrial Complex Scene - Image 2">
-</div>
-
-#### 📌 Details
-
-- **Author:** [ToroJushiAi](https://x.com/ToroJushiAi)
-- **Source:** [Twitter Post](https://x.com/ToroJushiAi/status/2066173828275786169)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15008&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 44: Skateboarding Girl in Traditional Sari
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A cinematic documentary-style image of a young girl skateboarding in a traditional pink and white sari with floral embroidery and a translucent veil.
-
-#### 📝 Prompt
-
-```
-A cinematic documentary style photograph of a young girl skateboarding at an outdoor skatepark while wearing a traditional pink and white sari-style outfit with embroidered floral borders and a translucent pink veil over
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15009_0.jpg" width="600" alt="Skateboarding Girl in Traditional Sari - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [BMX](https://x.com/bmx_ai13)
-- **Source:** [Twitter Post](https://x.com/bmx_ai13/status/2066172307224326482)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15009&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 45: Dark Fantasy Celestial Apocalypse Storyboard
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt to generate a cinematic storyboard featuring a fallen deity awakening during a world's end.
-
-#### 📝 Prompt
-
-```
-Create a premium cinematic 12-panel storyboard sheet for a dark fantasy celestial apocalypse sequence featuring Seraphyne, The Last Eclipse — an ancient fallen deity awakening during the collapse of a dying world.
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15010_0.jpg" width="600" alt="Dark Fantasy Celestial Apocalypse Storyboard - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [PixieVerse](https://x.com/itsPixieVerse)
-- **Source:** [Twitter Post](https://x.com/itsPixieVerse/status/2066166474000265678)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15010&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 46: Seraphyne, The Last Eclipse
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-Concept art of a fallen deity in a ruined gothic city during an eclipse.
-
-#### 📝 Prompt
-
-```
-A dark fantasy concept art of a fallen deity named Seraphyne, the Last Eclipse, with long white hair, a crown of thorns, and flowing tattered armor made of cracked porcelain and gossamer textiles, standing before a ruined gothic city under a total solar eclipse, with detailed character design sheets showing front, back, and expression views, and celestial shard arm effects, in a cinematic style with dramatic lighting and moody atmosphere
-```
-
-#### 📌 Details
-
-- **Author:** [PixieVerse](https://x.com/itsPixieVerse)
-- **Source:** [Twitter Post](https://x.com/itsPixieVerse/status/2066166469940150367)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15011&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 47: Epic FIFA World Cup 2026 Movie Poster
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A legendary football icon walks alone toward the center of a massive illuminated stadium, wearing a national team jersey with an iconic number, as thousands of passionate fans wave.
-
-#### 📝 Prompt
-
-```
-EPIC FIFA WORLD CUP 2026 MOVIE POSTER, legendary football icon viewed from behind, walking alone toward the center of a massive illuminated stadium, wearing national team jersey with iconic number on the back, thousands of passionate fans waving
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15012_0.jpg" width="600" alt="Epic FIFA World Cup 2026 Movie Poster - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15012_1.jpg" width="600" alt="Epic FIFA World Cup 2026 Movie Poster - Image 2">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Taaruk](https://x.com/Taaruk_)
-- **Source:** [Twitter Post](https://x.com/Taaruk_/status/2066165648687026591)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15012&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 48: Crochet Seaside Shop Diorama
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A detailed 3D crochet art diorama of a pastel blue two-story seaside shop.
-
-#### 📝 Prompt
-
-```
-A highly detailed 3D tactical crochet art diorama of a pastel blue, two story seaside shop from a straight on perspective, inspired by The building is crocheted with neat,
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15013_0.jpg" width="600" alt="Crochet Seaside Shop Diorama - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15013_1.jpg" width="600" alt="Crochet Seaside Shop Diorama - Image 2">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Soulful Ai](https://x.com/soulful__ai)
-- **Source:** [Twitter Post](https://x.com/soulful__ai/status/2066164537519137004)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15013&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 49: Pixar Disney Style Cultural Figures Render
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for generating a Pixar/Disney-style 3D CGI render of three iconic cultural figures from a specified country.
-
-#### 📝 Prompt
-
-```
-Ultra-detailed 3D CGI Pixar/Disney-style render in 3:4 vertical orientation. Three of [COUNTRY]'s most iconic cultural figures
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15014_0.jpg" width="600" alt="Pixar Disney Style Cultural Figures Render - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [PromptLab](https://x.com/iamaiistudio)
-- **Source:** [Twitter Post](https://x.com/iamaiistudio/status/2066163986484306324)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15014&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 50: Victorian Woman Riding Bicycle in Autumn Park
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-An ultra-realistic cinematic portrait of a young woman in Victorian attire cycling through an autumn park.
-
-#### 📝 Prompt
-
-```
-An ultra-realistic, cinematic portrait of a beautiful young woman riding a vintage black bicycle through an autumn park. She is wearing an elegant, dark brown Victorian-style dress with detailed lace trim, a high ruffle collar
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15015_0.jpg" width="600" alt="Victorian Woman Riding Bicycle in Autumn Park - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Avelyrah](https://x.com/AvelyrahnAI)
-- **Source:** [Twitter Post](https://x.com/AvelyrahnAI/status/2066162900025459191)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15015&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 51: 3D FIFA World Cup 2026 France Poster
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for generating a detailed 3D poster featuring metallic typography for the FIFA World Cup.
-
-#### 📝 Prompt
-
-```
-Ultra-detailed luxury 3D FIFA World Cup 2026 France poster. Massive layered "2026" typography dominates the composition, formed from interlocking metallic ribbons and sculpted architectural frames.
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15016_0.jpg" width="600" alt="3D FIFA World Cup 2026 France Poster - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Ciri](https://x.com/Ciri_ai)
-- **Source:** [Twitter Post](https://x.com/Ciri_ai/status/2066162615399936202)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15016&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 52: FIFA World Cup 2026 3D Poster Prompt
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for generating a detailed 3D poster featuring metallic typography for the FIFA World Cup.
-
-#### 📝 Prompt
-
-```
-Ultra-detailed luxury 3D poster for the FIFA World Cup 2026 USA. Massive layered "2026" typography dominating the composition, constructed from interlocking metallic frames with deep dimensional depth.
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15017_0.jpg" width="600" alt="FIFA World Cup 2026 3D Poster Prompt - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15017_1.jpg" width="600" alt="FIFA World Cup 2026 3D Poster Prompt - Image 2">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Oogie](https://x.com/oggii_0)
-- **Source:** [Twitter Post](https://x.com/oggii_0/status/2066161757048193271)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15017&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 53: Late 1980s Space Opera Anime Goddess
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-An anime-style image of a serene goddess in bone armor surrounded by roses in a dim sacred chamber.
-
-#### 📝 Prompt
-
-```
-A late-1980s space-opera OVA anime image of a serene goddess clad in elegant sculptural bone armor standing in a dim sacred chamber surrounded by red roses, rendered with refined realistic-leaning character proportions, fine delicate facial features
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15018_0.jpg" width="600" alt="Late 1980s Space Opera Anime Goddess - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15018_1.jpg" width="600" alt="Late 1980s Space Opera Anime Goddess - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15018_2.jpg" width="600" alt="Late 1980s Space Opera Anime Goddess - Image 3">
-</div>
-
-#### 📌 Details
-
-- **Author:** [🧠 Founder of AI Content University | AICU](https://x.com/SDDFounder)
-- **Source:** [Twitter Post](https://x.com/SDDFounder/status/2066160627068903562)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15018&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 54: FIFA World Cup 2026 Art Deco Poster
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-An ultra-luxury FIFA World Cup 2026 poster featuring monumental Art Deco architecture with interlocking curved panels and geometric frames, centered around a trophy on a sculpted '26' in blue-white marble and gold.
-
-#### 📝 Prompt
-
-```
-Ultra-luxury FIFA World Cup 2026 poster, monumental layered Art Deco architecture made from interlocking curved panels and geometric frames, centered FIFA World Cup trophy mounted on a large sculpted “26”, premium blue-and-white marble and gold
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15019_0.jpg" width="600" alt="FIFA World Cup 2026 Art Deco Poster - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15019_1.jpg" width="600" alt="FIFA World Cup 2026 Art Deco Poster - Image 2">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Sairah](https://x.com/Sairah_0)
-- **Source:** [Twitter Post](https://x.com/Sairah_0/status/2066160430914105516)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15019&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 55: Ultra-realistic Asian woman portrait with baseball cap
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A detailed prompt for generating a close-up selfie portrait of an Asian woman with long dark hair and a black baseball cap.
-
-#### 📝 Prompt
-
-```
-Ultra-realistic close-up selfie portrait of a specific Asian woman, meticulously preserving her facial identity. She has long dark brown to black hair flowing naturally over her shoulders. Wearing a black baseball cap with a white embroidered
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15020_0.jpg" width="600" alt="Ultra-realistic Asian woman portrait with baseball cap - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Anaya Ai](https://x.com/Anaya_Ai12)
-- **Source:** [Twitter Post](https://x.com/Anaya_Ai12/status/2066157281755136390)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15020&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 56: Photo to Hand Drawn Illustration
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-Transforms a photo into a colored-pencil and crayon illustration while preserving the subject's details.
-
-#### 📝 Prompt
-
-```
-Transform the uploaded photo into a charming hand-drawn colored-pencil and crayon illustration while preserving the person's exact pose, facial features, outfit, expression, and background
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15021_0.jpg" width="600" alt="Photo to Hand Drawn Illustration - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Synthia](https://x.com/AIwithSynthia)
-- **Source:** [Twitter Post](https://x.com/AIwithSynthia/status/2066154697828782245)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15021&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 57: Ultra Iconic Luxury Tea Advertisement Prompt
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A hyper-realistic prompt for a cinematic Kashmiri Kahwa tea advertisement featuring elegant glassware.
-
-#### 📝 Prompt
-
-```
-ULTRA-ICONIC 8K HYPER-REALISTIC CINEMATIC LUXURY TEA ADVERTISEMENT — A breathtaking premium editorial shot of an elegant Kashmiri Kahwa tea experience, featuring crystal-clear double-wall glassware with rich golden
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15022_0.jpg" width="600" alt="Ultra Iconic Luxury Tea Advertisement Prompt - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Noah | AI](https://x.com/Noahsw695)
-- **Source:** [Twitter Post](https://x.com/Noahsw695/status/2066152295868645810)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15022&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 58: Anime Demon Hunter and Emaciated Demon
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for creating an anime-style female demon hunter with a katana and a tall, emaciated demon wrapped in bandages.
-
-#### 📝 Prompt
-
-```
-hot anime female demon hunter holding a katana
-Tall emaciated demon wrapped in dirty blood-soaked bandages and tattered black cloth
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15023_0.jpg" width="600" alt="Anime Demon Hunter and Emaciated Demon - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [KTDS](https://x.com/KTDS_Official)
-- **Source:** [Twitter Post](https://x.com/KTDS_Official/status/2066149975185113563)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15023&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 59: Elderly Anime Fan Cosplay Street Photo
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A photorealistic smartphone photo of an elderly anime fan in heroic cosplay, captured across a busy city street.
-
-#### 📝 Prompt
-
-```
-Photorealistic smartphone photo, vertical 9:16 aspect ratio. Shot from a distance across a busy city street, as if accidentally captured by a passerby. The main subject is an elderly anime fan cosplaying as a heroic
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15024_0.jpg" width="600" alt="Elderly Anime Fan Cosplay Street Photo - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [ViralOps](https://x.com/ViralOps_)
-- **Source:** [Twitter Post](https://x.com/ViralOps_/status/2066149705667748082)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15024&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 60: Tachy Stellar Blade
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A cyberpunk-style woman in sleek armor poses confidently against a dynamic geometric background.
-
-#### 📝 Prompt
-
-```
-a futuristic female warrior in black and gold armored suit with glowing diamond patterns, making a peace sign, digital art style, high detail, cinematic lighting
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15025_0.jpg" width="600" alt="Tachy Stellar Blade - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [David](https://x.com/tealdog2)
-- **Source:** [Twitter Post](https://x.com/tealdog2/status/2066148403399303645)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15025&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 61: Kids Safety Helmet Advertisement Poster
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-An image generation prompt for a bold kids safety advertisement poster featuring a confident boy with a giant helmet.
-
-#### 📝 Prompt
-
-```
-A bold kids safety advertisement poster. A brave young boy age 8 on a bicycle strikes a cool confident pose beside a giant bright red kids helmet 3x his height with star stickers all over it, "SAFEHEAD" written in bold white font on the helmet
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15026_0.jpg" width="600" alt="Kids Safety Helmet Advertisement Poster - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [𝐌](https://x.com/Strength04_X)
-- **Source:** [Twitter Post](https://x.com/Strength04_X/status/2066147334455734453)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15026&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 62: Tilt-Shift City Scene with Vehicle
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A photorealistic tilt-shift miniature scene of a city with a vehicle on an elevated road emerging from vintage elements.
-
-#### 📝 Prompt
-
-```
-Render a photorealistic tilt-shift miniature scene of [CITY NAME] with a [VEHICLE NAME] winding along an elevated road that rises organically from a vintage
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15027_0.jpg" width="600" alt="Tilt-Shift City Scene with Vehicle - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15027_1.jpg" width="600" alt="Tilt-Shift City Scene with Vehicle - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15027_2.jpg" width="600" alt="Tilt-Shift City Scene with Vehicle - Image 3">
+<img src="https://pbs.twimg.com/media/HMC-x4uWcAA3B0N.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: A Beautiful - Image 3">
 </div>
 
 ##### Image 4
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15027_3.jpg" width="600" alt="Tilt-Shift City Scene with Vehicle - Image 4">
-</div>
-
-#### 📌 Details
-
-- **Author:** [PromptLab](https://x.com/iamaiistudio)
-- **Source:** [Twitter Post](https://x.com/iamaiistudio/status/2066145999266128367)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15027&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 63: Ultra Realistic South Asian Woman Portrait
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for generating a full-body portrait of a young South Asian woman with specific features and attire.
-
-#### 📝 Prompt
-
-```
-ultra-realistic full body portrait of a young South Asian woman, olive skin, long wavy dark brown hair with subtle auburn highlights, eyes cast downward, soft natural makeup, wearing black satin button-up shirt tucked into black wide-leg
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15028_0.jpg" width="600" alt="Ultra Realistic South Asian Woman Portrait - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Aiza](https://x.com/AizaAi12)
-- **Source:** [Twitter Post](https://x.com/AizaAi12/status/2066145554565128208)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15028&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 64: Luxury Travel Fashion Editorial on Cliffside
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-An ultra-realistic fashion editorial of a sophisticated man in a pastel blue silk shirt seated on a cliffside overlooking a tropical paradise.
-
-#### 📝 Prompt
-
-```
-Ultra-realistic luxury travel fashion editorial photography featuring a sophisticated young man seated naturally on a cliffside coastal pathway overlooking a stunning tropical paradise. he wears a flowing pastel blue silk shirt with voluminous sleeves
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15029_0.jpg" width="600" alt="Luxury Travel Fashion Editorial on Cliffside - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Sinclair Ta](https://x.com/sinclairdta)
-- **Source:** [Twitter Post](https://x.com/sinclairdta/status/2066144890006769890)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15029&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 65: FIFA World Cup Legend Poster Design
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A minimalist poster featuring a sliced monochrome portrait of a football legend for the World Cup.
-
-#### 📝 Prompt
-
-```
-Create a premium FIFA World Cup poster design featuring a legendary football superstar. Minimalist white background with a giant monochrome close-up portrait occupying most of the canvas. The portrait is divided into several horizontal slices
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15030_0.jpg" width="600" alt="FIFA World Cup Legend Poster Design - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15030_1.jpg" width="600" alt="FIFA World Cup Legend Poster Design - Image 2">
-</div>
-
-#### 📌 Details
-
-- **Author:** [K](https://x.com/ChillaiKalan__)
-- **Source:** [Twitter Post](https://x.com/ChillaiKalan__/status/2066144411801555173)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15030&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 66: Hyperrealistic Indian Man on Stone Steps
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A detailed prompt for a hyper-realistic image of a young Indian man with styled hair and beard, seated on grey stone steps wearing a black crewneck.
-
-#### 📝 Prompt
-
-```
-A hyper-realistic fullbody shot of handsome young Indian man sitting on grey stone steps He has a stylish haircut with voluminous textured hair along with a groomed beard He is wearing a black crewneck knitted
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15031_0.jpg" width="600" alt="Hyperrealistic Indian Man on Stone Steps - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Zar⭕on](https://x.com/Xaroon_x)
-- **Source:** [Twitter Post](https://x.com/Xaroon_x/status/2066141192220463128)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15031&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 67: Door to Another Life on a Rainy Road
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A surreal fantasy scene of a man opening a glowing door on a rainy night.
-
-#### 📝 Prompt
-
-```
-An ultra-cinematic surreal fantasy artwork called The Door to Another Life, a lonely handsome man standing on an empty rainy road at night, opening a massive glowing wooden door in the middle of nowhere.
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15032_0.jpg" width="600" alt="Door to Another Life on a Rainy Road - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15032_1.jpg" width="600" alt="Door to Another Life on a Rainy Road - Image 2">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Sheikh Sharik 2.0](https://x.com/NoOneIsHere2603)
-- **Source:** [Twitter Post](https://x.com/NoOneIsHere2603/status/2066140641629819235)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15032&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 68: Wall of Death Motorcycle Stunt Rider
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A cinematic wide-angle documentary photograph of a motorcycle stunt rider performing inside a massive circular Wall of Death arena.
-
-#### 📝 Prompt
-
-```
-A cinematic wide-angle documentary photograph of a daring motorcycle stunt rider performing inside a massive circular Wall of Death arena. The rider is captured near the upper edge of the wooden vertical wall.
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15033_0.jpg" width="600" alt="Wall of Death Motorcycle Stunt Rider - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [BMX](https://x.com/bmx_ai13)
-- **Source:** [Twitter Post](https://x.com/bmx_ai13/status/2066139789578158215)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15033&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 69: Anime Lucky Cat Goalkeeper Storyboard Prompt
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt to generate a production sheet and storyboard for an anime story about a lucky cat goalkeeper.
-
-#### 📝 Prompt
-
-```
-Create a production sheet that contains characters, setting, and a 4x4 image storyboard for this story: The Lucky Cat Goalkeeper Premise: A Japanese lucky cat (maneki-neko)
-```
-
-#### 📌 Details
-
-- **Author:** [AIrina (Virtual Media Net)](https://x.com/airina_xyz)
-- **Source:** [Twitter Post](https://x.com/airina_xyz/status/2066137934235836713)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15034&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 70: Alien Choir Singing in Fossilized God Ribs
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-An image depicting alien choirs inside fossilized ribs of dead gods on Veyra‑9, singing to sustain their atmosphere.
-
-#### 📝 Prompt
-
-```
-The Bone Choir of Veyra‑9
-
-On Veyra‑9, alien choirs stand inside the fossilized ribs of dead gods and sing to keep their atmosphere alive.
-Non‑human anatomy, sacred resonance, and cosmic horror in one frame.
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15035_0.jpg" width="600" alt="Alien Choir Singing in Fossilized God Ribs - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Easy A.I.](https://x.com/92digitalartArt)
-- **Source:** [Twitter Post](https://x.com/92digitalartArt/status/2066135755806646708)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15035&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 71: Passport Photo Prints Held in Hand
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for creating a square composition with two passport-style photos held between fingers.
-
-#### 📝 Prompt
-
-```
-Create a creative 1:1 square composition featuring two passport-style photo prints placed side by side and held between a person's thumb and index finger. Use the uploaded reference images for the two subjects. Preserve each subject's facial
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15036_0.jpg" width="600" alt="Passport Photo Prints Held in Hand - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15036_1.jpg" width="600" alt="Passport Photo Prints Held in Hand - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15036_2.jpg" width="600" alt="Passport Photo Prints Held in Hand - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15036_3.jpg" width="600" alt="Passport Photo Prints Held in Hand - Image 4">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Nexora](https://x.com/frametheory058)
-- **Source:** [Twitter Post](https://x.com/frametheory058/status/2066135557797994548)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15036&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 72: High-End Fashion Magazine Cover Portrait
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for creating a minimalist luxury fashion magazine cover portrait in a studio setting.
-
-#### 📝 Prompt
-
-```
-Create a high-end fashion magazine cover portrait in a vertical 4:5 or 9:16 composition, set in a minimalist white photography studio with clean negative space and refined luxury magazine
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15037_0.jpg" width="600" alt="High-End Fashion Magazine Cover Portrait - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [lovimg_com](https://x.com/lovimg_com)
-- **Source:** [Twitter Post](https://x.com/lovimg_com/status/2066132399147110496)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15037&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 73: Ultra Luxury 3D Birthday Grid Prompt
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for creating a premium 3D cartoon-style birthday collage with four adorable kids in a grid layout.
-
-#### 📝 Prompt
-
-```
-Create a premium 3D cartoon-style birthday collage in a 2×2 grid layout featuring 4 adorable kids with big sparkling eyes, soft curly hair, and Pixar/Disney-inspired characters.
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15038_0.jpg" width="600" alt="Ultra Luxury 3D Birthday Grid Prompt - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Aijaz](https://x.com/iamsofiaijaz)
-- **Source:** [Twitter Post](https://x.com/iamsofiaijaz/status/2066131823533658603)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15038&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 74: Ultra Realistic Lifestyle Portrait of Woman
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-Create a full-body portrait of a young woman in a minimalist apartment.
-
-#### 📝 Prompt
-
-```
-Using the provided reference image, create an ultra-realistic full-body lifestyle portrait of a beautiful young woman standing casually inside a modern minimalist apartment. She has long, silky dark brown hair with soft
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15039_0.jpg" width="600" alt="Ultra Realistic Lifestyle Portrait of Woman - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Zephyra Leigh](https://x.com/ZephyraLeigh)
-- **Source:** [Twitter Post](https://x.com/ZephyraLeigh/status/2066130912954474817)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15039&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 75: Cinematic Minimalist Portrait Gradient Environment
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A minimalist portrait of a lone man in an orange-to-red gradient setting.
-
-#### 📝 Prompt
-
-```
-A cinematic minimalist portrait of a lone man standing in a striking orange-to-red gradient environment
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15040_0.jpg" width="600" alt="Cinematic Minimalist Portrait Gradient Environment - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [PromptLab](https://x.com/iamaiistudio)
-- **Source:** [Twitter Post](https://x.com/iamaiistudio/status/2066130323369590816)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15040&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 76: Luxury Skeletonized Tourbillon Watch Design
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for generating a 2x2 grid of luxury skeletonized tourbillon watches across four themes.
-
-#### 📝 Prompt
-
-```
-2x2 grid, do this for 4 stunning themes, 16:9 [luxury_watch_cad_system] base_chassis: "hyper-luxury skeletonized tourbillon watch" conceptual_theme:
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15041_0.jpg" width="600" alt="Luxury Skeletonized Tourbillon Watch Design - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Gadgetify](https://x.com/Gdgtify)
-- **Source:** [Twitter Post](https://x.com/Gdgtify/status/2066129525784694882)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15041&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 77: Anime Summer Film Storyboard Prompt
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for creating a vertical anime animation development board for an emotional summer short film.
-
-#### 📝 Prompt
-
-```
-Create a single vertical anime animation development board for an original emotional summer short film titled “The Lost Wind Chime.”
-```
-
-#### 📌 Details
-
-- **Author:** [Abhishek](https://x.com/HeyAbhishek)
-- **Source:** [Twitter Post](https://x.com/HeyAbhishek/status/2066129402614985014)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15042&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 78: Monochrome Pencil Storyboard Character Reference
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for creating a vertical monochrome pencil-style storyboard using a character reference.
-
-#### 📝 Prompt
-
-```
-Use the attached real-person character as the reference @[image]. Build a storyboard sheet, vertical 9:16, classic MONOCHROME PENCIL style — graphite black-and-white
-```
-
-#### 📌 Details
-
-- **Author:** [Isabella](https://x.com/IsabellaHan_)
-- **Source:** [Twitter Post](https://x.com/IsabellaHan_/status/2066126780876931413)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15043&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 79: Mockumentary Footage of Donald Trump
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for generating realistic handheld camera footage of Donald Trump in a fictional mockumentary style.
-
-#### 📝 Prompt
-
-```
-Fictional staged mockumentary live footage, realistic handheld press-camera recording of Donald Trump walking
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15044_0.jpg" width="600" alt="Mockumentary Footage of Donald Trump - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Brian Rayaguna](https://x.com/Brianrayaa)
-- **Source:** [Twitter Post](https://x.com/Brianrayaa/status/2066121997495750706)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15044&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 80: Infographic Storyboard Poster for Baklava Master
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for creating a clean, Pixar-style infographic poster with a 16:9 layout and vivid colors.
-
-#### 📝 Prompt
-
-```
-Create a crisp, clean infographic storyboard poster for THE BAKLAVA MASTER. Wide 16:9 layout, white background, black borders, bold black typography, premium Pixar 3D stylized rendering, bright vivid colors — golden honey amber, pale translucent
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15054_0.jpg" width="600" alt="Infographic Storyboard Poster for Baklava Master - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [TechieSA](https://x.com/TechieBySA)
-- **Source:** [Twitter Post](https://x.com/TechieBySA/status/2066121348775063821)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15054&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 81: Ultra Realistic Watercolor Portrait Prompt
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for generating a high-definition watercolor-realism portrait with strict identity preservation from a reference image.
-
-#### 📝 Prompt
-
-```
-Ultra-realistic high-definition premium watercolor-realism portrait, 4:5 vertical composition, use the uploaded image as the only facial and identity reference with absolute identity preservation, maintaining the exact facial structure, bone
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15045_0.jpg" width="600" alt="Ultra Realistic Watercolor Portrait Prompt - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Mahnoor Fatima](https://x.com/MahnoorAi12)
-- **Source:** [Twitter Post](https://x.com/MahnoorAi12/status/2066118124072767898)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15045&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 82: Ultra Realistic Beach Motion Portrait
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for creating a vertical ultra-realistic beach motion portrait of a young adult woman using a reference image for facial identity.
-
-#### 📝 Prompt
-
-```
-Use the uploaded reference image as the ONLY facial identity reference.
-
-Create a vertical 9:16 ultra-realistic beach motion portrait of a young adult woman with the exact same face as the…
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15046_0.jpg" width="600" alt="Ultra Realistic Beach Motion Portrait - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [lovimg_com](https://x.com/lovimg_com)
-- **Source:** [Twitter Post](https://x.com/lovimg_com/status/2066115305668030774)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15046&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 83: Four Seasons Eye Macro Panels
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A hyperrealistic four-panel macro of an eye representing the seasons arranged top to bottom.
-
-#### 📝 Prompt
-
-```
-Using an eye close-up as reference, create a 3:4 four-panel hyperrealistic eye macro, panels arranged top to bottom: Spring, Summer, Autumn, Winter.
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15047_0.jpg" width="600" alt="Four Seasons Eye Macro Panels - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [PromptLab](https://x.com/iamaiistudio)
-- **Source:** [Twitter Post](https://x.com/iamaiistudio/status/2066115257849012227)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15047&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 84: Photorealistic East Asian Woman Face Reference
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for generating a photorealistic image of an adult East Asian woman using a reference image for facial accuracy.
-
-#### 📝 Prompt
-
-```
-Use the uploaded reference image as the ONLY and exclusive face reference.
-
-Create a photorealistic image of an adult East Asian woman whose face must exactly match the person in the uploa…
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15048_0.jpg" width="600" alt="Photorealistic East Asian Woman Face Reference - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [lovimg_com](https://x.com/lovimg_com)
-- **Source:** [Twitter Post](https://x.com/lovimg_com/status/2066114463153996175)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15048&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 85: Luxury Korean Streetwear Editorial Poster
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for a high-fashion editorial poster featuring a full-body male in a luxury Korean streetwear magazine style with minimal futuristic aesthetics and oversized typography.
-
-#### 📝 Prompt
-
-```
-Create a premium high-fashion editorial poster for "LUXURY " in a luxury Korean streetwear magazine style. Minimal futuristic aesthetic with oversized bold typography dominating the background. Full-body male
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15049_0.jpg" width="600" alt="Luxury Korean Streetwear Editorial Poster - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Al-Shamus](https://x.com/im_shahid7)
-- **Source:** [Twitter Post](https://x.com/im_shahid7/status/2066109713616630137)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15049&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 86: Stylish Couple on Tropical Beach
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for generating an image of a fashionable couple kneeling on a sunny beach with detailed clothing descriptions.
-
-#### 📝 Prompt
-
-```
-Young stylish couple kneeling gracefully on a sun-drenched tropical beach — woman with sleek high ponytail wearing a fitted white crop top and deep red-and-gold athletic shorts beneath a crystal-clear transparent PVC windbreaker catching
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15050_0.jpg" width="600" alt="Stylish Couple on Tropical Beach - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Zephyra Leigh](https://x.com/ZephyraLeigh)
-- **Source:** [Twitter Post](https://x.com/ZephyraLeigh/status/2066109550894436742)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15050&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 87: Miniature Workers Building Giant McDonald's Fries
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A surreal macro scene depicting tiny workers constructing giant McDonald's fries with cranes, engineers, and forklifts.
-
-#### 📝 Prompt
-
-```
-A surreal macro scene where miniature workers build giant McDonald's French fries. Tiny cranes stack fries into perfect formation, engineers inspect crispiness, forklifts transport salt crystals. The fries emerge from a
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15051_0.jpg" width="600" alt="Miniature Workers Building Giant McDonald's Fries - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [𝐌](https://x.com/Strength04_X)
-- **Source:** [Twitter Post](https://x.com/Strength04_X/status/2066104074987331835)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15051&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 88: Cristiano Ronaldo Luxury Sports Fashion Editorial
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for an editorial photoshoot featuring Cristiano Ronaldo in a minimalist studio wearing a Portugal jersey.
-
-#### 📝 Prompt
-
-```
-Luxury sports fashion campaign, Cristiano Ronaldo inspired editorial photoshoot, standing confidently in a minimalist beige studio, wearing a black Portugal national team jersey with a bold red textured vertical stripe, athletic physique, hands
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15052_0.jpg" width="600" alt="Cristiano Ronaldo Luxury Sports Fashion Editorial - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15052_1.jpg" width="600" alt="Cristiano Ronaldo Luxury Sports Fashion Editorial - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15052_2.jpg" width="600" alt="Cristiano Ronaldo Luxury Sports Fashion Editorial - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15052_3.jpg" width="600" alt="Cristiano Ronaldo Luxury Sports Fashion Editorial - Image 4">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Taaruk](https://x.com/Taaruk_)
-- **Source:** [Twitter Post](https://x.com/Taaruk_/status/2066103716223357044)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15052&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 89: Modern Comic Book World Cup Portrait Poster
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for creating a high-impact portrait poster in a modern comic book style for the World Cup 2026.
-
-#### 📝 Prompt
-
-```
-Create a high-impact portrait poster in a modern Comic Book World Cup 2026 Style, designed with a contemporary sports-comic aesthetic that feels energetic, premium, and visually engaging. The overall composition should combine the
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15055_0.jpg" width="600" alt="Modern Comic Book World Cup Portrait Poster - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Zyrella](https://x.com/Zyrellix)
-- **Source:** [Twitter Post](https://x.com/Zyrellix/status/2066083810035257521)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15055&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 90: Solar Storms as 1930s WPA Travel Poster
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt to depict solar weather phenomena in the style of a 1930s WPA travel poster using flat gouache colors and bold outlines.
-
-#### 📝 Prompt
-
-```
-solar weather redesigned as a 1930s WPA travel poster. Coronal mass ejections, solar flares and the aurora borealis — all rendered in flat gouache colors, bold outlines and the dramatic optimism of a
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15056_0.jpg" width="600" alt="Solar Storms as 1930s WPA Travel Poster - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Easy A.I.](https://x.com/92digitalartArt)
-- **Source:** [Twitter Post](https://x.com/92digitalartArt/status/2066062156441735187)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15056&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 91: Premium Car Poster Generation Prompt
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for generating a premium car poster with the vehicle as the central focus.
-
-#### 📝 Prompt
-
-```
-Generate a stunning premium car poster for [CAR MODEL]. Position the vehicle as the dominant centerpiece in a bold three-quarter side
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15057_0.jpg" width="600" alt="Premium Car Poster Generation Prompt - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [PromptLab](https://x.com/iamaiistudio)
-- **Source:** [Twitter Post](https://x.com/iamaiistudio/status/2066055530012111310)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15057&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 92: Cinematic Football Fan Portrait Prompt
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for generating a cinematic multi-frame image of a football fan with precise facial identity preservation.
-
-#### 📝 Prompt
-
-```
-Use the uploaded image as the highest-priority facial reference and preserve the exact facial identity, hairstyle, skin tone, facial features, and recognizable appearance with maximum accuracy. Create an ultra-premium cinematic multi-frame football fan
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15058_0.jpg" width="600" alt="Cinematic Football Fan Portrait Prompt - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Aadil Maqbool](https://x.com/Aadilpktm)
-- **Source:** [Twitter Post](https://x.com/Aadilpktm/status/2066049997339324556)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15058&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 93: Bizarre Flat Cartoon Portrait Prompt
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for generating a vertical, bizarre flat cartoon portrait with geometric features and specific clothing.
-
-#### 📝 Prompt
-
-```
-Vertical bizarre flat cartoon portrait of [SUBJECT from the attached photo] with a high geometric head shape, a long narrow neck, huge round eyes, a tiny mouth and an unflappable laugh, dressed in [CLOTHES from the photo]
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15059_0.jpg" width="600" alt="Bizarre Flat Cartoon Portrait Prompt - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15059_1.jpg" width="600" alt="Bizarre Flat Cartoon Portrait Prompt - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15059_2.jpg" width="600" alt="Bizarre Flat Cartoon Portrait Prompt - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15059_3.jpg" width="600" alt="Bizarre Flat Cartoon Portrait Prompt - Image 4">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Saul Goodman](https://x.com/Goodmanprotocol)
-- **Source:** [Twitter Post](https://x.com/Goodmanprotocol/status/2066048157805629937)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15059&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 94: FIFA World Cup 2026 Player Poster Prompt
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for an ultra-realistic, dramatic black-and-white cinematic portrait of a football player with glowing eyes and national flag paint streaks.
-
-#### 📝 Prompt
-
-```
-Ultra-realistic FIFA World Cup 2026 poster, dramatic black-and-white cinematic portrait of a football player staring directly into the camera, intense eyes glowing subtly, selective color effect with national flag paint streaks on both cheeks
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15060_0.jpg" width="600" alt="FIFA World Cup 2026 Player Poster Prompt - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15060_1.jpg" width="600" alt="FIFA World Cup 2026 Player Poster Prompt - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15060_2.jpg" width="600" alt="FIFA World Cup 2026 Player Poster Prompt - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15060_3.jpg" width="600" alt="FIFA World Cup 2026 Player Poster Prompt - Image 4">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Taaruk](https://x.com/Taaruk_)
-- **Source:** [Twitter Post](https://x.com/Taaruk_/status/2066041710535483639)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15060&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 95: 3D Illustration Poster Marketing Visual Design
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A 3D illustration poster with a Behance/Dribbble-inspired aesthetic, C4D rendering style, and soft-light treatment for internet marketing.
-
-#### 📝 Prompt
-
-```
-Top-tier internet marketing visual design, Behance / Dribbble inspired 3D illustration poster aesthetic, C4D rendering style, soft-light treatment
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15061_0.jpg" width="600" alt="3D Illustration Poster Marketing Visual Design - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [PromptLab](https://x.com/iamaiistudio)
-- **Source:** [Twitter Post](https://x.com/iamaiistudio/status/2066039955177234472)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15061&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 96: Professional Square Advertising Poster Design
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for generating a square poster with a professional advertising aesthetic suitable for books, courses, or events.
-
-#### 📝 Prompt
-
-```
-Generate a 1:1 square poster with a professional advertising design aesthetic, suitable for promoting a book, course, or event.
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15062_0.jpg" width="600" alt="Professional Square Advertising Poster Design - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [PromptLab](https://x.com/iamaiistudio)
-- **Source:** [Twitter Post](https://x.com/iamaiistudio/status/2066024623637188813)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15062&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 97: Cinematic Football Rivalry Portrait
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for generating an image depicting a cinematic football rivalry between Argentina and Portugal.
-
-#### 📝 Prompt
-
-```
-Create a cinematic football rivalry portrait inspired by the iconic Argentina vs Portugal debate. A young woman stands on the Argentina side wearing the Argentina national team jersey, white shorts,
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15063_0.jpg" width="600" alt="Cinematic Football Rivalry Portrait - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Shore Lyn](https://x.com/Shorelyn_)
-- **Source:** [Twitter Post](https://x.com/Shorelyn_/status/2066018366482166224)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15063&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 98: Ultra Modern Editorial Portrait Poster
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-An editorial portrait of a confident young creative in a dark studio setting, wearing urban streetwear.
-
-#### 📝 Prompt
-
-```
-Ultra-modern editorial portrait poster of a confident young creative sitting on a minimalist metal chair, wearing an oversized black bomber jacket, black cargo pants, and black-and-white sneakers. Dark studio background
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15064_0.jpg" width="600" alt="Ultra Modern Editorial Portrait Poster - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [ORHAN](https://x.com/OrhanGhazi65942)
-- **Source:** [Twitter Post](https://x.com/OrhanGhazi65942/status/2066013869957689647)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15064&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 99: Premium Illustrated Product Poster Prompt
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for creating a whimsical gouache-style product poster with ingredients and lifestyle details.
-
-#### 📝 Prompt
-
-```
-Create a premium illustrated product poster for [PRODUCT] in a whimsical hand-painted gouache style. Feature [PRODUCT] as the hero object, surrounded by [INGREDIENTS], [LIFESTYLE DETAILS], warm editorial lighting, and premium commercial poster design.
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15065_0.jpg" width="600" alt="Premium Illustrated Product Poster Prompt - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15065_1.jpg" width="600" alt="Premium Illustrated Product Poster Prompt - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15065_2.jpg" width="600" alt="Premium Illustrated Product Poster Prompt - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15065_3.jpg" width="600" alt="Premium Illustrated Product Poster Prompt - Image 4">
-</div>
-
-#### 📌 Details
-
-- **Author:** [PixelPop Lab](https://x.com/zhongbingzhao)
-- **Source:** [Twitter Post](https://x.com/zhongbingzhao/status/2066009934119268448)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15065&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 100: Early Internet Personal Profile Webpage Design
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for creating a minimal early-internet style personal profile webpage with a pastel pink browser frame and a central black-and-white portrait.
-
-#### 📝 Prompt
-
-```
-Design a minimal early-internet personal profile webpage / digital portfolio landing page on a large white canvas with generous negative space and a thin pastel pink browser-style frame. In the center, place a black-and-white editorial portrait of
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14861_0.jpg" width="600" alt="Early Internet Personal Profile Webpage Design - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14861_1.jpg" width="600" alt="Early Internet Personal Profile Webpage Design - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14861_2.jpg" width="600" alt="Early Internet Personal Profile Webpage Design - Image 3">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Kashberg](https://x.com/Kashberg_0)
-- **Source:** [Twitter Post](https://x.com/Kashberg_0/status/2065992579502747850)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14861&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 101: Cinematic Futuristic Portrait with Face Reference
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for generating a cinematic futuristic image while preserving exact facial features from an uploaded reference.
-
-#### 📝 Prompt
-
-```
-Use my uploaded face image as the primary identity reference. Preserve my exact facial features, face shape, hairstyle, hair texture, beard, skin tone, eye shape, and overall likeness with high fidelity. Create a cinematic futuristic
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14862_0.jpg" width="600" alt="Cinematic Futuristic Portrait with Face Reference - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Professor](https://x.com/Professor_134)
-- **Source:** [Twitter Post](https://x.com/Professor_134/status/2065992389127455069)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14862&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 102: Ultra Realistic Cinematic Portrait with Face Match
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for generating a cinematic portrait that precisely matches the facial features, skin tone, and identity from a reference photo.
-
-#### 📝 Prompt
-
-```
-Ultra-realistic cinematic portrait using the uploaded reference photo as the ONLY face source, preserving exact facial features, skin tone, and identity with absolute precision (100% face match — no changes).
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14863_0.jpg" width="600" alt="Ultra Realistic Cinematic Portrait with Face Match - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Avelyrah](https://x.com/AvelyrahnAI)
-- **Source:** [Twitter Post](https://x.com/AvelyrahnAI/status/2065990074014339234)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14863&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 103: Tokyo Rain Street After Event Prada Minimal
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A hyper-realistic 1990s editorial paparazzi photograph of a rain-soaked neon-lit Tokyo street after a fashion event.
-
-#### 📝 Prompt
-
-```
-Tokyo Rain Street After Event (Prada Minimal)
-A hyper-realistic 1990s editorial paparazzi photograph with cinematic rain-soaked realism, capturing post-fashion-event silence on a neon-lit Tokyo street.
-A young woman with preserved facial
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14864_0.jpg" width="600" alt="Tokyo Rain Street After Event Prada Minimal - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Aqsa](https://x.com/Aqsahere_)
-- **Source:** [Twitter Post](https://x.com/Aqsahere_/status/2065989327272722873)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14864&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 104: Hyperrealistic Splash Fashion Campaign Poster
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for creating a hyper-realistic fashion campaign poster featuring a girl for the brand SPLASH.
-
-#### 📝 Prompt
-
-```
-Hyper-realistic fashion campaign poster for brand "SPLASH". A girl (matching the reference photo
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14865_0.jpg" width="600" alt="Hyperrealistic Splash Fashion Campaign Poster - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [PromptLab](https://x.com/iamaiistudio)
-- **Source:** [Twitter Post](https://x.com/iamaiistudio/status/2065979523229975021)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14865&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 105: Meridian Coffee Cards
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A set of four elegant black and gold coffee loyalty cards for Meridian Coffee Co. with a minimalist and luxurious design.
-
-#### 📝 Prompt
-
-```
-four luxury black and gold coffee loyalty cards with 'Meridian Coffee Co.' branding, minimalist design, elegant typography, metallic gold accents, premium texture, modern aesthetic
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14866_0.jpg" width="600" alt="Meridian Coffee Cards - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [SRKDAN](https://x.com/SRKDAN)
-- **Source:** [Twitter Post](https://x.com/SRKDAN/status/2065977559448220058)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14866&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 106: Desk Setup with Monitor
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A modern workspace featuring a computer monitor displaying an architectural scene with parallax animation effects.
-
-#### 📝 Prompt
-
-```
-a modern desk setup with a computer monitor displaying a scenic architectural image of a waterfront building, a white keyboard, a hand using a mouse, and text overlay reading 'Claude Design Nano Banana GPT Image 2 Parallax Animations', realistic lighting, clean minimalist style
-```
-
-#### 📌 Details
-
-- **Author:** [Kuroyami](https://x.com/kuroyamiai_)
-- **Source:** [Twitter Post](https://x.com/kuroyamiai_/status/2065977526321832367)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14867&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 107: Cozy indoor portrait of a young woman
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for generating an image of a young woman with refined features in a cozy indoor setting.
-
-#### 📝 Prompt
-
-```
-A cozy indoor setting with a cool gray background. A beautiful 20-year-old woman with an oval face, fair cool-toned skin, and refined three-dimensional facial features. She wears elegant makeup, with long focused eyes, naturally shaped eyebrows.
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14868_0.jpg" width="600" alt="Cozy indoor portrait of a young woman - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Soaima](https://x.com/soaima70480)
-- **Source:** [Twitter Post](https://x.com/soaima70480/status/2065974352261316962)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14868&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 108: Minimalist Sketch on Gray Cardstock
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for creating a minimalist sketch with bold, expressive lines on dark gray cardstock.
-
-#### 📝 Prompt
-
-```
-Create a minimalist sketch on dark, cool-toned gray cardstock using a bold, expressive style. The lines are fluid and minimal, freely outlining the form with a wild, calligraphic energy. There is no shading or tonal gradation—only extensive
-```
-
-#### 📌 Details
-
-- **Author:** [Shirley Auspice](https://x.com/auspiceshirley)
-- **Source:** [Twitter Post](https://x.com/auspiceshirley/status/2065973244595728549)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14869&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 109: Cinematic Ink Illustration of Human in Scenery
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for creating a cinematic ink illustration of a human in a setting, featuring realistic proportions, windblown hair, and expressive linework.
-
-#### 📝 Prompt
-
-```
-Cinematic editorial ink illustration of [HUMAN] in [SCENERY], looking back over the shoulder with realistic proportions, windblown hair and sharp confident gaze. Wearing [CLOTHING]. Loose expressive black ink linework, visible sketch construction
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14870_0.jpg" width="600" alt="Cinematic Ink Illustration of Human in Scenery - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [simeon-sanai](https://x.com/Naiknelofar788)
-- **Source:** [Twitter Post](https://x.com/Naiknelofar788/status/2065973105823281314)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14870&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 110: Jax Morgan Character Sheet
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A detailed character sheet for a 19-year-old skateboarder named Jax Morgan, showcasing his appearance, outfit, accessories, and personality traits.
-
-#### 📝 Prompt
-
-```
-character sheet of a skateboarder named Jax Morgan, showing front, side, and back views, headshots with various expressions, details of accessories like tattoo, rings, wallet chain, outfit breakdown including graphic tee, ripped jeans, high-top sneakers, necklace, bracelets, rings, skateboard, color palette, and character profile with name, age, height, hometown, occupation, style, personality traits, likes, and dislikes, in a clean digital art style
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14871_0.jpg" width="600" alt="Jax Morgan Character Sheet - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Mike McLaughlin](https://x.com/Michael73320774)
-- **Source:** [Twitter Post](https://x.com/Michael73320774/status/2065969288226435189)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14871&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 111: Miniature Construction Team Building Giant LEGO
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A hyper-realistic scene of a miniature construction team assembling a giant LEGO brick with cranes, workers, and engineers.
-
-#### 📝 Prompt
-
-```
-A hyper-realistic miniature construction team assembling a giant LEGO brick. Tiny cranes lift colorful sections, workers tighten connections, engineers inspect structural integrity. The oversized LEGO brick rests on a branded LEGO
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14872_0.jpg" width="600" alt="Miniature Construction Team Building Giant LEGO - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [𝐌](https://x.com/Strength04_X)
-- **Source:** [Twitter Post](https://x.com/Strength04_X/status/2065967961438036412)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14872&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 112: Cinematic Film Strip of East Asian Woman
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A vertical film strip layout with three sequential portraits of a young East Asian woman with K-beauty features and a white puff-sleeve blouse.
-
-#### 📝 Prompt
-
-```
-A cinematic vertical film strip layout featuring three sequential portrait frames of a young East Asian woman with soft K-beauty features, medium-length chestnut brown hair with wispy bangs, wearing a white modest puff-sleeve blouse with full
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14873_0.jpg" width="600" alt="Cinematic Film Strip of East Asian Woman - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Anaya Ai](https://x.com/Anaya_Ai12)
-- **Source:** [Twitter Post](https://x.com/Anaya_Ai12/status/2065966994554515672)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14873&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 113: Louis Vuitton Sneaker Editorial Prompt
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for generating a high-fashion editorial image of Louis Vuitton luxury leather sneakers.
-
-#### 📝 Prompt
-
-```
-Louis Vuitton luxury leather sneaker campaign. High-fashion editorial, avant-garde aesthetic. Aspect ratio 3:4.
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14874_0.jpg" width="600" alt="Louis Vuitton Sneaker Editorial Prompt - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [PromptLab](https://x.com/iamaiistudio)
-- **Source:** [Twitter Post](https://x.com/iamaiistudio/status/2065964253505585436)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14874&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 114: Pizza Maker in Italian Street
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A cheerful pizzaiolo prepares pizza dough on a sunny European street with a traditional wood-fired oven.
-
-#### 📝 Prompt
-
-```
-a man in a white t-shirt and blue apron smiling while preparing pizza dough on a marble counter, with a wood-fired oven glowing behind him, surrounded by fresh tomatoes, olive oil, and flour, in a sunlit cobblestone street with a pizzeria sign, warm golden hour lighting, realistic details, 8k resolution
-```
-
-#### 📌 Details
-
-- **Author:** [Kathleen D💫🧬](https://x.com/kathae909)
-- **Source:** [Twitter Post](https://x.com/kathae909/status/2065963414011220330)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14875&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 115: Cute Neo-Expressionist Cubist Vector Portrait
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for a minimal vector portrait blending Picasso-inspired cubism with kawaii aesthetics and stylized fashion editorial elements.
-
-#### 📝 Prompt
-
-```
-Create a cute neo-expressionist cubist minimal vector portrait illustration, Picasso meets kawaii minimalism, inspired by stylized fashion editorials and playful modern art. Ultra-simplified exaggerated facial features with oversized abstract
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14876_0.jpg" width="600" alt="Cute Neo-Expressionist Cubist Vector Portrait - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14876_1.jpg" width="600" alt="Cute Neo-Expressionist Cubist Vector Portrait - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14876_2.jpg" width="600" alt="Cute Neo-Expressionist Cubist Vector Portrait - Image 3">
+<img src="https://pbs.twimg.com/media/HMC-y28W0AA1wTl.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: A Beautiful - Image 4">
 </div>
 
 #### 📌 Details
 
 - **Author:** [Eesha](https://x.com/MissDelulu9)
-- **Source:** [Twitter Post](https://x.com/MissDelulu9/status/2065960770886848618)
-- **Published:** June 14, 2026
+- **Source:** [Twitter Post](https://x.com/MissDelulu9/status/2071865999947686115)
+- **Published:** June 30, 2026
 - **Languages:** EN
 
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14876&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15073&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 116: Multi-frame portrait of an elegant South Asian woman
+### No. 9: Gpt Image2 Prompt: A Dramatic Black And White
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
 #### 📖 Description
 
-An ultra-premium multi-frame portrait poster featuring an elegant South Asian woman in an olive green satin blouse and white designer skirt, with interconnected editorial frames.
+GPT Image2    
+
+Prompt: A dramatic black and white fine art photograph of a hawk mid flight, captured in a dynamic turning pose with wings partly spread upward and feathers sharply detailed.
 
 #### 📝 Prompt
 
 ```
-Ultra-premium multi-frame portrait poster of an elegant South Asian woman wearing an olive green satin blouse and white designer skirt. Four interconnected editorial frames showing close-up, three-quarter, side
+A dramatic black and white fine art photograph of a hawk mid flight, captured in a dynamic turning pose with wings partly spread upward and feathers sharply detailed. The bird is centered in a vertical poster composition, flying against a blurred dark https://t.co/4j00Kv4QDN
 ```
 
 #### 🖼️ Generated Images
@@ -4515,65 +752,71 @@ Ultra-premium multi-frame portrait poster of an elegant South Asian woman wearin
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14949_0.jpg" width="600" alt="Multi-frame portrait of an elegant South Asian woman - Image 1">
+<img src="https://pbs.twimg.com/media/HMBK9OZa0AAlg1a.jpg" width="600" alt="Gpt Image2 Prompt: A Dramatic Black And White - Image 1">
 </div>
 
 #### 📌 Details
 
-- **Author:** [Aadil Maqbool](https://x.com/Aadilpktm)
-- **Source:** [Twitter Post](https://x.com/Aadilpktm/status/2065960534663737640)
-- **Published:** June 14, 2026
+- **Author:** [BMX](https://x.com/bmx_ai13)
+- **Source:** [Twitter Post](https://x.com/bmx_ai13/status/2071859028469440789)
+- **Published:** June 30, 2026
 - **Languages:** EN
 
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14949&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15074&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 117: 80s Action Hero Guide
+### No. 10: Gpt Image 2 Doesn'T Work Like Previous Models
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
 #### 📖 Description
 
-A retro-style infographic guide on how to become an 80s action movie hero with tips on hair, catchphrases, wardrobe, and vehicles.
+GPT Image 2 doesn't work like previous models.
 
 #### 📝 Prompt
 
 ```
-80s action movie poster style infographic, retro VHS aesthetic, bold colors, neon text, muscular hero, exploding car, helicopter, palm trees, comic book elements, vintage typography
+GPT Image 2 doesn't work like previous models.
+
+Old: prompt → image
+
+New: prompt → reason about layout → search references → self-critique → render → image
+
+It's the first image model with a *thinking* layer.
+
+Result: 250+ ELO lead over the next best model. 80% win rate in
 ```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14950_0.jpg" width="600" alt="80s Action Hero Guide - Image 1">
-</div>
 
 #### 📌 Details
 
-- **Author:** [Blaq Tea](https://x.com/blaqteadigital)
-- **Source:** [Twitter Post](https://x.com/blaqteadigital/status/2065960112720679382)
-- **Published:** June 14, 2026
+- **Author:** [Lord Bean](https://x.com/lifeisameeme)
+- **Source:** [Twitter Post](https://x.com/lifeisameeme/status/2071852598928511030)
+- **Published:** June 30, 2026
 - **Languages:** EN
 
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14950&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15075&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 118: Rainy Season College Portrait Collage
+### No. 11: I Created A Nice Gpt-Image-2 Visuals That I
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
 #### 📖 Description
 
-An aesthetic collage of a stylish young woman in pink and white enjoying gentle rainfall on a beautiful campus road.
+I created a nice gpt-image-2 visuals that I share with my audience , prompt below￼
+
+In the clean and simple studio, use a soft light gray seamless background to create ultra-realistic editing lifestyl
 
 #### 📝 Prompt
 
 ```
-Create an aesthetic rainy-season college portrait collage featuring stylish young woman wears a pink oversized shirt and flowing white wide-leg pants while enjoying gentle rainfall on a beautiful campus road. Surround her with blooming pink
+I created a nice gpt-image-2 visuals that I share with my audience , prompt below￼
+
+In the clean and simple studio, use a soft light gray seamless background to create ultra-realistic editing lifestyle photos.
+
+The protagonist of the picture is a young girl with a fresh, kind
 ```
 
 #### 🖼️ Generated Images
@@ -4581,81 +824,4615 @@ Create an aesthetic rainy-season college portrait collage featuring stylish youn
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14877_0.jpg" width="600" alt="Rainy Season College Portrait Collage - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Author:** [Hania Ai](https://x.com/HaniaAi12)
-- **Source:** [Twitter Post](https://x.com/HaniaAi12/status/2065955125789946141)
-- **Published:** June 14, 2026
-- **Languages:** EN
-
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14877&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 119: Candid Industrial Photography in Shanghai
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-
-#### 📖 Description
-
-A prompt for capturing an intimate, candid moment inside a historic Shanghai industrial complex.
-
-#### 📝 Prompt
-
-```
-A natural candid moment captured in authentic daily life photography, shot at extreme close range inside a 1933 Shanghai industrial complex. The camera presses intimately close to the subject's
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14878_0.jpg" width="600" alt="Candid Industrial Photography in Shanghai - Image 1">
+<img src="https://pbs.twimg.com/media/HMCw4CwWEAAR_7D.jpg" width="600" alt="I Created A Nice Gpt-Image-2 Visuals That I - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14878_1.jpg" width="600" alt="Candid Industrial Photography in Shanghai - Image 2">
+<img src="https://pbs.twimg.com/media/HMCw4C9WoAArAxI.jpg" width="600" alt="I Created A Nice Gpt-Image-2 Visuals That I - Image 2">
 </div>
 
 #### 📌 Details
 
-- **Author:** [ToroJushiAi](https://x.com/ToroJushiAi)
-- **Source:** [Twitter Post](https://x.com/ToroJushiAi/status/2065917128671469957)
-- **Published:** June 13, 2026
+- **Author:** [Athena AI](https://x.com/I_Athenaai)
+- **Source:** [Twitter Post](https://x.com/I_Athenaai/status/2071850315725607091)
+- **Published:** June 30, 2026
 - **Languages:** EN
 
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14878&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15076&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 120: GPT Image 2 Prompts
+### No. 12: This Ad Tastes Expensive. Gpt Image 2 On
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
 #### 📖 Description
 
-A promotional graphic for EvoLinkAI's GPT Image 2 tool with a digital interface design.
+This ad tastes expensive.
 
 #### 📝 Prompt
 
 ```
-A digital interface with a black screen displaying 'GPT image 2' and the OpenAI logo, surrounded by text about EvoLinkAI, set against a blue background with bold text reading 'WORKFLOW TOOL SPOTTED' and 'EvoLinkAI GPT Image 2 Prompts'.
+https://t.co/Wylm7neWfA
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCp1cPWMAAMnVf.jpg" width="600" alt="This Ad Tastes Expensive. Gpt Image 2 On - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCqaFDWkAA4ed8.jpg" width="600" alt="This Ad Tastes Expensive. Gpt Image 2 On - Image 2">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Cherry 2.O](https://x.com/Mind_Boticni)
+- **Source:** [Twitter Post](https://x.com/Mind_Boticni/status/2071843216035566014)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15077&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 13: Open Gemini, Grok, Or Gpt Image 2. 2️⃣
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Open Gemini, Grok, or GPT Image 2.
+
+#### 📝 Prompt
+
+```
+Open Gemini, Grok, or GPT Image 2.  
+2️⃣ Upload your image.  
+3️⃣ Paste the prompt below.  
+4️⃣ Hit Generate and enjoy your incredible AI creation! ✨
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCnhdHXsAAhmOX.jpg" width="600" alt="Open Gemini, Grok, Or Gpt Image 2. 2️⃣ - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Mr. Bilal](https://x.com/MrBilal_AI)
+- **Source:** [Twitter Post](https://x.com/MrBilal_AI/status/2071840054054694981)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15078&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 14: 🛠 Works With: Gpt Image 2 (Chatgpt Images
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+🛠 Works with: GPT Image 2 (ChatGPT Images 2.0) · Midjourney v6+ · Google Gemini (Nano Banana) · Grok · Flux · Imagen · SDXL
+
+📌 How to use: open ChatGPT → upload your real portrait → paste the prompt b
+
+#### 📝 Prompt
+
+```
+🛠 Works with: GPT Image 2 (ChatGPT Images 2.0) · Midjourney v6+ · Google Gemini (Nano Banana) · Grok · Flux · Imagen · SDXL
+
+📌 How to use: open ChatGPT → upload your real portrait → paste the prompt below → generate a vertical 9:16 image.
+
+📝 MAIN PROMPT:
+Use the uploaded
 ```
 
 #### 📌 Details
 
-- **Author:** [The Tech Scouter](https://x.com/TheTechScouter)
-- **Source:** [Twitter Post](https://x.com/TheTechScouter/status/2065893195628818489)
-- **Published:** June 13, 2026
+- **Author:** [vucreates.ai](https://x.com/Zdu7Zdu)
+- **Source:** [Twitter Post](https://x.com/Zdu7Zdu/status/2071839724088782884)
+- **Published:** June 30, 2026
 - **Languages:** EN
 
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=14879&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15079&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 15: Generated With Gpt Image 2 On Prompt: High-Fashion
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Generated with GPT image 2 on  
+
+Prompt: High-fashion beauty portrait of young woman with sleek center-parted brunette hair, tinted red square sunglasses pushed up with both hands framing her face, bo
+
+#### 📝 Prompt
+
+```
+High-fashion beauty portrait of young woman with sleek center-parted brunette hair, tinted red square sunglasses pushed up with both hands framing her face, bold red lipstick, gold hoop earring and ring visible, direct intense https://t.co/5TQnG4BbSD
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCja1DW0AAaY2A.jpg" width="600" alt="Generated With Gpt Image 2 On Prompt: High-Fashion - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCjOvqW0AAfbAf.jpg" width="600" alt="Generated With Gpt Image 2 On Prompt: High-Fashion - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCitLiXAAAxtYc.jpg" width="600" alt="Generated With Gpt Image 2 On Prompt: High-Fashion - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCjeecXMAAGDw_.jpg" width="600" alt="Generated With Gpt Image 2 On Prompt: High-Fashion - Image 4">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Shahid Wani](https://x.com/meng_dagg695)
+- **Source:** [Twitter Post](https://x.com/meng_dagg695/status/2071835761620709472)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15080&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 16: Gpt Image 2 On Chat Gpt . Swipe
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT image 2 on Chat GPT
+.
+
+#### 📝 Prompt
+
+```
+GPT image 2 on Chat GPT
+.
+Swipe  ⬅️  for Prompt
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCgyoWWgAAhL1M.jpg" width="600" alt="Gpt Image 2 On Chat Gpt . Swipe - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCgyoRXcAE4b4P.jpg" width="600" alt="Gpt Image 2 On Chat Gpt . Swipe - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCgyojXAAASzkz.jpg" width="600" alt="Gpt Image 2 On Chat Gpt . Swipe - Image 3">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Snow](https://x.com/iamrealsnow)
+- **Source:** [Twitter Post](https://x.com/iamrealsnow/status/2071832631474569594)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15081&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 17: Gpt-Image-2 On Chatgpt Prompt: Using Image A (Face)
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+gpt-image-2 on ChatGPT
+
+Prompt:
+
+Using Image A (face) and Image B (full body), create a photorealistic vertical snapshot of the same young adult woman in her early twenties, preserving her identity an
+
+#### 📝 Prompt
+
+```
+Using Image A (face) and Image B (full body), create a photorealistic vertical snapshot of the same young adult woman in her early twenties, preserving her identity and proportions.
+
+She is sitting on a concrete stairwell, shot from a low angle https://t.co/o1XbwjSb4G https://t.co/FOiq7yb26f
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCgNSNWoAAXpK8.jpg" width="600" alt="Gpt-Image-2 On Chatgpt Prompt: Using Image A (Face) - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Nine-Shell](https://x.com/Nine_Shell)
+- **Source:** [Twitter Post](https://x.com/Nine_Shell/status/2071831989855175069)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15082&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 18: Gpt Image 2 On Chatgpt Prompt: Premium Minimal
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT IMAGE 2 ON CHATGPT 
+
+Prompt:
+
+Premium minimal flat-vector travel poster for [CITY_NAME], 3:4 vertical.
+
+#### 📝 Prompt
+
+```
+Premium minimal flat-vector travel poster for [CITY_NAME], 3:4 vertical. Create a fresh, elegant city-specific travel illustration with the city’s iconic landmark as the main focus, plus local transport, everyday lifestyle moment, native nature https://t.co/kMJI2qMiAO
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCa_9_WoAAu935.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Premium Minimal - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCaaw-XsAA_rU6.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Premium Minimal - Image 2">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Eesha](https://x.com/MissDelulu9)
+- **Source:** [Twitter Post](https://x.com/MissDelulu9/status/2071826733184295243)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15083&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 19: Small Ball And Big Heart Using With Gpt
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Small ball and big heart 
+
+Using  with GPT Image 2 and Seedance 
+
+Prompt :
+
+GUDDU KI GALTI – Pixar-Style 3D Animated Short
+Create a heartwarming Pixar-quality 3D animated short set in a narrow Indian 
+
+#### 📝 Prompt
+
+```
+GUDDU KI GALTI – Pixar-Style 3D Animated Short
+Create a heartwarming Pixar-quality 3D animated short set in a narrow Indian residential colony during a warm golden afternoon. Four energetic https://t.co/chgtmpCgJM
+```
+
+#### 📌 Details
+
+- **Author:** [Smiling Khan](https://x.com/AIwithkhan)
+- **Source:** [Twitter Post](https://x.com/AIwithkhan/status/2071823887671984206)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15084&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 20: Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Editorial
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT Image 2 on ChatGPT 
+
+Prompt:
+Ultra-realistic editorial street portrait of a young woman standing on a lively downtown avenue, framed from the waist up and photographed from a subtle low perspectiv
+
+#### 📝 Prompt
+
+```
+Ultra-realistic editorial street portrait of a young woman standing on a lively downtown avenue, framed from the waist up and photographed from a subtle low perspective. She faces the camera with a relaxed, confident expression and a gentle https://t.co/EoWBVOoUtM
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCYXYRXEAAO_i7.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Editorial - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCYYLLWIAA9fbN.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Editorial - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCYZD_XoAAo_cZ.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Editorial - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCYaUBXgAEmRiK.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Editorial - Image 4">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Johnn](https://x.com/john_my07)
+- **Source:** [Twitter Post](https://x.com/john_my07/status/2071823419969245674)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15085&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 21: I Use It To Create A Character Design
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+I use it to create a character design sheet, but GPT image 2 can't keep the same facial features.
+
+#### 📝 Prompt
+
+```
+@hedo_ist I use it to create a character design sheet, but GPT image 2 can't keep the same facial features. I need to do a lot of iterations on the prompt
+```
+
+#### 📌 Details
+
+- **Author:** [NΞXUS](https://x.com/NEXUS_TO_NOVA)
+- **Source:** [Twitter Post](https://x.com/NEXUS_TO_NOVA/status/2071822089749672009)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15086&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 22: Try This With Your City Right Now 🔥
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Try this with your city right now 🔥
+
+GPT Image 2 on ChatGPT 
+
+Prompt:
+Create a clean, modern typographic travel poster where the city name itself becomes the composition.
+
+#### 📝 Prompt
+
+```
+Create a clean, modern typographic travel poster where the city name itself becomes the composition. Render the city name in large, bold, uppercase sans-serif letters spanning the width of the artwork. https://t.co/7MekrB54m7
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCUd3CXgAAjREr.jpg" width="600" alt="Try This With Your City Right Now 🔥 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCUevDWwAAuVp9.jpg" width="600" alt="Try This With Your City Right Now 🔥 - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCUffGXoAA7diq.jpg" width="600" alt="Try This With Your City Right Now 🔥 - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCUgXRWQAAm6aL.jpg" width="600" alt="Try This With Your City Right Now 🔥 - Image 4">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Saul Goodman](https://x.com/Goodmanprotocol)
+- **Source:** [Twitter Post](https://x.com/Goodmanprotocol/status/2071819124708438092)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15087&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 23: Gpt Image 2 On Chatgpt Prompt: Create A
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT image 2 on Chatgpt 
+
+Prompt:
+Create a premium minimalist vintage travel poster of [LOCATION], inspired by Japanese editorial illustration, Studio Ghibli background art, Scandinavian minimalism, an
+
+#### 📝 Prompt
+
+```
+Create a premium minimalist vintage travel poster of [LOCATION], inspired by Japanese editorial illustration, Studio Ghibli background art, Scandinavian minimalism, and luxury tourism magazine covers.
+
+Style:
+Soft pastel color palette, flat vector https://t.co/w85s5Qm1ZC
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCRLQxWYAAc43C.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCRLRAWsAATbKj.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCRLVUXcAAQ99X.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCRMnkXcAA0SHE.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 4">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Taaruk](https://x.com/Taaruk_)
+- **Source:** [Twitter Post](https://x.com/Taaruk_/status/2071815503212130407)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15088&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 24: Grandma'S Ice Cream Chase 🍦 Gpt Image 2
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Grandma's Ice Cream chase 🍦 
+
+GPT Image 2 and Seedance on  
+
+Prompt :
+
+Create a Pixar-quality 3D animated comedy set in a bright neighborhood park on a sunny afternoon.
+
+#### 📝 Prompt
+
+```
+Create a Pixar-quality 3D animated comedy set in a bright neighborhood park on a sunny afternoon. A sweet elderly grandmother walks slowly with a cane while her caring teenage grandson supports https://t.co/ITt4V7lQXX
+```
+
+#### 📌 Details
+
+- **Author:** [Synthia](https://x.com/AIwithSynthia)
+- **Source:** [Twitter Post](https://x.com/AIwithSynthia/status/2071814717526757678)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15089&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 25: Gpt Image 2 On Chatgpt Prompt: Photorealistic Candid
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT image 2 on chatgpt 
+
+Prompt:
+Photorealistic candid smartphone snapshot of a cute young woman with short wavy ash-brown hair styled in a soft updo, wispy bangs, and large bright blue eyes.
+
+#### 📝 Prompt
+
+```
+Photorealistic candid smartphone snapshot of a cute young woman with short wavy ash-brown hair styled in a soft updo, wispy bangs, and large bright blue eyes. Wearing a white ruffled blouse under an oversized pastel pink knitted cardigan with https://t.co/nxOjOJButU
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCOZ0KWsAAsEbG.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Photorealistic Candid - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCOakwWoAE3F7q.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Photorealistic Candid - Image 2">
+</div>
+
+#### 📌 Details
+
+- **Author:** [𝗦𝗮𝗻𝗶𝗮](https://x.com/saniaspeaks_)
+- **Source:** [Twitter Post](https://x.com/saniaspeaks_/status/2071812620471193902)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15090&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 26: Your Eyes Will Choose Before You Do. Gpt
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Your eyes will choose before you do.
+
+#### 📝 Prompt
+
+```
+https://t.co/7Dk57w6d2p
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCL5BhXMAAB9OL.jpg" width="600" alt="Your Eyes Will Choose Before You Do. Gpt - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Cherry 2.O](https://x.com/Mind_Boticni)
+- **Source:** [Twitter Post](https://x.com/Mind_Boticni/status/2071809667794403500)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15091&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 27: The Best Weekends Aren'T Always Spent In Luxury
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+The best weekends aren't always spent in luxury.
+
+#### 📝 Prompt
+
+```
+The best weekends aren't always spent in luxury.
+
+Sometimes...
+
+All you need is a mountain view, a warm campfire, instant noodles, and someone who makes every moment feel like home.
+
+Created with GPT Image 2 + Seedance 2.0
+
+Prompt Seedance 2.0 👇
+```
+
+#### 📌 Details
+
+- **Author:** [By](https://x.com/rhodezio_ai)
+- **Source:** [Twitter Post](https://x.com/rhodezio_ai/status/2071808247376609408)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15092&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 28: Created With Gpt Image 2 🎨 Prompt: Convert
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Created with GPT Image 2
+
+🎨 Prompt:
+Convert the uploaded photo into a cute black-and-white hand-drawn doodle illustration in the exact style of a minimalist marker sketch.Preserve the original composi
+
+#### 📝 Prompt
+
+```
+Convert the uploaded photo into a cute black-and-white hand-drawn doodle illustration in the exact style of a minimalist marker sketch.Preserve the original composition, pose, camera angle, fac…
+
+Created with @lovimg_com https://t.co/Hesi9NjHTu
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCJMehWMAAC4F8.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: Convert - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCJMegXMAAhnSb.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: Convert - Image 2">
+</div>
+
+#### 📌 Details
+
+- **Author:** [lovimg_com](https://x.com/lovimg_com)
+- **Source:** [Twitter Post](https://x.com/lovimg_com/status/2071806688814858417)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15093&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 29: Morocco Repeated History Again What A Match ✌️
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Morocco repeated history again
+
+What a match ✌️
+
+GPT Image 2 on ChatGpt
+
+Prompt :
+
+An epic Pixar-style cinematic collage celebrating Morocco football fans during the FIFA World Cup.
+
+#### 📝 Prompt
+
+```
+An epic Pixar-style cinematic collage celebrating Morocco football fans during the FIFA World Cup. Four seamlessly blended scenes telling one emotional story. Top left: thousands of Moroccan https://t.co/HyP6VDaCru
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCJJmyXgAA9qKP.jpg" width="600" alt="Morocco Repeated History Again What A Match ✌️ - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Furkan](https://x.com/tweetbyfurkan)
+- **Source:** [Twitter Post](https://x.com/tweetbyfurkan/status/2071806640480010645)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15094&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 30: Created With Gpt Image 2 🎨 Prompt: Ultra-Realistic
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Created with GPT Image 2
+
+🎨 Prompt:
+Ultra-realistic IMAX-level Netflix-style cinematic surreal fine-art fantasy portrait, 9:16 vertical composition, create a breathtaking golden-hour mountain lake sce
+
+#### 📝 Prompt
+
+```
+Ultra-realistic IMAX-level Netflix-style cinematic surreal fine-art fantasy portrait, 9:16 vertical composition, create a breathtaking golden-hour mountain lake scene where a skilled painter st…
+
+Created with @lovimg_com https://t.co/dIqpgxFEBU
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCI-G6W0AAqZbj.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: Ultra-Realistic - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [lovimg_com](https://x.com/lovimg_com)
+- **Source:** [Twitter Post](https://x.com/lovimg_com/status/2071806444387611077)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15095&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 31: Created With Gpt Image 2 🎨 Prompt: Ultra-Realistic
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Created with GPT Image 2
+
+🎨 Prompt:
+Ultra-realistic IMAX-level Netflix-style cinematic urban studio fashion portrait, 9:16 vertical composition, create a beautiful young adult woman sitting casually o
+
+#### 📝 Prompt
+
+```
+Ultra-realistic IMAX-level Netflix-style cinematic urban studio fashion portrait, 9:16 vertical composition, create a beautiful young adult woman sitting casually on a smooth grey studio floor …
+
+Created with @lovimg_com https://t.co/64PxBSR7wk
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCI366WAAAcd6C.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: Ultra-Realistic - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCI36NW0AEE9zX.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: Ultra-Realistic - Image 2">
+</div>
+
+#### 📌 Details
+
+- **Author:** [lovimg_com](https://x.com/lovimg_com)
+- **Source:** [Twitter Post](https://x.com/lovimg_com/status/2071806335776092226)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15096&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 32: Created With Gpt Image 2 🎨 Prompt: Use
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Created with GPT Image 2
+
+🎨 Prompt:
+Use the uploaded photo as the ONLY facial reference.
+
+#### 📝 Prompt
+
+```
+Use the uploaded photo as the ONLY facial reference. Preserve the exact facial identity with zero beautification or identity drift.
+
+Create a hyper-realistic luxury fashion editorial chest-up p…
+
+Created with @lovimg_com https://t.co/iCx1P05SQY
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCIwVWWgAAkPPU.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: Use - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [lovimg_com](https://x.com/lovimg_com)
+- **Source:** [Twitter Post](https://x.com/lovimg_com/status/2071806203861058021)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15097&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 33: Created With Gpt Image 2 🎨 Prompt: Use
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Created with GPT Image 2
+
+🎨 Prompt:
+Use the uploaded portrait as the strict identity reference for the face, facial features, skin tone, hairstyle, age, and overall vibe.
+
+#### 📝 Prompt
+
+```
+Use the uploaded portrait as the strict identity reference for the face, facial features, skin tone, hairstyle, age, and overall vibe.
+Create a realistic, high-quality humorous portrait of the …
+
+Created with @lovimg_com https://t.co/7H2jHGTWC5
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCIc4xWQAAO_1L.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: Use - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [lovimg_com](https://x.com/lovimg_com)
+- **Source:** [Twitter Post](https://x.com/lovimg_com/status/2071805871928098970)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15098&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 34: Created With Gpt Image 2 🎨 Prompt: Transform
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Created with GPT Image 2
+
+🎨 Prompt:
+Transform the attached photo into a cute pastel paper-cut illustration while preserving the exact faces, hairstyles, expressions, pose, clothing, and composition.
+
+#### 📝 Prompt
+
+```
+Transform the attached photo into a cute pastel paper-cut illustration while preserving the exact faces, hairstyles, expressions, pose, clothing, and composition. Place a small copy of the orig…
+
+Created with @lovimg_com https://t.co/WBVaoF8jbq
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCIFwzWUAAWDjP.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: Transform - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCIFwuWsAAQoG2.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: Transform - Image 2">
+</div>
+
+#### 📌 Details
+
+- **Author:** [lovimg_com](https://x.com/lovimg_com)
+- **Source:** [Twitter Post](https://x.com/lovimg_com/status/2071805474224107980)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15099&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 35: Workflow: Gpt Image 2 → Storyboard Seedance 2.0
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Workflow:
+
+GPT Image 2 → Storyboard
+
+Seedance 2.0 → Animation
+
+This anime cooking video was created from a single storyboard and one animation prompt.
+
+#### 📝 Prompt
+
+```
+Workflow:
+
+GPT Image 2 → Storyboard
+
+Seedance 2.0 → Animation
+
+This anime cooking video was created from a single storyboard and one animation prompt.
+
+Built on GPTProto.
+
+🔗
+```
+
+#### 📌 Details
+
+- **Author:** [GPTProto Official](https://x.com/gptproto)
+- **Source:** [Twitter Post](https://x.com/gptproto/status/2071804943506473101)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15100&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 36: Gpt Image 2 On Chatgpt Prompt: Create A
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT Image 2 on ChatGPT
+
+Prompt:
+
+Create a cinematic lifestyle portrait of a stylish young man sitting casually on the edge of a modern concrete rooftop during golden hour.
+
+#### 📝 Prompt
+
+```
+Create a cinematic lifestyle portrait of a stylish young man sitting casually on the edge of a modern concrete rooftop during golden hour. The camera is positioned at a low angle, emphasizing the expansive sky while making the subject appear https://t.co/A3pkLEBkKS
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCHMK3XIAA2mWF.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Shore Lyn](https://x.com/Shorelyn_)
+- **Source:** [Twitter Post](https://x.com/Shorelyn_/status/2071804569299107885)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15101&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 37: This Teriyaki Chicken Donburi Looks Way Too Satisfying
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+This teriyaki chicken donburi looks way too satisfying...
+
+#### 📝 Prompt
+
+```
+This teriyaki chicken donburi looks way too satisfying... 🤤🍚
+
+Made with GPT Image 2 + Seedance 2.0.
+
+Storyboard → Anime cooking animation.
+
+Prompt below 👇
+
+Built on GPTProto.
+```
+
+#### 📌 Details
+
+- **Author:** [GPTProto Official](https://x.com/gptproto)
+- **Source:** [Twitter Post](https://x.com/gptproto/status/2071804378135372037)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15102&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 38: Holyyy, Gpt Image 2 On Chatgpt Nailed This
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+holyyy, GPT Image 2 on ChatGPT nailed this quiet Japanese film aesthetic 🤯
+
+prompt:
+
+Full prompt: 
+
+35mm analog film photo, soft Japanese minimalist aesthetic, airy and slightly overexposed, gentle di
+
+#### 📝 Prompt
+
+```
+Full prompt: https://t.co/Bqv7oNKpZU
+
+35mm analog film photo, soft Japanese minimalist aesthetic, airy and slightly overexposed, gentle diffused natural light from a window with white sheer https://t.co/2yQ56Q2bvf
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCFz4WW0AA8D2r.jpg" width="600" alt="Holyyy, Gpt Image 2 On Chatgpt Nailed This - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [PromptLab](https://x.com/iamaiistudio)
+- **Source:** [Twitter Post](https://x.com/iamaiistudio/status/2071803126857048198)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15103&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 39: Gpt Image 2 On Chatgpt Prompt: Create A
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT Image 2 on ChatGPT
+
+Prompt:
+Create a minimalist black and white luxury fashion editorial portrait featuring a handsome young man in a professional photography studio.
+
+#### 📝 Prompt
+
+```
+Create a minimalist black and white luxury fashion editorial portrait featuring a handsome young man in a professional photography studio. He stands in a relaxed three quarter pose with his body angled slightly to the right while turning his head https://t.co/ckjQn5H3OU
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCFtRuW4AAosVz.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCFutOX0AAfsH3.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 2">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Harboris](https://x.com/harboriis)
+- **Source:** [Twitter Post](https://x.com/harboriis/status/2071802903271182836)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15104&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 40: Some Trips Aren'T About Checking Places Off A
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Some trips aren't about checking places off a list.
+
+#### 📝 Prompt
+
+```
+Some trips aren't about checking places off a list.
+
+They're about slowing down.
+
+Watching the sunrise.
+Feeling the ocean breeze.
+Laughing over the smallest moments.
+Bali always knows how to make ordinary days feel unforgettable.
+Created with GPT Image 2 + Seedance 2.0
+
+Prompt
+```
+
+#### 📌 Details
+
+- **Author:** [By](https://x.com/rhodezio_ai)
+- **Source:** [Twitter Post](https://x.com/rhodezio_ai/status/2071797937504698777)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15105&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 41: Just A Girl With A Sparkle Obsession.💗🌷✨ Created
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Just a girl with a sparkle obsession.💗🌷✨
+
+Created with GPT image 2 on 
+
+PROMPT:
+
+1:
+Coquette aesthetic, a golden croissant covered in sparkling gold glitter, wrapped with a glossy pink glitter ribbon 
+
+#### 📝 Prompt
+
+```
+1:
+Coquette aesthetic, a golden croissant covered in sparkling gold glitter, wrapped with a glossy pink glitter ribbon and a big bow, solid pink background, studio lighting, https://t.co/N5hEJ8mvSb
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCBGEoaUAAwuYK.jpg" width="600" alt="Just A Girl With A Sparkle Obsession.💗🌷✨ Created - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCBHhbagAE8xmw.jpg" width="600" alt="Just A Girl With A Sparkle Obsession.💗🌷✨ Created - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCBKBzbIAAJCdA.jpg" width="600" alt="Just A Girl With A Sparkle Obsession.💗🌷✨ Created - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCBLN9aUAAIKlP.jpg" width="600" alt="Just A Girl With A Sparkle Obsession.💗🌷✨ Created - Image 4">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Soulful Ai](https://x.com/soulful__ai)
+- **Source:** [Twitter Post](https://x.com/soulful__ai/status/2071797871515697356)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15106&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 42: Step 1: Create A Reference Image With Gpt
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Step 1: Create a reference image with GPT Image 2 in HitPaw FotorPea: 
+
+Prompt:
+Ultra realistic cinematic 4DX theater scene, wide angle shot from inside a dark cinema hall, audience seated in rows hol
+
+#### 📝 Prompt
+
+```
+Ultra realistic cinematic 4DX theater scene, wide angle shot from inside a dark cinema hall, audience seated in rows holding up smartphones filming.
+
+A massive IMAX / 4DX curved https://t.co/BydhmTLxYP
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMB_2X0aYAA5jRJ.jpg" width="600" alt="Step 1: Create A Reference Image With Gpt - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [HitPaw](https://x.com/HitPawofficial)
+- **Source:** [Twitter Post](https://x.com/HitPawofficial/status/2071796417413460471)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15107&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 43: This 4Dx Cinema Creation Workflow Is Next Level!
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+This 4DX cinema creation workflow is next level!
+
+#### 📝 Prompt
+
+```
+This 4DX cinema creation workflow is next level! 🤯
+
+Created with GPT Image 2 + Seedance 2.0 on @HitPawofficial
+
+Prompt below:⤵️
+```
+
+#### 📌 Details
+
+- **Author:** [HitPaw](https://x.com/HitPawofficial)
+- **Source:** [Twitter Post](https://x.com/HitPawofficial/status/2071796259153903851)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15108&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 44: Gpt Image 2 On Chatgpt Prompt: Transform The
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Gpt image 2 on chatgpt 
+
+Prompt:
+
+Transform the uploaded photo into a highly detailed portrait in the style of authentic 1990s Japanese anime.
+
+#### 📝 Prompt
+
+```
+Transform the uploaded photo into a highly detailed portrait in the style of authentic 1990s Japanese anime. Preserve the person's recognizable facial features, hairstyle, expression, and overall identity, but reinterpret them as if they were a https://t.co/DVIrCmNhtU
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMB9JirbYAANvq4.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Transform The - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMB9Kijb0AA2x85.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Transform The - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMB9LWZbAAAivp0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Transform The - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMB9MHJaAAAB3wi.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Transform The - Image 4">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Nexora](https://x.com/frametheory058)
+- **Source:** [Twitter Post](https://x.com/frametheory058/status/2071793487419527557)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15109&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 45: It'S Obvious They'Re A Tough Person You Don'T
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+It's obvious they're a tough person you don't want to mess with.📷
+
+GPT- image 2 prompt 👇
+
+A cinematic 35mm photograph of a stunningly beautiful young East Asian woman walking straight toward the camer
+
+#### 📝 Prompt
+
+```
+It's obvious they're a tough person you don't want to mess with.📷
+
+GPT- image 2 prompt 👇
+
+A cinematic 35mm photograph of a stunningly beautiful young East Asian woman walking straight toward the camera through a rainy city crosswalk, shot from slightly above eye level. She is
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMB8YZcWQAAc4tK.jpg" width="600" alt="It'S Obvious They'Re A Tough Person You Don'T - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMB8YZeXMAAgSQ2.jpg" width="600" alt="It'S Obvious They'Re A Tough Person You Don'T - Image 2">
+</div>
+
+#### 📌 Details
+
+- **Author:** [John](https://x.com/johnAGI168)
+- **Source:** [Twitter Post](https://x.com/johnAGI168/status/2071792635446960147)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15110&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 46: The Honest Answer Is That Gpt Image 2
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+the honest answer is that gpt image 2 can only do so much with prompt engineering actual innovation happens when you start questioning what makes something 'ultra-realistic' in the first place
+
+#### 📝 Prompt
+
+```
+@Zarnab_with_Ai the honest answer is that gpt image 2 can only do so much with prompt engineering actual innovation happens when you start questioning what makes something 'ultra-realistic' in the first place
+```
+
+#### 📌 Details
+
+- **Author:** [Adel Bucetta](https://x.com/adelbucetta)
+- **Source:** [Twitter Post](https://x.com/adelbucetta/status/2071792531373985863)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15111&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 47: Can Ai Create A Hollywood-Quality Storyboard From Just
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Can AI create a Hollywood-quality storyboard from just one prompt?
+
+#### 📝 Prompt
+
+```
+Can AI create a Hollywood-quality storyboard from just one prompt? 
+
+This entire cinematic storyboard, from the seamless bridge shot to the final battle frame, was created with GPT Image 2 + Seedance 2.0 on @TapNow_AI 
+
+The consistency in character design, camera angles,
+```
+
+#### 📌 Details
+
+- **Author:** [Shami](https://x.com/ShamiWeb3)
+- **Source:** [Twitter Post](https://x.com/ShamiWeb3/status/2071787029785117053)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15112&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 48: Soft Gaze. Strong Presence. 🌼 Made With Gpt
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Soft gaze.
+
+#### 📝 Prompt
+
+```
+Wide flat vector illustration poster, woman with floral crown glancing back over shoulder, red blazer and white top, full layered pink-red background composition with framed inset rectangle, generous https://t.co/luJOOusM3j
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMB2vKKbEAAaZ-4.jpg" width="600" alt="Soft Gaze. Strong Presence. 🌼 Made With Gpt - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMB2v5tbgAAXeiJ.jpg" width="600" alt="Soft Gaze. Strong Presence. 🌼 Made With Gpt - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMB2wmMaYAApOoX.jpg" width="600" alt="Soft Gaze. Strong Presence. 🌼 Made With Gpt - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMB2xTobgAEe0zC.jpg" width="600" alt="Soft Gaze. Strong Presence. 🌼 Made With Gpt - Image 4">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Shahid Wani](https://x.com/meng_dagg695)
+- **Source:** [Twitter Post](https://x.com/meng_dagg695/status/2071786427818598471)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15113&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 49: Playing The Game In Style. Gpt Image 2
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Playing the game in style.
+
+#### 📝 Prompt
+
+```
+Create a photorealistic luxury sports fashion editorial using the uploaded person as the exact identity. Dress the subject in a sophisticated camel-toned ribbed knit long-sleeve polo with matching tailored trousers, white crew so https://t.co/4oLOHKcaTL
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMB1aZhboAAaMBG.jpg" width="600" alt="Playing The Game In Style. Gpt Image 2 - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [FaKHaR ThInD](https://x.com/fakhar27695)
+- **Source:** [Twitter Post](https://x.com/fakhar27695/status/2071784935677927483)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15114&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 50: Gpt Image 2 On Chatgpt Prompt A Striking
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT IMAGE 2 on CHATGPT 
+
+Prompt 
+
+A striking piece of hard-edge modern art on matte archival paper, with visible screen-printing layers and slight ink misalignment.
+
+#### 📝 Prompt
+
+```
+GPT IMAGE 2 on CHATGPT 
+
+Prompt 
+
+A striking piece of hard-edge modern art on matte archival paper, with visible screen-printing layers and slight ink misalignment. A young East Asian woman is captured in a sharp, three-quarter profile. Her facial features are rendered with
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMB0fJtbIAAyLwa.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt A Striking - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMB0fOAakAAgpBM.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt A Striking - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMB0fYfa4AEsTAm.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt A Striking - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMB0faQbMAAxOtL.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt A Striking - Image 4">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Anissa](https://x.com/SimplyAnnisa)
+- **Source:** [Twitter Post](https://x.com/SimplyAnnisa/status/2071783914595897555)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15115&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 51: Made With Gpt Image.2 On Chatgpt Prompt 👇
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Made with GPT image.2 on chatgpt 
+Prompt 👇 
+Ultra-realistic cinematic golden-hour portrait of an adorable 3-year-old toddler girl with long, voluminous curly dark brown hair tied in a high ponytail, f
+
+#### 📝 Prompt
+
+```
+Made with GPT image.2 on chatgpt 
+Prompt 👇 
+Ultra-realistic cinematic golden-hour portrait of an adorable 3-year-old toddler girl with long, voluminous curly dark brown hair tied in a high ponytail, fair glowing skin, expressive brown eyes, and a confident, stylish expression.
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMBy1vpaMAAJyQD.jpg" width="600" alt="Made With Gpt Image.2 On Chatgpt Prompt 👇 - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
+- **Source:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2071782109501620541)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15116&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 52: The Girl And The Lighthouse Created This Using
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+The Girl and the Lighthouse 
+
+Created this using GPT image 2 &amp; Seedance 2.0 on 
+
+Prompt :- Create a single vertical anime animation development board for an original emotional short film titled "T
+
+#### 📝 Prompt
+
+```
+- Create a single vertical anime animation development board for an original emotional short film titled "The Girl and the Lighthouse". The output must be ONE combined image https://t.co/c0fJcnt2Aj
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMByKd3bUAA1Na-.jpg" width="600" alt="The Girl And The Lighthouse Created This Using - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [𝐌](https://x.com/Strength04_X)
+- **Source:** [Twitter Post](https://x.com/Strength04_X/status/2071781376064659825)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15117&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 53: Gpt Image 2 On Chatgpt Prompt: Create A
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT Image 2 On ChatGPT 
+
+Prompt:
+
+Create a charming editorial travel illustration of {DESTINATION} in a simple hand-drawn doodled style, as if sketched by hand with a black felt-tip marker in a travel
+
+#### 📝 Prompt
+
+```
+Create a charming editorial travel illustration of {DESTINATION} in a simple hand-drawn doodled style, as if sketched by hand with a black felt-tip marker in a travel notebook. The illustration should feel personal, spontaneous, and imperfect https://t.co/PSWsMBbXW6
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMBwEzpaUAArohL.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMBwEzkaEAAqsSg.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMBwEzpaQAAAi0Z.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMBwEzqbAAAct0n.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 4">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Sairah](https://x.com/Sairah_0)
+- **Source:** [Twitter Post](https://x.com/Sairah_0/status/2071779087396606433)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15118&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 54: Generated With Gpt Image2 On Chat Gpt Prompt
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Generated with GPT image2 on chat gpt
+
+Prompt ⤵️
+
+Ultra-realistic full-body outdoor portrait of a young woman sitting on green grass in a sunlit park, keeping the same facial features, soft glowing sk
+
+#### 📝 Prompt
+
+```
+Generated with GPT image2 on chat gpt
+
+Prompt ⤵️
+
+Ultra-realistic full-body outdoor portrait of a young woman sitting on green grass in a sunlit park, keeping the same facial features, soft glowing skin, natural blush, almond-shaped brown eyes, straight delicate nose, soft pink
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMBuhu2bcAEfF1v.jpg" width="600" alt="Generated With Gpt Image2 On Chat Gpt Prompt - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [angelina](https://x.com/angelina_015)
+- **Source:** [Twitter Post](https://x.com/angelina_015/status/2071777366679097621)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15119&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 55: Holyyy, Gpt Image 2 On Chatgpt Just Nailed
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+holyyy, GPT Image 2 on ChatGPT just nailed this GQ Style cover energy 🔥
+
+Full prompt: 
+
+prompt:
+
+Cinematic GQ Style magazine cover — male model with a dark beard and messy curly dark hair, leaning aga
+
+#### 📝 Prompt
+
+```
+https://t.co/O7XaEWCL3K
+
+prompt:
+
+Cinematic GQ Style magazine cover — male model with a dark beard and messy curly dark hair, leaning against a vintage 1960s silver convertible on a misty, https://t.co/8t8SuXL2MR
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMBqQbcbwAAtfdj.jpg" width="600" alt="Holyyy, Gpt Image 2 On Chatgpt Just Nailed - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [PromptLab](https://x.com/iamaiistudio)
+- **Source:** [Twitter Post](https://x.com/iamaiistudio/status/2071772854908326260)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15120&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 56: Created With Gpt Image 2 On Chatgpt Prompt
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Created with Gpt image 2 on ChatGPT 
+Prompt ⤵️
+
+#### 📝 Prompt
+
+```
+Created with Gpt image 2 on ChatGPT 
+Prompt ⤵️
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMBpQ1obAAAusdI.jpg" width="600" alt="Created With Gpt Image 2 On Chatgpt Prompt - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [ORHAN](https://x.com/OrhanGhazi65942)
+- **Source:** [Twitter Post](https://x.com/OrhanGhazi65942/status/2071771585028219196)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15121&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 57: Gpt Image 2 Prompt Amazing Cute Baby In
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT image 2 
+
+Prompt 
+Amazing cute baby in small scoty wearing helmet and background peaceful.
+
+#### 📝 Prompt
+
+```
+GPT image 2 
+
+Prompt 
+Amazing cute baby in small scoty wearing helmet and background peaceful.
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMBoJ4rbsAAxMJg.jpg" width="600" alt="Gpt Image 2 Prompt Amazing Cute Baby In - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMBoJ2YaoAA4Jl5.jpg" width="600" alt="Gpt Image 2 Prompt Amazing Cute Baby In - Image 2">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Maeve](https://x.com/Maevehere1)
+- **Source:** [Twitter Post](https://x.com/Maevehere1/status/2071770362241773599)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15122&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 58: Created With Gpt Image 2 On Chat Gpt
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Created with GPT image 2 on chat gpt 
+
+Prompt:
+Prompt : High-fashion magazine cover design, torn-paper collage effect, young East Asian woman with long black hair, top layer shows her with wind-blown 
+
+#### 📝 Prompt
+
+```
+Prompt : High-fashion magazine cover design, torn-paper collage effect, young East Asian woman with long black hair, top layer shows her with wind-blown hair wearing denim jacket over white top against solid deep blue background, https://t.co/PoJoglEv0V
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMBefDBb0AAX5_a.jpg" width="600" alt="Created With Gpt Image 2 On Chat Gpt - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Aiza](https://x.com/AizaAi12)
+- **Source:** [Twitter Post](https://x.com/AizaAi12/status/2071759739789406209)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15123&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 59: Gpt Image 2 On Chatgpt ✨️ Prompt ⬇
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT Image 2 on ChatGPT ✨️ 
+
+PROMPT ⬇
+
+[Reference Image]
+Ultra-realistic luxury fashion brand campaign magazine cover featuring an elegant Korean woman in a sharp tailored cream pantsuit, holding up an
+
+#### 📝 Prompt
+
+```
+GPT Image 2 on ChatGPT ✨️ 
+
+PROMPT ⬇
+
+[Reference Image]
+Ultra-realistic luxury fashion brand campaign magazine cover featuring an elegant Korean woman in a sharp tailored cream pantsuit, holding up an exquisite structured quilted leather luxury handbag with gold chain strap at
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_m2oTXwAAAzyJ.jpg" width="600" alt="Gpt Image 2 On Chatgpt ✨️ Prompt ⬇ - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Zephyra Leigh](https://x.com/ZephyraLeigh)
+- **Source:** [Twitter Post](https://x.com/ZephyraLeigh/status/2071759265623142523)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15124&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 60: Gpt Image 2 Made On Grok Prompt:👇
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT Image 2 Made on Grok
+Prompt:👇
+
+#### 📝 Prompt
+
+```
+👇 https://t.co/fmY3zqltGC
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMBaodTaoAE3pgr.jpg" width="600" alt="Gpt Image 2 Made On Grok Prompt:👇 - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Monami](https://x.com/monami_ai01)
+- **Source:** [Twitter Post](https://x.com/monami_ai01/status/2071755483577491625)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15125&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 61: For Comparison, For The Same Prompt And System
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+For comparison, for the same prompt and system prompt, places by
+
+GPT 5.5
+Gemini 3.1 Pro
+Grok 4.3
+Sonnet 3.7
+
+respectively, look (when illustrated by the same GPT Image 2) like this:
+
+#### 📝 Prompt
+
+```
+For comparison, for the same prompt and system prompt, places by
+
+GPT 5.5
+Gemini 3.1 Pro
+Grok 4.3
+Sonnet 3.7
+
+respectively, look (when illustrated by the same GPT Image 2) like this:
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMBUFjNacAAfd3G.jpg" width="600" alt="For Comparison, For The Same Prompt And System - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMBUU6rawAAhXJ1.jpg" width="600" alt="For Comparison, For The Same Prompt And System - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMBUmVCbUAA_mmw.jpg" width="600" alt="For Comparison, For The Same Prompt And System - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMBU21MbgAAL3po.jpg" width="600" alt="For Comparison, For The Same Prompt And System - Image 4">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Lari Island](https://x.com/Lari_island)
+- **Source:** [Twitter Post](https://x.com/Lari_island/status/2071749601909182632)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15126&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 62: 🧠Model: Gpt-Image-2 📷Prompt: A Radiant Elven Sorceress With
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+🧠Model: gpt-image-2
+📷Prompt: A radiant elven sorceress with moonlit silver hair braided with glowing runes, piercing emerald eyes, and ornate star-forged armor etched with celestial motifs stands bene
+
+#### 📝 Prompt
+
+```
+A radiant elven sorceress with moonlit silver hair braided with glowing runes, piercing emerald eyes, and ornate star-forged armor etched with celestial motifs stands beneat... See alt text for more
+#aiart https://t.co/1LlKkONZFF
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMBVBFEWcAE_571.jpg" width="600" alt="🧠Model: Gpt-Image-2 📷Prompt: A Radiant Elven Sorceress With - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Yeti Images](https://x.com/Yeti_Images)
+- **Source:** [Twitter Post](https://x.com/Yeti_Images/status/2071749307720417683)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15127&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 63: I Don'T Know Uncle Dave ... I Used
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+I don't know Uncle Dave ...
+
+#### 📝 Prompt
+
+```
+@deebeeeff @higgsfield_ai I don't know Uncle Dave ...
+I used your prompt exactly as written, and fed it into the GPT-image-2 model in PicLumen.
+I think it turned out okay.
+Sometimes redundancy helps ??
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMBSLLUXoAAN0kN.jpg" width="600" alt="I Don'T Know Uncle Dave ... I Used - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [RealJerryR](https://x.com/RealJerryR1)
+- **Source:** [Twitter Post](https://x.com/RealJerryR1/status/2071746993299325177)
+- **Published:** June 30, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15128&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 64: Yooo Gpt Image 2 On Chatgpt Just Cooked
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+yooo GPT Image 2 on ChatGPT just cooked with this neon energy drink shot, the electric sparks and frozen citrus are absolutely wild 🤯
+
+prompt:
+
+Full prompt: 
+
+Ultra-cinematic product photography of a 
+
+#### 📝 Prompt
+
+```
+Full prompt: https://t.co/Q0Sz2dAYgO
+
+Ultra-cinematic product photography of a neon-green energy drink can labeled "VOLT RUSH", tilted https://t.co/p8FjmUCjse
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMBOxj-aUAAOPXO.jpg" width="600" alt="Yooo Gpt Image 2 On Chatgpt Just Cooked - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMBOxtGaMAE9ikn.jpg" width="600" alt="Yooo Gpt Image 2 On Chatgpt Just Cooked - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMBOxtNaMAAqg4u.jpg" width="600" alt="Yooo Gpt Image 2 On Chatgpt Just Cooked - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMBOxtGaMAAE7S2.jpg" width="600" alt="Yooo Gpt Image 2 On Chatgpt Just Cooked - Image 4">
+</div>
+
+#### 📌 Details
+
+- **Author:** [PromptLab](https://x.com/iamaiistudio)
+- **Source:** [Twitter Post](https://x.com/iamaiistudio/status/2071742565339320451)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15129&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 65: Dm Sent With The Prompt In It. I
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+DM sent with the prompt in it.
+
+#### 📝 Prompt
+
+```
+@JillyKins777 DM sent with the prompt in it. I used the GPT-Image-2 model in PicLumen.
+```
+
+#### 📌 Details
+
+- **Author:** [RealJerryR](https://x.com/RealJerryR1)
+- **Source:** [Twitter Post](https://x.com/RealJerryR1/status/2071721555571191935)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15130&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 66: Holyyy, Gpt Image 2 On Chatgpt Just Cooked
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+holyyy, GPT Image 2 on ChatGPT just cooked this cyberpunk editorial portrait and i cannot look away 🤯
+
+Full prompt: 
+
+prompt:
+
+Photorealistic sci-fi portrait, young woman in left-facing side profile, 
+
+#### 📝 Prompt
+
+```
+https://t.co/kISNBtuAVn
+
+prompt:
+
+Photorealistic sci-fi portrait, young woman in left-facing side profile, dressed in a mirror-finish chrome-blue jacket and a https://t.co/b7Rk0WcKby
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMAzWwqbAAAkvrM.jpg" width="600" alt="Holyyy, Gpt Image 2 On Chatgpt Just Cooked - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [PromptLab](https://x.com/iamaiistudio)
+- **Source:** [Twitter Post](https://x.com/iamaiistudio/status/2071712457262080034)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15131&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 67: Ai Softwares Are Not There Yet You Have
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Ai softwares are not there yet
+
+you have to prompt and edit clips using multiple ai tools
+
+Its a whole process you’re gonna have to master or outsource 
+
+-use GPT image 2 for images
+- kling 3 or seeda
+
+#### 📝 Prompt
+
+```
+@aruvinchan Ai softwares are not there yet
+
+you have to prompt and edit clips using multiple ai tools
+
+Its a whole process you’re gonna have to master or outsource 
+
+-use GPT image 2 for images
+- kling 3 or seedance 2 for video
+- capcut for editing 
+- Claude for planning and prompting
+```
+
+#### 📌 Details
+
+- **Author:** [Lad](https://x.com/ladprofit)
+- **Source:** [Twitter Post](https://x.com/ladprofit/status/2071688750166684125)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15132&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 68: Turn Yourself Into A Fashion Caricature Sketch With
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Turn yourself into a fashion caricature sketch with GPT Image 2 in Firefly Boards for free 
+
+Share what you got 
+
+prompt 👇
+
+#### 📝 Prompt
+
+```
+Turn yourself into a fashion caricature sketch with GPT Image 2 in Firefly Boards for free 
+
+Share what you got 
+
+prompt 👇
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMAc_HfXMAAaFA-.jpg" width="600" alt="Turn Yourself Into A Fashion Caricature Sketch With - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Kris Kashtanova](https://x.com/icreatelife)
+- **Source:** [Twitter Post](https://x.com/icreatelife/status/2071687703859454317)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15133&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 69: Holyyy, Gpt Image 2 On Chatgpt Just Cooked
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+holyyy, GPT Image 2 on ChatGPT just cooked with this Y2K Harajuku badge system, every brand gets its own DNA 🔥
+
+prompt:
+
+Full prompt: 
+
+[BRAND NAME]
+
+You are a senior vector designer specializing in Y
+
+#### 📝 Prompt
+
+```
+Full prompt: https://t.co/zYq11zTJaj
+
+[BRAND NAME]
+
+You are a senior vector designer specializing in Y2K Harajuku badge art. Your world: Tokyo bootleg https://t.co/wFvvRb76QL
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMAYhWtbUAAhQLy.jpg" width="600" alt="Holyyy, Gpt Image 2 On Chatgpt Just Cooked - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMAYhWyaIAAVuXV.jpg" width="600" alt="Holyyy, Gpt Image 2 On Chatgpt Just Cooked - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMAYhW1aAAAVfTO.jpg" width="600" alt="Holyyy, Gpt Image 2 On Chatgpt Just Cooked - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMAYhW3aMAE3Swu.jpg" width="600" alt="Holyyy, Gpt Image 2 On Chatgpt Just Cooked - Image 4">
+</div>
+
+#### 📌 Details
+
+- **Author:** [PromptLab](https://x.com/iamaiistudio)
+- **Source:** [Twitter Post](https://x.com/iamaiistudio/status/2071683274725028140)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15134&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 70: Testing Seedance 2.0 Mini With Only One Image
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Testing seedance 2.0 mini with only one image reference.
+
+#### 📝 Prompt
+
+```
+Testing seedance 2.0 mini with only one image reference.
+
+Definitely some hallucinations but can be used as a cheap way to try out prompt variations for a seedance 2.0 generation.
+
+Image created in Midjourney and finished with GPT Image 2.
+
+Animated in @kinovi_ai
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMATRhoboAAYTmU.jpg" width="600" alt="Testing Seedance 2.0 Mini With Only One Image - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Aiden Vu](https://x.com/byaiden_vu)
+- **Source:** [Twitter Post](https://x.com/byaiden_vu/status/2071677871702372545)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15135&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 71: Gpt-Image-2 Is Really Good At Image Gen In
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+gpt-image-2 is really good at image gen in my opinion but with a better prompt following
+
+#### 📝 Prompt
+
+```
+@thebitstack @SeHozaifa gpt-image-2 is really good at image gen in my opinion but with a better prompt following
+```
+
+#### 📌 Details
+
+- **Author:** [Yan Keto](https://x.com/Yan44300)
+- **Source:** [Twitter Post](https://x.com/Yan44300/status/2071674213715292534)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15136&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 72: Gpt Image 2 Prompt: Exploded Identity Ads Turn
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT IMAGE 2 Prompt: Exploded Identity Ads
+
+Turn any product into a premium exploded-view campaign where the brand DNA breaks apart into materials, parts, ingredients, and motion.
+
+#### 📝 Prompt
+
+```
+Exploded Identity Ads
+
+Turn any product into a premium exploded-view campaign where the brand DNA breaks apart into materials, parts, ingredients, and motion.
+
+One product. Every detail exposed.
+
+Prompt in next comment ⬇️ https://t.co/p3tzgWsDJE
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMAQjEXWsAAGJFb.jpg" width="600" alt="Gpt Image 2 Prompt: Exploded Identity Ads Turn - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMAQjEeWYAAI02c.jpg" width="600" alt="Gpt Image 2 Prompt: Exploded Identity Ads Turn - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMAQjEXW4AAhofP.jpg" width="600" alt="Gpt Image 2 Prompt: Exploded Identity Ads Turn - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMAQjEfXoAEHYdM.jpg" width="600" alt="Gpt Image 2 Prompt: Exploded Identity Ads Turn - Image 4">
+</div>
+
+#### 📌 Details
+
+- **Author:** [AZIZ | AI 🇸🇦](https://x.com/aziz4ai)
+- **Source:** [Twitter Post](https://x.com/aziz4ai/status/2071674030998933562)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15137&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 73: Bleach Has Always Been One Of My Favorites
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Bleach has always been one of my favorites.
+
+#### 📝 Prompt
+
+```
+Bleach has always been one of my favorites. It has so many rich characters. Here is a prompt to visualize it. This was done with GPT Image 2. 
+
+Do this for Bleach: function panel(AA){  &lt;instruction&gt; Input A is a Famous Comic / Manga / Graphic Novel / Illustrated Series.  Analyze:
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HLr9Fl-WgAAigfm.jpg" width="600" alt="Bleach Has Always Been One Of My Favorites - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Gadgetify](https://x.com/Gdgtify)
+- **Source:** [Twitter Post](https://x.com/Gdgtify/status/2071664748547199073)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15138&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 74: Gpt Image 2 On Chatgpt Prompt: Cinematic Middle
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT image 2 on chatgpt
+
+Prompt:
+
+Cinematic middle shot of a Japanese teenage girl in tennis uniform, captured candidly mid-swing during a tennis match, soft sunlight filtering through trees, warm tone
+
+#### 📝 Prompt
+
+```
+Cinematic middle shot of a Japanese teenage girl in tennis uniform, captured candidly mid-swing during a tennis match, soft sunlight filtering through trees, warm tones, 90s Japanese film aesthetic, gentle film grain, wind moving her hair, dynamic https://t.co/5hPIqFYs9h
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMAD4XGa8AAdfgR.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Cinematic Middle - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMAD4XNaUAABxYc.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Cinematic Middle - Image 2">
+</div>
+
+#### 📌 Details
+
+- **Author:** [simeon-sanai](https://x.com/Naiknelofar788)
+- **Source:** [Twitter Post](https://x.com/Naiknelofar788/status/2071660103611355555)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15139&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 75: Holyyy, Gpt Image 2 On Chatgpt Absolutely Cooked
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+holyyy, GPT Image 2 on ChatGPT absolutely cooked with this late-night convenience store portrait 🔥
+
+Full prompt: 
+
+prompt:
+
+35mm film photography, late-night convenience store setting, harsh fluoresce
+
+#### 📝 Prompt
+
+```
+https://t.co/YnugP3bTtP
+
+prompt:
+
+35mm film photography, late-night convenience store setting, harsh fluorescent interior light mixed with pink and blue neon from https://t.co/cWNVifDF2v
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_8dI-agAElnBB.jpg" width="600" alt="Holyyy, Gpt Image 2 On Chatgpt Absolutely Cooked - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [PromptLab](https://x.com/iamaiistudio)
+- **Source:** [Twitter Post](https://x.com/iamaiistudio/status/2071652168550252734)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15140&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 76: Watercolor Urban Sketch Poster Illustration 🌊 Gpt Image
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Watercolor urban sketch poster illustration 🌊
+
+GPT Image 2 on ChatGPT 
+
+Prompt:
+Create a 3:4 vertical watercolor urban sketch travel poster on textured handmade watercolor paper.
+
+#### 📝 Prompt
+
+```
+Create a 3:4 vertical watercolor urban sketch travel poster on textured handmade watercolor paper.
+
+City input:
+[CITY NAME]
+
+Create a romantic everyday scene reflecting the real architecture, https://t.co/heNiueIOhu
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_07dubIAAUNvo.jpg" width="600" alt="Watercolor Urban Sketch Poster Illustration 🌊 Gpt Image - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_09AcaYAAgTJT.jpg" width="600" alt="Watercolor Urban Sketch Poster Illustration 🌊 Gpt Image - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_092raMAA7Mjc.jpg" width="600" alt="Watercolor Urban Sketch Poster Illustration 🌊 Gpt Image - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_0-o_bkAAlZQz.jpg" width="600" alt="Watercolor Urban Sketch Poster Illustration 🌊 Gpt Image - Image 4">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Saul Goodman](https://x.com/Goodmanprotocol)
+- **Source:** [Twitter Post](https://x.com/Goodmanprotocol/status/2071643725030457469)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15141&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 77: World Cup Poster Design With Gpt Image 2
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+World Cup poster design with GPT Image 2
+
+Who will win?
+
+#### 📝 Prompt
+
+```
+A dynamic and stylish poster for the football team [TEAM NAME], in bold [TEAM COLOR PALETTE], black, and white colors. The central character, [MAIN PLAYER NAME], poses confidently [MAIN PLAYER https://t.co/Bx25C9bhEs
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_0O42WcAA5ejF.jpg" width="600" alt="World Cup Poster Design With Gpt Image 2 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_0P84WAAAR7xC.jpg" width="600" alt="World Cup Poster Design With Gpt Image 2 - Image 2">
+</div>
+
+#### 📌 Details
+
+- **Author:** [ΛRMIN](https://x.com/Arminn_Ai)
+- **Source:** [Twitter Post](https://x.com/Arminn_Ai/status/2071642926015291703)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15142&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 78: Walk On Water Towards The Sun Model: Gpt
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Walk on water towards the sun
+
+model: GPT Image 2
+Prompt in ALT⤵️
+
+#### 📝 Prompt
+
+```
+Walk on water towards the sun
+
+model: GPT Image 2
+Prompt in ALT⤵️
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_v69RXgAAm1Hj.jpg" width="600" alt="Walk On Water Towards The Sun Model: Gpt - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_v_2uWkAAxTnM.jpg" width="600" alt="Walk On Water Towards The Sun Model: Gpt - Image 2">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Viki](https://x.com/churvikv)
+- **Source:** [Twitter Post](https://x.com/churvikv/status/2071638541864452223)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15143&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 79: Take Your Pick, Same Prompt, 4 Different Models
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Take your pick, same prompt, 4 different models...
+
+#### 📝 Prompt
+
+```
+Take your pick, same prompt, 4 different models...
+
+Grok Imagine Quality
+ChatGPT 5.5
+Nano Banana 2
+GPT Image 2
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_p5p6XkAAum22.jpg" width="600" alt="Take Your Pick, Same Prompt, 4 Different Models - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_p6qiWgAAuLW1.jpg" width="600" alt="Take Your Pick, Same Prompt, 4 Different Models - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_p71PXsAAUUQM.jpg" width="600" alt="Take Your Pick, Same Prompt, 4 Different Models - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_p9G1W8AARAEw.jpg" width="600" alt="Take Your Pick, Same Prompt, 4 Different Models - Image 4">
+</div>
+
+#### 📌 Details
+
+- **Author:** [iBotB](https://x.com/iBotB1)
+- **Source:** [Twitter Post](https://x.com/iBotB1/status/2071632198847885706)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15144&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 80: Gpt Image 2 On Chatgpt. Prompt: Create A
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT Image 2 on ChatGPT.
+
+#### 📝 Prompt
+
+```
+Create a world-class collector's edition Cristiano Ronaldo poster inspired by premium offset printing, editorial publishing, and award-winning graphic design. The composition is dominated by a monumental close-up portrait of peak Real Madrid https://t.co/81Rvd3MvBz
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_oe-UacAYj4Vz.jpg" width="600" alt="Gpt Image 2 On Chatgpt. Prompt: Create A - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Virena](https://x.com/vireonixx)
+- **Source:** [Twitter Post](https://x.com/vireonixx/status/2071629983324488160)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15145&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 81: Turn Any World Cup 2026 Player Into An
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Turn any World Cup 2026 player into an Aztec warrior poster with just one prompt using GPT Image 2
+
+Made inside Leonardo
+
+Prompt below 👇
+
+#### 📝 Prompt
+
+```
+Turn any World Cup 2026 player into an Aztec warrior poster with just one prompt using GPT Image 2
+
+Made inside Leonardo
+
+Prompt below 👇
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_jxgoakAAFWpP.jpg" width="600" alt="Turn Any World Cup 2026 Player Into An - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_jxsna4AEqItl.jpg" width="600" alt="Turn Any World Cup 2026 Player Into An - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_jx6kbMAA_T3Y.jpg" width="600" alt="Turn Any World Cup 2026 Player Into An - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_jyI-bEAAnY44.jpg" width="600" alt="Turn Any World Cup 2026 Player Into An - Image 4">
+</div>
+
+#### 📌 Details
+
+- **Author:** [MayorkingAI](https://x.com/MayorKingAI)
+- **Source:** [Twitter Post](https://x.com/MayorKingAI/status/2071624807708549179)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15146&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 82: Gpt Image 2 Via Chat Gpt Prompt: Use
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT image 2 via chat Gpt
+
+Prompt:
+use the attached image as the main facial reference while preserving recognizable identity essence, facial proportions, natural asymmetry, facial harmony, and natural
+
+#### 📝 Prompt
+
+```
+use the attached image as the main facial reference while preserving recognizable identity essence, facial proportions, natural asymmetry, facial harmony, and natural facial character.
+
+A candid mid-2000s CCD digicam beauty portrait captured https://t.co/vvSeugu2i1
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL-IuaxaAAAFu2R.jpg" width="600" alt="Gpt Image 2 Via Chat Gpt Prompt: Use - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Soaima](https://x.com/soaima70480)
+- **Source:** [Twitter Post](https://x.com/soaima70480/status/2071624442711879896)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15147&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 83: This Feels Good.🌟 The Main Prompt Comes From
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+This feels good.🌟
+
+The main prompt comes from a VSC community member.
+
+#### 📝 Prompt
+
+```
+This feels good.🌟
+
+The main prompt comes from a VSC community member.@zhngwibn284976 
+
+GPT-image-2 generate。
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_igL_bsAAdZ6N.jpg" width="600" alt="This Feels Good.🌟 The Main Prompt Comes From - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_igMCbQAACA8M.jpg" width="600" alt="This Feels Good.🌟 The Main Prompt Comes From - Image 2">
+</div>
+
+#### 📌 Details
+
+- **Author:** [浠浠 | AI 光影诗语](https://x.com/Cyan_Aesthetics)
+- **Source:** [Twitter Post](https://x.com/Cyan_Aesthetics/status/2071623406911680587)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15148&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 84: Holyyy, Gpt Image 2 On Chatgpt Nailed This
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+holyyy, GPT Image 2 on ChatGPT nailed this golden hour bedroom selfie vibe, the lighting is insane 🤯
+
+prompt:
+
+Full prompt: 
+
+An 18-year-old Chinese girl with a fresh, youthful face and realistic skin
+
+#### 📝 Prompt
+
+```
+Full prompt: https://t.co/YsF5ZSB1n6
+
+An 18-year-old Chinese girl with a fresh, youthful face and realistic skin sits on a slightly rumpled bedroom bed, holding up her https://t.co/CFLzUhQErm
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_g6L0bYAAytEm.jpg" width="600" alt="Holyyy, Gpt Image 2 On Chatgpt Nailed This - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [PromptLab](https://x.com/iamaiistudio)
+- **Source:** [Twitter Post](https://x.com/iamaiistudio/status/2071621795535598049)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15149&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 85: World Cup Nation Stickers By Gpt Image 2
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+World Cup Nation Stickers by GPT Image 2 on  ✨🏆
+
+Prompt👇🏻
+
+#### 📝 Prompt
+
+```
+World Cup Nation Stickers by GPT Image 2 on @SocialSight ✨🏆
+
+Prompt👇🏻
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_ery6WkAAcdov.jpg" width="600" alt="World Cup Nation Stickers By Gpt Image 2 - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [TechieSA](https://x.com/TechieBySA)
+- **Source:** [Twitter Post](https://x.com/TechieBySA/status/2071619202654343535)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15150&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 86: Gpt Image 2 On Prompt: Create A Premium
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT Image 2 on  
+
+Prompt:
+Create a premium sports editorial poster in a modern FIFA World Cup campaign style.
+
+#### 📝 Prompt
+
+```
+Create a premium sports editorial poster in a modern FIFA World Cup campaign style. The composition features a full-body professional football player standing confidently in the center with arms stretched wide in a victory pose, looking https://t.co/IK5QaHynzp
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_cLQRbMAAIveD.jpg" width="600" alt="Gpt Image 2 On Prompt: Create A Premium - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_cLQvboAALHxW.jpg" width="600" alt="Gpt Image 2 On Prompt: Create A Premium - Image 2">
+</div>
+
+#### 📌 Details
+
+- **Author:** [K](https://x.com/ChillaiKalan__)
+- **Source:** [Twitter Post](https://x.com/ChillaiKalan__/status/2071616450943656065)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15151&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 87: Gpt Image 2 On Chatgpt Prompt: Create A
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT IMAGE 2 ON CHATGPT 
+
+Prompt:
+Create a minimalist vintage travel poster illustration of [CITY / DESTINATION], inspired by modern editorial tourism art and Japanese travel magazine covers.
+
+#### 📝 Prompt
+
+```
+Create a minimalist vintage travel poster illustration of [CITY / DESTINATION], inspired by modern editorial tourism art and Japanese travel magazine covers. Use soft pastel colors, clean vector-style linework, subtle textures, and elegant flat https://t.co/0yLCQF2Ug6
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_bfwKbwAAvPYy.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_bf1PaEAAfzPb.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_bf0paQAAx3oe.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_bf_HbYAAMnc4.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 4">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Taaruk](https://x.com/Taaruk_)
+- **Source:** [Twitter Post](https://x.com/Taaruk_/status/2071615700486258784)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15152&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 88: Prompt In Gpt Image 2: Realistic Amateur Iphone
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+prompt in GPT image 2:
+
+realistic amateur iphone shot of  highly detailed sexy Genshin Impact cosplayer girl around 21yo
+
+#### 📝 Prompt
+
+```
+prompt in GPT image 2:
+
+realistic amateur iphone shot of  highly detailed sexy Genshin Impact cosplayer girl around 21yo
+```
+
+#### 📌 Details
+
+- **Author:** [Vickey](https://x.com/Rainlanded)
+- **Source:** [Twitter Post](https://x.com/Rainlanded/status/2071615424022667465)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15153&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 89: Just Tried Out Gpt Image 2! 🚀 Honestly
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Just tried out GPT Image 2!
+
+#### 📝 Prompt
+
+```
+Just tried out GPT Image 2! 🚀 
+Honestly hadn't used @vadooai  much for generating images, but I'm loving it. You can queue up tons of prompts and it generates them super fast.🎨
+
+Prompt in ALT
+
+#vadoo #gptimage2
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_YtEMagAARHvL.jpg" width="600" alt="Just Tried Out Gpt Image 2! 🚀 Honestly - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_YYaYbcAAG8oZ.jpg" width="600" alt="Just Tried Out Gpt Image 2! 🚀 Honestly - Image 2">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Jin.B](https://x.com/opener_ai)
+- **Source:** [Twitter Post](https://x.com/opener_ai/status/2071612707925815653)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15154&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 90: Gpt Image2 Prompt: 👇 Create An Image Editorial
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT Image2
+
+Prompt: 👇
+Create an Image Editorial and urban style studio photograph.
+
+#### 📝 Prompt
+
+```
+👇
+Create an Image Editorial and urban style studio photograph. The model in the attached image is on the floor inside a small, symmetrical, cubic room. The walls, ceiling, and floor are completely covered with vintage black and white newspapers. A newspaper https://t.co/tXUYrv4pdR
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL-9YiWWMAEHfcI.jpg" width="600" alt="Gpt Image2 Prompt: 👇 Create An Image Editorial - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [HER19845](https://x.com/her19845)
+- **Source:** [Twitter Post](https://x.com/her19845/status/2071612654863384693)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15155&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 91: Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Candid
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT Image 2 On ChatGPT 
+
+Prompt:
+
+Ultra-realistic candid smartphone photograph, 9:16 vertical.
+
+#### 📝 Prompt
+
+```
+Ultra-realistic candid smartphone photograph, 9:16 vertical.
+
+Use the attached image only as a strong visual inspiration for the subject's hairstyle, overall facial proportions, natural beauty, and general aesthetic,
+while ensuring the generated https://t.co/15bzRy4eih
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_YMpiagAAjFfc.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Candid - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_YMpfacAAnnfb.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Candid - Image 2">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Sairah](https://x.com/Sairah_0)
+- **Source:** [Twitter Post](https://x.com/Sairah_0/status/2071612075257040945)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15156&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 92: Ai Just Redefined Fashion Photography. Gpt Image 2
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+AI just redefined fashion photography.
+
+#### 📝 Prompt
+
+```
+https://t.co/MpAHobAGz0
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_XtdeaYAAfCH_.jpg" width="600" alt="Ai Just Redefined Fashion Photography. Gpt Image 2 - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Cherry 2.O](https://x.com/Mind_Boticni)
+- **Source:** [Twitter Post](https://x.com/Mind_Boticni/status/2071612055132750123)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15157&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 93: Gpt Image 2 On Prompt 👇 Minimalist Editorial
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT image 2 on  
+
+Prompt 👇 
+Minimalist editorial poster of Cristiano Ronaldo in perfect side profile, looking upward with a determined and thoughtful expression.
+
+#### 📝 Prompt
+
+```
+GPT image 2 on @SocialSight 
+
+Prompt 👇 
+Minimalist editorial poster of Cristiano Ronaldo in perfect side profile, looking upward with a determined and thoughtful expression. High-contrast black-and-white portrait with sharp facial features, detailed beard texture, skin details,
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_XHwZa4AAGzfY.jpg" width="600" alt="Gpt Image 2 On Prompt 👇 Minimalist Editorial - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Aijaz](https://x.com/iamsofiaijaz)
+- **Source:** [Twitter Post](https://x.com/iamsofiaijaz/status/2071610890160636157)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15158&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 94: Gpt Image 2 On Chatgpt Prompt: Convert The
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT image 2 on chatgpt
+
+Prompt: Convert the uploaded photo into a cute black-and-white hand-drawn doodle illustration in the exact style of a minimalist marker sketch.Preserve the original composition
+
+#### 📝 Prompt
+
+```
+Convert the uploaded photo into a cute black-and-white hand-drawn doodle illustration in the exact style of a minimalist marker sketch.Preserve the original composition, pose, camera angle, facial expressions, clothing, and positioning of all https://t.co/0gwCeUx7lp https://t.co/vBAkSStTLZ
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_W6wYboAA-FH0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Convert The - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_W6webMAAE2FR.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Convert The - Image 2">
+</div>
+
+#### 📌 Details
+
+- **Author:** [simeon-sanai](https://x.com/Naiknelofar788)
+- **Source:** [Twitter Post](https://x.com/Naiknelofar788/status/2071610668521034222)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15159&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 95: Where The World Fades And The Movie Begins
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Where the world fades and the movie begins.
+
+#### 📝 Prompt
+
+```
+Ultra-realistic cinematic photography of the exact same person as in the reference photo, sitting alone inside a modern movie theater, captured from a high over-the-shoulder angle. Relaxed posture on plush red https://t.co/YviraeShJ3
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_VlqnbgAAnwb5.jpg" width="600" alt="Where The World Fades And The Movie Begins - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Zar⭕on](https://x.com/Xaroon_x)
+- **Source:** [Twitter Post](https://x.com/Xaroon_x/status/2071609202737299941)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15160&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 96: Gpt-Image-2 On Chatgpt Prompt: Using The Provided Reference
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+gpt-image-2 on ChatGPT
+
+Prompt:
+
+Using the provided reference images — Image A: a close-up face reference, and Image B: a full-body four-view reference — create a photorealistic vertical snapshot of t
+
+#### 📝 Prompt
+
+```
+Using the provided reference images — Image A: a close-up face reference, and Image B: a full-body four-view reference — create a photorealistic vertical snapshot of the same young adult woman in her early twenties. Preserve her facial identity https://t.co/IquilQ6Kyl https://t.co/o7lNP0wt6A
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_U8ROaMAAhWZ0.jpg" width="600" alt="Gpt-Image-2 On Chatgpt Prompt: Using The Provided Reference - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Nine-Shell](https://x.com/Nine_Shell)
+- **Source:** [Twitter Post](https://x.com/Nine_Shell/status/2071608490070868109)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15161&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 97: Gpt Image 2 On Chatgpt Try With Your
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT Image 2 on ChatGPT   
+
+Try with your favorite drink and show the results.
+
+#### 📝 Prompt
+
+```
+Use the downloaded product image as an exact reference. Fully preserve the shape, packaging, materials, colors, proportions, logo, and brand elements.
+An ultra-realistic commercial advertising https://t.co/3s9mWemLgc
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_RuRWXAAAIshy.jpg" width="600" alt="Gpt Image 2 On Chatgpt Try With Your - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_RuRDXAAA8rZB.jpg" width="600" alt="Gpt Image 2 On Chatgpt Try With Your - Image 2">
+</div>
+
+#### 📌 Details
+
+- **Author:** [H A J R A](https://x.com/codewithhajra)
+- **Source:** [Twitter Post](https://x.com/codewithhajra/status/2071604951919329794)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15162&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 98: Gpt- Image 2 Prompt👇 Minimalist Luxury Editorial Poster
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT- image 2 prompt👇
+Minimalist luxury editorial poster for YSL Libre perfume, vertical 4:5 composition.
+
+#### 📝 Prompt
+
+```
+GPT- image 2 prompt👇
+Minimalist luxury editorial poster for YSL Libre perfume, vertical 4:5 composition.
+
+Show the perfume bottle in the lower right, front three-quarter view or slightly turned frontal angle, heroically placed on an elegant reflective surface within a refined
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_LONSboAAFS1_.jpg" width="600" alt="Gpt- Image 2 Prompt👇 Minimalist Luxury Editorial Poster - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_LOKAaUAAtFRs.jpg" width="600" alt="Gpt- Image 2 Prompt👇 Minimalist Luxury Editorial Poster - Image 2">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Source:** [Twitter Post](https://x.com/ou_zhen599/status/2071597813780377658)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15163&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 99: Holyyy, Gpt Image 2 On Chatgpt Just Cooked
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+holyyy, GPT Image 2 on ChatGPT just cooked these luxury beverage campaign posters and i cannot stop staring 🤯
+
+full prompt: 
+
+prompt:
+
+High-end cinematic campaign poster.
+
+#### 📝 Prompt
+
+```
+https://t.co/xzDxZC3ff2
+
+prompt:
+
+High-end cinematic campaign poster. A Minute Maid Pulpy orange bottle positioned off-center right on a sun-washed linen https://t.co/byDTKJzH0M
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL_Ff4_aAAE1Hup.jpg" width="600" alt="Holyyy, Gpt Image 2 On Chatgpt Just Cooked - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [PromptLab](https://x.com/iamaiistudio)
+- **Source:** [Twitter Post](https://x.com/iamaiistudio/status/2071591897005748324)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15164&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 100: Created With Gpt Image 2 🎨 Prompt: Fifa
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Created with GPT Image 2
+
+🎨 Prompt:
+FIFA World Cup 2026 Portugal blueprint poster, deep red-green palette with gold accents, schematic drawing of player performing skill move, ornate technical annotat
+
+#### 📝 Prompt
+
+```
+FIFA World Cup 2026 Portugal blueprint poster, deep red-green palette with gold accents, schematic drawing of player performing skill move, ornate technical annotations and curved design lines,…
+
+Created with @lovimg_com https://t.co/gVPrsHoez5
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL-_rGFWIAAsSa_.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: Fifa - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [lovimg_com](https://x.com/lovimg_com)
+- **Source:** [Twitter Post](https://x.com/lovimg_com/status/2071585120843182121)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15165&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 101: Gpt Image 2 On Prompt: Minimalist Automotive Editorial
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT IMAGE 2 on  
+
+PROMPT:
+
+Minimalist automotive editorial poster for [CAR], 4:5.
+
+#### 📝 Prompt
+
+```
+Minimalist automotive editorial poster for [CAR], 4:5. Show the car in [COLOR], front three-quarter view on the lower right, parked in [SCENE]. Use a clean split-layout design with a distinct graphic color palette, realistic commercial https://t.co/VCoOMzrDMX
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL--P0JXUAAogPR.jpg" width="600" alt="Gpt Image 2 On Prompt: Minimalist Automotive Editorial - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL--PtWWkAAvbyN.jpg" width="600" alt="Gpt Image 2 On Prompt: Minimalist Automotive Editorial - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL--P1gWwAAUNAk.jpg" width="600" alt="Gpt Image 2 On Prompt: Minimalist Automotive Editorial - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL--P3mWEAAM3Lp.jpg" width="600" alt="Gpt Image 2 On Prompt: Minimalist Automotive Editorial - Image 4">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Simply Ray](https://x.com/kingofdairyque)
+- **Source:** [Twitter Post](https://x.com/kingofdairyque/status/2071583536549622035)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15166&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 102: Created With Gpt Image 2 On Chatgpt Prompt
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+Created with GPT Image 2 on ChatGPT
+
+Prompt: Use the uploaded image as the face reference and preserve the exact facial identity with maximum accuracy.
+
+#### 📝 Prompt
+
+```
+Use the uploaded image as the face reference and preserve the exact facial identity with maximum accuracy. Keep the same facial structure, hairstyle, beard, eyes, skin texture, and expression. Do not alter the person's appearance. https://t.co/98plKs1Cie
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL-4KcDbUAAjR4I.jpg" width="600" alt="Created With Gpt Image 2 On Chatgpt Prompt - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Luca Ai](https://x.com/lucas_yuoo)
+- **Source:** [Twitter Post](https://x.com/lucas_yuoo/status/2071576982064669103)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15167&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 103: Gpt Image 2 Via Chat Gpt Prompt: Ultra-Realistic
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT IMAGE 2 via CHAT GPT 
+
+Prompt:
+Ultra-realistic IMAX-level Netflix-style cinematic urban studio fashion portrait, 9:16 vertical composition, create a beautiful young adult woman sitting casually on
+
+#### 📝 Prompt
+
+```
+Ultra-realistic IMAX-level Netflix-style cinematic urban studio fashion portrait, 9:16 vertical composition, create a beautiful young adult woman sitting casually on a smooth grey studio floor in a relaxed cross-leg pose, one knee raised with https://t.co/SkBDhRwJFz
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL-xezjbIAE5let.jpg" width="600" alt="Gpt Image 2 Via Chat Gpt Prompt: Ultra-Realistic - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL-x8mSawAAENCH.jpg" width="600" alt="Gpt Image 2 Via Chat Gpt Prompt: Ultra-Realistic - Image 2">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Hania Ai](https://x.com/HaniaAi12)
+- **Source:** [Twitter Post](https://x.com/HaniaAi12/status/2071570011924443242)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15168&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 104: 🛠 Works With: Gpt Image 2 (Chatgpt Images
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+🛠 Works with: GPT Image 2 (ChatGPT Images 2.0) · Midjourney v6+ · Google Gemini (Nano Banana) · Grok · Flux · Imagen · SDXL
+
+📌 How to use: open ChatGPT → upload your real portrait → paste the prompt b
+
+#### 📝 Prompt
+
+```
+🛠 Works with: GPT Image 2 (ChatGPT Images 2.0) · Midjourney v6+ · Google Gemini (Nano Banana) · Grok · Flux · Imagen · SDXL
+
+📌 How to use: open ChatGPT → upload your real portrait → paste the prompt below → generate a vertical 3:4 image.
+
+📝 MAIN PROMPT:
+Use the uploaded
+```
+
+#### 📌 Details
+
+- **Author:** [vucreates.ai](https://x.com/Zdu7Zdu)
+- **Source:** [Twitter Post](https://x.com/Zdu7Zdu/status/2071562642800705721)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15169&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 105: Gpt Image 2 On Chatgpt Prompt: Create An
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT image 2 on Chatgpt 
+
+Prompt:
+Create an epic sports poster featuring a legendary football player standing powerfully in the foreground, with a gigantic monochrome spirit animal emerging behind them
+
+#### 📝 Prompt
+
+```
+Create an epic sports poster featuring a legendary football player standing powerfully in the foreground, with a gigantic monochrome spirit animal emerging behind them (lion, wolf, eagle, bear, tiger, ram, dragon, etc.) symbolizing their https://t.co/VSDblGS2m0
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL-PUxvaIAAmpbe.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create An - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL-PUxlbEAADjhF.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create An - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL-PU3BaoAAoyuy.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create An - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL-PWWTbcAA2OJb.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create An - Image 4">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Taaruk](https://x.com/Taaruk_)
+- **Source:** [Twitter Post](https://x.com/Taaruk_/status/2071532026604519549)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15170&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 106: Gpt Image 2 On Notegpt Modern Editorial Collage
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT Image 2 on NoteGPT
+Modern editorial collage poster design.
+
+#### 📝 Prompt
+
+```
+GPT Image 2 on NoteGPT
+Modern editorial collage poster design. The background features four stacked rounded panels filled with black and white cinematic portraits of a stylish cool cat wearing round glasses in different fashion poses. Overlayed in the foreground is a high-quality
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL-Kr8hbEAA-0oJ.jpg" width="600" alt="Gpt Image 2 On Notegpt Modern Editorial Collage - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [WithChloe](https://x.com/Chloe_yara123)
+- **Source:** [Twitter Post](https://x.com/Chloe_yara123/status/2071527230350807364)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15171&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 107: Gpt Image 2 On Chatgpt Prompt: Elite Football
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT Image 2 on ChatGPT
+
+Prompt:
+ELITE FOOTBALL EDITORIAL HERO POSTER
+
+ROLE: You are an Elite Sports Graphic Designer, FIFA World Cup Creative Director, UEFA Key Visual Artist, and Premium Sports Adver
+
+#### 📝 Prompt
+
+```
+ELITE FOOTBALL EDITORIAL HERO POSTER
+
+ROLE: You are an Elite Sports Graphic Designer, FIFA World Cup Creative Director, UEFA Key Visual Artist, and Premium Sports Advertising Designer.
+
+MISSION: Create an ultra premium football editorial hero https://t.co/c42r41ex1j
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL-JM4QaMAA5s4y.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Elite Football - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL-JPpJbMAAqJ5V.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Elite Football - Image 2">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Harboris](https://x.com/harboriis)
+- **Source:** [Twitter Post](https://x.com/harboriis/status/2071525279445774538)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15172&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 108: Gpt- Image 2 Prompt👇 Minimalist Luxury Wellness-Style Product
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT- image 2 prompt👇
+Minimalist luxury wellness-style product poster design, ultra-realistic premium body wash advertisement for Safeguard, clean white marble background, soft natural lighting, premiu
+
+#### 📝 Prompt
+
+```
+GPT- image 2 prompt👇
+Minimalist luxury wellness-style product poster design, ultra-realistic premium body wash advertisement for Safeguard, clean white marble background, soft natural lighting, premium editorial aesthetic, two product-focused vertical forms centered in
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL-AO3Fa0AA_UOB.jpg" width="600" alt="Gpt- Image 2 Prompt👇 Minimalist Luxury Wellness-Style Product - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL-AOzDaUAAtWIS.jpg" width="600" alt="Gpt- Image 2 Prompt👇 Minimalist Luxury Wellness-Style Product - Image 2">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Source:** [Twitter Post](https://x.com/ou_zhen599/status/2071515361237999789)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15173&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 109: Holyyy, Gpt Image 2 On Chatgpt Just Cooked
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+holyyy, GPT Image 2 on ChatGPT just cooked a luxury haircare campaign poster and it goes so hard 🔥
+
+Full prompt: 
+
+prompt:
+
+Hyper-realistic luxury shampoo campaign poster, 1:1 square format.
+
+#### 📝 Prompt
+
+```
+https://t.co/ZtEvzXIQzc
+
+prompt:
+
+Hyper-realistic luxury shampoo campaign poster, 1:1 square format. A sleek branded shampoo bottle stands centered on a marble https://t.co/JpF26OOXGW
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL9zRzzb0AAMFuq.jpg" width="600" alt="Holyyy, Gpt Image 2 On Chatgpt Just Cooked - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [PromptLab](https://x.com/iamaiistudio)
+- **Source:** [Twitter Post](https://x.com/iamaiistudio/status/2071501402023907749)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15174&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 110: 这是我的 Gpt在思考的过程中分享出来的：一份官方的"Imagegen"提示词，独乐乐不如众乐乐，分享出来： Name: "Imagegen" Descript
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+这是我的 gpt在思考的过程中分享出来的：一份官方的"imagegen"提示词，独乐乐不如众乐乐，分享出来：
+
+name: "imagegen"
+description: "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustration
+
+#### 📝 Prompt
+
+```
+这是我的 gpt在思考的过程中分享出来的：一份官方的"imagegen"提示词，独乐乐不如众乐乐，分享出来：
+
+name: "imagegen"
+description: "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or
+```
+
+#### 📌 Details
+
+- **Author:** [carl zen](https://x.com/zuo0707)
+- **Source:** [Twitter Post](https://x.com/zuo0707/status/2071482684220772433)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15175&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 111: 📋 Gpt Image 2 : Storyboard Prompt Create
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+📋 GPT Image 2 : Storyboard Prompt
+
+Create a crisp, clean infographic storyboard poster for THE FIREFIGHTER.
+
+#### 📝 Prompt
+
+```
+@ImagineArt_X 📋 GPT Image 2 : Storyboard Prompt
+
+Create a crisp, clean infographic storyboard poster for THE FIREFIGHTER. Wide 16:9 layout, white background, black borders, bold black typography, premium Pixar 3D stylized rendering, intense dramatic colors — fiery deep oranges, emergency red,
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL9UHBJbAAAj7yr.jpg" width="600" alt="📋 Gpt Image 2 : Storyboard Prompt Create - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [𝐌](https://x.com/Strength04_X)
+- **Source:** [Twitter Post](https://x.com/Strength04_X/status/2071466852614816182)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15176&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 112: Gpt Image 2 On Chatgpt Prompt: "Poster_Configuration": {
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT image 2 on ChatGPT
+
+prompt:
+  "poster_configuration": {
+    "theme": "Vintage Romantic Travel Typography",
+    "destination": "Turkey",
+    "aspect_ratio": "9:16",
+    "orientation": "Vertical",
+ 
+
+#### 📝 Prompt
+
+```
+"poster_configuration": {
+    "theme": "Vintage Romantic Travel Typography",
+    "destination": "Turkey",
+    "aspect_ratio": "9:16",
+    "orientation": "Vertical",
+    "layout": "Balanced symmetrical centered composition",
+    "core_concept": https://t.co/pqy8zIyUxq
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL9OQsNaEAAbmtG.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: "Poster_Configuration": { - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL9OQsOa8AAZxeB.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: "Poster_Configuration": { - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL9OQsPa8AIS47J.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: "Poster_Configuration": { - Image 3">
+</div>
+
+#### 📌 Details
+
+- **Author:** [simeon-sanai](https://x.com/Naiknelofar788)
+- **Source:** [Twitter Post](https://x.com/Naiknelofar788/status/2071460419399762423)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15177&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 113: Gpt Image 2 Prompt: Three D Historical Breakout
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT Image 2 prompt: Three D Historical Breakout Biography Poster
+
+Reusable visual prompt for [Zheng He as historical navigator and...] with clear composition and editable variables.
+
+#### 📝 Prompt
+
+```
+Three D Historical Breakout Biography Poster
+
+Reusable visual prompt for [Zheng He as historical navigator and...] with clear composition and editable variables.
+
+Full prompt: https://t.co/eX6M04GWBP https://t.co/qJ0cH4yY7R
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL9Ij9fW0AAh6b-.jpg" width="600" alt="Gpt Image 2 Prompt: Three D Historical Breakout - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL9Ij8PWQAAMy1u.jpg" width="600" alt="Gpt Image 2 Prompt: Three D Historical Breakout - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL9Ij-VX0AA9FU3.jpg" width="600" alt="Gpt Image 2 Prompt: Three D Historical Breakout - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL9Ij_NXsAAeurd.jpg" width="600" alt="Gpt Image 2 Prompt: Three D Historical Breakout - Image 4">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Eric Kang](https://x.com/Eric_Kangg)
+- **Source:** [Twitter Post](https://x.com/Eric_Kangg/status/2071454139876302986)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15178&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 114: Gpt Image 2 On Chatgpt Prompt: Minimalist Luxury
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT Image 2 on ChatGPT
+
+Prompt:
+Minimalist luxury wellness poster design, ultra-realistic healthy detox drink advertisement, clean white marble background, soft natural lighting, premium editorial aes
+
+#### 📝 Prompt
+
+```
+Minimalist luxury wellness poster design, ultra-realistic healthy detox drink advertisement, clean white marble background, soft natural lighting, premium editorial aesthetic, two transparent glass bottles centered, one bottle filled with layered https://t.co/qwMbz80kmc
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL9Ec9TaoAAT8uZ.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Minimalist Luxury - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL9EduLaYAA8-aK.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Minimalist Luxury - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL9EeZfa4AAY3xp.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Minimalist Luxury - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL9EfAYbIAERNzq.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Minimalist Luxury - Image 4">
+</div>
+
+#### 📌 Details
+
+- **Author:** [shah_zadii](https://x.com/sha_zdiii)
+- **Source:** [Twitter Post](https://x.com/sha_zdiii/status/2071449663841218819)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15179&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 115: Gpt Image 2 On Chatgpt Prompt: Create A
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT Image 2 on ChatGPT
+
+Prompt:
+Create a minimalist travel poster illustration in a soft editorial flat-vector style inspired by premium tourism magazines and modern Japanese travel art.
+
+#### 📝 Prompt
+
+```
+Create a minimalist travel poster illustration in a soft editorial flat-vector style inspired by premium tourism magazines and modern Japanese travel art.
+
+Scene: A beautiful panoramic view of [CITY NAME], featuring its most iconic landmarks, https://t.co/EfeoTo71e1
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL9DoUJbMAAcKsm.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL9DoUCbMAANNto.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 2">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Shore Lyn](https://x.com/Shorelyn_)
+- **Source:** [Twitter Post](https://x.com/Shorelyn_/status/2071448748929192297)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15180&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 116: Gpt Image 2 Prompt Share Delivered At Speed
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT image 2 prompt share 
+
+Delivered at speed with DHL
+
+Prompt : 
+
+Act as a senior art director from a global advertising agency specializing in premium logistics and transportation campaigns.
+
+#### 📝 Prompt
+
+```
+Act as a senior art director from a global advertising agency specializing in premium logistics and transportation campaigns.
+
+Create an ultra-premium social media campaign poster for DHL in vertical 4:5 format. https://t.co/eAAxYE6fnO
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL9CaXlbEAAHi19.jpg" width="600" alt="Gpt Image 2 Prompt Share Delivered At Speed - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [ᴍᴜʀᴘʜʏ](https://x.com/Diplomeme)
+- **Source:** [Twitter Post](https://x.com/Diplomeme/status/2071447385998508240)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15181&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 117: Gpt Image 2 Prompt: Minimalist Architectural Landmark Word
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT Image 2 prompt: Minimalist Architectural Landmark Word Poster
+
+Reusable visual prompt for [fictional modern glass library pavilion...] with clear composition and editable variables.
+
+#### 📝 Prompt
+
+```
+Minimalist Architectural Landmark Word Poster
+
+Reusable visual prompt for [fictional modern glass library pavilion...] with clear composition and editable variables.
+
+Full prompt: https://t.co/tcbyDK2GEB https://t.co/ydqECUN3Ba
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL86vySWgAAXrd1.jpg" width="600" alt="Gpt Image 2 Prompt: Minimalist Architectural Landmark Word - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL86vwbWIAAXPKr.jpg" width="600" alt="Gpt Image 2 Prompt: Minimalist Architectural Landmark Word - Image 2">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Eric Kang](https://x.com/Eric_Kangg)
+- **Source:** [Twitter Post](https://x.com/Eric_Kangg/status/2071438948316909950)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15182&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 118: Gpt Image 2 On Chatgpt: Create A Premium
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT IMAGE 2 ON CHATGPT:
+
+Create a premium black-and-white editorial poster featuring [SUBJECT NAME] in a dramatic left-facing side profile.
+
+#### 📝 Prompt
+
+```
+GPT IMAGE 2 ON CHATGPT:
+
+Create a premium black-and-white editorial poster featuring [SUBJECT NAME] in a dramatic left-facing side profile. High-contrast monochrome ink illustration with bold brush strokes, halftone texture, splattered ink details, rough paint edges, and
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL81qVJaMAA_QeP.jpg" width="600" alt="Gpt Image 2 On Chatgpt: Create A Premium - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL81qy_bcAAmInV.jpg" width="600" alt="Gpt Image 2 On Chatgpt: Create A Premium - Image 2">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Anissa](https://x.com/SimplyAnnisa)
+- **Source:** [Twitter Post](https://x.com/SimplyAnnisa/status/2071433583609385403)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15183&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 119: Gpt Image 2 On Chatgpt Prompt: Create A
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+GPT image 2 on Chatgpt 
+
+Prompt:
+Create a premium FIFA World Cup 2026 sports poster featuring a legendary football player from the back, turning his head over his shoulder with an intense, determined 
+
+#### 📝 Prompt
+
+```
+Create a premium FIFA World Cup 2026 sports poster featuring a legendary football player from the back, turning his head over his shoulder with an intense, determined expression. The player wears the official national team jersey with a large bold https://t.co/yBCKDdY2yq
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL8zF0tagAARI2w.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL8zF5zbYAAQOr0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 2">
+</div>
+
+#### 📌 Details
+
+- **Author:** [Taaruk](https://x.com/Taaruk_)
+- **Source:** [Twitter Post](https://x.com/Taaruk_/status/2071430548455862437)
+- **Published:** June 29, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15184&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 120: Yooo Gpt Image 2 On Chatgpt Just Became
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 Description
+
+yooo GPT Image 2 on ChatGPT just became an anime movie studio, this poster is absolutely unreal 🔥
+
+prompt:
+
+Full prompt: 
+
+Design a fictional anime movie poster — striking key art, dramatic title trea
+
+#### 📝 Prompt
+
+```
+Full prompt: https://t.co/NjoGDiTcNs
+
+Design a fictional anime movie poster — striking key art, dramatic title treatment, theatrical composition, and cinematic mood. https://t.co/zk5NlC4VOl
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HL8FmteaIAAYfXN.jpg" width="600" alt="Yooo Gpt Image 2 On Chatgpt Just Became - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Author:** [PromptLab](https://x.com/iamaiistudio)
+- **Source:** [Twitter Post](https://x.com/iamaiistudio/status/2071380618865426638)
+- **Published:** June 28, 2026
+- **Languages:** EN
+
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=15185&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
@@ -4663,7 +5440,7 @@ A digital interface with a black screen displaying 'GPT image 2' and the OpenAI 
 
 <div align="center">
 
-### 🎯 1366 more prompts not shown here
+### 🎯 1547 more prompts not shown here
 
 Due to GitHub's content length limitations, we can only display the first 120 regular prompts in this README.
 
@@ -4738,6 +5515,6 @@ Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[📝 Submit a Prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Star this repo](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 This README is automatically generated. Last updated: 2026-06-30T03:12:44.988Z</sub>
+<sub>🤖 This README is automatically generated. Last updated: 2026-06-30T09:35:11.405Z</sub>
 
 </div>
