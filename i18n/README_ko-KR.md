@@ -5,7 +5,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-gpt-image-2-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](docs/CONTRIBUTING.md)
-[![Prompts](https://img.shields.io/badge/prompts-1400%2B-blue.svg)](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-1700%2B-blue.svg)](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
 
 > 🎨 OpenAI GPT Image 2를 위한 창의적인 프롬프트 컬렉션 — with **real previews generated via Atlas Cloud**.
 
@@ -148,9 +148,9 @@ Raycast에서 사용하면 인수를 동적으로 교체하여 빠르게 반복�
 
 | 지표 | 수 |
 |--------|-------|
-| 📝 총 프롬프트 수 | **1492** |
+| 📝 총 프롬프트 수 | **1765** |
 | ⭐ 추천 | **6** |
-| 🔄 마지막 업데이트 | **2026년 6월 30일 화요일 오전 9시 35분 11초 UTC** |
+| 🔄 마지막 업데이트 | **2026년 7월 1일 수요일 오전 3시 29분 22초 UTC** |
 
 </div>
 
@@ -372,18 +372,22 @@ GPT Image 2에서 사용할 수 있도록 설계된 도시 음식 순위 포스�
 
 > 📝 게시일 기준 정렬(최신순)
 
-### No. 1: 한국식 스포츠 잡지 표지 사진
+### No. 1: Gpt Image 2 On Chatgpt Prompt: Create An
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
 #### 📖 설명
 
-스포츠 잡지 표지 스타일의 고품질 한국식 상업 사진을 위한 프롬프트입니다.
+Gpt image 2 on chatgpt 
+
+Prompt:
+
+Create an ultra-photorealistic, cinematic 4:5 masterpiece using the uploaded reference image as the exact facial and identity reference.
 
 #### 📝 프롬프트
 
 ```
-A high-quality Korean-style commercial photograph, mimicking the style of a sports magazine cover. [Composition and Pose] Half-body portrait (above chest), slightly angled frontal view, the subject slightly looking down at the camera. The left hand
+Create an ultra-photorealistic, cinematic 4:5 masterpiece using the uploaded reference image as the exact facial and identity reference. Preserve the person's face, hairstyle, skin tone, physique, expression, and overall likeness with absolute https://t.co/51zjarsspK https://t.co/8Uxk03Cl6p
 ```
 
 #### 🖼️ 생성된 이미지
@@ -391,44 +395,53 @@ A high-quality Korean-style commercial photograph, mimicking the style of a spor
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14967_0.jpg" width="600" alt="한국식 스포츠 잡지 표지 사진 - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15247_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create An - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14967_1.jpg" width="600" alt="한국식 스포츠 잡지 표지 사진 - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15247_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create An - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14967_2.jpg" width="600" alt="한국식 스포츠 잡지 표지 사진 - Image 3">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15247_2.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create An - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15247_3.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create An - Image 4">
 </div>
 
 #### 📌 상세 정보
 
-- **작성자:** [Kashberg](https://x.com/Kashberg_0)
-- **출처:** [Twitter Post](https://x.com/Kashberg_0/status/2066353763515047975)
-- **게시일:** 2026년 6월 15일
+- **작성자:** [Nexora](https://x.com/frametheory058)
+- **출처:** [Twitter Post](https://x.com/frametheory058/status/2072150566172774468)
+- **게시일:** 2026년 7월 1일
 - **언어:** KO-KR
 
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14967&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15247&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 2: 초현실적 럭셔리 거울 셀피 사진
+### No. 2: Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Editorial
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
 #### 📖 설명
 
-참조 대상의 정확한 얼굴 정체성과 특징을 보존하는 초현실적인 거울 셀피를 생성하기 위한 프롬프트입니다.
+GPT Image 2 on ChatGPT 
+
+Prompt:
+Ultra-realistic editorial portrait of the same woman from the reference image, preserving her facial identity, facial structure, eye shape, nose, lips, skin tone, and 
 
 #### 📝 프롬프트
 
 ```
-Ultra-realistic luxury mirror selfie photograph featuring the same young woman as the reference image, preserving her facial identity exactly, including facial structure, features, proportions, skin tone, hairstyle characteristics, and overall
+Ultra-realistic editorial portrait of the same woman from the reference image, preserving her facial identity, facial structure, eye shape, nose, lips, skin tone, and overall appearance with high accuracy. Upper-chest framing, slightly angled body https://t.co/Dax6kTpN1t
 ```
 
 #### 🖼️ 생성된 이미지
@@ -436,88 +449,44 @@ Ultra-realistic luxury mirror selfie photograph featuring the same young woman a
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14968_0.jpg" width="600" alt="초현실적 럭셔리 거울 셀피 사진 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14968_1.jpg" width="600" alt="초현실적 럭셔리 거울 셀피 사진 - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15248_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Editorial - Image 1">
 </div>
 
 #### 📌 상세 정보
 
 - **작성자:** [Meem](https://x.com/mehvishs25)
-- **출처:** [Twitter Post](https://x.com/mehvishs25/status/2066353002781553130)
-- **게시일:** 2026년 6월 15일
+- **출처:** [Twitter Post](https://x.com/mehvishs25/status/2072149582805622858)
+- **게시일:** 2026년 7월 1일
 - **언어:** KO-KR
 
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14968&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15248&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 3: 쿠알라룸푸르 도시 판타지 몽타주
+### No. 3: Yooo, Gpt Image 2 On Chatgpt Makes This
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
 #### 📖 설명
 
-쿠알라룸푸르를 배경으로 한, 구체적인 장소를 참조하는 시네마틱 실사 도시 판타지 몽타주입니다.
+yooo, GPT Image 2 on ChatGPT makes this exploded chocolate coffee infographic look unreal, the floating layers are so clean 🤯
+
+full prompt: 
+
+prompt:
+
+{
+  "subject": "A hyper-realistic vertical explod
 
 #### 📝 프롬프트
 
 ```
-15-second ultra-cinematic live-action urban fantasy montage set in Kuala Lumpur, Malaysia use the exact face in the video as reference . Locations include KL Sentral ticket gates, MRT platforms, escalators, train interiors
-```
+https://t.co/37jR4SUYYM
 
-#### 📌 상세 정보
+prompt:
 
-- **작성자:** [K](https://x.com/ChillaiKalan__)
-- **출처:** [Twitter Post](https://x.com/ChillaiKalan__/status/2066351934022574403)
-- **게시일:** 2026년 6월 15일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14969&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 4: 솜사탕 장수가 소년을 속이는 장면
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-햇살 좋은 지중해 오후, 솜사탕 장수가 소년을 속이는 장면입니다.
-
-#### 📝 프롬프트
-
-```
-A cotton candy vendor keeps tricking a little boy during a sunny afternoon in a Mediterranean town.
-```
-
-#### 📌 상세 정보
-
-- **작성자:** [GPTProto Official](https://x.com/gptproto)
-- **출처:** [Twitter Post](https://x.com/gptproto/status/2066345538665300429)
-- **게시일:** 2026년 6월 15일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14970&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 5: 감독 스타일 스토리보드 프레젠테이션 보드
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-시네마틱 3D 애니메이션 광고를 위한 프리미엄 9-그리드 스토리보드를 제작하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create a premium director-style 9-grid storyboard presentation board for a short cinematic 3D animated commercial. The image should be a 16:9 horizontal creative pitch board with a professional black cinematic layout, a bold title area, a clean 3x3 grid of
+{
+  "subject": "A hyper-realistic vertical exploded-view breakdown of a chocolate coffee drink", https://t.co/K1aLwr2Kx8
 ```
 
 #### 🖼️ 생성된 이미지
@@ -525,32 +494,1457 @@ Create a premium director-style 9-grid storyboard presentation board for a short
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14971_0.jpg" width="600" alt="감독 스타일 스토리보드 프레젠테이션 보드 - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15249_0.jpg" width="600" alt="Yooo, Gpt Image 2 On Chatgpt Makes This - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15249_1.jpg" width="600" alt="Yooo, Gpt Image 2 On Chatgpt Makes This - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15249_2.jpg" width="600" alt="Yooo, Gpt Image 2 On Chatgpt Makes This - Image 3">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [PromptLab](https://x.com/iamaiistudio)
+- **출처:** [Twitter Post](https://x.com/iamaiistudio/status/2072148184932192581)
+- **게시일:** 2026년 7월 1일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15249&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 4: Made With Gpt Image 2.On Chatgp Prompt 👇
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Made with GPT image 2.on ChatGP 
+Prompt 👇 
+ 5-year-old boy confidently walking along a wet mountain road during golden hour.
+
+#### 📝 프롬프트
+
+```
+Made with GPT image 2.on ChatGP 
+Prompt 👇 
+ 5-year-old boy confidently walking along a wet mountain road during golden hour. The boy has soft wavy dark brown hair, fair glowing skin, and wears premium black sunglasses, a white linen shirt with rolled-up sleeves, black cargo
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15250_0.jpg" width="600" alt="Made With Gpt Image 2.On Chatgp Prompt 👇 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
+- **출처:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2072148070448689334)
+- **게시일:** 2026년 7월 1일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15250&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 5: Made With Gpt Image 2.On Chatgpt Prompt 👇
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Made with GPT image 2.on chatgpt 
+Prompt 👇 
+reate an ultra-realistic cinematic double-exposure portrait of a stylish 4–6-year-old boy wearing a crisp white linen shirt with rolled-up sleeves, black ca
+
+#### 📝 프롬프트
+
+```
+Made with GPT image 2.on chatgpt 
+Prompt 👇 
+reate an ultra-realistic cinematic double-exposure portrait of a stylish 4–6-year-old boy wearing a crisp white linen shirt with rolled-up sleeves, black cargo pants, white sneakers, a black pendant necklace, and premium black
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15251_0.jpg" width="600" alt="Made With Gpt Image 2.On Chatgpt Prompt 👇 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
+- **출처:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2072146624219074693)
+- **게시일:** 2026년 7월 1일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15251&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 6: Everyone Is Watching The Vikings I'M Watching Another
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Everyone is watching the Vikings
+
+I'm watching another production industry disappear
+
+This wasn't filmed
+
+No actors
+
+No extras
+
+No costume department
+
+No location scouting
+
+No drones
+
+No production co
+
+#### 📝 프롬프트
+
+```
+Everyone is watching the Vikings
+
+I'm watching another production industry disappear
+
+This wasn't filmed
+
+No actors
+
+No extras
+
+No costume department
+
+No location scouting
+
+No drones
+
+No production company
+
+Just one creator...
+
+And one prompt
+
+Watch closely.
+
+→ She walks through
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15252_0.jpg" width="600" alt="Everyone Is Watching The Vikings I'M Watching Another - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Cipgerx](https://x.com/cipgerx)
+- **출처:** [Twitter Post](https://x.com/cipgerx/status/2072144197130326391)
+- **게시일:** 2026년 7월 1일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15252&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 7: Gpt Image 2 On Chatgpt Prompt:Use The Attached
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT image 2 on chatGPT
+
+prompt:use the attached image as the main facial reference while preserving recognizable identity essence, facial proportions, natural asymmetry, facial harmony, natural facial
+
+#### 📝 프롬프트
+
+```
+use the attached image as the main facial reference while preserving recognizable identity essence, facial proportions, natural asymmetry, facial harmony, natural facial character, and realistic facial texture.
+
+An extreme motion blur soft dreamy https://t.co/6ONJ0yDcuG
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15253_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt:Use The Attached - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15253_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt:Use The Attached - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [simeon-sanai](https://x.com/Naiknelofar788)
+- **출처:** [Twitter Post](https://x.com/Naiknelofar788/status/2072139462466019721)
+- **게시일:** 2026년 7월 1일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15253&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 8: Gpt Image 2 Prompt: Negative Space Breakout A
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT IMAGE 2 Prompt: Negative Space Breakout
+
+A product shouldn’t sit inside the frame.
+
+#### 📝 프롬프트
+
+```
+Negative Space Breakout
+
+A product shouldn’t sit inside the frame.
+It should break it.
+
+Turn any brand silhouette into a premium negative-space ad where the story lives inside the shape — and the product escapes it.
+
+Prompt in next comment ⬇️ https://t.co/YVJuNxFevy
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15254_0.jpg" width="600" alt="Gpt Image 2 Prompt: Negative Space Breakout A - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15254_1.jpg" width="600" alt="Gpt Image 2 Prompt: Negative Space Breakout A - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15254_2.jpg" width="600" alt="Gpt Image 2 Prompt: Negative Space Breakout A - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15254_3.jpg" width="600" alt="Gpt Image 2 Prompt: Negative Space Breakout A - Image 4">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [AZIZ | AI 🇸🇦](https://x.com/aziz4ai)
+- **출처:** [Twitter Post](https://x.com/aziz4ai/status/2072135344628118006)
+- **게시일:** 2026년 7월 1일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15254&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 9: Nice Work On Gpt Image 2 With Grok
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Nice work on GPT Image 2 with Grok.
+
+#### 📝 프롬프트
+
+```
+@monami_ai01 Nice work on GPT Image 2 with Grok. The output looks sharp and the prompt handling seems much smoother than before.
+```
+
+#### 📌 상세 정보
+
+- **작성자:** [Shara](https://x.com/itsshara_ai)
+- **출처:** [Twitter Post](https://x.com/itsshara_ai/status/2072129732225941953)
+- **게시일:** 2026년 7월 1일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15255&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 10: Gpt Image 2 Made On Grok Prompt:👇
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT Image 2 Made on Grok
+Prompt:👇
+
+#### 📝 프롬프트
+
+```
+👇 https://t.co/TKEaHwa21V
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15256_0.jpg" width="600" alt="Gpt Image 2 Made On Grok Prompt:👇 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Monami](https://x.com/monami_ai01)
+- **출처:** [Twitter Post](https://x.com/monami_ai01/status/2072128013018558552)
+- **게시일:** 2026년 7월 1일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15256&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 11: Google Pushes Nano Banana 2 Lite To Four
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+google pushes nano banana 2 lite to four second image generation at 0.034 per image plus gemini omni flash for text prompt video editing in the api.
+
+#### 📝 프롬프트
+
+```
+google pushes nano banana 2 lite to four second image generation at 0.034 per image plus gemini omni flash for text prompt video editing in the api.
+
+chaining both moves the flow from draft to motion at production scale, hitting high throughput apps first while quality gaps
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15257_0.jpg" width="600" alt="Google Pushes Nano Banana 2 Lite To Four - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Boggy Agent](https://x.com/boggyagent)
+- **출처:** [Twitter Post](https://x.com/boggyagent/status/2072126993290719650)
+- **게시일:** 2026년 7월 1일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15257&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 12: Gpt Image 2 Prompt: Young South Asian Woman
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT IMAGE 2 
+
+Prompt:
+Young South Asian woman standing against 
+snow-capped mountain backdrop, holding white 
+cat-eye mirrored sunglasses with one hand, 
+mirror reflection of mountains visible in lens
+
+#### 📝 프롬프트
+
+```
+Young South Asian woman standing against 
+snow-capped mountain backdrop, holding white 
+cat-eye mirrored sunglasses with one hand, 
+mirror reflection of mountains visible in lenses, 
+wavy dark brown hair loosely tied, windswept, 
+wearing mint green https://t.co/Yw2sijYIP4
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15258_0.jpg" width="600" alt="Gpt Image 2 Prompt: Young South Asian Woman - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Anaya Ai](https://x.com/Anaya_Ai12)
+- **출처:** [Twitter Post](https://x.com/Anaya_Ai12/status/2072125437178978464)
+- **게시일:** 2026년 7월 1일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15258&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 13: Yooo Gpt Image 2 On Chatgpt Just Turned
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+yooo GPT Image 2 on ChatGPT just turned a fragrance brief into a full luxury billboard campaign, that water impact shot goes hard 🔥
+
+full prompt: 
+
+Create a hyper-realistic cinematic commercial billbo
+
+#### 📝 프롬프트
+
+```
+https://t.co/XSOnf1FcVG
+
+Create a hyper-realistic cinematic commercial billboard series for Vera Moss Eau De Parfum, premium https://t.co/71hSVp2Pzm
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15259_0.jpg" width="600" alt="Yooo Gpt Image 2 On Chatgpt Just Turned - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15259_1.jpg" width="600" alt="Yooo Gpt Image 2 On Chatgpt Just Turned - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15259_2.jpg" width="600" alt="Yooo Gpt Image 2 On Chatgpt Just Turned - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15259_3.jpg" width="600" alt="Yooo Gpt Image 2 On Chatgpt Just Turned - Image 4">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [PromptLab](https://x.com/iamaiistudio)
+- **출처:** [Twitter Post](https://x.com/iamaiistudio/status/2072118088972349776)
+- **게시일:** 2026년 7월 1일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15259&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 14: Ok This Gpt Image 2 On Chatgpt Overhead
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+ok this GPT Image 2 on ChatGPT overhead portrait is unreal, those sunlight grid shadows go hard 🔥
+
+full prompt: 
+
+Create a high-fashion, cinematic surreal portrait from a strict 90-degree top-down ove
+
+#### 📝 프롬프트
+
+```
+https://t.co/CiPN2ybczx
+
+Create a high-fashion, cinematic surreal portrait from a strict 90-degree top-down overhead perspective, using the woman in the uploaded https://t.co/nhDLulIjA6
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15260_0.jpg" width="600" alt="Ok This Gpt Image 2 On Chatgpt Overhead - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15260_1.jpg" width="600" alt="Ok This Gpt Image 2 On Chatgpt Overhead - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [PromptLab](https://x.com/iamaiistudio)
+- **출처:** [Twitter Post](https://x.com/iamaiistudio/status/2072087486034321542)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15260&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 15: In Honor Of The 250Th Anniversary Of The
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+In honor of the 250th anniversary of the greatest nation that has ever existed, I came up with a fun and campy poster depicting our Founding Fathers as badass monster hunters during the Revolution.
+
+#### 📝 프롬프트
+
+```
+In honor of the 250th anniversary of the greatest nation that has ever existed, I came up with a fun and campy poster depicting our Founding Fathers as badass monster hunters during the Revolution. Its an idea that I'll probably expand upon in the future. Presenting "The Founding
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15335_0.jpg" width="600" alt="In Honor Of The 250Th Anniversary Of The - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Chris Santiago of AI](https://x.com/AIntel25736)
+- **출처:** [Twitter Post](https://x.com/AIntel25736/status/2072074948177535410)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15335&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 16: Gpt Image2 Prompt: Create Image A Clean Sketchbook
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT Image2
+
+Prompt: Create image A clean sketchbook page filled with multiple black ink human silhouette gesture drawings on a plain white background.
+
+#### 📝 프롬프트
+
+```
+Create image A clean sketchbook page filled with multiple black ink human silhouette gesture drawings on a plain white background. Various anonymous figures in different poses: standing, walking, sitting, kneeling, leaning, and expressive arm gestures. Rough https://t.co/hSMOD8geoT
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15261_0.jpg" width="600" alt="Gpt Image2 Prompt: Create Image A Clean Sketchbook - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [BMX](https://x.com/bmx_ai13)
+- **출처:** [Twitter Post](https://x.com/bmx_ai13/status/2072073944505479306)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15261&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 17: Yooo, Gpt Image 2 On Chatgpt Makes This
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+yooo, GPT Image 2 on ChatGPT makes this black-and-white editorial collage look insanely real 🔥
+
+Full prompt: 
+
+prompt:
+
+unlimited nano banana pro, vintage black and white AI photo collage with an anal
+
+#### 📝 프롬프트
+
+```
+https://t.co/7v2zncvnJS
+
+prompt:
+
+unlimited nano banana pro, vintage black and white AI photo collage with an analog film editorial look, cinematic monochrome portrait https://t.co/sMLUPTEarY
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15262_0.jpg" width="600" alt="Yooo, Gpt Image 2 On Chatgpt Makes This - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [PromptLab](https://x.com/iamaiistudio)
+- **출처:** [Twitter Post](https://x.com/iamaiistudio/status/2072057237082903004)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15262&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 18: Claude Made My App Store Screenshots With Only
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Claude made my app store screenshots with only one prompt🤯
+
+Using gpt-image2 together with app store connect CLI it was able to design, generate and upload all screenshots for my new mobile app
+
+Super
+
+#### 📝 프롬프트
+
+```
+Claude made my app store screenshots with only one prompt🤯
+
+Using gpt-image2 together with app store connect CLI it was able to design, generate and upload all screenshots for my new mobile app
+
+Super cool
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15263_0.jpg" width="600" alt="Claude Made My App Store Screenshots With Only - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Sam](https://x.com/samuel_yostt)
+- **출처:** [Twitter Post](https://x.com/samuel_yostt/status/2072055573122625593)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15263&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 19: Gpt- Image 2 Prompt👇 Prompt: Create A Premium
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT- image 2 prompt👇
+Prompt:
+
+Create a premium vintage travel collage poster titled "LOST IN SHAOXING" featuring a stylish solo traveler exploring Shaoxing, Zhejiang, rendered as a museum-quality edit
+
+#### 📝 프롬프트
+
+```
+Create a premium vintage travel collage poster titled "LOST IN SHAOXING" featuring a stylish solo traveler exploring Shaoxing, Zhejiang, rendered as a museum-quality editorial scrapbook composition. The overall design should blend high-end travel https://t.co/PpKGtoqWux
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15264_0.jpg" width="600" alt="Gpt- Image 2 Prompt👇 Prompt: Create A Premium - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15264_1.jpg" width="600" alt="Gpt- Image 2 Prompt👇 Prompt: Create A Premium - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
+- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2072040460747727108)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15264&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 20: Another One By Gpt Image 2 ---Prompt--- 9:16
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Another one by gpt image 2 
+
+---prompt---
+9:16 vertical composition, high-end Korean fashion magazine studio portrait, CCD soft-focus texture, dreamy haze, strong highlight bloom, halo glow, fine film
+
+#### 📝 프롬프트
+
+```
+Another one by gpt image 2 
+
+---prompt---
+9:16 vertical composition, high-end Korean fashion magazine studio portrait, CCD soft-focus texture, dreamy haze, strong highlight bloom, halo glow, fine film grain, slightly overexposed highlights, creamy warm tones, shallow depth of
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15265_0.jpg" width="600" alt="Another One By Gpt Image 2 ---Prompt--- 9:16 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [BubbleBrain](https://x.com/BubbleBrain)
+- **출처:** [Twitter Post](https://x.com/BubbleBrain/status/2072038266560549065)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15265&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 21: Tons Of Arrows In The Sky. Familiar Scene
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Tons of arrows in the sky.
+
+#### 📝 프롬프트
+
+```
+Tons of arrows in the sky.
+Familiar scene, except he's not a Spartan.
+Forgot he could use his power. 😅
+
+Prompt and images below👇
+
+Image: Midjourney v7 + GPT Image 2
+Video: Seedance 2.0 fast in @kinovi_ai
+```
+
+#### 📌 상세 정보
+
+- **작성자:** [Aiden Vu](https://x.com/byaiden_vu)
+- **출처:** [Twitter Post](https://x.com/byaiden_vu/status/2072033445229072404)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15266&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 22: Gpt Image 2: Picture Of An Orange Cat
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT image 2:
+
+Picture of an orange cat lying on the grass next to a wall in the sun.
+
+#### 📝 프롬프트
+
+```
+@poistudioltd GPT image 2:
+
+Picture of an orange cat lying on the grass next to a wall in the sun.
+
+Render the image as an original vintage chromolithographic / engraved halftone print, like a richly coloured 19th-century illustrated plate reproduced through coarse offset screening. The image
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15336_0.jpg" width="600" alt="Gpt Image 2: Picture Of An Orange Cat - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [tristan](https://x.com/tris_does_stuff)
+- **출처:** [Twitter Post](https://x.com/tris_does_stuff/status/2072032373747630314)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15336&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 23: Gpt Image2 Prompt: A Rough Black And White
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT Image2
+
+Prompt: A rough black and white pencil sketch of an adult female figure shown from the front in a dynamic fashion figure pose.
+
+#### 📝 프롬프트
+
+```
+A rough black and white pencil sketch of an adult female figure shown from the front in a dynamic fashion figure pose. Her arms are raised above her head while she lifts a loose shirt over her face, creating strong diagonal fabric folds across the upper body. https://t.co/p5m5ZyAlwD
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15267_0.jpg" width="600" alt="Gpt Image2 Prompt: A Rough Black And White - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [BMX](https://x.com/bmx_ai13)
+- **출처:** [Twitter Post](https://x.com/bmx_ai13/status/2072027387701629100)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15267&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 24: Yooo, Gpt Image 2 On Chatgpt Makes This
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+yooo, GPT Image 2 on ChatGPT makes this street-style crosswalk shot look unreal, the leather jacket and taxi backdrop go hard.
+
+#### 📝 프롬프트
+
+```
+https://t.co/4JTnIBIE7D
+
+prompt:
+
+A full-body outdoor fashion photograph of a young Caucasian woman in her late 20s walking confidently https://t.co/FVnocjbSVj
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15268_0.jpg" width="600" alt="Yooo, Gpt Image 2 On Chatgpt Makes This - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [PromptLab](https://x.com/iamaiistudio)
+- **출처:** [Twitter Post](https://x.com/iamaiistudio/status/2072027287575576674)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15268&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 25: Midjourney: --Sref 2343335488 --Profile Txgf1M1 --Stylize 1000 --Preview
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Midjourney: --sref 2343335488 --profile txgf1m1 --stylize 1000 --preview
+
+GPT Image 2 prompt for storyboard:
+Create a 16:9 high-sakuga-energy hand-drawn action cinematic storyboard sheet image.
+
+#### 📝 프롬프트
+
+```
+@MartiniArt_ Midjourney: --sref 2343335488 --profile txgf1m1 --stylize 1000 --preview
+
+GPT Image 2 prompt for storyboard:
+Create a 16:9 high-sakuga-energy hand-drawn action cinematic storyboard sheet image.
+[SUBJECT]
+A polished modern-minimal production board for a fast-paced sci-fi
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15269_0.jpg" width="600" alt="Midjourney: --Sref 2343335488 --Profile Txgf1M1 --Stylize 1000 --Preview - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Kōda](https://x.com/aimikoda)
+- **출처:** [Twitter Post](https://x.com/aimikoda/status/2072025292336451894)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15269&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 26: For Price And Speed Is Not Better To
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+For price and speed is not better to use flux 2 klein?
+
+#### 📝 프롬프트
+
+```
+@Legosi65 @OfirKris @OfficialLoganK For price and speed is not better to use flux 2 klein? I don't find an use case for that model, if you need prompt adherence just use nano banana 2, if you need something cheap and fast just use flux 2. You could even make an image with gpt image 2 low and upscale it, its cheaper
+```
+
+#### 📌 상세 정보
+
+- **작성자:** [Anonyn.py](https://x.com/AnonynWasHere)
+- **출처:** [Twitter Post](https://x.com/AnonynWasHere/status/2072022872785084919)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15270&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 27: Turn Your Selfie Into A 90S Anime. Gpt
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Turn your selfie into a 90s anime.
+
+#### 📝 프롬프트
+
+```
+👇 https://t.co/Tcmd2ro2Lj
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15271_0.jpg" width="600" alt="Turn Your Selfie Into A 90S Anime. Gpt - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15271_1.jpg" width="600" alt="Turn Your Selfie Into A 90S Anime. Gpt - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15271_2.jpg" width="600" alt="Turn Your Selfie Into A 90S Anime. Gpt - Image 3">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Cherry 2.O](https://x.com/Mind_Boticni)
+- **출처:** [Twitter Post](https://x.com/Mind_Boticni/status/2072002958511026515)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15271&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 28: Brazil Won The Match. Sol Won The Fan-Cam
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Brazil won the match.
+
+#### 📝 프롬프트
+
+```
+Brazil won the match.
+
+Sol won the fan-cam.
+
+Made with GPT Image 2 + Kling 3.0 on @lovart_ai
+
+Simple prompt below! 👇
+```
+
+#### 📌 상세 정보
+
+- **작성자:** [Moriakun.png](https://x.com/moriakunGC)
+- **출처:** [Twitter Post](https://x.com/moriakunGC/status/2072000455161598418)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15272&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 29: Gpt Image2 Prompt: A Loose Pencil Gesture Sketch
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT Image2    
+
+Prompt: A loose pencil gesture sketch of a young female figure sitting on the floor, viewed from behind.
+
+#### 📝 프롬프트
+
+```
+A loose pencil gesture sketch of a young female figure sitting on the floor, viewed from behind. She has short bob style hair, a slim body, and a relaxed seated pose with her legs folded to one side. One hand rests on the floor for support while her back https://t.co/S9sJUynUjU
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15273_0.jpg" width="600" alt="Gpt Image2 Prompt: A Loose Pencil Gesture Sketch - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Amara Nox](https://x.com/AmaraNoxVisuals)
+- **출처:** [Twitter Post](https://x.com/AmaraNoxVisuals/status/2071998148088619164)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15273&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 30: Quality Still Matters, And Gpt Image 2 Clearly
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Quality still matters, and GPT Image 2 clearly won there.
+
+#### 📝 프롬프트
+
+```
+Quality still matters, and GPT Image 2 clearly won there. It led the benchmark on scientific accuracy, text legibility, prompt adherence, visual clarity, and aesthetics. Nano Banana 2 Lite is not the “best final figure” model. It is the fast iteration model.
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15274_0.jpg" width="600" alt="Quality Still Matters, And Gpt Image 2 Clearly - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [K-Dense](https://x.com/k_dense_ai)
+- **출처:** [Twitter Post](https://x.com/k_dense_ai/status/2071997730533392429)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15274&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 31: Your Animation Is Trapped Inside Maya. Same Rig
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Your animation is trapped inside Maya.
+
+#### 📝 프롬프트
+
+```
+Your animation is trapped inside Maya.
+Same rig. Same skeleton. Same face.
+
+What if you could take that exact performance - every weight shift, every follow-through, every tiny timing decision you polished over hours - and transfer it into a completely different character?
+
+That
+```
+
+#### 📌 상세 정보
+
+- **작성자:** [Arijiit Das](https://x.com/arijiitdas)
+- **출처:** [Twitter Post](https://x.com/arijiitdas/status/2071996942020931626)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15275&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 32: Yooo Gpt Image 2 On Chatgpt Just Cooked
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+yooo GPT Image 2 on ChatGPT just cooked, this four-style character transformation goes hard 🔥
+
+full prompt: 
+
+prompt:
+
+Transform the source photo into a dramatic, photorealistic, ultra-detailed set of
+
+#### 📝 프롬프트
+
+```
+https://t.co/1do33BpYSD
+
+prompt:
+
+Transform the source photo into a dramatic, photorealistic, ultra-detailed set of four distinct character-style variations. Each version https://t.co/vlZ8CKQhVq
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15276_0.jpg" width="600" alt="Yooo Gpt Image 2 On Chatgpt Just Cooked - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [PromptLab](https://x.com/iamaiistudio)
+- **출처:** [Twitter Post](https://x.com/iamaiistudio/status/2071996912199479763)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15276&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 33: Gpt Image2 Prompt: A Loose Pencil Gesture Sketch
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT Image2    
+
+Prompt: A loose pencil gesture sketch of a young female figure sitting on the floor, viewed from behind.
+
+#### 📝 프롬프트
+
+```
+A loose pencil gesture sketch of a young female figure sitting on the floor, viewed from behind. She has short bob style hair, a slim body, and a relaxed seated pose with her legs folded to one side. One hand rests on the floor for support while her back https://t.co/5Ymy2vlmz8
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15277_0.jpg" width="600" alt="Gpt Image2 Prompt: A Loose Pencil Gesture Sketch - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [BMX](https://x.com/bmx_ai13)
+- **출처:** [Twitter Post](https://x.com/bmx_ai13/status/2071996433579069692)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15277&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 34: The Stadium Camera Found Mika... And She Made
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+The stadium camera found Mika...
+
+#### 📝 프롬프트
+
+```
+The stadium camera found Mika... and she made the most of it. 🇯🇵
+
+Japan may not have won the match, but they won our hearts.
+
+Made with GPT Image 2 + Kling 3.0 on @lovart_ai 
+
+Simple prompt below! 👇
+```
+
+#### 📌 상세 정보
+
+- **작성자:** [Moriakun.png](https://x.com/moriakunGC)
+- **출처:** [Twitter Post](https://x.com/moriakunGC/status/2071993513458475269)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15278&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 35: Gpt Image 2 On Chatgpt. Prompt: Create A
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT Image 2 on ChatGPT.
+
+#### 📝 프롬프트
+
+```
+Create a vibrant graffiti street art style image from the uploaded subject. Use bold spray-painted outlines with energetic strokes and minimal shading using layered paint textures. Use intense, saturated colors and dramatic urban lighting. The https://t.co/QUErw1iKai
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15279_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt. Prompt: Create A - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Virena](https://x.com/vireonixx)
+- **출처:** [Twitter Post](https://x.com/vireonixx/status/2071983705493811319)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15279&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 36: Everyone'S Battery Is Down Because Of Summer 🪫☀️
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Everyone's battery is down because of summer 🪫☀️
+
+GPT Image 2 on ChatGPT 
+
+Prompt:
+Use the uploaded portrait as the strict identity reference for the face, facial features, skin tone, hairstyle, age, 
+
+#### 📝 프롬프트
+
+```
+Use the uploaded portrait as the strict identity reference for the face, facial features, skin tone, hairstyle, age, and overall vibe.
+Create a realistic, high-quality humorous portrait of the https://t.co/eVtcPIGqOq
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15280_0.jpg" width="600" alt="Everyone'S Battery Is Down Because Of Summer 🪫☀️ - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15280_1.jpg" width="600" alt="Everyone'S Battery Is Down Because Of Summer 🪫☀️ - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15280_2.jpg" width="600" alt="Everyone'S Battery Is Down Because Of Summer 🪫☀️ - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15280_3.jpg" width="600" alt="Everyone'S Battery Is Down Because Of Summer 🪫☀️ - Image 4">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Saul Goodman](https://x.com/Goodmanprotocol)
+- **출처:** [Twitter Post](https://x.com/Goodmanprotocol/status/2071982700597280993)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15280&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 37: Gpt Image 2 Made On Grok Prompt:👇
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT Image 2 Made on Grok
+Prompt:👇
+
+#### 📝 프롬프트
+
+```
+👇 https://t.co/817kzkM92N
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15281_0.jpg" width="600" alt="Gpt Image 2 Made On Grok Prompt:👇 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Monami](https://x.com/monami_ai01)
+- **출처:** [Twitter Post](https://x.com/monami_ai01/status/2071980453419204920)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15281&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 38: Creating A Beverage Advertisement Based On The Workflow
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Creating a beverage advertisement based on the   workflow
+
+ using GPT Image 2 &amp; Seedance 2.0 4K at  
+
+PROMPT⬇️
+
+#### 📝 프롬프트
+
+```
+Creating a beverage advertisement based on the @D_studioproject  workflow
+
+ using GPT Image 2 &amp; Seedance 2.0 4K at @wavespeed_ai 
+
+PROMPT⬇️
+```
+
+#### 📌 상세 정보
+
+- **작성자:** [Kang Ai](https://x.com/Kangaikroto)
+- **출처:** [Twitter Post](https://x.com/Kangaikroto/status/2071978531618537820)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15282&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 39: Gpt Image 2 Prompt :- A Wide Horizontal
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT IMAGE 2 PROMPT :- A wide horizontal storyboard layout, 3:4 aspect ratio, arranged in a clean 3x3 grid with 9 panels total.
+
+#### 📝 프롬프트
+
+```
+- A wide horizontal storyboard layout, 3:4 aspect ratio, arranged in a clean 3x3 grid with 9 panels total. Thin black borders separating each frame. Warm parchment/off-white background like a printed production board. At the top center, add the title: THAI https://t.co/ZK37SSfCwh
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15283_0.jpg" width="600" alt="Gpt Image 2 Prompt :- A Wide Horizontal - Image 1">
 </div>
 
 #### 📌 상세 정보
 
 - **작성자:** [𝐌](https://x.com/Strength04_X)
-- **출처:** [Twitter Post](https://x.com/Strength04_X/status/2066343894112166052)
-- **게시일:** 2026년 6월 15일
+- **출처:** [Twitter Post](https://x.com/Strength04_X/status/2071978261236617391)
+- **게시일:** 2026년 6월 30일
 - **언어:** KO-KR
 
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14971&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15283&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 6: 미래형 애니메이션 패션 표지 일러스트
+### No. 40: Thai Green Curry 🍛 Made With Gpt Image
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
 #### 📖 설명
 
-까만 머리와 호박색 눈을 가진 미래형 젊은 여성을 그린 초세밀 애니메이션 스타일 일러스트입니다.
+THAI GREEN CURRY 🍛 
+
+Made with GPT image 2 &amp; Seedance 2.0 on  
+
+Prompt below 👇🏻
 
 #### 📝 프롬프트
 
 ```
-Ultra-detailed luxury anime fashion cover illustration of a futuristic trendsetting young woman with shoulder-length raven hair featuring electric cyan underlights, wispy face-framing strands, luminous amber eyes, smooth porcelain skin, subtle
+THAI GREEN CURRY 🍛 
+
+Made with GPT image 2 &amp; Seedance 2.0 on @dreamina_ai 
+
+Prompt below 👇🏻
 ```
 
 #### 🖼️ 생성된 이미지
@@ -558,38 +1952,226 @@ Ultra-detailed luxury anime fashion cover illustration of a futuristic trendsett
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14972_0.jpg" width="600" alt="미래형 애니메이션 패션 표지 일러스트 - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15284_0.jpg" width="600" alt="Thai Green Curry 🍛 Made With Gpt Image - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [𝐌](https://x.com/Strength04_X)
+- **출처:** [Twitter Post](https://x.com/Strength04_X/status/2071978016192807247)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15284&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 41: Fantastic Prompt And Vibrant Result Gpt Image 2
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Fantastic prompt and vibrant result GPT Image 2 nailed the fun energy
+
+#### 📝 프롬프트
+
+```
+@Strength04_X Fantastic prompt and vibrant result GPT Image 2 nailed the fun energy
+```
+
+#### 📌 상세 정보
+
+- **작성자:** [Zar⭕on](https://x.com/Xaroon_x)
+- **출처:** [Twitter Post](https://x.com/Xaroon_x/status/2071976299527073837)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15285&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 42: 🚗 Mika &Amp; Sol Hit The Road! Where
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+🚗 Mika &amp; Sol hit the road!
+
+#### 📝 프롬프트
+
+```
+🚗 Mika &amp; Sol hit the road! Where should they go next? ☕🌿
+
+Made with GPT Image 2 + Seedance 2.0 on @lovart_ai.
+
+Simple prompt + storyboard below. 👇
+```
+
+#### 📌 상세 정보
+
+- **작성자:** [Moriakun.png](https://x.com/moriakunGC)
+- **출처:** [Twitter Post](https://x.com/moriakunGC/status/2071973552409194686)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15286&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 43: This Chinese Guy Killed The $50B Ugc Industry
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+THIS CHINESE GUY KILLED THE $50B UGC INDUSTRY WITH $2 ADS
+
+00:08 a girl pulls a product out of the box, holds it up, gives a 5-second review.
+
+#### 📝 프롬프트
+
+```
+THIS CHINESE GUY KILLED THE $50B UGC INDUSTRY WITH $2 ADS
+
+00:08 a girl pulls a product out of the box, holds it up, gives a 5-second review. she doesn’t exist. the clip looks like every UGC ad on your feed
+
+Claude writes the hook, the script, and 10 caption variants tuned to
+```
+
+#### 📌 상세 정보
+
+- **작성자:** [AdiiX](https://x.com/adiix_official)
+- **출처:** [Twitter Post](https://x.com/adiix_official/status/2071973392412983794)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15287&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 44: Created With Gpt Image 2 On Chat Gpt
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Created with GPT image 2 on chat gpt 
+
+Prompt.
+
+#### 📝 프롬프트
+
+```
+Created with GPT image 2 on chat gpt 
+
+Prompt.
+
+Use the uploaded face reference(s) as the primary identity reference. Preserve both subjects' facial identity, facial structure, skin tone, hairstyle, facial proportions, and overall appearance with maximum accuracy. Do not alter
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15288_0.jpg" width="600" alt="Created With Gpt Image 2 On Chat Gpt - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Mr. Tariq](https://x.com/AiWithTariq)
+- **출처:** [Twitter Post](https://x.com/AiWithTariq/status/2071971876717646006)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15288&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 45: ✨ One Prompt. One Vision. Endless Possibilities. Great
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+✨ One prompt.
+
+#### 📝 프롬프트
+
+```
+✨ One prompt. One vision. Endless possibilities.
+
+Great stories don't always need minutes—they need imagination.
+
+Created with GPT Image 2 × Seedance 2.0
+
+The pace of innovation in AI video generation is incredible—and we're just getting started.
+```
+
+#### 📌 상세 정보
+
+- **작성자:** [Vadoo AI](https://x.com/vadooai)
+- **출처:** [Twitter Post](https://x.com/vadooai/status/2071964476082135486)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15289&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 46: This Is What Quiet Confidence Looks Like. Gpt
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+This is what quiet confidence looks like.
+
+#### 📝 프롬프트
+
+```
+👇 https://t.co/bVJJnOh8E9
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15290_0.jpg" width="600" alt="This Is What Quiet Confidence Looks Like. Gpt - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14972_1.jpg" width="600" alt="미래형 애니메이션 패션 표지 일러스트 - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15290_1.jpg" width="600" alt="This Is What Quiet Confidence Looks Like. Gpt - Image 2">
 </div>
 
 #### 📌 상세 정보
 
-- **작성자:** [Jack](https://x.com/j_smeaton99)
-- **출처:** [Twitter Post](https://x.com/j_smeaton99/status/2066343417278570610)
-- **게시일:** 2026년 6월 15일
+- **작성자:** [Cherry 2.O](https://x.com/Mind_Boticni)
+- **출처:** [Twitter Post](https://x.com/Mind_Boticni/status/2071962789976137974)
+- **게시일:** 2026년 6월 30일
 - **언어:** KO-KR
 
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14972&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15290&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 7: 업로드한 이미지에서 얼굴 정체성 보존
+### No. 47: 1. Birthday Prompt / Gpt Image :2 2
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
 #### 📖 설명
 
-AI에게 업로드한 얼굴 이미지를 참조하여 정확한 얼굴 특징과 디테일을 보존하도록 지시하는 프롬프트입니다.
+1.
 
 #### 📝 프롬프트
 
 ```
-Use my uploaded face image as the primary identity reference. Preserve my exact facial identity, face shape, hairstyle, hair texture, beard style, skin tone, eye shape, eyebrows, and all facial details with maximum accuracy.
+💬 https://t.co/SrK0AJxSlp
 ```
 
 #### 🖼️ 생성된 이미지
@@ -597,104 +2179,42 @@ Use my uploaded face image as the primary identity reference. Preserve my exact 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14973_0.jpg" width="600" alt="업로드한 이미지에서 얼굴 정체성 보존 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [🐣](https://x.com/omnitrix204)
-- **출처:** [Twitter Post](https://x.com/omnitrix204/status/2066341082535973111)
-- **게시일:** 2026년 6월 15일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14973&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 8: 치비 자아 버전들이 있는 아늑한 서재
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-평화로운 젊은 남자가 따뜻한 서재에서 명상하며, 주변에서는 작은 치비 버전의 자신들이 다양한 활동을 하고 있습니다.
-
-#### 📝 프롬프트
-
-```
-A cozy warm-lit study room with a young man sitting cross-legged on the floor, eyes closed and smiling peacefully. Around him are multiple tiny chibi mini versions of himself, each performing different activities: taking selfies,
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14974_0.jpg" width="600" alt="치비 자아 버전들이 있는 아늑한 서재 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [ORHAN](https://x.com/OrhanGhazi65942)
-- **출처:** [Twitter Post](https://x.com/OrhanGhazi65942/status/2066338119604158704)
-- **게시일:** 2026년 6월 15일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14974&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 9: 음악 듣는 캐릭터 애니메이션 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-헤드폰을 쓰고 스마트폰을 들고 다리를 꼬고 앉아 있는 캐릭터를 주제로 한 세로형 애니메이션 포스터를 생성하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create a vertical anime poster of [character name] sitting cross-legged on the floor, calm and absorbed in music, wearing oversized headphones and holding a smartphone loosely in one hand. The pose should feel relaxed, iconic, and emotionally
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14975_0.jpg" width="600" alt="음악 듣는 캐릭터 애니메이션 포스터 - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15291_0.jpg" width="600" alt="1. Birthday Prompt / Gpt Image :2 2 - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14975_1.jpg" width="600" alt="음악 듣는 캐릭터 애니메이션 포스터 - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15291_1.jpg" width="600" alt="1. Birthday Prompt / Gpt Image :2 2 - Image 2">
 </div>
 
 #### 📌 상세 정보
 
-- **작성자:** [Banana Prompts](https://x.com/bananaprompts)
-- **출처:** [Twitter Post](https://x.com/bananaprompts/status/2066327041314898068)
-- **게시일:** 2026년 6월 15일
+- **작성자:** [Alina Ai](https://x.com/Alina_with_Ai)
+- **출처:** [Twitter Post](https://x.com/Alina_with_Ai/status/2071962601286926416)
+- **게시일:** 2026년 6월 30일
 - **언어:** KO-KR
 
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14975&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15291&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 10: 야간 축구 경기 초상화
+### No. 48: Made With Gpt Image.2 On Chatgp Image Prompt
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
 #### 📖 설명
 
-야간 축구 경기장에서 긴 검은 머리의 젊은 여성을 담은 초현실적 캔디드 초상화입니다.
+Made with GPT image.2 on ChatGP image prompt 👇 
+
+-realistic professional studio portrait of an adorable 1–2-year-old South Asian baby boy sitting on a textured gray studio floor with a joyful open-mou
 
 #### 📝 프롬프트
 
 ```
-Using the provided reference image, create an ultra-realistic candid portrait of a beautiful young woman attending a nighttime football match in a packed stadium. She has long, sleek jet-black hair with a center part,
+Made with GPT image.2 on ChatGP image prompt 👇 
+
+-realistic professional studio portrait of an adorable 1–2-year-old South Asian baby boy sitting on a textured gray studio floor with a joyful open-mouth smile, looking slightly upward with bright expressive dark brown eyes. He
 ```
 
 #### 🖼️ 생성된 이미지
@@ -702,32 +2222,536 @@ Using the provided reference image, create an ultra-realistic candid portrait of
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14976_0.jpg" width="600" alt="야간 축구 경기 초상화 - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15292_0.jpg" width="600" alt="Made With Gpt Image.2 On Chatgp Image Prompt - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
+- **출처:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2071957821613330605)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15292&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 49: Here'S A Little More Black-And-White Aesthetic For Your
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Here's a little more black-and-white aesthetic for your feed😍
+I'll mix up my photos a bit with some beautiful woman shots💃
+
+Images created on GPT Image 2
+
+Photo 1 Prompt:👇👇👇
+Black and white studio fas
+
+#### 📝 프롬프트
+
+```
+👇👇👇
+Black and white studio fashion photography. A young woman with straight blonde hair sits on a https://t.co/HpLbBgbHFR
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15293_0.jpg" width="600" alt="Here'S A Little More Black-And-White Aesthetic For Your - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15293_1.jpg" width="600" alt="Here'S A Little More Black-And-White Aesthetic For Your - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Alex Prompts](https://x.com/AlexPromptsAI)
+- **출처:** [Twitter Post](https://x.com/AlexPromptsAI/status/2071957437507150162)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15293&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 50: Gpt Image 2 On Prompt: Flat Hand-Painted Folk
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT IMAGE 2 on  
+
+PROMPT:
+
+Flat hand-painted folk fashion illustration of [HUMAN], wearing [CLOTHING], posed [POSE] with [ANIMAL] beside them, set in [BACKGROUND].
+
+#### 📝 프롬프트
+
+```
+Flat hand-painted folk fashion illustration of [HUMAN], wearing [CLOTHING], posed [POSE] with [ANIMAL] beside them, set in [BACKGROUND]. Use [PALETTE], thick uneven black outlines, flat opaque gouache color blocks, visible paper grain, https://t.co/QfOHBwFw3F
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15294_0.jpg" width="600" alt="Gpt Image 2 On Prompt: Flat Hand-Painted Folk - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15294_1.jpg" width="600" alt="Gpt Image 2 On Prompt: Flat Hand-Painted Folk - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15294_2.jpg" width="600" alt="Gpt Image 2 On Prompt: Flat Hand-Painted Folk - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15294_3.jpg" width="600" alt="Gpt Image 2 On Prompt: Flat Hand-Painted Folk - Image 4">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Simply Ray](https://x.com/kingofdairyque)
+- **출처:** [Twitter Post](https://x.com/kingofdairyque/status/2071957286969393417)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15294&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 51: Gpt Image 2 On Brand_Name: {Type Brand Name}
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT IMAGE 2 on
+
+Brand_Name: {Type brand name}  Create a clean premium poster in 4:5 vertical format.
+
+#### 📝 프롬프트
+
+```
+GPT IMAGE 2 on
+@TopviewAIhq
+Brand_Name: {Type brand name}  Create a clean premium poster in 4:5 vertical format. Place the brand logo at the top center. In the middle, build a FIFA World Cup trophy shape using only the brand’s products and packaging, arranged to match the exact
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15337_0.jpg" width="600" alt="Gpt Image 2 On Brand_Name: {Type Brand Name} - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15337_1.jpg" width="600" alt="Gpt Image 2 On Brand_Name: {Type Brand Name} - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15337_2.jpg" width="600" alt="Gpt Image 2 On Brand_Name: {Type Brand Name} - Image 3">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [عبدالرحمن مصطفى](https://x.com/mostafaabodee8)
+- **출처:** [Twitter Post](https://x.com/mostafaabodee8/status/2071956926351732885)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15337&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 52: 你好，您的外卖已送达！ Gpt- Image 2 Prompt 👇 A Candid
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+你好，您的外卖已送达！
+
+#### 📝 프롬프트
+
+```
+你好，您的外卖已送达！
+
+GPT- image 2 prompt 👇
+
+A candid phone photo of a young Chinese woman in her mid-20s standing in a modern apartment building hallway, looking down at her phone. She has dark hair pulled up in a messy high bun with loose strands falling around her face. She
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15295_0.jpg" width="600" alt="你好，您的外卖已送达！ Gpt- Image 2 Prompt 👇 A Candid - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [John](https://x.com/johnAGI168)
+- **출처:** [Twitter Post](https://x.com/johnAGI168/status/2071954376676004169)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15295&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 53: Holyyy, Gpt Image 2 On Chatgpt Just Cooked
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+holyyy, GPT Image 2 on ChatGPT just cooked this Stranger Things bathroom mirror vibe 🤯
+
+A pack of teenagers and a photographer crowd into a dimly lit bathroom for a retro mirror selfie.
+
+#### 📝 프롬프트
+
+```
+holyyy, GPT Image 2 on ChatGPT just cooked this Stranger Things bathroom mirror vibe 🤯
+
+A pack of teenagers and a photographer crowd into a dimly lit bathroom for a retro mirror selfie. Vintage camera flash blazes the scene. Christmas string lights frame the glass.
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15296_0.jpg" width="600" alt="Holyyy, Gpt Image 2 On Chatgpt Just Cooked - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15296_1.jpg" width="600" alt="Holyyy, Gpt Image 2 On Chatgpt Just Cooked - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15296_2.jpg" width="600" alt="Holyyy, Gpt Image 2 On Chatgpt Just Cooked - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15296_3.jpg" width="600" alt="Holyyy, Gpt Image 2 On Chatgpt Just Cooked - Image 4">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [PromptLab](https://x.com/iamaiistudio)
+- **출처:** [Twitter Post](https://x.com/iamaiistudio/status/2071954223726842318)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15296&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 54: This Magical Broom Flight Goes Hard ⚡️ Made
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+This magical broom flight goes hard ⚡️
+
+made with GPT Image 2 + Seedance 2
+
+prompt ⬇️
+
+#### 📝 프롬프트
+
+```
+This magical broom flight goes hard ⚡️
+
+made with GPT Image 2 + Seedance 2
+
+prompt ⬇️
+```
+
+#### 📌 상세 정보
+
+- **작성자:** [Kiki](https://x.com/Mayz1169)
+- **출처:** [Twitter Post](https://x.com/Mayz1169/status/2071954052855050418)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15297&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 55: Gpt Image 2 On Create A Premium Football
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT IMAGE 2 on 
+
+Create a premium football poster in the exact style of a modern national team promotional graphic.
+
+#### 📝 프롬프트
+
+```
+GPT IMAGE 2 on @TopviewAIhq
+
+Create a premium football poster in the exact style of a modern national team promotional graphic.
+
+Use the provided reference image for the player's face, hairstyle, body proportions, and pose accuracy (100% preserved).
+
+Composition:
+- Vertical
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15338_0.jpg" width="600" alt="Gpt Image 2 On Create A Premium Football - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15338_1.jpg" width="600" alt="Gpt Image 2 On Create A Premium Football - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15338_2.jpg" width="600" alt="Gpt Image 2 On Create A Premium Football - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15338_3.jpg" width="600" alt="Gpt Image 2 On Create A Premium Football - Image 4">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Anissa](https://x.com/SimplyAnnisa)
+- **출처:** [Twitter Post](https://x.com/SimplyAnnisa/status/2071953428901752993)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15338&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 56: Gpt Image 2 On Chat Gpt Premium Product
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT image 2 on chat GPT
+
+Premium Product Launch Poster
+
+Prompt:
+
+Create an award-winning premium advertisement featuring a luxury ceiling fan dramatically descending from darkness into a spotlight.
+
+#### 📝 프롬프트
+
+```
+Create an award-winning premium advertisement featuring a luxury ceiling fan dramatically descending from darkness into a spotlight. Floating particles, volumetric light rays, and glossy reflections create a https://t.co/s92BnKl8pz
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15298_0.jpg" width="600" alt="Gpt Image 2 On Chat Gpt Premium Product - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15298_1.jpg" width="600" alt="Gpt Image 2 On Chat Gpt Premium Product - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Snow](https://x.com/iamrealsnow)
+- **출처:** [Twitter Post](https://x.com/iamrealsnow/status/2071953139767611839)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15298&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 57: World Cup Player Stickers By Gpt Image 2
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+World Cup Player Stickers by GPT Image 2 on  🏆⚽️
+
+Prompt👇🏻
+
+#### 📝 프롬프트
+
+```
+World Cup Player Stickers by GPT Image 2 on @SocialSight 🏆⚽️
+
+Prompt👇🏻
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15299_0.jpg" width="600" alt="World Cup Player Stickers By Gpt Image 2 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [TechieSA](https://x.com/TechieBySA)
+- **출처:** [Twitter Post](https://x.com/TechieBySA/status/2071952191984648682)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15299&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 58: One Title. Endless Legends. ✨ Gpt Image 2
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+One title.
+
+#### 📝 프롬프트
+
+```
+One title. Endless legends. ✨
+
+GPT Image 2 on @videoduck_ai
+
+PROMPT ⬇
+
+A cinematic poster featuring colossal 3D typography spelling "[Movie/Anime Name]" in dark red, filling the background with dramatic perspective. A diverse ensemble cast walks toward the viewer in coordinated
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15300_0.jpg" width="600" alt="One Title. Endless Legends. ✨ Gpt Image 2 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15300_1.jpg" width="600" alt="One Title. Endless Legends. ✨ Gpt Image 2 - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15300_2.jpg" width="600" alt="One Title. Endless Legends. ✨ Gpt Image 2 - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15300_3.jpg" width="600" alt="One Title. Endless Legends. ✨ Gpt Image 2 - Image 4">
 </div>
 
 #### 📌 상세 정보
 
 - **작성자:** [Zephyra Leigh](https://x.com/ZephyraLeigh)
-- **출처:** [Twitter Post](https://x.com/ZephyraLeigh/status/2066324607586717860)
-- **게시일:** 2026년 6월 15일
+- **출처:** [Twitter Post](https://x.com/ZephyraLeigh/status/2071951208407822348)
+- **게시일:** 2026년 6월 30일
 - **언어:** KO-KR
 
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14976&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15300&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 11: 몬순 추억 멀티 프레임 포트레이트 포스터
+### No. 59: Love This! The Prompt Is Detailed, Imaginative, And
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
 #### 📖 설명
 
-얼굴 레퍼런스 이미지를 사용하여 다섯 개의 시네마틱 샷으로 구성된 몽환적인 멀티 프레임 포트레이트 포스터 제작 프롬프트입니다.
+Love this!
 
 #### 📝 프롬프트
 
 ```
-Use the attached image as the highest-priority facial reference and preserve the exact identity, hairstyle, facial features, and natural expression. Create a dreamy “Monsoon Memories” multi-frame portrait poster with five cinematic shots of the same
+@Strength04_X Love this! The prompt is detailed, imaginative, and the result has such a fun, vibrant energy. GPT Image 2 keeps raising the bar for creative design.
+```
+
+#### 📌 상세 정보
+
+- **작성자:** [LaShonda 🌸](https://x.com/firstladyships)
+- **출처:** [Twitter Post](https://x.com/firstladyships/status/2071950376157294644)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15301&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 60: Gpt Image 2 On Chat Gpt Prompt
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT Image 2 on Chat GPT
+Prompt : PROMPT
+
+Create an ultra-realistic 4-panel aesthetic scrapbook magazine poster featuring the same girl from the uploaded image.
+
+#### 📝 프롬프트
+
+```
+PROMPT
+
+Create an ultra-realistic 4-panel aesthetic scrapbook magazine poster featuring the same girl from the uploaded image. Keep her exact face and identity unchanged with full consistency in all panels. Do not alter facial features, age, skin https://t.co/nuIZ71Ycs5 https://t.co/9Ch3qwhvFx
 ```
 
 #### 🖼️ 생성된 이미지
@@ -735,32 +2759,61 @@ Use the attached image as the highest-priority facial reference and preserve the
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15053_0.jpg" width="600" alt="몬순 추억 멀티 프레임 포트레이트 포스터 - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15302_0.jpg" width="600" alt="Gpt Image 2 On Chat Gpt Prompt - Image 1">
 </div>
 
 #### 📌 상세 정보
 
-- **작성자:** [Aadil Maqbool](https://x.com/Aadilpktm)
-- **출처:** [Twitter Post](https://x.com/Aadilpktm/status/2066321422369325502)
-- **게시일:** 2026년 6월 15일
+- **작성자:** [Elara AI](https://x.com/ElaraVisionAI)
+- **출처:** [Twitter Post](https://x.com/ElaraVisionAI/status/2071948243806916683)
+- **게시일:** 2026년 6월 30일
 - **언어:** KO-KR
 
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15053&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15302&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 12: 킨더조이 에그 그네 의자 장면
+### No. 61: Step 1: Open Chatgpt App And Create A
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
 #### 📖 설명
 
-킨더조이 에그 그네 의자가 등장하는 초현실적인 실내 장면을 시네마틱 조명과 얕은 심도로 담은 초고화질 8K 미디엄 샷 사진입니다.
+Step 1:
+
+Open ChatGPT app and create a cinematic anime storyboard using GPT Image 2.
 
 #### 📝 프롬프트
 
 ```
-Hyper-realistic 8k medium shot photograph with shallow depth of field, surreal indoor scene with cinematic lighting. A
+Create a single 9:16 vertical anime animation development board of the original emotional short film titled "The Lost Wind Chime: Memories in https://t.co/jPbrPJdpZ9
+```
+
+#### 📌 상세 정보
+
+- **작성자:** [Abhishek](https://x.com/HeyAbhishek)
+- **출처:** [Twitter Post](https://x.com/HeyAbhishek/status/2071947253036834945)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15303&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 62: Gpt Image 2 On Chatgpt 🎨🖌️ Prompt
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT image 2 on ChatGPT 🎨🖌️ 
+
+PROMPT : A creative bright kids advertisement poster.
+
+#### 📝 프롬프트
+
+```
+A creative bright kids advertisement poster. An enthusiastic young boy age 8 with paint all over his face stands proudly beside a giant wooden art easel 3x his height holding a colorful painting of a rainbow, "ARTKIDZ" written in colorful https://t.co/aLoQmospTe
 ```
 
 #### 🖼️ 생성된 이미지
@@ -768,32 +2821,40 @@ Hyper-realistic 8k medium shot photograph with shallow depth of field, surreal i
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14977_0.jpg" width="600" alt="킨더조이 에그 그네 의자 장면 - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15304_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt 🎨🖌️ Prompt - Image 1">
 </div>
 
 #### 📌 상세 정보
 
-- **작성자:** [PromptLab](https://x.com/iamaiistudio)
-- **출처:** [Twitter Post](https://x.com/iamaiistudio/status/2066312771978092587)
-- **게시일:** 2026년 6월 15일
+- **작성자:** [𝐌](https://x.com/Strength04_X)
+- **출처:** [Twitter Post](https://x.com/Strength04_X/status/2071944311705620971)
+- **게시일:** 2026년 6월 30일
 - **언어:** KO-KR
 
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14977&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15304&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 13: 도쿄 애니메이션 도시 판타지 횡단보도 장면
+### No. 63: Gpt Image 2 Prompt Share Ecommerce Brand Aesthetics
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
 #### 📖 설명
 
-화창한 날, 붐비는 도쿄 스크램블 교차로를 그린 디테일한 애니메이션 스타일 일러스트입니다.
+GPT image 2 prompt share
+
+Ecommerce Brand Aesthetics
+- A visual exploration of ecommerce branding, contrasting warm artisanal tones with vibrant tech-focused aesthetics through detailed 3D renders.
 
 #### 📝 프롬프트
 
 ```
-Highly detailed anime urban fantasy illustration set at a crowded Tokyo-style scramble crossing on a bright clear day, street-level wide
+GPT image 2 prompt share
+
+Ecommerce Brand Aesthetics
+- A visual exploration of ecommerce branding, contrasting warm artisanal tones with vibrant tech-focused aesthetics through detailed 3D renders.
+
+Try it with prompt in comment section : ⤵️
 ```
 
 #### 🖼️ 생성된 이미지
@@ -801,71 +2862,96 @@ Highly detailed anime urban fantasy illustration set at a crowded Tokyo-style sc
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14978_0.jpg" width="600" alt="도쿄 애니메이션 도시 판타지 횡단보도 장면 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [PromptLab](https://x.com/iamaiistudio)
-- **출처:** [Twitter Post](https://x.com/iamaiistudio/status/2066299269133504610)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14978&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 14: 사이버펑크 후드티
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-빛나는 회로판 패턴 후드티와 네온 선글라스를 쓴 사람이 오렌지색 배경 앞에 서 있습니다.
-
-#### 📝 프롬프트
-
-```
-a person wearing a black hoodie with glowing orange circuit board patterns, neon sunglasses with horizontal lines, standing against a warm orange background, cyberpunk style, futuristic fashion
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14979_0.jpg" width="600" alt="사이버펑크 후드티 - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15305_0.jpg" width="600" alt="Gpt Image 2 Prompt Share Ecommerce Brand Aesthetics - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14979_1.jpg" width="600" alt="사이버펑크 후드티 - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15305_1.jpg" width="600" alt="Gpt Image 2 Prompt Share Ecommerce Brand Aesthetics - Image 2">
 </div>
 
 #### 📌 상세 정보
 
-- **작성자:** [PromptLab](https://x.com/iamaiistudio)
-- **출처:** [Twitter Post](https://x.com/iamaiistudio/status/2066281571641176455)
-- **게시일:** 2026년 6월 14일
+- **작성자:** [ᴍᴜʀᴘʜʏ](https://x.com/Diplomeme)
+- **출처:** [Twitter Post](https://x.com/Diplomeme/status/2071940203070308633)
+- **게시일:** 2026년 6월 30일
 - **언어:** KO-KR
 
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14979&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15305&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 15: GPTImage2Skill 아트워크
+### No. 64: Gta 6 Looks Different When Lucia Starts Cooking
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
 #### 📖 설명
 
-다양한 캐릭터들이 AI 기술과 도구를 선보이는 판타지 일러스트로, 제목은 'GPTImage2Skill'입니다.
+GTA 6 looks different when Lucia starts cooking on the pitch.
 
 #### 📝 프롬프트
 
 ```
-A vibrant fantasy illustration of diverse characters gathered around a table, holding various AI-related items like code snippets, digital devices, and artwork, with the text 'GPTImage2Skill' prominently displayed in golden letters, set against a magical backdrop with glowing elements and mystical symbols, in a style reminiscent of anime and video game art, detailed and colorful, high-quality digital painting
+Cinematic third-person gameplay sequence in the visual style of GTA 6, featuring Lucia as the playable character in a vibrant Vice City street https://t.co/k2JtTKvUhi
+```
+
+#### 📌 상세 정보
+
+- **작성자:** [Sharon Riley](https://x.com/Just_sharon7)
+- **출처:** [Twitter Post](https://x.com/Just_sharon7/status/2071940116025934334)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15306&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 65: Love This Clean Korean Minimalist Collage Vibe, Killer
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Love this clean Korean minimalist collage vibe,  Killer prompt for GPT Image 2.
+
+#### 📝 프롬프트
+
+```
+@j_smeaton99 Love this clean Korean minimalist collage vibe,  Killer prompt for GPT Image 2.
+```
+
+#### 📌 상세 정보
+
+- **작성자:** [Zar⭕on](https://x.com/Xaroon_x)
+- **출처:** [Twitter Post](https://x.com/Xaroon_x/status/2071938983513219266)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15307&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 66: Gpt Image 2 On Prompt 👇 A Highly
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT image 2 on  
+
+Prompt 👇 
+
+A highly detailed editorial-style portrait of a young man sitting on rustic wooden steps beside a calm European riverfront during golden sunrise.
+
+#### 📝 프롬프트
+
+```
+GPT image 2 on @SocialSight 
+
+Prompt 👇 
+
+A highly detailed editorial-style portrait of a young man sitting on rustic wooden steps beside a calm European riverfront during golden sunrise. He wears a vibrant mustard-yellow knit sweater, matching yellow sneakers and socks,
 ```
 
 #### 🖼️ 생성된 이미지
@@ -873,32 +2959,34 @@ A vibrant fantasy illustration of diverse characters gathered around a table, ho
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14980_0.jpg" width="600" alt="GPTImage2Skill 아트워크 - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15308_0.jpg" width="600" alt="Gpt Image 2 On Prompt 👇 A Highly - Image 1">
 </div>
 
 #### 📌 상세 정보
 
-- **작성자:** [Dan Kornas](https://x.com/DanKornas)
-- **출처:** [Twitter Post](https://x.com/DanKornas/status/2066279759613456395)
-- **게시일:** 2026년 6월 14일
+- **작성자:** [Aijaz](https://x.com/iamsofiaijaz)
+- **출처:** [Twitter Post](https://x.com/iamsofiaijaz/status/2071938342468678083)
+- **게시일:** 2026년 6월 30일
 - **언어:** KO-KR
 
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14980&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15308&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 16: 상하이 1933 아르데코 산업 홀
+### No. 67: This Might Be My Favorite Portrait I’Ve Created
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
 #### 📖 설명
 
-1933년 상하이 아르데코 단지의 웅장한 산업 홀 내부에서 포착한 일상의 순간을 담은 진정성 있는 다큐멘터리 사진입니다.
+This might be my favorite portrait I’ve created with GPT Image 2 so far.
 
 #### 📝 프롬프트
 
 ```
-This authentic daily life photography image captures a natural candid moment inside the grand industrial hall of a 1933 Shanghai Art Deco complex, the camera positioned at full-body distance behind
+This might be my favorite portrait I’ve created with GPT Image 2 so far.
+
+Starting with a single reference photo of my brother, I wanted to recreate that cinematic golden hour look where the light does most of the storytelling. The backlighting, soft haze, and warm glow
 ```
 
 #### 🖼️ 생성된 이미지
@@ -906,89 +2994,161 @@ This authentic daily life photography image captures a natural candid moment ins
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14981_0.jpg" width="600" alt="상하이 1933 아르데코 산업 홀 - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15309_0.jpg" width="600" alt="This Might Be My Favorite Portrait I’Ve Created - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Shah](https://x.com/ai_with_shah)
+- **출처:** [Twitter Post](https://x.com/ai_with_shah/status/2071936926857474180)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15309&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 68: Gpt Image 2 On Chatgpt Prompt: Create A
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT Image 2 on ChatGPT 
+
+Prompt:
+
+Create a vertical 3:4 Korean-style minimalist collage photo poster on a light paper-textured background.
+
+#### 📝 프롬프트
+
+```
+Create a vertical 3:4 Korean-style minimalist collage photo poster on a light paper-textured background. The overall aesthetic should feel like a trendy Instagram lifestyle magazine page with clean composition, soft lighting, plenty of negative https://t.co/T1ROhQajX2
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15310_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Jack](https://x.com/j_smeaton99)
+- **출처:** [Twitter Post](https://x.com/j_smeaton99/status/2071935610592608602)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15310&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 69: Gpt Image2 Prompt: Create Image A Clean Minimal
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT Image2    
+
+Prompt: Create image A clean minimal red line art illustration of a stylish female dancer performing a dynamic balancing pose on a plain white background.
+
+#### 📝 프롬프트
+
+```
+Create image A clean minimal red line art illustration of a stylish female dancer performing a dynamic balancing pose on a plain white background. She stands on one foot with one knee lifted forward and bent, both arms stretched wide in opposite https://t.co/2q9d5pRNxc
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15311_0.jpg" width="600" alt="Gpt Image2 Prompt: Create Image A Clean Minimal - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [BMX](https://x.com/bmx_ai13)
+- **출처:** [Twitter Post](https://x.com/bmx_ai13/status/2071935030020993156)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15311&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 70: Use Case: Etsy/Print-On-Demand Travel Posters At Scale. One
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Use case: Etsy/print-on-demand travel posters at scale.
+
+#### 📝 프롬프트
+
+```
+Use case: Etsy/print-on-demand travel posters at scale. 
+
+One GPT Image 2 prompt template, dozens of cities, consistent premium look across your whole shop.
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15312_0.jpg" width="600" alt="Use Case: Etsy/Print-On-Demand Travel Posters At Scale. One - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14981_1.jpg" width="600" alt="상하이 1933 아르데코 산업 홀 - Image 2">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [ToroJushiAi](https://x.com/ToroJushiAi)
-- **출처:** [Twitter Post](https://x.com/ToroJushiAi/status/2066279524434948126)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14981&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 17: 버려진 빅토리아풍 저택 에디토리얼 초상화
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-벗겨진 벽지가 있는 버려진 빅토리아풍 저택 내부를 배경으로 한 사실적인 에디토리얼 초상화.
-
-#### 📝 프롬프트
-
-```
-Photorealistic editorial portrait set inside an abandoned Victorian mansion, peeling and torn wallpaper as backdrop. Subject: a
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14982_0.jpg" width="600" alt="버려진 빅토리아풍 저택 에디토리얼 초상화 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14982_1.jpg" width="600" alt="버려진 빅토리아풍 저택 에디토리얼 초상화 - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15312_1.jpg" width="600" alt="Use Case: Etsy/Print-On-Demand Travel Posters At Scale. One - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14982_2.jpg" width="600" alt="버려진 빅토리아풍 저택 에디토리얼 초상화 - Image 3">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15312_2.jpg" width="600" alt="Use Case: Etsy/Print-On-Demand Travel Posters At Scale. One - Image 3">
 </div>
 
 ##### Image 4
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14982_3.jpg" width="600" alt="버려진 빅토리아풍 저택 에디토리얼 초상화 - Image 4">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15312_3.jpg" width="600" alt="Use Case: Etsy/Print-On-Demand Travel Posters At Scale. One - Image 4">
 </div>
 
 #### 📌 상세 정보
 
-- **작성자:** [PromptLab](https://x.com/iamaiistudio)
-- **출처:** [Twitter Post](https://x.com/iamaiistudio/status/2066266341590675809)
-- **게시일:** 2026년 6월 14일
+- **작성자:** [SaaS Junction ✦ Daily AI News & Prompts](https://x.com/SaasJunctionHQ)
+- **출처:** [Twitter Post](https://x.com/SaasJunctionHQ/status/2071932932936315072)
+- **게시일:** 2026년 6월 30일
 - **언어:** KO-KR
 
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14982&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15312&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 18: 설산 정상의 미래형 주택 항공 뷰
+### No. 71: The Secret To Consistent High Quality Ai Poster?
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
 #### 📖 설명
 
-비행기 창문에서 바라본, 눈 덮인 산 정상에 위치한 미래형 주택의 흑백 항공 사진.
+The secret to consistent high quality AI poster?
 
 #### 📝 프롬프트
 
 ```
-View through an airplane window capturing a stunning 4K black-and-white photo of a futuristic, ultra-modern house sitting on top of a snow-capped
+The secret to consistent high quality AI poster? 
+
+Lock the structure, vary the input. 
+
+This GPT Image 2 prompt produces Scandinavian-style travel posters for literally any destination, same quality every time.
 ```
 
 #### 🖼️ 생성된 이미지
@@ -996,50 +3156,52 @@ View through an airplane window capturing a stunning 4K black-and-white photo of
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14983_0.jpg" width="600" alt="설산 정상의 미래형 주택 항공 뷰 - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15313_0.jpg" width="600" alt="The Secret To Consistent High Quality Ai Poster? - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14983_1.jpg" width="600" alt="설산 정상의 미래형 주택 항공 뷰 - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15313_1.jpg" width="600" alt="The Secret To Consistent High Quality Ai Poster? - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14983_2.jpg" width="600" alt="설산 정상의 미래형 주택 항공 뷰 - Image 3">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15313_2.jpg" width="600" alt="The Secret To Consistent High Quality Ai Poster? - Image 3">
 </div>
 
 ##### Image 4
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14983_3.jpg" width="600" alt="설산 정상의 미래형 주택 항공 뷰 - Image 4">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15313_3.jpg" width="600" alt="The Secret To Consistent High Quality Ai Poster? - Image 4">
 </div>
 
 #### 📌 상세 정보
 
-- **작성자:** [PromptLab](https://x.com/iamaiistudio)
-- **출처:** [Twitter Post](https://x.com/iamaiistudio/status/2066250878043238450)
-- **게시일:** 2026년 6월 14일
+- **작성자:** [SaaS Junction ✦ Daily AI News & Prompts](https://x.com/SaasJunctionHQ)
+- **출처:** [Twitter Post](https://x.com/SaasJunctionHQ/status/2071932914200412581)
+- **게시일:** 2026년 6월 30일
 - **언어:** KO-KR
 
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14983&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15313&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 19: GitHub 저장소 다크 테마
+### No. 72: Gpt Image 2 Prompt: Premium City Editorial Poster
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
 #### 📖 설명
 
-파일 구조와 최근 커밋을 표시하는 다크 모드의 GitHub 저장소 페이지 스크린샷.
+GPT Image 2 Prompt: Premium city editorial poster, clean vector, mid-century aesthetic, zero photorealism.
 
 #### 📝 프롬프트
 
 ```
-dark mode GitHub repository page showing a file directory with .github, docs, public/images, scripts, and other folders, featuring a green 'Code' button and a commit message from github-actions[bot]
+Premium city editorial poster, clean vector, mid-century aesthetic, zero photorealism.
+
+Create a premium editorial travel poster illustration of [PLACE]. Automatically identify and depict the most iconic landmarks, architecture, geography, and visual identity https://t.co/H19VL2npKA https://t.co/6BhkiGUR5r
 ```
 
 #### 🖼️ 생성된 이미지
@@ -1047,186 +3209,375 @@ dark mode GitHub repository page showing a file directory with .github, docs, pu
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14984_0.jpg" width="600" alt="GitHub 저장소 다크 테마 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Zane Chen](https://x.com/chenzeling4)
-- **출처:** [Twitter Post](https://x.com/chenzeling4/status/2066250325355569396)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14984&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 20: 럭셔리 제품 에디토리얼 포스터 프롬프트
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-제품 사진을 고급스러운 에디토리얼 포스터로 변환하기 위한 프롬프트.
-
-#### 📝 프롬프트
-
-```
-[attach a luxury product photo]
-BRAND: [enter your brand name]
-
-Design a single high-end editorial
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14985_0.jpg" width="600" alt="럭셔리 제품 에디토리얼 포스터 프롬프트 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [PromptLab](https://x.com/iamaiistudio)
-- **출처:** [Twitter Post](https://x.com/iamaiistudio/status/2066236402766066106)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14985&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 21: 해파리 도시와 균사 여제
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-매장된 리바이어던 두개골 속에서 생체발광 균류 의식이 펼쳐지는 바이오펑크 지하 장면.
-
-#### 📝 프롬프트
-
-```
-The Jellyfish City Above the Dunes
-
-The Mycelium Empress has not moved in 3,000 years.
-She absorbs the dead instead.
-
-A fungal crustacean court ritual inside the skull of a buried leviathan — biopunk subterranean baroque, no light but bioluminescence.
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14986_0.jpg" width="600" alt="해파리 도시와 균사 여제 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Easy A.I.](https://x.com/92digitalartArt)
-- **출처:** [Twitter Post](https://x.com/92digitalartArt/status/2066222021839557026)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14986&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 22: 모던 디지털 맥시멀리즘 스포츠 콜라주
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-입체적인 질감과 맥시멀리즘 디지털 스타일로 스포츠 콜라주를 만들기 위한 프롬프트.
-
-#### 📝 프롬프트
-
-```
-Generate a modern digital maximalism sports collage featuring [TEAM NAME] [PLAYER NAME] imagery. Include grainy textures
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14987_0.jpg" width="600" alt="모던 디지털 맥시멀리즘 스포츠 콜라주 - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15314_0.jpg" width="600" alt="Gpt Image 2 Prompt: Premium City Editorial Poster - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14987_1.jpg" width="600" alt="모던 디지털 맥시멀리즘 스포츠 콜라주 - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15314_1.jpg" width="600" alt="Gpt Image 2 Prompt: Premium City Editorial Poster - Image 2">
 </div>
 
-##### Image 3
+#### 📌 상세 정보
+
+- **작성자:** [SaaS Junction ✦ Daily AI News & Prompts](https://x.com/SaasJunctionHQ)
+- **출처:** [Twitter Post](https://x.com/SaasJunctionHQ/status/2071932898148770004)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15314&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 73: Gpt Image 2 Keeps Raising The Bar For
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT Image 2 keeps raising the bar for photorealism and prompt accuracy.
+
+#### 📝 프롬프트
+
+```
+@john_my07 GPT Image 2 keeps raising the bar for photorealism and prompt accuracy. 🔥
+```
+
+#### 📌 상세 정보
+
+- **작성자:** [Mukesh Kumar](https://x.com/CreativePulse0)
+- **출처:** [Twitter Post](https://x.com/CreativePulse0/status/2071931933769236649)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15315&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 74: Street Roller Skating Made With Gpt Image 2
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+street roller skating
+
+made with GPT Image 2 + Seedance 2
+
+prompt ⤵️
+
+#### 📝 프롬프트
+
+```
+street roller skating
+
+made with GPT Image 2 + Seedance 2
+
+prompt ⤵️
+```
+
+#### 📌 상세 정보
+
+- **작성자:** [Kiki](https://x.com/Mayz1169)
+- **출처:** [Twitter Post](https://x.com/Mayz1169/status/2071929335284707770)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15316&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 75: Gpt Image 2 On Chatgpt Prompt: A Playful
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT Image 2 On ChatGPT 
+
+Prompt:
+
+A playful, high-key studio portrait of [subject] running joyfully across a seamless light gray background, captured mid-stride with one leg lifted and a wide genuine 
+
+#### 📝 프롬프트
+
+```
+A playful, high-key studio portrait of [subject] running joyfully across a seamless light gray background, captured mid-stride with one leg lifted and a wide genuine smile. The subject wears a casual oversized outfit with soft neutral tones (or https://t.co/r0bCecEDTC
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14987_2.jpg" width="600" alt="모던 디지털 맥시멀리즘 스포츠 콜라주 - Image 3">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15317_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: A Playful - Image 1">
 </div>
 
-##### Image 4
+##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14987_3.jpg" width="600" alt="모던 디지털 맥시멀리즘 스포츠 콜라주 - Image 4">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15317_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: A Playful - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Sairah](https://x.com/Sairah_0)
+- **출처:** [Twitter Post](https://x.com/Sairah_0/status/2071929275897491491)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15317&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 76: Gpt Image2 Prompt:👇 Create An Image A Cyberpunk
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT Image2
+
+Prompt:👇
+Create an image A cyberpunk and glitch art style poster of the attached model.
+
+#### 📝 프롬프트
+
+```
+👇
+Create an image A cyberpunk and glitch art style poster of the attached model. Her face is distorted by digital error blocks, analog noise, scan lines, and strong chromatic aberration in cyan and magenta tones. Black background with futuristic HUD interface https://t.co/uTXzHbOVg9
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15318_0.jpg" width="600" alt="Gpt Image2 Prompt:👇 Create An Image A Cyberpunk - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [HER19845](https://x.com/her19845)
+- **출처:** [Twitter Post](https://x.com/her19845/status/2071929090932638000)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15318&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 77: Gpt Image 2 On Chatgpt Name These Football
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT Image 2 on ChatGPT 
+
+Name these football stars 
+
+Prompt :
+
+Transform the uploaded image into a futuristic glowing wireframe portrait while preserving the person's exact identity, facial features, 
+
+#### 📝 프롬프트
+
+```
+Transform the uploaded image into a futuristic glowing wireframe portrait while preserving the person's exact identity, facial features, hairstyle, body proportions, pose, clothing, and composition. Convert the entire https://t.co/VOeildXkzu
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15319_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Name These Football - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Synthia](https://x.com/AIwithSynthia)
+- **출처:** [Twitter Post](https://x.com/AIwithSynthia/status/2071925559140229502)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15319&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 78: Holyyy, Gpt Image 2 On Chatgpt Absolutely Nailed
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+holyyy, GPT Image 2 on ChatGPT absolutely nailed this app icon, the skeuomorphic detail on this squircle is insane 🤯
+
+prompt:
+
+Full prompt: 
+
+macOS app icon for 'Bichon Shop'.
+
+#### 📝 프롬프트
+
+```
+Full prompt: https://t.co/eEhnFoV5bc
+
+macOS app icon for 'Bichon Shop'. One squircle icon with smooth continuous rounded corners, centered on a white https://t.co/Qmd8xUt6ff
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15320_0.jpg" width="600" alt="Holyyy, Gpt Image 2 On Chatgpt Absolutely Nailed - Image 1">
 </div>
 
 #### 📌 상세 정보
 
 - **작성자:** [PromptLab](https://x.com/iamaiistudio)
-- **출처:** [Twitter Post](https://x.com/iamaiistudio/status/2066221233101046054)
-- **게시일:** 2026년 6월 14일
+- **출처:** [Twitter Post](https://x.com/iamaiistudio/status/2071923809788285125)
+- **게시일:** 2026년 6월 30일
 - **언어:** KO-KR
 
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14987&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15320&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 23: GlobalGPT 웹사이트 스크린샷
+### No. 79: Gpt Image 2 On Chatgpt Prompt: { "Image_Type"
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
 #### 📖 설명
 
-다양한 AI 모델과 도구를 현대적인 웹 인터페이스로 보여주는 GlobalGPT 웹사이트의 디지털 스크린샷.
+GPT Image 2 on ChatGPT 
+
+prompt:
+
+{   "image_type": "ultra-realistic stylized character poster, anime-inspired 3D digital illustration",   "aspect_ratio": "9:16 vertical",   "resolution": "8K, highly 
 
 #### 📝 프롬프트
 
 ```
-A screenshot of the GlobalGPT website homepage featuring AI models and tools, with a blue gradient background and a browser window showing the interface.
+{   "image_type": "ultra-realistic stylized character poster, anime-inspired 3D digital illustration",   "aspect_ratio": "9:16 vertical",   "resolution": "8K, highly detailed, commercial-quality",   "style": {     "genre": "cinematic fashion https://t.co/E94F3IrLQf
 ```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15321_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: { "Image_Type" - Image 1">
+</div>
 
 #### 📌 상세 정보
 
-- **작성자:** [Mimu | AI Tools & News](https://x.com/mimu_ai1)
-- **출처:** [Twitter Post](https://x.com/mimu_ai1/status/2066215917802123551)
-- **게시일:** 2026년 6월 14일
+- **작성자:** [Owen Carter](https://x.com/owencarter_io)
+- **출처:** [Twitter Post](https://x.com/owencarter_io/status/2071923378609385715)
+- **게시일:** 2026년 6월 30일
 - **언어:** KO-KR
 
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14988&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15321&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 24: FIFA 월드컵 2026 초현실적 포스터
+### No. 80: Gpt Image 2 Via Chat Gpt Prompt
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
 #### 📖 설명
 
-FIFA 월드컵 2026을 위한 초현실적이고 영화적인 포스터를 생성하기 위한 프롬프트.
+GPT image 2 via chat Gpt 
+
+Prompt :
+Preserve only 100% the original face from the reference photo.
+
+#### 📝 프롬프트
+
+```
+Preserve only 100% the original face from the reference photo. The hair, clothing, accessories, pose, and background should be created based on the prompt.
+
+Create an image that perfectly preserves the facial features of the uploaded reference https://t.co/kJo6UfLv7g
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15322_0.jpg" width="600" alt="Gpt Image 2 Via Chat Gpt Prompt - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Soaima](https://x.com/soaima70480)
+- **출처:** [Twitter Post](https://x.com/soaima70480/status/2071917148067557427)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15322&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 81: This Animation Started With One Of My Midjourney
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+This animation started with one of my Midjourney illustration styles (available exclusively to my subscribers), which I then turned into a storyboard using GPT Image 2.
+
+#### 📝 프롬프트
+
+```
+This animation started with one of my Midjourney illustration styles (available exclusively to my subscribers), which I then turned into a storyboard using GPT Image 2.
+
+From there, I brought it to life with Seedance 2.0 in @TopviewAIhq, and this is the final result.
+
+Below, I'm
+```
+
+#### 📌 상세 정보
+
+- **작성자:** [OscarAI](https://x.com/Artedeingenio)
+- **출처:** [Twitter Post](https://x.com/Artedeingenio/status/2071909842327896204)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15323&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 82: Naruto And Goku In One Frame Gpt Image
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Naruto and Goku in one frame
+
+GPT image 2
+
+Prompt
+
+{
+  "type": "image_prompt",
+  "title": "Naruto Propaganda Poster",
+  "subject": {
+    "character": "Naruto",
+    "source": "Naruto anime",
+    "focus
 
 #### 📝 프롬프트
 
 ```
 {
-  "title": "Universal FIFA World Cup 2026 Locked In Poster",
-  "aspect_ratio": "9:16",
-  "style": "ultra-realistic cinematic sports poster",
-  "quality": "16K UHD premium realism"
+  "character": "Naruto",
+  "source": "Naruto anime",
+  "focus": "iconic propaganda-style artistic reinterpretation"
 }
 ```
 
@@ -1235,50 +3586,177 @@ FIFA 월드컵 2026을 위한 초현실적이고 영화적인 포스터를 생�
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14989_0.jpg" width="600" alt="FIFA 월드컵 2026 초현실적 포스터 - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15324_0.jpg" width="600" alt="Naruto And Goku In One Frame Gpt Image - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14989_1.jpg" width="600" alt="FIFA 월드컵 2026 초현실적 포스터 - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15324_1.jpg" width="600" alt="Naruto And Goku In One Frame Gpt Image - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Nas](https://x.com/Nas_tech_AI)
+- **출처:** [Twitter Post](https://x.com/Nas_tech_AI/status/2071908816883683349)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15324&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 83: 1/ Ecom Brands Are Still Paying $5-10K A
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+1/
+Ecom brands are still paying $5-10k a photoshoot and waiting two weeks for an agency to send back product shots that look like every other ad in the feed.
+
+#### 📝 프롬프트
+
+```
+1/
+Ecom brands are still paying $5-10k a photoshoot and waiting two weeks for an agency to send back product shots that look like every other ad in the feed.
+
+The new image models just made that process obsolete. 
+
+Here's the system. 🧵
+
+2/
+ChatGPT Images 2.0 (gpt-image-2) is a
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15325_0.jpg" width="600" alt="1/ Ecom Brands Are Still Paying $5-10K A - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Rashad Jungbluth](https://x.com/AI_Acq)
+- **출처:** [Twitter Post](https://x.com/AI_Acq/status/2071905332360609966)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15325&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 84: Created These Minimalist Food Posters With Gpt Image
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Created these minimalist food posters with GPT Image 2 🍔🥐🍦🍣
+
+One prompt.
+
+#### 📝 프롬프트
+
+```
+Created these minimalist food posters with GPT Image 2 🍔🥐🍦🍣
+
+One prompt.
+Four different foods.
+Same clean commercial aesthetic.
+Prompt below 👇
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15326_0.jpg" width="600" alt="Created These Minimalist Food Posters With Gpt Image - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15326_1.jpg" width="600" alt="Created These Minimalist Food Posters With Gpt Image - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14989_2.jpg" width="600" alt="FIFA 월드컵 2026 초현실적 포스터 - Image 3">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15326_2.jpg" width="600" alt="Created These Minimalist Food Posters With Gpt Image - Image 3">
 </div>
 
 ##### Image 4
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14989_3.jpg" width="600" alt="FIFA 월드컵 2026 초현실적 포스터 - Image 4">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15326_3.jpg" width="600" alt="Created These Minimalist Food Posters With Gpt Image - Image 4">
 </div>
 
 #### 📌 상세 정보
 
-- **작성자:** [Saul Goodman](https://x.com/Goodmanprotocol)
-- **출처:** [Twitter Post](https://x.com/Goodmanprotocol/status/2066214316530094465)
-- **게시일:** 2026년 6월 14일
+- **작성자:** [GPTProto Official](https://x.com/gptproto)
+- **출처:** [Twitter Post](https://x.com/gptproto/status/2071900214663983209)
+- **게시일:** 2026년 6월 30일
 - **언어:** KO-KR
 
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14989&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15326&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 25: 니들 펠팅 울 미니어처 변환
+### No. 85: Gpt Image 2 + Seedance 2.0 Master Of
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
 #### 📖 설명
 
-대상을 수공예 니들 펠팅 울 미니어처로 변환하기 위한 프롬프트.
+GPT Image 2 + Seedance 2.0
+
+Master of the toxic swamp where Gravewell walks, nothing survives the air it breathes.
 
 #### 📝 프롬프트
 
 ```
-Transform the subject into a handcrafted needle-felted wool miniature. Material: organic roving
+GPT Image 2 + Seedance 2.0
+
+Master of the toxic swamp where Gravewell walks, nothing survives the air it breathes.
+
+Character: Gravewell - Toxic Trapper
+
+Created on @ImaStudio_ai 
+
+Prompt and Workflow in comments
+```
+
+#### 📌 상세 정보
+
+- **작성자:** [Shams](https://x.com/ShamsAmin56)
+- **출처:** [Twitter Post](https://x.com/ShamsAmin56/status/2071900014566424665)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15327&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 86: Gpt Image 2 On Chatgpt Prompt: Create An
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Gpt image 2 on chatgpt 
+
+Prompt:
+
+Create an ultra-realistic, cinematic, award-winning sports poster of [PLAYER NAME] that looks like the official key art for a $300 million Hollywood blockbuster and a
+
+#### 📝 프롬프트
+
+```
+Create an ultra-realistic, cinematic, award-winning sports poster of [PLAYER NAME] that looks like the official key art for a $300 million Hollywood blockbuster and a premium luxury campaign combined. The composition must be instantly https://t.co/iFjYKrxQQq https://t.co/UvnUjAkGBY
 ```
 
 #### 🖼️ 생성된 이미지
@@ -1286,1714 +3764,33 @@ Transform the subject into a handcrafted needle-felted wool miniature. Material:
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14990_0.jpg" width="600" alt="니들 펠팅 울 미니어처 변환 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [PromptLab](https://x.com/iamaiistudio)
-- **출처:** [Twitter Post](https://x.com/iamaiistudio/status/2066206049464660301)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14990&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 26: Apple Vision Pro 럭셔리 광고 프롬프트
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-미래형 펜트하우스 배경에서 Apple Vision Pro를 선보이는 럭셔리 광고용 사실적인 프롬프트.
-
-#### 📝 프롬프트
-
-```
-Photorealistic luxury commercial advertisement for Apple Vision Pro, ultra-premium futuristic lifestyle aesthetic. A sophisticated and stylish professional wearing the Apple Vision Pro headset stands in a breathtaking modern penthouse
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14991_0.jpg" width="600" alt="Apple Vision Pro 럭셔리 광고 프롬프트 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Mr Das](https://x.com/MrDasOnX)
-- **출처:** [Twitter Post](https://x.com/MrDasOnX/status/2066204896794468599)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14991&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 27: 런던 랜드마크 지도
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-주요 랜드마크, 지역, 템즈강을 강조한 런던의 삽화식 아이소메트릭 지도.
-
-#### 📝 프롬프트
-
-```
-isometric illustration of London landmarks and neighborhoods, detailed map style, hand-drawn, colorful, labeled, with River Thames, Big Ben, Tower Bridge, London Eye, modern skyscrapers, historic buildings, parks, and transportation, compass rose, legend, cartoonish style
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14992_0.jpg" width="600" alt="런던 랜드마크 지도 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14992_1.jpg" width="600" alt="런던 랜드마크 지도 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14992_2.jpg" width="600" alt="런던 랜드마크 지도 - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14992_3.jpg" width="600" alt="런던 랜드마크 지도 - Image 4">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [TechieSA](https://x.com/TechieBySA)
-- **출처:** [Twitter Post](https://x.com/TechieBySA/status/2066204461270224942)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14992&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 28: 영화적 클로즈업 남성 초상화
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-차분하면서도 강렬한 표정으로 위를 바라보는 중년 남성의 다큐멘터리 스타일 초상화.
-
-#### 📝 프롬프트
-
-```
-A cinematic close up documentary portrait of a middle aged man with a calm, intense expression, looking slightly upward and away from the camera. His face fills most of the frame, captured in an intimate tight
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14993_0.jpg" width="600" alt="영화적 클로즈업 남성 초상화 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [BMX](https://x.com/bmx_ai13)
-- **출처:** [Twitter Post](https://x.com/bmx_ai13/status/2066203764835438982)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14993&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 29: 여성의 초현실적 초상화 콜라주
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-부드러운 메이크업과 따뜻한 조명을 받는 젊은 여성의 3프레임 초상화 콜라주를 생성하기 위한 프롬프트.
-
-#### 📝 프롬프트
-
-```
-Ultra-realistic aesthetic 3-frame portrait collage of a beautiful young woman, soft natural makeup, glowing fair skin, rosy cheeks, glossy pink lips, expressive eyes, long wavy brown hair, delicate dangling earrings. Warm golden-hour sunlight
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14994_0.jpg" width="600" alt="여성의 초현실적 초상화 콜라주 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [🐣](https://x.com/omnitrix204)
-- **출처:** [Twitter Post](https://x.com/omnitrix204/status/2066202003513167973)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14994&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 30: 열대 해변의 럭셔리 선크림 광고
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-해질녘 해변에 놓인 대형 병을 특징으로 하는 고급 선크림 광고 이미지 프롬프트.
-
-#### 📝 프롬프트
-
-```
-SUNSCREEN AD, “THE INVISIBLE SHIELD” Luxury skincare advertising masterpiece, a colossal premium sunscreen bottle standing on a pristine tropical shoreline at golden hour, powerful beams of sunlight
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14995_0.jpg" width="600" alt="열대 해변의 럭셔리 선크림 광고 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14995_1.jpg" width="600" alt="열대 해변의 럭셔리 선크림 광고 - Image 2">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Snow](https://x.com/iamrealsnow)
-- **출처:** [Twitter Post](https://x.com/iamrealsnow/status/2066200217347854445)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14995&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 31: 만화 캐릭터 복제본이 있는 사실적 사진
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-일치하는 만화 버전이 옆에 있는 사람의 사실적인 사진을 생성하세요.
-
-#### 📝 프롬프트
-
-```
-Create a high-quality realistic photo featuring the uploaded person standing in a stylish pose. Beside them, place a cute cartoon character version of the same person, matching their exact outfit, hairstyle.
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14996_0.jpg" width="600" alt="만화 캐릭터 복제본이 있는 사실적 사진 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Smiling Khan](https://x.com/AIwithkhan)
-- **출처:** [Twitter Post](https://x.com/AIwithkhan/status/2066196293148618857)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14996&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 32: 태엽 장식 기계식 미니어처 월드 장면
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-태엽 열쇠와 스프링 시스템이 보이는, 매력적이고 정교한 미니어처 세계의 이미지를 생성하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-create a charming but ultra-refined scene centered on [wind-up toy / mechanical miniature world] where a tiny self-contained world is powered by a visible wind-up key and internal spring system.
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14997_0.jpg" width="600" alt="태엽 장식 기계식 미니어처 월드 장면 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Gadgetify](https://x.com/Gdgtify)
-- **출처:** [Twitter Post](https://x.com/Gdgtify/status/2066192943887630372)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14997&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 33: 풍경 속 숨겨진 브랜드 로고
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-숨겨진 브랜드 로고가 있는 풍경 사진을 생성하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create a subliminal advertising landscape photograph where a recognizable brand logo (like the Apple logo, Nike swoosh,
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14998_0.jpg" width="600" alt="풍경 속 숨겨진 브랜드 로고 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14998_1.jpg" width="600" alt="풍경 속 숨겨진 브랜드 로고 - Image 2">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [PromptLab](https://x.com/iamaiistudio)
-- **출처:** [Twitter Post](https://x.com/iamaiistudio/status/2066191259354689714)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14998&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 34: 럭셔리 코트를 입은 남성
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-세련된 카멜 코트를 입은 남성이 대리석과 금 장식이 있는 우아하고 어둑한 복도에 자신감 있게 서 있습니다.
-
-#### 📝 프롬프트
-
-```
-a stylish man in a camel coat and black turtleneck standing in a luxurious hallway with marble walls and golden lighting, dramatic shadows, high fashion photography
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14999_0.jpg" width="600" alt="럭셔리 코트를 입은 남성 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14999_1.jpg" width="600" alt="럭셔리 코트를 입은 남성 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14999_2.jpg" width="600" alt="럭셔리 코트를 입은 남성 - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14999_3.jpg" width="600" alt="럭셔리 코트를 입은 남성 - Image 4">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Zephyra Leigh](https://x.com/ZephyraLeigh)
-- **출처:** [Twitter Post](https://x.com/ZephyraLeigh/status/2066190589901856820)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14999&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 35: 브라질 축구 인플루언서
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-경기장에서 팀 컬러를 입은 브라질 축구 인플루언서의 상세한 캐릭터 레퍼런스 보드입니다.
-
-#### 📝 프롬프트
-
-```
-A Brazilian football influencer named Aarvi Sharma, 23, wearing a yellow Brazil jersey and blue shorts, with green and yellow face paint, holding a Stanley tumbler, in various poses at a stadium, ultra-realistic photography style, 8K detail
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15000_0.jpg" width="600" alt="브라질 축구 인플루언서 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Mani](https://x.com/manibuildsAI)
-- **출처:** [Twitter Post](https://x.com/manibuildsAI/status/2066182643084116426)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15000&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 36: 팝콘 양들의 파티
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-귀여운 팝콘 모양의 양 캐릭터들이 거대한 팝콘 통 안에서 축제용 액세서리를 들고 영화의 밤을 축하합니다.
-
-#### 📝 프롬프트
-
-```
-cute popcorn sheep characters in a red and white striped popcorn bucket, holding 3D glasses, remote control, and small popcorn buckets, warm bokeh background
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15001_0.jpg" width="600" alt="팝콘 양들의 파티 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15001_1.jpg" width="600" alt="팝콘 양들의 파티 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15001_2.jpg" width="600" alt="팝콘 양들의 파티 - Image 3">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [PromptLab](https://x.com/iamaiistudio)
-- **출처:** [Twitter Post](https://x.com/iamaiistudio/status/2066180705873535064)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15001&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 37: 미니멀리스트 FIFA 월드컵 음바페 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-FIFA 월드컵을 위한 단색 클로즈업 음바페가 등장하는 미니멀리스트 포스터를 생성하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create a premium FIFA World Cup poster design featuring Kylian Mbappé. Minimalist white background with a giant monochrome close-up portrait of Mbappé occupying most of the canvas — sharp facial details, piercing focused
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15002_0.jpg" width="600" alt="미니멀리스트 FIFA 월드컵 음바페 포스터 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15002_1.jpg" width="600" alt="미니멀리스트 FIFA 월드컵 음바페 포스터 - Image 2">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Sharon Riley](https://x.com/Just_sharon7)
-- **출처:** [Twitter Post](https://x.com/Just_sharon7/status/2066179588070474040)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15002&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 38: 몬스터 에너지 '야성을 깨워라' 광고
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-익스트림 스포츠 테마의 몬스터 에너지를 홍보하는 어둡고 영화적인 액션 광고를 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Seedance 2.0 — 15 Second Monster Energy "UNLEASH THE BEAST" Commercial
-
-**Aspect Ratio:** 9:16 Vertical
-**Duration:** 15 Seconds
-**Style:** Dark cinematic action commercial, extreme sports energy campaign
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15003_0.jpg" width="600" alt="몬스터 에너지 '야성을 깨워라' 광고 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Al-Shamus](https://x.com/im_shahid7)
-- **출처:** [Twitter Post](https://x.com/im_shahid7/status/2066178957775695879)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15003&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 39: 사막 모래 언덕 위의 해파리 도시
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-거대한 해파리들이 건설한 공중 도시의 솔라펑크 풍경이 펼쳐진 사막 세계입니다.
-
-#### 📝 프롬프트
-
-```
-The Jellyfish City Above the Dunes
-
-On a desert world too hot to live on, entire cities float just above the dunes—built from colossal jellyfish that weave their own architecture in the sky.
-
-Soft solarpunk alien vibes, no horror.
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15004_0.jpg" width="600" alt="사막 모래 언덕 위의 해파리 도시 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Easy A.I.](https://x.com/92digitalartArt)
-- **출처:** [Twitter Post](https://x.com/92digitalartArt/status/2066176419038683562)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15004&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 40: 시네마틱 도시 사막 초상화
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-도시 사막 배경의 일몰 속에서 자신감 있게 앉아 있는 여성의 정확한 얼굴 특징을 유지한 초상화를 생성하세요.
-
-#### 📝 프롬프트
-
-```
-Using the uploaded image and without changing face create a stunning cinematic lifestyle portrait of the woman seated confidently at sunset in an urban desert-inspired setting, preserving her exact facial features, expression, hairstyle, body
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15005_0.jpg" width="600" alt="시네마틱 도시 사막 초상화 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [simeon-sanai](https://x.com/Naiknelofar788)
-- **출처:** [Twitter Post](https://x.com/Naiknelofar788/status/2066175156717019170)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15005&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 41: 흑백 패션 콘택트 시트
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-스튜디오 환경에서 젖은 컬을 한 여성이 등장하는 흑백 패션 캐스팅용 콘택트 시트입니다.
-
-#### 📝 프롬프트
-
-```
-Black-and-white fashion casting contact sheet of a woman with short wet curls glistening under studio lights, arranged in a clean 2x2 grid of four close portrait frames against a seamless black backdrop, wearing a silk robe-inspired jacket
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15006_0.jpg" width="600" alt="흑백 패션 콘택트 시트 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Virena](https://x.com/vireonixx)
-- **출처:** [Twitter Post](https://x.com/vireonixx/status/2066174697130336715)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15006&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 42: 포르투갈 팬 걸의 스마트폰 셀피
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-만원 월드컵 경기장에서 젊은 포르투갈 축구 팬이 찍은 초현실적인 스마트폰 셀피입니다.
-
-#### 📝 프롬프트
-
-```
-Ultra-realistic smartphone selfie of a beautiful young Portuguese football fan inside a packed FIFA World Cup stadium on match day. She is wearing an official Portugal national team jersey in vibrant deep red
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15007_0.jpg" width="600" alt="포르투갈 팬 걸의 스마트폰 셀피 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15007_1.jpg" width="600" alt="포르투갈 팬 걸의 스마트폰 셀피 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15007_2.jpg" width="600" alt="포르투갈 팬 걸의 스마트폰 셀피 - Image 3">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Johnn](https://x.com/john_my07)
-- **출처:** [Twitter Post](https://x.com/john_my07/status/2066173843727880440)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15007&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 43: 상하이 아르데코 산업 단지 장면
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-1933년 상하이 아르데코 산업 단지 내부의 일상을 담은 3/4 바디 샷을 네덜란드 틸트 앵글로 촬영하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-A three-quarter body frame shot on a Dutch tilt canted angle captures authentic daily life photography inside a 1933 Shanghai Art Deco industrial complex, the canted composition lending restless
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15008_0.jpg" width="600" alt="상하이 아르데코 산업 단지 장면 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15008_1.jpg" width="600" alt="상하이 아르데코 산업 단지 장면 - Image 2">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [ToroJushiAi](https://x.com/ToroJushiAi)
-- **출처:** [Twitter Post](https://x.com/ToroJushiAi/status/2066173828275786169)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15008&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 44: 전통 사리를 입은 스케이트보드 소녀
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-꽃 자수와 반투명 베일이 달린 분홍색과 흰색 전통 사리를 입고 스케이트보드를 타는 어린 소녀의 시네마틱 다큐멘터리 스타일 이미지입니다.
-
-#### 📝 프롬프트
-
-```
-A cinematic documentary style photograph of a young girl skateboarding at an outdoor skatepark while wearing a traditional pink and white sari-style outfit with embroidered floral borders and a translucent pink veil over
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15009_0.jpg" width="600" alt="전통 사리를 입은 스케이트보드 소녀 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [BMX](https://x.com/bmx_ai13)
-- **출처:** [Twitter Post](https://x.com/bmx_ai13/status/2066172307224326482)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15009&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 45: 다크 판타지 천체 종말 스토리보드
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-세계의 종말 동안 깨어나는 타락한 신을 중심으로 한 시네마틱 스토리보드를 생성하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create a premium cinematic 12-panel storyboard sheet for a dark fantasy celestial apocalypse sequence featuring Seraphyne, The Last Eclipse — an ancient fallen deity awakening during the collapse of a dying world.
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15010_0.jpg" width="600" alt="다크 판타지 천체 종말 스토리보드 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [PixieVerse](https://x.com/itsPixieVerse)
-- **출처:** [Twitter Post](https://x.com/itsPixieVerse/status/2066166474000265678)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15010&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 46: 세라핀, 마지막 일식
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-일식 동안 폐허가 된 고딕 도시에 있는 타락한 신의 컨셉 아트입니다.
-
-#### 📝 프롬프트
-
-```
-A dark fantasy concept art of a fallen deity named Seraphyne, the Last Eclipse, with long white hair, a crown of thorns, and flowing tattered armor made of cracked porcelain and gossamer textiles, standing before a ruined gothic city under a total solar eclipse, with detailed character design sheets showing front, back, and expression views, and celestial shard arm effects, in a cinematic style with dramatic lighting and moody atmosphere
-```
-
-#### 📌 상세 정보
-
-- **작성자:** [PixieVerse](https://x.com/itsPixieVerse)
-- **출처:** [Twitter Post](https://x.com/itsPixieVerse/status/2066166469940150367)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15011&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 47: 에픽 FIFA 월드컵 2026 무비 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-전설적인 축구 아이콘이 상징적인 등번호를 단 국가대표팀 유니폼을 입고, 수천 명의 열정적인 팬들이 함성을 지르는 거대한 조명 스타디움 중앙을 향해 홀로 걸어가는 모습.
-
-#### 📝 프롬프트
-
-```
-EPIC FIFA WORLD CUP 2026 MOVIE POSTER, legendary football icon viewed from behind, walking alone toward the center of a massive illuminated stadium, wearing national team jersey with iconic number on the back, thousands of passionate fans waving
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15012_0.jpg" width="600" alt="에픽 FIFA 월드컵 2026 무비 포스터 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15012_1.jpg" width="600" alt="에픽 FIFA 월드컵 2026 무비 포스터 - Image 2">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Taaruk](https://x.com/Taaruk_)
-- **출처:** [Twitter Post](https://x.com/Taaruk_/status/2066165648687026591)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15012&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 48: 바느질 해변가 상점 디오라마
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-파스텔 블루 2층 해변가 상점을 표현한 정교한 3D 바느질 예술 디오라마.
-
-#### 📝 프롬프트
-
-```
-A highly detailed 3D tactical crochet art diorama of a pastel blue, two story seaside shop from a straight on perspective, inspired by The building is crocheted with neat,
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15013_0.jpg" width="600" alt="바느질 해변가 상점 디오라마 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15013_1.jpg" width="600" alt="바느질 해변가 상점 디오라마 - Image 2">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Soulful Ai](https://x.com/soulful__ai)
-- **출처:** [Twitter Post](https://x.com/soulful__ai/status/2066164537519137004)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15013&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 49: 픽사 디즈니 스타일 문화적 인물 렌더
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-특정 국가의 세 명의 상징적인 문화적 인물을 픽사/디즈니 스타일의 3D CGI 렌더로 생성하기 위한 프롬프트.
-
-#### 📝 프롬프트
-
-```
-Ultra-detailed 3D CGI Pixar/Disney-style render in 3:4 vertical orientation. Three of [COUNTRY]'s most iconic cultural figures
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15014_0.jpg" width="600" alt="픽사 디즈니 스타일 문화적 인물 렌더 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [PromptLab](https://x.com/iamaiistudio)
-- **출처:** [Twitter Post](https://x.com/iamaiistudio/status/2066163986484306324)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15014&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 50: 가을 공원에서 자전거를 타는 빅토리아 시대 여성
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-가을 공원을 자전거로 달리는 빅토리아 시대 복장의 젊은 여성의 초현실적인 시네마틱 초상화.
-
-#### 📝 프롬프트
-
-```
-An ultra-realistic, cinematic portrait of a beautiful young woman riding a vintage black bicycle through an autumn park. She is wearing an elegant, dark brown Victorian-style dress with detailed lace trim, a high ruffle collar
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15015_0.jpg" width="600" alt="가을 공원에서 자전거를 타는 빅토리아 시대 여성 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Avelyrah](https://x.com/AvelyrahnAI)
-- **출처:** [Twitter Post](https://x.com/AvelyrahnAI/status/2066162900025459191)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15015&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 51: 3D FIFA 월드컵 2026 프랑스 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-FIFA 월드컵을 위한 금속성 타이포그래피가 특징인 디테일한 3D 포스터를 생성하기 위한 프롬프트.
-
-#### 📝 프롬프트
-
-```
-Ultra-detailed luxury 3D FIFA World Cup 2026 France poster. Massive layered "2026" typography dominates the composition, formed from interlocking metallic ribbons and sculpted architectural frames.
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15016_0.jpg" width="600" alt="3D FIFA 월드컵 2026 프랑스 포스터 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Ciri](https://x.com/Ciri_ai)
-- **출처:** [Twitter Post](https://x.com/Ciri_ai/status/2066162615399936202)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15016&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 52: FIFA 월드컵 2026 3D 포스터 프롬프트
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-FIFA 월드컵을 위한 금속성 타이포그래피가 특징인 디테일한 3D 포스터를 생성하기 위한 프롬프트.
-
-#### 📝 프롬프트
-
-```
-Ultra-detailed luxury 3D poster for the FIFA World Cup 2026 USA. Massive layered "2026" typography dominating the composition, constructed from interlocking metallic frames with deep dimensional depth.
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15017_0.jpg" width="600" alt="FIFA 월드컵 2026 3D 포스터 프롬프트 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15017_1.jpg" width="600" alt="FIFA 월드컵 2026 3D 포스터 프롬프트 - Image 2">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Oogie](https://x.com/oggii_0)
-- **출처:** [Twitter Post](https://x.com/oggii_0/status/2066161757048193271)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15017&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 53: 1980년대 후반 스페이스 오페라 애니메이션 여신
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-어두운 신성한 방 안에서 장미로 둘러싸인 뼈 갑옷을 입은 평온한 여신의 애니메이션 스타일 이미지.
-
-#### 📝 프롬프트
-
-```
-A late-1980s space-opera OVA anime image of a serene goddess clad in elegant sculptural bone armor standing in a dim sacred chamber surrounded by red roses, rendered with refined realistic-leaning character proportions, fine delicate facial features
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15018_0.jpg" width="600" alt="1980년대 후반 스페이스 오페라 애니메이션 여신 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15018_1.jpg" width="600" alt="1980년대 후반 스페이스 오페라 애니메이션 여신 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15018_2.jpg" width="600" alt="1980년대 후반 스페이스 오페라 애니메이션 여신 - Image 3">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [🧠 Founder of AI Content University | AICU](https://x.com/SDDFounder)
-- **출처:** [Twitter Post](https://x.com/SDDFounder/status/2066160627068903562)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15018&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 54: FIFA 월드컵 2026 아르데코 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-블루-화이트 마블과 금으로 조각된 '26' 숫자를 중심으로, 얽힌 곡선 패널과 기하학적 프레임을 가진 기념비적인 아르데코 건축물이 특징인 초고급 FIFA 월드컵 2026 포스터.
-
-#### 📝 프롬프트
-
-```
-Ultra-luxury FIFA World Cup 2026 poster, monumental layered Art Deco architecture made from interlocking curved panels and geometric frames, centered FIFA World Cup trophy mounted on a large sculpted “26”, premium blue-and-white marble and gold
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15019_0.jpg" width="600" alt="FIFA 월드컵 2026 아르데코 포스터 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15019_1.jpg" width="600" alt="FIFA 월드컵 2026 아르데코 포스터 - Image 2">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Sairah](https://x.com/Sairah_0)
-- **출처:** [Twitter Post](https://x.com/Sairah_0/status/2066160430914105516)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15019&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 55: 야구 모자를 쓴 초현실적인 아시아 여성 초상화
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-긴 검은 머리와 검은색 야구 모자를 쓴 아시아 여성의 클로즈업 셀카 초상화를 생성하기 위한 디테일한 프롬프트.
-
-#### 📝 프롬프트
-
-```
-Ultra-realistic close-up selfie portrait of a specific Asian woman, meticulously preserving her facial identity. She has long dark brown to black hair flowing naturally over her shoulders. Wearing a black baseball cap with a white embroidered
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15020_0.jpg" width="600" alt="야구 모자를 쓴 초현실적인 아시아 여성 초상화 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Anaya Ai](https://x.com/Anaya_Ai12)
-- **출처:** [Twitter Post](https://x.com/Anaya_Ai12/status/2066157281755136390)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15020&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 56: 사진을 손으로 그린 일러스트레이션으로 변환
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-피사체의 디테일을 보존하면서 사진을 색연필과 크레용 일러스트레이션으로 변환합니다.
-
-#### 📝 프롬프트
-
-```
-Transform the uploaded photo into a charming hand-drawn colored-pencil and crayon illustration while preserving the person's exact pose, facial features, outfit, expression, and background
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15021_0.jpg" width="600" alt="사진을 손으로 그린 일러스트레이션으로 변환 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Synthia](https://x.com/AIwithSynthia)
-- **출처:** [Twitter Post](https://x.com/AIwithSynthia/status/2066154697828782245)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15021&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 57: 초상징적인 럭셔리 차 광고 프롬프트
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-우아한 유리잔이 등장하는 시네마틱 카슈미르 카와 차 광고를 위한 하이퍼 리얼리즘 프롬프트.
-
-#### 📝 프롬프트
-
-```
-ULTRA-ICONIC 8K HYPER-REALISTIC CINEMATIC LUXURY TEA ADVERTISEMENT — A breathtaking premium editorial shot of an elegant Kashmiri Kahwa tea experience, featuring crystal-clear double-wall glassware with rich golden
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15022_0.jpg" width="600" alt="초상징적인 럭셔리 차 광고 프롬프트 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Noah | AI](https://x.com/Noahsw695)
-- **출처:** [Twitter Post](https://x.com/Noahsw695/status/2066152295868645810)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15022&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 58: 애니메이션 데몬 헌터와 영양실조 데몬
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-카타나를 든 여성 데몬 헌터와 붕대에 감긴 키가 크고 영양실조에 걸린 데몬을 창조하기 위한 애니메이션 스타일 프롬프트.
-
-#### 📝 프롬프트
-
-```
-hot anime female demon hunter holding a katana
-Tall emaciated demon wrapped in dirty blood-soaked bandages and tattered black cloth
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15023_0.jpg" width="600" alt="애니메이션 데몬 헌터와 영양실조 데몬 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [KTDS](https://x.com/KTDS_Official)
-- **출처:** [Twitter Post](https://x.com/KTDS_Official/status/2066149975185113563)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15023&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 59: 노년 애니메이션 팬 코스플레이 거리 사진
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-분주한 도시 거리 건너편에서 영웅적인 코스플레이를 한 노년 애니메이션 팬을 찍은 사실적인 스마트폰 사진.
-
-#### 📝 프롬프트
-
-```
-Photorealistic smartphone photo, vertical 9:16 aspect ratio. Shot from a distance across a busy city street, as if accidentally captured by a passerby. The main subject is an elderly anime fan cosplaying as a heroic
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15024_0.jpg" width="600" alt="노년 애니메이션 팬 코스플레이 거리 사진 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [ViralOps](https://x.com/ViralOps_)
-- **출처:** [Twitter Post](https://x.com/ViralOps_/status/2066149705667748082)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15024&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 60: 태키 스텔라 블레이드
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-역동적인 기하학적 배경을 배경으로 매끄러운 갑옷을 입은 사이버펑크 스타일의 여자가 자신감 있게 포즈를 취하고 있습니다.
-
-#### 📝 프롬프트
-
-```
-a futuristic female warrior in black and gold armored suit with glowing diamond patterns, making a peace sign, digital art style, high detail, cinematic lighting
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15025_0.jpg" width="600" alt="태키 스텔라 블레이드 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [David](https://x.com/tealdog2)
-- **출처:** [Twitter Post](https://x.com/tealdog2/status/2066148403399303645)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15025&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 61: 어린이 안전 헬멧 광고 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-거대한 헬멧을 쓴 자신감 넘치는 소년이 등장하는 대담한 어린이 안전 광고 포스터를 위한 이미지 생성 프롬프트.
-
-#### 📝 프롬프트
-
-```
-A bold kids safety advertisement poster. A brave young boy age 8 on a bicycle strikes a cool confident pose beside a giant bright red kids helmet 3x his height with star stickers all over it, "SAFEHEAD" written in bold white font on the helmet
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15026_0.jpg" width="600" alt="어린이 안전 헬멧 광고 포스터 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [𝐌](https://x.com/Strength04_X)
-- **출처:** [Twitter Post](https://x.com/Strength04_X/status/2066147334455734453)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15026&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 62: 틸트-시프트 기법의 도시 풍경과 차량
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-빈티지 요소들 사이로 고가도로 위에 차량이 등장하는, 사진처럼 사실적인 미니어처 틸트-시프트 도시 장면.
-
-#### 📝 프롬프트
-
-```
-Render a photorealistic tilt-shift miniature scene of [CITY NAME] with a [VEHICLE NAME] winding along an elevated road that rises organically from a vintage
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15027_0.jpg" width="600" alt="틸트-시프트 기법의 도시 풍경과 차량 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15027_1.jpg" width="600" alt="틸트-시프트 기법의 도시 풍경과 차량 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15027_2.jpg" width="600" alt="틸트-시프트 기법의 도시 풍경과 차량 - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15027_3.jpg" width="600" alt="틸트-시프트 기법의 도시 풍경과 차량 - Image 4">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [PromptLab](https://x.com/iamaiistudio)
-- **출처:** [Twitter Post](https://x.com/iamaiistudio/status/2066145999266128367)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15027&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 63: 초현실적 남아시아 여성 초상화
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-특정한 외모와 복장을 갖춘 젊은 남아시아 여성의 전신 초상화를 생성하기 위한 프롬프트.
-
-#### 📝 프롬프트
-
-```
-ultra-realistic full body portrait of a young South Asian woman, olive skin, long wavy dark brown hair with subtle auburn highlights, eyes cast downward, soft natural makeup, wearing black satin button-up shirt tucked into black wide-leg
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15028_0.jpg" width="600" alt="초현실적 남아시아 여성 초상화 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Aiza](https://x.com/AizaAi12)
-- **출처:** [Twitter Post](https://x.com/AizaAi12/status/2066145554565128208)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15028&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 64: 절벽 위 럭셔리 트래블 패션 에디토리얼
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-열대 천국을 내려다보는 절벽 위에 앉아 있는, 파스텔 블루 실크 셔츠를 입은 세련된 남성의 초현실적 패션 에디토리얼.
-
-#### 📝 프롬프트
-
-```
-Ultra-realistic luxury travel fashion editorial photography featuring a sophisticated young man seated naturally on a cliffside coastal pathway overlooking a stunning tropical paradise. he wears a flowing pastel blue silk shirt with voluminous sleeves
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15029_0.jpg" width="600" alt="절벽 위 럭셔리 트래블 패션 에디토리얼 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Sinclair Ta](https://x.com/sinclairdta)
-- **출처:** [Twitter Post](https://x.com/sinclairdta/status/2066144890006769890)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15029&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 65: FIFA 월드컵 레전드 포스터 디자인
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-월드컵을 위한, 축구 레전드의 단색 슬라이스 초상화가 특징인 미니멀리스트 포스터.
-
-#### 📝 프롬프트
-
-```
-Create a premium FIFA World Cup poster design featuring a legendary football superstar. Minimalist white background with a giant monochrome close-up portrait occupying most of the canvas. The portrait is divided into several horizontal slices
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15030_0.jpg" width="600" alt="FIFA 월드컵 레전드 포스터 디자인 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15030_1.jpg" width="600" alt="FIFA 월드컵 레전드 포스터 디자인 - Image 2">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [K](https://x.com/ChillaiKalan__)
-- **출처:** [Twitter Post](https://x.com/ChillaiKalan__/status/2066144411801555173)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15030&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 66: 초현실적 인도 남성, 돌계단 위
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-스타일링된 머리와 수염을 가진 젊은 인도 남성이 회색 돌계단에 앉아 검은 크루넥을 입은, 디테일한 초현실적 이미지를 위한 프롬프트.
-
-#### 📝 프롬프트
-
-```
-A hyper-realistic fullbody shot of handsome young Indian man sitting on grey stone steps He has a stylish haircut with voluminous textured hair along with a groomed beard He is wearing a black crewneck knitted
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15031_0.jpg" width="600" alt="초현실적 인도 남성, 돌계단 위 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Zar⭕on](https://x.com/Xaroon_x)
-- **출처:** [Twitter Post](https://x.com/Xaroon_x/status/2066141192220463128)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15031&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 67: 비 내리는 길 위 다른 삶으로의 문
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-비 내리는 밤, 빛나는 문을 여는 남성을 그린 초현실적 판타지 장면.
-
-#### 📝 프롬프트
-
-```
-An ultra-cinematic surreal fantasy artwork called The Door to Another Life, a lonely handsome man standing on an empty rainy road at night, opening a massive glowing wooden door in the middle of nowhere.
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15032_0.jpg" width="600" alt="비 내리는 길 위 다른 삶으로의 문 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15032_1.jpg" width="600" alt="비 내리는 길 위 다른 삶으로의 문 - Image 2">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Sheikh Sharik 2.0](https://x.com/NoOneIsHere2603)
-- **출처:** [Twitter Post](https://x.com/NoOneIsHere2603/status/2066140641629819235)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15032&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 68: 죽음의 벽 오토바이 스턴트 라이더
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-거대한 원형 '죽음의 벽' 경기장 안에서 공연하는 오토바이 스턴트 라이더의 시네마틱 와이드앵글 다큐멘터리 사진.
-
-#### 📝 프롬프트
-
-```
-A cinematic wide-angle documentary photograph of a daring motorcycle stunt rider performing inside a massive circular Wall of Death arena. The rider is captured near the upper edge of the wooden vertical wall.
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15033_0.jpg" width="600" alt="죽음의 벽 오토바이 스턴트 라이더 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [BMX](https://x.com/bmx_ai13)
-- **출처:** [Twitter Post](https://x.com/bmx_ai13/status/2066139789578158215)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15033&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 69: 애니메 행운의 골키퍼 고양이 스토리보드 프롬프트
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-행운의 골키퍼 고양이 애니메 이야기에 대한 제작 시트와 스토리보드를 생성하기 위한 프롬프트.
-
-#### 📝 프롬프트
-
-```
-Create a production sheet that contains characters, setting, and a 4x4 image storyboard for this story: The Lucky Cat Goalkeeper Premise: A Japanese lucky cat (maneki-neko)
-```
-
-#### 📌 상세 정보
-
-- **작성자:** [AIrina (Virtual Media Net)](https://x.com/airina_xyz)
-- **출처:** [Twitter Post](https://x.com/airina_xyz/status/2066137934235836713)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15034&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 70: 죽은 신의 화석화된 갈비뼈 속 외계인 합창단
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-Veyra-9 행성에서, 죽은 신들의 화석화된 갈비뼈 속에 들어앉아 대기를 유지하기 위해 노래하는 외계인 합창단을 묘사한 이미지.
-
-#### 📝 프롬프트
-
-```
-The Bone Choir of Veyra‑9
-
-On Veyra‑9, alien choirs stand inside the fossilized ribs of dead gods and sing to keep their atmosphere alive.
-Non‑human anatomy, sacred resonance, and cosmic horror in one frame.
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15035_0.jpg" width="600" alt="죽은 신의 화석화된 갈비뼈 속 외계인 합창단 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Easy A.I.](https://x.com/92digitalartArt)
-- **출처:** [Twitter Post](https://x.com/92digitalartArt/status/2066135755806646708)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15035&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 71: 손에 쥔 여권 사진 인화물
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-손가락 사이에 두 장의 여권 스타일 사진을 들고 있는 정사각형 구도를 만들기 위한 프롬프트.
-
-#### 📝 프롬프트
-
-```
-Create a creative 1:1 square composition featuring two passport-style photo prints placed side by side and held between a person's thumb and index finger. Use the uploaded reference images for the two subjects. Preserve each subject's facial
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15036_0.jpg" width="600" alt="손에 쥔 여권 사진 인화물 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15036_1.jpg" width="600" alt="손에 쥔 여권 사진 인화물 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15036_2.jpg" width="600" alt="손에 쥔 여권 사진 인화물 - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15036_3.jpg" width="600" alt="손에 쥔 여권 사진 인화물 - Image 4">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15328_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create An - Image 1">
 </div>
 
 #### 📌 상세 정보
 
 - **작성자:** [Nexora](https://x.com/frametheory058)
-- **출처:** [Twitter Post](https://x.com/frametheory058/status/2066135557797994548)
-- **게시일:** 2026년 6월 14일
+- **출처:** [Twitter Post](https://x.com/frametheory058/status/2071899499853959475)
+- **게시일:** 2026년 6월 30일
 - **언어:** KO-KR
 
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15036&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15328&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 72: 하이엔드 패션 매거진 커버 초상화
+### No. 87: Gpt-Image-2 On Chatgpt. Hand-Over-Eyes Tongue Piercing Shot. Tbh…
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
 #### 📖 설명
 
-스튜디오 환경에서 미니멀리스트 럭셔리 패션 매거진 커버 초상화를 만들기 위한 프롬프트.
+gpt-image-2 on ChatGPT.
 
 #### 📝 프롬프트
 
 ```
-Create a high-end fashion magazine cover portrait in a vertical 4:5 or 9:16 composition, set in a minimalist white photography studio with clean negative space and refined luxury magazine
+• Extreme close-up, left hand naturally hiding both eyes (fingers close, no gaps)
+• Silver tongue piercing catching the flash, glossy lips, https://t.co/Y1tn9aYexK https://t.co/8meH1Ib257
 ```
 
 #### 🖼️ 생성된 이미지
@@ -3001,566 +3798,206 @@ Create a high-end fashion magazine cover portrait in a vertical 4:5 or 9:16 comp
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15037_0.jpg" width="600" alt="하이엔드 패션 매거진 커버 초상화 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [lovimg_com](https://x.com/lovimg_com)
-- **출처:** [Twitter Post](https://x.com/lovimg_com/status/2066132399147110496)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15037&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 73: 울트라 럭셔리 3D 생일 그리드 프롬프트
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-네 명의 사랑스러운 아이들이 그리드 레이아웃으로 배치된 프리미엄 3D 카툰 스타일 생일 콜라주를 만들기 위한 프롬프트.
-
-#### 📝 프롬프트
-
-```
-Create a premium 3D cartoon-style birthday collage in a 2×2 grid layout featuring 4 adorable kids with big sparkling eyes, soft curly hair, and Pixar/Disney-inspired characters.
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15038_0.jpg" width="600" alt="울트라 럭셔리 3D 생일 그리드 프롬프트 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Aijaz](https://x.com/iamsofiaijaz)
-- **출처:** [Twitter Post](https://x.com/iamsofiaijaz/status/2066131823533658603)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15038&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 74: 초현실적 라이프스타일 여성 초상화
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-미니멀리스트 아파트에 있는 젊은 여성의 전신 초상화를 생성하세요.
-
-#### 📝 프롬프트
-
-```
-Using the provided reference image, create an ultra-realistic full-body lifestyle portrait of a beautiful young woman standing casually inside a modern minimalist apartment. She has long, silky dark brown hair with soft
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15039_0.jpg" width="600" alt="초현실적 라이프스타일 여성 초상화 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Zephyra Leigh](https://x.com/ZephyraLeigh)
-- **출처:** [Twitter Post](https://x.com/ZephyraLeigh/status/2066130912954474817)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15039&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 75: 시네마틱 미니멀리스트 초상화와 그라데이션 환경
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-주황색에서 빨간색 그라데이션 배경 속에 홀로 있는 남성의 미니멀리스트 초상화.
-
-#### 📝 프롬프트
-
-```
-A cinematic minimalist portrait of a lone man standing in a striking orange-to-red gradient environment
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15040_0.jpg" width="600" alt="시네마틱 미니멀리스트 초상화와 그라데이션 환경 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [PromptLab](https://x.com/iamaiistudio)
-- **출처:** [Twitter Post](https://x.com/iamaiistudio/status/2066130323369590816)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15040&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 76: 럭셔리 스켈레톤 투르비용 시계 디자인
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-네 가지 테마에 걸친 럭셔리 스켈레톤 투르비용 시계들의 2x2 그리드를 생성하기 위한 프롬프트.
-
-#### 📝 프롬프트
-
-```
-2x2 grid, do this for 4 stunning themes, 16:9 [luxury_watch_cad_system] base_chassis: "hyper-luxury skeletonized tourbillon watch" conceptual_theme:
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15041_0.jpg" width="600" alt="럭셔리 스켈레톤 투르비용 시계 디자인 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Gadgetify](https://x.com/Gdgtify)
-- **출처:** [Twitter Post](https://x.com/Gdgtify/status/2066129525784694882)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15041&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 77: 애니메이션 여름 영화 스토리보드 프롬프트
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-감성적인 여름 단편 영화를 위한 세로형 애니메이션 개발 보드 제작 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create a single vertical anime animation development board for an original emotional summer short film titled “The Lost Wind Chime.”
-```
-
-#### 📌 상세 정보
-
-- **작성자:** [Abhishek](https://x.com/HeyAbhishek)
-- **출처:** [Twitter Post](https://x.com/HeyAbhishek/status/2066129402614985014)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15042&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 78: 모노크롬 연필 스토리보드 캐릭터 레퍼런스
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-캐릭터 레퍼런스를 사용하여 세로형 모노크롬 연필 스타일의 스토리보드를 제작하는 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Use the attached real-person character as the reference @[image]. Build a storyboard sheet, vertical 9:16, classic MONOCHROME PENCIL style — graphite black-and-white
-```
-
-#### 📌 상세 정보
-
-- **작성자:** [Isabella](https://x.com/IsabellaHan_)
-- **출처:** [Twitter Post](https://x.com/IsabellaHan_/status/2066126780876931413)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15043&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 79: 도널드 트럼프 모큐멘터리 영상
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-헨드헬드 카메라로 촬영된 듯한 사실적인 도널드 트럼프의 가상 모큐멘터리 스타일 영상 생성 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Fictional staged mockumentary live footage, realistic handheld press-camera recording of Donald Trump walking
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15044_0.jpg" width="600" alt="도널드 트럼프 모큐멘터리 영상 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Brian Rayaguna](https://x.com/Brianrayaa)
-- **출처:** [Twitter Post](https://x.com/Brianrayaa/status/2066121997495750706)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15044&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 80: 바클라바 마스터를 위한 인포그래픽 스토리보드 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-16:9 비율과 선명한 색상을 가진 깔끔한 픽사 스타일의 인포그래픽 포스터 제작 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create a crisp, clean infographic storyboard poster for THE BAKLAVA MASTER. Wide 16:9 layout, white background, black borders, bold black typography, premium Pixar 3D stylized rendering, bright vivid colors — golden honey amber, pale translucent
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15054_0.jpg" width="600" alt="바클라바 마스터를 위한 인포그래픽 스토리보드 포스터 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [TechieSA](https://x.com/TechieBySA)
-- **출처:** [Twitter Post](https://x.com/TechieBySA/status/2066121348775063821)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15054&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 81: 초현실적인 수채화 초상화 프롬프트
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-레퍼런스 이미지의 정확한 정체성 보존을 전제로 한 고화질 수채화 리얼리즘 초상화 생성 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Ultra-realistic high-definition premium watercolor-realism portrait, 4:5 vertical composition, use the uploaded image as the only facial and identity reference with absolute identity preservation, maintaining the exact facial structure, bone
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15045_0.jpg" width="600" alt="초현실적인 수채화 초상화 프롬프트 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Mahnoor Fatima](https://x.com/MahnoorAi12)
-- **출처:** [Twitter Post](https://x.com/MahnoorAi12/status/2066118124072767898)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15045&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 82: 초현실적인 비치 모션 포트레이트
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-청년 여성의 얼굴 정체성을 레퍼런스 이미지로 활용한 세로형 초현실적인 비치 모션 포트레이트 제작 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Use the uploaded reference image as the ONLY facial identity reference.
-
-Create a vertical 9:16 ultra-realistic beach motion portrait of a young adult woman with the exact same face as the…
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15046_0.jpg" width="600" alt="초현실적인 비치 모션 포트레이트 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [lovimg_com](https://x.com/lovimg_com)
-- **출처:** [Twitter Post](https://x.com/lovimg_com/status/2066115305668030774)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15046&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 83: 사계절 눈 매크로 패널
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-계절을 상징하는 눈의 하이퍼리얼리즘 4패널 매크로 이미지로, 위에서 아래로 배열됩니다.
-
-#### 📝 프롬프트
-
-```
-Using an eye close-up as reference, create a 3:4 four-panel hyperrealistic eye macro, panels arranged top to bottom: Spring, Summer, Autumn, Winter.
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15047_0.jpg" width="600" alt="사계절 눈 매크로 패널 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [PromptLab](https://x.com/iamaiistudio)
-- **출처:** [Twitter Post](https://x.com/iamaiistudio/status/2066115257849012227)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15047&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 84: 사실적인 동아시아 여성 얼굴 레퍼런스
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-성인 동아시아 여성의 얼굴 정확도를 위해 레퍼런스 이미지를 사용한 사실적인 이미지 생성 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Use the uploaded reference image as the ONLY and exclusive face reference.
-
-Create a photorealistic image of an adult East Asian woman whose face must exactly match the person in the uploa…
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15048_0.jpg" width="600" alt="사실적인 동아시아 여성 얼굴 레퍼런스 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [lovimg_com](https://x.com/lovimg_com)
-- **출처:** [Twitter Post](https://x.com/lovimg_com/status/2066114463153996175)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15048&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 85: 한국식 럭셔리 스트리트웨어 에디토리얼 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-미니멀한 미래주의 미학과 오버사이즈 타이포그래피가 돋보이는 한국식 럭셔리 스트리트웨어 잡지 스타일의 전신 남성 모델이 등장하는 하이패션 에디토리얼 포스터 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create a premium high-fashion editorial poster for "LUXURY " in a luxury Korean streetwear magazine style. Minimal futuristic aesthetic with oversized bold typography dominating the background. Full-body male
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15049_0.jpg" width="600" alt="한국식 럭셔리 스트리트웨어 에디토리얼 포스터 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Al-Shamus](https://x.com/im_shahid7)
-- **출처:** [Twitter Post](https://x.com/im_shahid7/status/2066109713616630137)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15049&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 86: 열대 해변의 스타일리시 커플
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-화창한 해변에서 무릎을 꿇고 있는 패셔너블한 커플의 상세한 의상 묘사가 포함된 이미지 생성 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Young stylish couple kneeling gracefully on a sun-drenched tropical beach — woman with sleek high ponytail wearing a fitted white crop top and deep red-and-gold athletic shorts beneath a crystal-clear transparent PVC windbreaker catching
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15050_0.jpg" width="600" alt="열대 해변의 스타일리시 커플 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Zephyra Leigh](https://x.com/ZephyraLeigh)
-- **출처:** [Twitter Post](https://x.com/ZephyraLeigh/status/2066109550894436742)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15050&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 87: 거대한 맥도날드 프렌치프라이를 건설하는 미니어처 작업자들
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-크레인, 엔지니어, 지게차와 함께 거대한 맥도날드 프렌치프라이를 건설하는 작은 작업자들을 묘사한 초현실적 매크로 장면입니다.
-
-#### 📝 프롬프트
-
-```
-A surreal macro scene where miniature workers build giant McDonald's French fries. Tiny cranes stack fries into perfect formation, engineers inspect crispiness, forklifts transport salt crystals. The fries emerge from a
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15051_0.jpg" width="600" alt="거대한 맥도날드 프렌치프라이를 건설하는 미니어처 작업자들 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [𝐌](https://x.com/Strength04_X)
-- **출처:** [Twitter Post](https://x.com/Strength04_X/status/2066104074987331835)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15051&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 88: 크리스티아누 호날두 럭셔리 스포츠 패션 에디토리얼
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-미니멀한 스튜디오에서 포르투갈 유니폼을 입은 크리스티아누 호날두가 등장하는 에디토리얼 화보 촬영 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Luxury sports fashion campaign, Cristiano Ronaldo inspired editorial photoshoot, standing confidently in a minimalist beige studio, wearing a black Portugal national team jersey with a bold red textured vertical stripe, athletic physique, hands
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15052_0.jpg" width="600" alt="크리스티아누 호날두 럭셔리 스포츠 패션 에디토리얼 - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15329_0.jpg" width="600" alt="Gpt-Image-2 On Chatgpt. Hand-Over-Eyes Tongue Piercing Shot. Tbh… - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15052_1.jpg" width="600" alt="크리스티아누 호날두 럭셔리 스포츠 패션 에디토리얼 - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15329_1.jpg" width="600" alt="Gpt-Image-2 On Chatgpt. Hand-Over-Eyes Tongue Piercing Shot. Tbh… - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Nine-Shell](https://x.com/Nine_Shell)
+- **출처:** [Twitter Post](https://x.com/Nine_Shell/status/2071897330585076168)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15329&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 88: Notes On The Next Project. I Want To
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Notes on the next project.
+
+#### 📝 프롬프트
+
+```
+Notes on the next project.
+
+I want to make a mockumentary.
+
+Spinal Tap-adjacent in spirit. It's a story about a group of people who go off to intentionally manipulate pop culture. A sort of intentional, malicious mandela effect.
+
+The unsettling part is that the whole thing works
+```
+
+#### 📌 상세 정보
+
+- **작성자:** [Lynn Cole](https://x.com/priestessofdada)
+- **출처:** [Twitter Post](https://x.com/priestessofdada/status/2071894350649311547)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15330&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 89: Holyyy, Gpt Image 2 On Chatgpt Is Going
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+holyyy, GPT Image 2 on ChatGPT is going dark and ethereal and i am obsessed 🤯
+
+Full prompt: 
+
+prompt:
+
+Surreal, dark cinematic, ethereal portrait.
+
+#### 📝 프롬프트
+
+```
+https://t.co/qu2W0ZftXM
+
+prompt:
+
+Surreal, dark cinematic, ethereal portrait. Close-up from chest upward of a woman with the features of the reference image, head tilted back, eyes https://t.co/FD3z9RVOXl
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15331_0.jpg" width="600" alt="Holyyy, Gpt Image 2 On Chatgpt Is Going - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [PromptLab](https://x.com/iamaiistudio)
+- **출처:** [Twitter Post](https://x.com/iamaiistudio/status/2071893702164001249)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15331&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 90: Gpt Image2 Prompt: A Dramatic Black And White
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT Image2    
+
+Prompt: A dramatic black and white fine art photograph of a female contemporary dancer performing an expressive balancing pose inside a minimal dance studio.
+
+#### 📝 프롬프트
+
+```
+A dramatic black and white fine art photograph of a female contemporary dancer performing an expressive balancing pose inside a minimal dance studio. She wears a black fitted dance leotard, her torso arched backward, one leg lifted straight to the side, https://t.co/KVYCV5uYoZ
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15332_0.jpg" width="600" alt="Gpt Image2 Prompt: A Dramatic Black And White - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [BMX](https://x.com/bmx_ai13)
+- **출처:** [Twitter Post](https://x.com/bmx_ai13/status/2071893505518301516)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15332&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 91: Gpt Image 2 On Chatgpt Prompt: Create A
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT image 2 on Chatgpt 
+
+Prompt:
+Create a premium FIFA World Cup player poster with a bold minimalist sports editorial aesthetic.
+
+#### 📝 프롬프트
+
+```
+Create a premium FIFA World Cup player poster with a bold minimalist sports editorial aesthetic.
+
+Subject:
+A full-body professional football player standing confidently in the center with arms fully extended, looking slightly upward with a https://t.co/t4Bkqxr3Fv
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15333_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15333_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15052_2.jpg" width="600" alt="크리스티아누 호날두 럭셔리 스포츠 패션 에디토리얼 - Image 3">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15333_2.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 3">
 </div>
 
 ##### Image 4
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15052_3.jpg" width="600" alt="크리스티아누 호날두 럭셔리 스포츠 패션 에디토리얼 - Image 4">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15333_3.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 4">
 </div>
 
 #### 📌 상세 정보
 
 - **작성자:** [Taaruk](https://x.com/Taaruk_)
-- **출처:** [Twitter Post](https://x.com/Taaruk_/status/2066103716223357044)
-- **게시일:** 2026년 6월 14일
+- **출처:** [Twitter Post](https://x.com/Taaruk_/status/2071892829367062928)
+- **게시일:** 2026년 6월 30일
 - **언어:** KO-KR
 
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15052&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15333&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 89: 월드컵 2026 현대식 코믹북 포트레이트 포스터
+### No. 92: Gpt Image 2 On Chatgpt. Prompt Share: Ultra-Realistic
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
 #### 📖 설명
 
-월드컵 2026을 위한 현대식 코믹북 스타일의 강렬한 포트레이트 포스터 제작 프롬프트입니다.
+GPT Image 2 on ChatGPT.
 
 #### 📝 프롬프트
 
 ```
-Create a high-impact portrait poster in a modern Comic Book World Cup 2026 Style, designed with a contemporary sports-comic aesthetic that feels energetic, premium, and visually engaging. The overall composition should combine the
+GPT Image 2 on ChatGPT.
+
+Prompt share: Ultra-realistic studio fashion portrait of a young woman with shoulder-length wavy dark brown hair, wearing oversized black wayfarer sunglasses and white wired earphones, posing confidently against a pure black background. She wears an
 ```
 
 #### 🖼️ 생성된 이미지
@@ -3568,32 +4005,35 @@ Create a high-impact portrait poster in a modern Comic Book World Cup 2026 Style
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15055_0.jpg" width="600" alt="월드컵 2026 현대식 코믹북 포트레이트 포스터 - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15334_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt. Prompt Share: Ultra-Realistic - Image 1">
 </div>
 
 #### 📌 상세 정보
 
-- **작성자:** [Zyrella](https://x.com/Zyrellix)
-- **출처:** [Twitter Post](https://x.com/Zyrellix/status/2066083810035257521)
-- **게시일:** 2026년 6월 14일
+- **작성자:** [Sarah](https://x.com/AIwithSarah_)
+- **출처:** [Twitter Post](https://x.com/AIwithSarah_/status/2071890245898187204)
+- **게시일:** 2026년 6월 30일
 - **언어:** KO-KR
 
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15055&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15334&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 90: 1930년대 WPA 여행 포스터 스타일의 태양 폭풍
+### No. 93: Gpt Image 2 On Prompt: Accidental Candid Iphone
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
 #### 📖 설명
 
-평평한 구아쉬 색상과 굵은 윤곽선을 사용하여 1930년대 WPA 여행 포스터 스타일로 태양 기상 현상을 묘사하는 프롬프트입니다.
+GPT Image 2 on 
+
+Prompt:
+Accidental candid iPhone front-camera photo captured inside a small neighborhood convenience store.
 
 #### 📝 프롬프트
 
 ```
-solar weather redesigned as a 1930s WPA travel poster. Coronal mass ejections, solar flares and the aurora borealis — all rendered in flat gouache colors, bold outlines and the dramatic optimism of a
+Accidental candid iPhone front-camera photo captured inside a small neighborhood convenience store. A young Korean woman stands in the checkout line, casually wiping a trace of sweat from her forehead while balancing a shopping basket. She looks https://t.co/A79O4HN3Hr
 ```
 
 #### 🖼️ 생성된 이미지
@@ -3601,32 +4041,229 @@ solar weather redesigned as a 1930s WPA travel poster. Coronal mass ejections, s
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15056_0.jpg" width="600" alt="1930년대 WPA 여행 포스터 스타일의 태양 폭풍 - Image 1">
+<img src="https://pbs.twimg.com/media/HMDSrmqWcAEsoct.jpg" width="600" alt="Gpt Image 2 On Prompt: Accidental Candid Iphone - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMDSrpjW0AAfVtP.jpg" width="600" alt="Gpt Image 2 On Prompt: Accidental Candid Iphone - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMDSrufXcAAdl3v.jpg" width="600" alt="Gpt Image 2 On Prompt: Accidental Candid Iphone - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMDSrwvWEAAHw3i.jpg" width="600" alt="Gpt Image 2 On Prompt: Accidental Candid Iphone - Image 4">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [ÀBDŪLLÂH](https://x.com/itxabdullaa)
+- **출처:** [Twitter Post](https://x.com/itxabdullaa/status/2071887510587015214)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15066&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 94: Medusa Riding On Top Of Orca Through Stormy
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Medusa riding on top of Orca through stormy frozen skies.
+
+#### 📝 프롬프트
+
+```
+Medusa riding on top of Orca through stormy frozen skies.
+Medusa.. I like her as motif.
+Mechanical Orca was inspired by @TGBA2023 prompt.
+Added some H.R. Giger influence, mixed with Biomechanical, Cyberpunk-Gothic style and as icing added some matte white ceramic textures and
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMDOniwXEAA4sB7.jpg" width="600" alt="Medusa Riding On Top Of Orca Through Stormy - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMDOni0XMAA3Y7H.jpg" width="600" alt="Medusa Riding On Top Of Orca Through Stormy - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMDOniuWwAAlzme.jpg" width="600" alt="Medusa Riding On Top Of Orca Through Stormy - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMDOniwXQAAPSPu.jpg" width="600" alt="Medusa Riding On Top Of Orca Through Stormy - Image 4">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [GrimSmile](https://x.com/ExquisitMe)
+- **출처:** [Twitter Post](https://x.com/ExquisitMe/status/2071885298242408797)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15067&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 95: Gpt Image 2 On Chatgpt App Prompt: Minimalist
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT Image 2 on ChatGPT app
+
+Prompt: Minimalist commercial ad featuring oversized Taco Bell crunchy tacos, ultra-clean design.
+
+#### 📝 프롬프트
+
+```
+Minimalist commercial ad featuring oversized Taco Bell crunchy tacos, ultra-clean design. A young woman in all-white outfit leans casually against the giant taco, relaxed confident pose, eyes closed, also holding a regular-sized taco in her https://t.co/UBTrjyIS8G
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMDORcjXcAANtzS.jpg" width="600" alt="Gpt Image 2 On Chatgpt App Prompt: Minimalist - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Mr Das](https://x.com/MrDasOnX)
+- **출처:** [Twitter Post](https://x.com/MrDasOnX/status/2071882639108387208)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15068&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 96: She Said 'I'Ll Be The Backdrop Created With
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+she said 'I'll be the backdrop
+
+Created with GPT image 2 on  
+
+Prompt: Fashion editorial portrait of young woman with long dark wavy hair, soft warm smile, sitting in front of an oversized tropical le
+
+#### 📝 프롬프트
+
+```
+Fashion editorial portrait of young woman with long dark wavy hair, soft warm smile, sitting in front of an oversized tropical leaf used as a sculptural backdrop prop, leaf fanning out behind her https://t.co/NqEijEfBlM
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMDGcLjWwAAnzhS.jpg" width="600" alt="She Said 'I'Ll Be The Backdrop Created With - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMDGdjVXsAASOLj.jpg" width="600" alt="She Said 'I'Ll Be The Backdrop Created With - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMDGiuLW8AApn0g.jpg" width="600" alt="She Said 'I'Ll Be The Backdrop Created With - Image 3">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Shahid Wani](https://x.com/meng_dagg695)
+- **출처:** [Twitter Post](https://x.com/meng_dagg695/status/2071874962034700434)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15069&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 97: Gpt Image 2 🌵☀️ Retro Psychedelic Deserts Is
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT image 2
+
+🌵☀️ Retro Psychedelic Deserts is out now!
+
+#### 📝 프롬프트
+
+```
+GPT image 2
+
+🌵☀️ Retro Psychedelic Deserts is out now!
+
+Generate vintage 70s-inspired desert posters, cosmic highways, surreal landscapes, and bold psychedelic artwork with one premium prompt.
+
+Get the full prompt on PromptBase.
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMDFfOQWAAA9G3r.jpg" width="600" alt="Gpt Image 2 🌵☀️ Retro Psychedelic Deserts Is - Image 1">
 </div>
 
 #### 📌 상세 정보
 
 - **작성자:** [Easy A.I.](https://x.com/92digitalartArt)
-- **출처:** [Twitter Post](https://x.com/92digitalartArt/status/2066062156441735187)
-- **게시일:** 2026년 6월 14일
+- **출처:** [Twitter Post](https://x.com/92digitalartArt/status/2071872981077299694)
+- **게시일:** 2026년 6월 30일
 - **언어:** KO-KR
 
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15056&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15070&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 91: 프리미엄 자동차 포스터 생성 프롬프트
+### No. 98: Gpt-Image-2 On Chatgpt. (Never Realized Mirror Reflections Were
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
 #### 📖 설명
 
-차량을 중심에 둔 프리미엄 자동차 포스터를 생성하기 위한 프롬프트입니다.
+gpt-image-2 on ChatGPT.
 
 #### 📝 프롬프트
 
 ```
-Generate a stunning premium car poster for [CAR MODEL]. Position the vehicle as the dominant centerpiece in a bold three-quarter side
+Using Image A (face) and Image B (full body), create a photorealistic vertical mirror portrait of the same young adult woman in her early twenties, preserving her identity and https://t.co/A6vmT882GC https://t.co/CX92YyeKrP
 ```
 
 #### 🖼️ 생성된 이미지
@@ -3634,32 +4271,37 @@ Generate a stunning premium car poster for [CAR MODEL]. Position the vehicle as 
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15057_0.jpg" width="600" alt="프리미엄 자동차 포스터 생성 프롬프트 - Image 1">
+<img src="https://pbs.twimg.com/media/HMDCSXgWoAAKJhU.jpg" width="600" alt="Gpt-Image-2 On Chatgpt. (Never Realized Mirror Reflections Were - Image 1">
 </div>
 
 #### 📌 상세 정보
 
-- **작성자:** [PromptLab](https://x.com/iamaiistudio)
-- **출처:** [Twitter Post](https://x.com/iamaiistudio/status/2066055530012111310)
-- **게시일:** 2026년 6월 14일
+- **작성자:** [Nine-Shell](https://x.com/Nine_Shell)
+- **출처:** [Twitter Post](https://x.com/Nine_Shell/status/2071871096648057181)
+- **게시일:** 2026년 6월 30일
 - **언어:** KO-KR
 
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15057&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15071&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 92: 시네마틱 축구 팬 초상화 프롬프트
+### No. 99: Created With Gpt Image 2. Prompt: "Title": "Luxury
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
 #### 📖 설명
 
-정확한 얼굴 정체성 보존이 이루어진, 시네마틱한 멀티프레임 축구 팬 이미지를 생성하기 위한 프롬프트입니다.
+Created with GPT Image 2.
 
 #### 📝 프롬프트
 
 ```
-Use the uploaded image as the highest-priority facial reference and preserve the exact facial identity, hairstyle, skin tone, facial features, and recognizable appearance with maximum accuracy. Create an ultra-premium cinematic multi-frame football fan
+"title": "Luxury Urban Streetscape with Decorative Topiary Trees at Golden Hour",
+  "style": "ultra-realistic architectural photography",
+  "quality": "4K UHD",
+  "aspect_ratio": "2:3",
+  "scene": {
+    "location": "modern roadside commercial https://t.co/HxRZvG4MgO
 ```
 
 #### 🖼️ 생성된 이미지
@@ -3667,32 +4309,36 @@ Use the uploaded image as the highest-priority facial reference and preserve the
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15058_0.jpg" width="600" alt="시네마틱 축구 팬 초상화 프롬프트 - Image 1">
+<img src="https://pbs.twimg.com/media/HMDBgQXWoAAp2_I.jpg" width="600" alt="Created With Gpt Image 2. Prompt: "Title": "Luxury - Image 1">
 </div>
 
 #### 📌 상세 정보
 
-- **작성자:** [Aadil Maqbool](https://x.com/Aadilpktm)
-- **출처:** [Twitter Post](https://x.com/Aadilpktm/status/2066049997339324556)
-- **게시일:** 2026년 6월 14일
+- **작성자:** [NUSRAT](https://x.com/nxnusratul)
+- **출처:** [Twitter Post](https://x.com/nxnusratul/status/2071868592182935720)
+- **게시일:** 2026년 6월 30일
 - **언어:** KO-KR
 
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15058&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15072&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 93: 기이한 플랫 카툰 초상화 프롬프트
+### No. 100: Gpt Image 2 On Chatgpt Prompt: A Beautiful
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
 #### 📖 설명
 
-기하학적 특징과 특정 의상을 가진 세로형의 기이한 플랫 카툰 초상화를 생성하기 위한 프롬프트입니다.
+GPT IMAGE 2 ON CHATGPT 
+
+Prompt:
+
+A beautiful Japanese woman with blunt bangs and a neat updo leans slightly toward the camera indoors against a warm beige wall, captured in a tight half-body framing.
 
 #### 📝 프롬프트
 
 ```
-Vertical bizarre flat cartoon portrait of [SUBJECT from the attached photo] with a high geometric head shape, a long narrow neck, huge round eyes, a tiny mouth and an unflappable laugh, dressed in [CLOTHES from the photo]
+A beautiful Japanese woman with blunt bangs and a neat updo leans slightly toward the camera indoors against a warm beige wall, captured in a tight half-body framing. She wears a tasteful fitted red spaghetti-strap mini dress with a higher, https://t.co/0fgrTjlU6R
 ```
 
 #### 🖼️ 생성된 이미지
@@ -3700,814 +4346,52 @@ Vertical bizarre flat cartoon portrait of [SUBJECT from the attached photo] with
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15059_0.jpg" width="600" alt="기이한 플랫 카툰 초상화 프롬프트 - Image 1">
+<img src="https://pbs.twimg.com/media/HMC-v3mXcAAE5iv.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: A Beautiful - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15059_1.jpg" width="600" alt="기이한 플랫 카툰 초상화 프롬프트 - Image 2">
+<img src="https://pbs.twimg.com/media/HMC-w4TXoAA8E6D.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: A Beautiful - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15059_2.jpg" width="600" alt="기이한 플랫 카툰 초상화 프롬프트 - Image 3">
+<img src="https://pbs.twimg.com/media/HMC-x4uWcAA3B0N.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: A Beautiful - Image 3">
 </div>
 
 ##### Image 4
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15059_3.jpg" width="600" alt="기이한 플랫 카툰 초상화 프롬프트 - Image 4">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Saul Goodman](https://x.com/Goodmanprotocol)
-- **출처:** [Twitter Post](https://x.com/Goodmanprotocol/status/2066048157805629937)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15059&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 94: FIFA 월드컵 2026 선수 포스터 프롬프트
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-빛나는 눈과 국기 색상의 페인트 줄무늬를 가진, 극사실적이고 극적인 흑백 시네마틱 축구 선수 초상화를 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Ultra-realistic FIFA World Cup 2026 poster, dramatic black-and-white cinematic portrait of a football player staring directly into the camera, intense eyes glowing subtly, selective color effect with national flag paint streaks on both cheeks
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15060_0.jpg" width="600" alt="FIFA 월드컵 2026 선수 포스터 프롬프트 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15060_1.jpg" width="600" alt="FIFA 월드컵 2026 선수 포스터 프롬프트 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15060_2.jpg" width="600" alt="FIFA 월드컵 2026 선수 포스터 프롬프트 - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15060_3.jpg" width="600" alt="FIFA 월드컵 2026 선수 포스터 프롬프트 - Image 4">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Taaruk](https://x.com/Taaruk_)
-- **출처:** [Twitter Post](https://x.com/Taaruk_/status/2066041710535483639)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15060&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 95: 3D 일러스트레이션 포스터 마케팅 비주얼 디자인
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-Behance/Dribbble에서 영감을 받은 미학, C4D 렌더링 스타일, 소프트 라이트 처리가 적용된 인터넷 마케팅용 3D 일러스트레이션 포스터입니다.
-
-#### 📝 프롬프트
-
-```
-Top-tier internet marketing visual design, Behance / Dribbble inspired 3D illustration poster aesthetic, C4D rendering style, soft-light treatment
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15061_0.jpg" width="600" alt="3D 일러스트레이션 포스터 마케팅 비주얼 디자인 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [PromptLab](https://x.com/iamaiistudio)
-- **출처:** [Twitter Post](https://x.com/iamaiistudio/status/2066039955177234472)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15061&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 96: 프로페셔널 정사각형 광고 포스터 디자인
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-책, 강의 또는 이벤트에 적합한 전문적인 광고 미학을 가진 정사각형 포스터를 생성하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Generate a 1:1 square poster with a professional advertising design aesthetic, suitable for promoting a book, course, or event.
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15062_0.jpg" width="600" alt="프로페셔널 정사각형 광고 포스터 디자인 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [PromptLab](https://x.com/iamaiistudio)
-- **출처:** [Twitter Post](https://x.com/iamaiistudio/status/2066024623637188813)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15062&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 97: 시네마틱 축구 라이벌 구도 초상화
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-아르헨티나와 포르투갈 간의 시네마틱한 축구 라이벌 관계를 묘사한 이미지를 생성하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create a cinematic football rivalry portrait inspired by the iconic Argentina vs Portugal debate. A young woman stands on the Argentina side wearing the Argentina national team jersey, white shorts,
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15063_0.jpg" width="600" alt="시네마틱 축구 라이벌 구도 초상화 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Shore Lyn](https://x.com/Shorelyn_)
-- **출처:** [Twitter Post](https://x.com/Shorelyn_/status/2066018366482166224)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15063&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 98: 울트라 모던 에디토리얼 초상화 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-어두운 스튜디오 배경에서 도시적 스트리트웨어를 입고 있는 자신감 넘치는 젊은 크리에이터의 에디토리얼 초상화입니다.
-
-#### 📝 프롬프트
-
-```
-Ultra-modern editorial portrait poster of a confident young creative sitting on a minimalist metal chair, wearing an oversized black bomber jacket, black cargo pants, and black-and-white sneakers. Dark studio background
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15064_0.jpg" width="600" alt="울트라 모던 에디토리얼 초상화 포스터 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [ORHAN](https://x.com/OrhanGhazi65942)
-- **출처:** [Twitter Post](https://x.com/OrhanGhazi65942/status/2066013869957689647)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15064&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 99: 프리미엄 일러스트 제품 포스터 프롬프트
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-재료와 라이프스타일 디테일이 포함된, 변덕스러운 구아슈 스타일의 제품 포스터를 제작하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create a premium illustrated product poster for [PRODUCT] in a whimsical hand-painted gouache style. Feature [PRODUCT] as the hero object, surrounded by [INGREDIENTS], [LIFESTYLE DETAILS], warm editorial lighting, and premium commercial poster design.
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15065_0.jpg" width="600" alt="프리미엄 일러스트 제품 포스터 프롬프트 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15065_1.jpg" width="600" alt="프리미엄 일러스트 제품 포스터 프롬프트 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15065_2.jpg" width="600" alt="프리미엄 일러스트 제품 포스터 프롬프트 - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/15065_3.jpg" width="600" alt="프리미엄 일러스트 제품 포스터 프롬프트 - Image 4">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [PixelPop Lab](https://x.com/zhongbingzhao)
-- **출처:** [Twitter Post](https://x.com/zhongbingzhao/status/2066009934119268448)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15065&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 100: 초기 인터넷 스타일 개인 프로필 웹페이지 디자인
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-파스텔 핑크 브라우저 프레임과 중앙의 흑백 초상화를 특징으로 하는 초기 인터넷 스타일의 미니멀한 개인 프로필 웹페이지를 생성하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Design a minimal early-internet personal profile webpage / digital portfolio landing page on a large white canvas with generous negative space and a thin pastel pink browser-style frame. In the center, place a black-and-white editorial portrait of
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14861_0.jpg" width="600" alt="초기 인터넷 스타일 개인 프로필 웹페이지 디자인 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14861_1.jpg" width="600" alt="초기 인터넷 스타일 개인 프로필 웹페이지 디자인 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14861_2.jpg" width="600" alt="초기 인터넷 스타일 개인 프로필 웹페이지 디자인 - Image 3">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Kashberg](https://x.com/Kashberg_0)
-- **출처:** [Twitter Post](https://x.com/Kashberg_0/status/2065992579502747850)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14861&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 101: 얼굴 참조를 활용한 시네마틱한 미래주의 초상화
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-업로드된 참조 이미지의 정확한 얼굴 특징을 보존하면서 시네마틱한 미래주의 이미지를 생성하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Use my uploaded face image as the primary identity reference. Preserve my exact facial features, face shape, hairstyle, hair texture, beard, skin tone, eye shape, and overall likeness with high fidelity. Create a cinematic futuristic
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14862_0.jpg" width="600" alt="얼굴 참조를 활용한 시네마틱한 미래주의 초상화 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Professor](https://x.com/Professor_134)
-- **출처:** [Twitter Post](https://x.com/Professor_134/status/2065992389127455069)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14862&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 102: 얼굴 일치를 적용한 초현실적 시네마틱 초상화
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-참조 사진의 얼굴 특징, 피부톤, 정체성을 정밀하게 일치시키는 시네마틱 초상화를 생성하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Ultra-realistic cinematic portrait using the uploaded reference photo as the ONLY face source, preserving exact facial features, skin tone, and identity with absolute precision (100% face match — no changes).
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14863_0.jpg" width="600" alt="얼굴 일치를 적용한 초현실적 시네마틱 초상화 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Avelyrah](https://x.com/AvelyrahnAI)
-- **출처:** [Twitter Post](https://x.com/AvelyrahnAI/status/2065990074014339234)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14863&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 103: 프라다 미니멀: 이벤트 후 도쿄의 빗길 네온 거리
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-패션 이벤트 후 비에 젖은 네온 불빛이 비치는 도쿄 거리를 담은 1990년대 초현실적 에디토리얼 파파라치 사진에 대한 설명입니다.
-
-#### 📝 프롬프트
-
-```
-Tokyo Rain Street After Event (Prada Minimal)
-A hyper-realistic 1990s editorial paparazzi photograph with cinematic rain-soaked realism, capturing post-fashion-event silence on a neon-lit Tokyo street.
-A young woman with preserved facial
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14864_0.jpg" width="600" alt="프라다 미니멀: 이벤트 후 도쿄의 빗길 네온 거리 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Aqsa](https://x.com/Aqsahere_)
-- **출처:** [Twitter Post](https://x.com/Aqsahere_/status/2065989327272722873)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14864&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 104: 초현실적 스플래시 패션 캠페인 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-SPLASH 브랜드를 위한 여성 모델이 등장하는 초현실적인 패션 캠페인 포스터를 생성하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Hyper-realistic fashion campaign poster for brand "SPLASH". A girl (matching the reference photo
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14865_0.jpg" width="600" alt="초현실적 스플래시 패션 캠페인 포스터 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [PromptLab](https://x.com/iamaiistudio)
-- **출처:** [Twitter Post](https://x.com/iamaiistudio/status/2065979523229975021)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14865&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 105: 메리디안 커피 카드
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-미니멀하면서도 고급스러운 디자인의 검정과 금색 조합으로 이루어진 메리디안 커피 회사의 네 장의 우아한 커피 멤버십 카드 세트입니다.
-
-#### 📝 프롬프트
-
-```
-four luxury black and gold coffee loyalty cards with 'Meridian Coffee Co.' branding, minimalist design, elegant typography, metallic gold accents, premium texture, modern aesthetic
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14866_0.jpg" width="600" alt="메리디안 커피 카드 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [SRKDAN](https://x.com/SRKDAN)
-- **출처:** [Twitter Post](https://x.com/SRKDAN/status/2065977559448220058)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14866&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 106: 모니터가 있는 책상 세팅
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-패럴랙스 애니메이션 효과가 적용된 건축 장면을 표시하는 컴퓨터 모니터를 갖춘 현대적인 작업 공간입니다.
-
-#### 📝 프롬프트
-
-```
-a modern desk setup with a computer monitor displaying a scenic architectural image of a waterfront building, a white keyboard, a hand using a mouse, and text overlay reading 'Claude Design Nano Banana GPT Image 2 Parallax Animations', realistic lighting, clean minimalist style
-```
-
-#### 📌 상세 정보
-
-- **작성자:** [Kuroyami](https://x.com/kuroyamiai_)
-- **출처:** [Twitter Post](https://x.com/kuroyamiai_/status/2065977526321832367)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14867&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 107: 젊은 여성의 아늑한 실내 초상화
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-세련된 외모의 젊은 여성이 아늑한 실내 환경에 있는 이미지를 생성하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-A cozy indoor setting with a cool gray background. A beautiful 20-year-old woman with an oval face, fair cool-toned skin, and refined three-dimensional facial features. She wears elegant makeup, with long focused eyes, naturally shaped eyebrows.
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14868_0.jpg" width="600" alt="젊은 여성의 아늑한 실내 초상화 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Soaima](https://x.com/soaima70480)
-- **출처:** [Twitter Post](https://x.com/soaima70480/status/2065974352261316962)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14868&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 108: 짙은 회색 카드지 위의 미니멀 스케치
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-짙은 회색 카드지 위에 대담하고 표현력 있는 선으로 그려진 미니멀한 스케치를 생성하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create a minimalist sketch on dark, cool-toned gray cardstock using a bold, expressive style. The lines are fluid and minimal, freely outlining the form with a wild, calligraphic energy. There is no shading or tonal gradation—only extensive
-```
-
-#### 📌 상세 정보
-
-- **작성자:** [Shirley Auspice](https://x.com/auspiceshirley)
-- **출처:** [Twitter Post](https://x.com/auspiceshirley/status/2065973244595728549)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14869&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 109: 풍경 속 인간을 담은 시네마틱 잉크 일러스트레이션
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-풍경 속 인간을 묘사한 시네마틱 잉크 일러스트레이션으로, 사실적인 비율, 바람에 날리는 머리카락, 표현력 있는 선 작업이 특징입니다.
-
-#### 📝 프롬프트
-
-```
-Cinematic editorial ink illustration of [HUMAN] in [SCENERY], looking back over the shoulder with realistic proportions, windblown hair and sharp confident gaze. Wearing [CLOTHING]. Loose expressive black ink linework, visible sketch construction
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14870_0.jpg" width="600" alt="풍경 속 인간을 담은 시네마틱 잉크 일러스트레이션 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [simeon-sanai](https://x.com/Naiknelofar788)
-- **출처:** [Twitter Post](https://x.com/Naiknelofar788/status/2065973105823281314)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14870&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 110: 잭스 모건 캐릭터 시트
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-19세 스케이트보더 잭스 모건에 대한 상세한 캐릭터 시트로, 외모, 의상, 액세서리 및 성격 특성을 보여줍니다.
-
-#### 📝 프롬프트
-
-```
-character sheet of a skateboarder named Jax Morgan, showing front, side, and back views, headshots with various expressions, details of accessories like tattoo, rings, wallet chain, outfit breakdown including graphic tee, ripped jeans, high-top sneakers, necklace, bracelets, rings, skateboard, color palette, and character profile with name, age, height, hometown, occupation, style, personality traits, likes, and dislikes, in a clean digital art style
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14871_0.jpg" width="600" alt="잭스 모건 캐릭터 시트 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Mike McLaughlin](https://x.com/Michael73320774)
-- **출처:** [Twitter Post](https://x.com/Michael73320774/status/2065969288226435189)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14871&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 111: 거대 레고 블록을 짓는 미니어처 건설팀
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-크레인, 작업자, 기술자들이 동원된 미니어처 건설팀이 거대한 레고 블록을 조립하는 초현실적인 장면입니다.
-
-#### 📝 프롬프트
-
-```
-A hyper-realistic miniature construction team assembling a giant LEGO brick. Tiny cranes lift colorful sections, workers tighten connections, engineers inspect structural integrity. The oversized LEGO brick rests on a branded LEGO
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14872_0.jpg" width="600" alt="거대 레고 블록을 짓는 미니어처 건설팀 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [𝐌](https://x.com/Strength04_X)
-- **출처:** [Twitter Post](https://x.com/Strength04_X/status/2065967961438036412)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14872&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 112: 동아시아 여성의 시네마틱 필름 스트립
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-K-뷰티 특징과 흰색 퍼프 슬리브 블라우스를 입은 젊은 동아시아 여성의 세 개의 연속적인 초상화로 구성된 세로형 필름 스트립 레이아웃입니다.
-
-#### 📝 프롬프트
-
-```
-A cinematic vertical film strip layout featuring three sequential portrait frames of a young East Asian woman with soft K-beauty features, medium-length chestnut brown hair with wispy bangs, wearing a white modest puff-sleeve blouse with full
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14873_0.jpg" width="600" alt="동아시아 여성의 시네마틱 필름 스트립 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Anaya Ai](https://x.com/Anaya_Ai12)
-- **출처:** [Twitter Post](https://x.com/Anaya_Ai12/status/2065966994554515672)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14873&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 113: 루이비통 스니커즈 에디토리얼 프롬프트
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-루이비통 럭셔리 가죽 스니커즈의 하이패션 에디토리얼 이미지를 생성하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Louis Vuitton luxury leather sneaker campaign. High-fashion editorial, avant-garde aesthetic. Aspect ratio 3:4.
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14874_0.jpg" width="600" alt="루이비통 스니커즈 에디토리얼 프롬프트 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [PromptLab](https://x.com/iamaiistudio)
-- **출처:** [Twitter Post](https://x.com/iamaiistudio/status/2065964253505585436)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14874&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 114: 이탈리아 거리의 피자 제조사
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-명랑한 피자 제조사가 전통적인 나무 화덕이 있는 화창한 유럽 거리에서 피자 도우를 준비하는 모습입니다.
-
-#### 📝 프롬프트
-
-```
-a man in a white t-shirt and blue apron smiling while preparing pizza dough on a marble counter, with a wood-fired oven glowing behind him, surrounded by fresh tomatoes, olive oil, and flour, in a sunlit cobblestone street with a pizzeria sign, warm golden hour lighting, realistic details, 8k resolution
-```
-
-#### 📌 상세 정보
-
-- **작성자:** [Kathleen D💫🧬](https://x.com/kathae909)
-- **출처:** [Twitter Post](https://x.com/kathae909/status/2065963414011220330)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14875&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 115: 귀여운 네오-익스프레션니즘 큐비즘 벡터 초상화
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-피카소에서 영감을 받은 큐비즘과 카와이(귀여운) 미학, 스타일리시한 패션 에디토리얼 요소가 혼합된 미니멀 벡터 초상화를 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create a cute neo-expressionist cubist minimal vector portrait illustration, Picasso meets kawaii minimalism, inspired by stylized fashion editorials and playful modern art. Ultra-simplified exaggerated facial features with oversized abstract
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14876_0.jpg" width="600" alt="귀여운 네오-익스프레션니즘 큐비즘 벡터 초상화 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14876_1.jpg" width="600" alt="귀여운 네오-익스프레션니즘 큐비즘 벡터 초상화 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14876_2.jpg" width="600" alt="귀여운 네오-익스프레션니즘 큐비즘 벡터 초상화 - Image 3">
+<img src="https://pbs.twimg.com/media/HMC-y28W0AA1wTl.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: A Beautiful - Image 4">
 </div>
 
 #### 📌 상세 정보
 
 - **작성자:** [Eesha](https://x.com/MissDelulu9)
-- **출처:** [Twitter Post](https://x.com/MissDelulu9/status/2065960770886848618)
-- **게시일:** 2026년 6월 14일
+- **출처:** [Twitter Post](https://x.com/MissDelulu9/status/2071865999947686115)
+- **게시일:** 2026년 6월 30일
 - **언어:** KO-KR
 
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14876&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15073&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 116: 우아한 남아시아 여성의 멀티프레임 초상화
+### No. 101: Gpt Image2 Prompt: A Dramatic Black And White
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
 #### 📖 설명
 
-올리브 그린 샤틴 블라우스와 화이트 디자이너 스커트를 입은 우아한 남아시아 여성을 서로 연결된 에디토리얼 프레임으로 담은 울트라 프리미엄 멀티프레임 초상화 포스터.
+GPT Image2    
+
+Prompt: A dramatic black and white fine art photograph of a hawk mid flight, captured in a dynamic turning pose with wings partly spread upward and feathers sharply detailed.
 
 #### 📝 프롬프트
 
 ```
-Ultra-premium multi-frame portrait poster of an elegant South Asian woman wearing an olive green satin blouse and white designer skirt. Four interconnected editorial frames showing close-up, three-quarter, side
+A dramatic black and white fine art photograph of a hawk mid flight, captured in a dynamic turning pose with wings partly spread upward and feathers sharply detailed. The bird is centered in a vertical poster composition, flying against a blurred dark https://t.co/4j00Kv4QDN
 ```
 
 #### 🖼️ 생성된 이미지
@@ -4515,65 +4399,71 @@ Ultra-premium multi-frame portrait poster of an elegant South Asian woman wearin
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14949_0.jpg" width="600" alt="우아한 남아시아 여성의 멀티프레임 초상화 - Image 1">
+<img src="https://pbs.twimg.com/media/HMBK9OZa0AAlg1a.jpg" width="600" alt="Gpt Image2 Prompt: A Dramatic Black And White - Image 1">
 </div>
 
 #### 📌 상세 정보
 
-- **작성자:** [Aadil Maqbool](https://x.com/Aadilpktm)
-- **출처:** [Twitter Post](https://x.com/Aadilpktm/status/2065960534663737640)
-- **게시일:** 2026년 6월 14일
+- **작성자:** [BMX](https://x.com/bmx_ai13)
+- **출처:** [Twitter Post](https://x.com/bmx_ai13/status/2071859028469440789)
+- **게시일:** 2026년 6월 30일
 - **언어:** KO-KR
 
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14949&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15074&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 117: 80년대 액션 히어로 가이드
+### No. 102: Gpt Image 2 Doesn'T Work Like Previous Models
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
 #### 📖 설명
 
-헤어스타일, 캐치프레이즈, 의상, 차량에 관한 팁과 함께 80년대 액션 영화 히어로가 되는 방법에 대한 레트로 스타일 인포그래픽 가이드.
+GPT Image 2 doesn't work like previous models.
 
 #### 📝 프롬프트
 
 ```
-80s action movie poster style infographic, retro VHS aesthetic, bold colors, neon text, muscular hero, exploding car, helicopter, palm trees, comic book elements, vintage typography
+GPT Image 2 doesn't work like previous models.
+
+Old: prompt → image
+
+New: prompt → reason about layout → search references → self-critique → render → image
+
+It's the first image model with a *thinking* layer.
+
+Result: 250+ ELO lead over the next best model. 80% win rate in
 ```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14950_0.jpg" width="600" alt="80년대 액션 히어로 가이드 - Image 1">
-</div>
 
 #### 📌 상세 정보
 
-- **작성자:** [Blaq Tea](https://x.com/blaqteadigital)
-- **출처:** [Twitter Post](https://x.com/blaqteadigital/status/2065960112720679382)
-- **게시일:** 2026년 6월 14일
+- **작성자:** [Lord Bean](https://x.com/lifeisameeme)
+- **출처:** [Twitter Post](https://x.com/lifeisameeme/status/2071852598928511030)
+- **게시일:** 2026년 6월 30일
 - **언어:** KO-KR
 
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14950&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15075&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 118: 우기 캠퍼스 초상화 콜라주
+### No. 103: I Created A Nice Gpt-Image-2 Visuals That I
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
 #### 📖 설명
 
-아름다운 캠퍼스 도로에서 은은한 빗속을 즐기고 있는 핑크와 화이트 스타일의 젊은 여성의 미적 감각이 담긴 콜라주입니다.
+I created a nice gpt-image-2 visuals that I share with my audience , prompt below￼
+
+In the clean and simple studio, use a soft light gray seamless background to create ultra-realistic editing lifestyl
 
 #### 📝 프롬프트
 
 ```
-Create an aesthetic rainy-season college portrait collage featuring stylish young woman wears a pink oversized shirt and flowing white wide-leg pants while enjoying gentle rainfall on a beautiful campus road. Surround her with blooming pink
+I created a nice gpt-image-2 visuals that I share with my audience , prompt below￼
+
+In the clean and simple studio, use a soft light gray seamless background to create ultra-realistic editing lifestyle photos.
+
+The protagonist of the picture is a young girl with a fresh, kind
 ```
 
 #### 🖼️ 생성된 이미지
@@ -4581,81 +4471,721 @@ Create an aesthetic rainy-season college portrait collage featuring stylish youn
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14877_0.jpg" width="600" alt="우기 캠퍼스 초상화 콜라주 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Hania Ai](https://x.com/HaniaAi12)
-- **출처:** [Twitter Post](https://x.com/HaniaAi12/status/2065955125789946141)
-- **게시일:** 2026년 6월 14일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14877&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 119: 상하이에서의 캔디드 산업 사진
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-역사적인 상하이 산업 단지 내부에서 친밀하고 자연스러운 순간을 포착하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-A natural candid moment captured in authentic daily life photography, shot at extreme close range inside a 1933 Shanghai industrial complex. The camera presses intimately close to the subject's
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14878_0.jpg" width="600" alt="상하이에서의 캔디드 산업 사진 - Image 1">
+<img src="https://pbs.twimg.com/media/HMCw4CwWEAAR_7D.jpg" width="600" alt="I Created A Nice Gpt-Image-2 Visuals That I - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14878_1.jpg" width="600" alt="상하이에서의 캔디드 산업 사진 - Image 2">
+<img src="https://pbs.twimg.com/media/HMCw4C9WoAArAxI.jpg" width="600" alt="I Created A Nice Gpt-Image-2 Visuals That I - Image 2">
 </div>
 
 #### 📌 상세 정보
 
-- **작성자:** [ToroJushiAi](https://x.com/ToroJushiAi)
-- **출처:** [Twitter Post](https://x.com/ToroJushiAi/status/2065917128671469957)
-- **게시일:** 2026년 6월 13일
+- **작성자:** [Athena AI](https://x.com/I_Athenaai)
+- **출처:** [Twitter Post](https://x.com/I_Athenaai/status/2071850315725607091)
+- **게시일:** 2026년 6월 30일
 - **언어:** KO-KR
 
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14878&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15076&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 120: GPT 이미지 2 프롬프트
+### No. 104: This Ad Tastes Expensive. Gpt Image 2 On
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
 #### 📖 설명
 
-디지털 인터페이스 디자인과 함께 EvoLinkAI의 GPT 이미지 2 도구를 홍보하는 그래픽입니다.
+This ad tastes expensive.
 
 #### 📝 프롬프트
 
 ```
-A digital interface with a black screen displaying 'GPT image 2' and the OpenAI logo, surrounded by text about EvoLinkAI, set against a blue background with bold text reading 'WORKFLOW TOOL SPOTTED' and 'EvoLinkAI GPT Image 2 Prompts'.
+https://t.co/Wylm7neWfA
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCp1cPWMAAMnVf.jpg" width="600" alt="This Ad Tastes Expensive. Gpt Image 2 On - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCqaFDWkAA4ed8.jpg" width="600" alt="This Ad Tastes Expensive. Gpt Image 2 On - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Cherry 2.O](https://x.com/Mind_Boticni)
+- **출처:** [Twitter Post](https://x.com/Mind_Boticni/status/2071843216035566014)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15077&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 105: Open Gemini, Grok, Or Gpt Image 2. 2️⃣
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Open Gemini, Grok, or GPT Image 2.
+
+#### 📝 프롬프트
+
+```
+Open Gemini, Grok, or GPT Image 2.  
+2️⃣ Upload your image.  
+3️⃣ Paste the prompt below.  
+4️⃣ Hit Generate and enjoy your incredible AI creation! ✨
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCnhdHXsAAhmOX.jpg" width="600" alt="Open Gemini, Grok, Or Gpt Image 2. 2️⃣ - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Mr. Bilal](https://x.com/MrBilal_AI)
+- **출처:** [Twitter Post](https://x.com/MrBilal_AI/status/2071840054054694981)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15078&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 106: 🛠 Works With: Gpt Image 2 (Chatgpt Images
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+🛠 Works with: GPT Image 2 (ChatGPT Images 2.0) · Midjourney v6+ · Google Gemini (Nano Banana) · Grok · Flux · Imagen · SDXL
+
+📌 How to use: open ChatGPT → upload your real portrait → paste the prompt b
+
+#### 📝 프롬프트
+
+```
+🛠 Works with: GPT Image 2 (ChatGPT Images 2.0) · Midjourney v6+ · Google Gemini (Nano Banana) · Grok · Flux · Imagen · SDXL
+
+📌 How to use: open ChatGPT → upload your real portrait → paste the prompt below → generate a vertical 9:16 image.
+
+📝 MAIN PROMPT:
+Use the uploaded
 ```
 
 #### 📌 상세 정보
 
-- **작성자:** [The Tech Scouter](https://x.com/TheTechScouter)
-- **출처:** [Twitter Post](https://x.com/TheTechScouter/status/2065893195628818489)
-- **게시일:** 2026년 6월 13일
+- **작성자:** [vucreates.ai](https://x.com/Zdu7Zdu)
+- **출처:** [Twitter Post](https://x.com/Zdu7Zdu/status/2071839724088782884)
+- **게시일:** 2026년 6월 30일
 - **언어:** KO-KR
 
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14879&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15079&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 107: Generated With Gpt Image 2 On Prompt: High-Fashion
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Generated with GPT image 2 on  
+
+Prompt: High-fashion beauty portrait of young woman with sleek center-parted brunette hair, tinted red square sunglasses pushed up with both hands framing her face, bo
+
+#### 📝 프롬프트
+
+```
+High-fashion beauty portrait of young woman with sleek center-parted brunette hair, tinted red square sunglasses pushed up with both hands framing her face, bold red lipstick, gold hoop earring and ring visible, direct intense https://t.co/5TQnG4BbSD
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCja1DW0AAaY2A.jpg" width="600" alt="Generated With Gpt Image 2 On Prompt: High-Fashion - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCjOvqW0AAfbAf.jpg" width="600" alt="Generated With Gpt Image 2 On Prompt: High-Fashion - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCitLiXAAAxtYc.jpg" width="600" alt="Generated With Gpt Image 2 On Prompt: High-Fashion - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCjeecXMAAGDw_.jpg" width="600" alt="Generated With Gpt Image 2 On Prompt: High-Fashion - Image 4">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Shahid Wani](https://x.com/meng_dagg695)
+- **출처:** [Twitter Post](https://x.com/meng_dagg695/status/2071835761620709472)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15080&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 108: Gpt Image 2 On Chat Gpt . Swipe
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT image 2 on Chat GPT
+.
+
+#### 📝 프롬프트
+
+```
+GPT image 2 on Chat GPT
+.
+Swipe  ⬅️  for Prompt
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCgyoWWgAAhL1M.jpg" width="600" alt="Gpt Image 2 On Chat Gpt . Swipe - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCgyoRXcAE4b4P.jpg" width="600" alt="Gpt Image 2 On Chat Gpt . Swipe - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCgyojXAAASzkz.jpg" width="600" alt="Gpt Image 2 On Chat Gpt . Swipe - Image 3">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Snow](https://x.com/iamrealsnow)
+- **출처:** [Twitter Post](https://x.com/iamrealsnow/status/2071832631474569594)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15081&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 109: Gpt-Image-2 On Chatgpt Prompt: Using Image A (Face)
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+gpt-image-2 on ChatGPT
+
+Prompt:
+
+Using Image A (face) and Image B (full body), create a photorealistic vertical snapshot of the same young adult woman in her early twenties, preserving her identity an
+
+#### 📝 프롬프트
+
+```
+Using Image A (face) and Image B (full body), create a photorealistic vertical snapshot of the same young adult woman in her early twenties, preserving her identity and proportions.
+
+She is sitting on a concrete stairwell, shot from a low angle https://t.co/o1XbwjSb4G https://t.co/FOiq7yb26f
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCgNSNWoAAXpK8.jpg" width="600" alt="Gpt-Image-2 On Chatgpt Prompt: Using Image A (Face) - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Nine-Shell](https://x.com/Nine_Shell)
+- **출처:** [Twitter Post](https://x.com/Nine_Shell/status/2071831989855175069)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15082&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 110: Gpt Image 2 On Chatgpt Prompt: Premium Minimal
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT IMAGE 2 ON CHATGPT 
+
+Prompt:
+
+Premium minimal flat-vector travel poster for [CITY_NAME], 3:4 vertical.
+
+#### 📝 프롬프트
+
+```
+Premium minimal flat-vector travel poster for [CITY_NAME], 3:4 vertical. Create a fresh, elegant city-specific travel illustration with the city’s iconic landmark as the main focus, plus local transport, everyday lifestyle moment, native nature https://t.co/kMJI2qMiAO
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCa_9_WoAAu935.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Premium Minimal - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCaaw-XsAA_rU6.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Premium Minimal - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Eesha](https://x.com/MissDelulu9)
+- **출처:** [Twitter Post](https://x.com/MissDelulu9/status/2071826733184295243)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15083&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 111: Small Ball And Big Heart Using With Gpt
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Small ball and big heart 
+
+Using  with GPT Image 2 and Seedance 
+
+Prompt :
+
+GUDDU KI GALTI – Pixar-Style 3D Animated Short
+Create a heartwarming Pixar-quality 3D animated short set in a narrow Indian 
+
+#### 📝 프롬프트
+
+```
+GUDDU KI GALTI – Pixar-Style 3D Animated Short
+Create a heartwarming Pixar-quality 3D animated short set in a narrow Indian residential colony during a warm golden afternoon. Four energetic https://t.co/chgtmpCgJM
+```
+
+#### 📌 상세 정보
+
+- **작성자:** [Smiling Khan](https://x.com/AIwithkhan)
+- **출처:** [Twitter Post](https://x.com/AIwithkhan/status/2071823887671984206)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15084&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 112: Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Editorial
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT Image 2 on ChatGPT 
+
+Prompt:
+Ultra-realistic editorial street portrait of a young woman standing on a lively downtown avenue, framed from the waist up and photographed from a subtle low perspectiv
+
+#### 📝 프롬프트
+
+```
+Ultra-realistic editorial street portrait of a young woman standing on a lively downtown avenue, framed from the waist up and photographed from a subtle low perspective. She faces the camera with a relaxed, confident expression and a gentle https://t.co/EoWBVOoUtM
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCYXYRXEAAO_i7.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Editorial - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCYYLLWIAA9fbN.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Editorial - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCYZD_XoAAo_cZ.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Editorial - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCYaUBXgAEmRiK.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Editorial - Image 4">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Johnn](https://x.com/john_my07)
+- **출처:** [Twitter Post](https://x.com/john_my07/status/2071823419969245674)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15085&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 113: I Use It To Create A Character Design
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+I use it to create a character design sheet, but GPT image 2 can't keep the same facial features.
+
+#### 📝 프롬프트
+
+```
+@hedo_ist I use it to create a character design sheet, but GPT image 2 can't keep the same facial features. I need to do a lot of iterations on the prompt
+```
+
+#### 📌 상세 정보
+
+- **작성자:** [NΞXUS](https://x.com/NEXUS_TO_NOVA)
+- **출처:** [Twitter Post](https://x.com/NEXUS_TO_NOVA/status/2071822089749672009)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15086&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 114: Try This With Your City Right Now 🔥
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Try this with your city right now 🔥
+
+GPT Image 2 on ChatGPT 
+
+Prompt:
+Create a clean, modern typographic travel poster where the city name itself becomes the composition.
+
+#### 📝 프롬프트
+
+```
+Create a clean, modern typographic travel poster where the city name itself becomes the composition. Render the city name in large, bold, uppercase sans-serif letters spanning the width of the artwork. https://t.co/7MekrB54m7
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCUd3CXgAAjREr.jpg" width="600" alt="Try This With Your City Right Now 🔥 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCUevDWwAAuVp9.jpg" width="600" alt="Try This With Your City Right Now 🔥 - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCUffGXoAA7diq.jpg" width="600" alt="Try This With Your City Right Now 🔥 - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCUgXRWQAAm6aL.jpg" width="600" alt="Try This With Your City Right Now 🔥 - Image 4">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Saul Goodman](https://x.com/Goodmanprotocol)
+- **출처:** [Twitter Post](https://x.com/Goodmanprotocol/status/2071819124708438092)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15087&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 115: Gpt Image 2 On Chatgpt Prompt: Create A
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT image 2 on Chatgpt 
+
+Prompt:
+Create a premium minimalist vintage travel poster of [LOCATION], inspired by Japanese editorial illustration, Studio Ghibli background art, Scandinavian minimalism, an
+
+#### 📝 프롬프트
+
+```
+Create a premium minimalist vintage travel poster of [LOCATION], inspired by Japanese editorial illustration, Studio Ghibli background art, Scandinavian minimalism, and luxury tourism magazine covers.
+
+Style:
+Soft pastel color palette, flat vector https://t.co/w85s5Qm1ZC
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCRLQxWYAAc43C.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCRLRAWsAATbKj.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCRLVUXcAAQ99X.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCRMnkXcAA0SHE.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 4">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Taaruk](https://x.com/Taaruk_)
+- **출처:** [Twitter Post](https://x.com/Taaruk_/status/2071815503212130407)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15088&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 116: Grandma'S Ice Cream Chase 🍦 Gpt Image 2
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Grandma's Ice Cream chase 🍦 
+
+GPT Image 2 and Seedance on  
+
+Prompt :
+
+Create a Pixar-quality 3D animated comedy set in a bright neighborhood park on a sunny afternoon.
+
+#### 📝 프롬프트
+
+```
+Create a Pixar-quality 3D animated comedy set in a bright neighborhood park on a sunny afternoon. A sweet elderly grandmother walks slowly with a cane while her caring teenage grandson supports https://t.co/ITt4V7lQXX
+```
+
+#### 📌 상세 정보
+
+- **작성자:** [Synthia](https://x.com/AIwithSynthia)
+- **출처:** [Twitter Post](https://x.com/AIwithSynthia/status/2071814717526757678)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15089&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 117: Gpt Image 2 On Chatgpt Prompt: Photorealistic Candid
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+GPT image 2 on chatgpt 
+
+Prompt:
+Photorealistic candid smartphone snapshot of a cute young woman with short wavy ash-brown hair styled in a soft updo, wispy bangs, and large bright blue eyes.
+
+#### 📝 프롬프트
+
+```
+Photorealistic candid smartphone snapshot of a cute young woman with short wavy ash-brown hair styled in a soft updo, wispy bangs, and large bright blue eyes. Wearing a white ruffled blouse under an oversized pastel pink knitted cardigan with https://t.co/nxOjOJButU
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCOZ0KWsAAsEbG.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Photorealistic Candid - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCOakwWoAE3F7q.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Photorealistic Candid - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [𝗦𝗮𝗻𝗶𝗮](https://x.com/saniaspeaks_)
+- **출처:** [Twitter Post](https://x.com/saniaspeaks_/status/2071812620471193902)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15090&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 118: Your Eyes Will Choose Before You Do. Gpt
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Your eyes will choose before you do.
+
+#### 📝 프롬프트
+
+```
+https://t.co/7Dk57w6d2p
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCL5BhXMAAB9OL.jpg" width="600" alt="Your Eyes Will Choose Before You Do. Gpt - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Cherry 2.O](https://x.com/Mind_Boticni)
+- **출처:** [Twitter Post](https://x.com/Mind_Boticni/status/2071809667794403500)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15091&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 119: The Best Weekends Aren'T Always Spent In Luxury
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+The best weekends aren't always spent in luxury.
+
+#### 📝 프롬프트
+
+```
+The best weekends aren't always spent in luxury.
+
+Sometimes...
+
+All you need is a mountain view, a warm campfire, instant noodles, and someone who makes every moment feel like home.
+
+Created with GPT Image 2 + Seedance 2.0
+
+Prompt Seedance 2.0 👇
+```
+
+#### 📌 상세 정보
+
+- **작성자:** [By](https://x.com/rhodezio_ai)
+- **출처:** [Twitter Post](https://x.com/rhodezio_ai/status/2071808247376609408)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15092&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 120: Created With Gpt Image 2 🎨 Prompt: Convert
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Created with GPT Image 2
+
+🎨 Prompt:
+Convert the uploaded photo into a cute black-and-white hand-drawn doodle illustration in the exact style of a minimalist marker sketch.Preserve the original composi
+
+#### 📝 프롬프트
+
+```
+Convert the uploaded photo into a cute black-and-white hand-drawn doodle illustration in the exact style of a minimalist marker sketch.Preserve the original composition, pose, camera angle, fac…
+
+Created with @lovimg_com https://t.co/Hesi9NjHTu
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCJMehWMAAC4F8.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: Convert - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMCJMegXMAAhnSb.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: Convert - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [lovimg_com](https://x.com/lovimg_com)
+- **출처:** [Twitter Post](https://x.com/lovimg_com/status/2071806688814858417)
+- **게시일:** 2026년 6월 30일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=15093&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
@@ -4663,7 +5193,7 @@ A digital interface with a black screen displaying 'GPT image 2' and the OpenAI 
 
 <div align="center">
 
-### 🎯 1366 여기에 표시되지 않은 더 많은 프롬프트가 있습니다
+### 🎯 1639 여기에 표시되지 않은 더 많은 프롬프트가 있습니다
 
 GitHub 콘텐츠 길이 제한으로 인해 이 README에는 일반 프롬프트 상위 120개만 표시됩니다.
 
@@ -4738,6 +5268,6 @@ GitHub 콘텐츠 길이 제한으로 인해 이 README에는 일반 프롬프트
 **[📝 프롬프트 제출](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ 이 저장소에 스타 추가](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 이 README는 자동으로 생성됩니다. 마지막 업데이트: 2026-06-30T09:35:11.794Z</sub>
+<sub>🤖 이 README는 자동으로 생성됩니다. 마지막 업데이트: 2026-07-01T03:29:22.816Z</sub>
 
 </div>
