@@ -5,7 +5,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-gpt-image-2-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](docs/CONTRIBUTING.md)
-[![Prompts](https://img.shields.io/badge/prompts-2600%2B-blue.svg)](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-2700%2B-blue.svg)](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
 
 > 🎨 Una colección curada de prompts creativos para GPT Image 2 de OpenAI — with **real previews generated via Atlas Cloud**.
 
@@ -148,9 +148,9 @@ by {argument name="author" default="Steve Jobs"}
 
 | Métrica | Cantidad |
 |--------|-------|
-| 📝 Total de prompts | **2698** |
+| 📝 Total de prompts | **2771** |
 | ⭐ Destacado | **6** |
-| 🔄 Última actualización | **sábado, 11 de julio de 2026, 4:41:22 UTC** |
+| 🔄 Última actualización | **domingo, 12 de julio de 2026, 4:48:52 UTC** |
 
 </div>
 
@@ -372,7 +372,2693 @@ Un póster de referencia vertical que muestra la misma frase china representada 
 
 > 📝 Ordenado por fecha de publicación (más reciente primero)
 
-### No. 1: Muñeca coleccionable premium hecha a mano a partir de foto
+### No. 1: Portada de revista de lujo discreto con mujer coreana
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Una portada de revista ultrarealista que presenta a una mujer coreana refinada con un atuendo de Bottega Veneta.
+
+#### 📝 Prompt
+
+```
+Ultra-realistic quiet luxury brand magazine cover featuring a refined Korean woman in a head-to-toe Bottega Veneta look — a clay-toned oversized woven leather jacket over a chocolate brown silk blouse — cradling the iconic Bottega Veneta
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16272_0.jpg" width="600" alt="Portada de revista de lujo discreto con mujer coreana - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Zephyra Leigh](https://x.com/ZephyraLeigh)
+- **Fuente:** [Twitter Post](https://x.com/ZephyraLeigh/status/2076139293249302628)
+- **Publicado:** 12 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16272&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 2: Mujer japonesa en estudio de moda arquitectónico
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Una indicación para una sesión fotográfica de moda de alta gama que presenta a una mujer japonesa en un estudio arquitectónico contemporáneo.
+
+#### 📝 Prompt
+
+```
+A stunning young Japanese woman in a high-end fashion studio photoshoot, standing gracefully in a contemporary architectural studio designed with large curved concrete walls, textured charcoal surfaces, and soft geometric shadows.
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16273_0.jpg" width="600" alt="Mujer japonesa en estudio de moda arquitectónico - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16273_1.jpg" width="600" alt="Mujer japonesa en estudio de moda arquitectónico - Image 2">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Kashberg](https://x.com/Kashberg_0)
+- **Fuente:** [Twitter Post](https://x.com/Kashberg_0/status/2076138056378458388)
+- **Publicado:** 12 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16273&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 3: Ilustración retro de anime shoujo japonés
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Una indicación para crear una ilustración detallada de anime japonés retro de una mujer en estilo shoujo de finales de los 80/principios de los 90.
+
+#### 📝 Prompt
+
+```
+Create an ultra-detailed retro Japanese anime illustration inspired by authentic late-1980s and early-1990s shoujo cel animation. Depict a beautiful young woman with porcelain skin, striking crystal-blue eyes, long flowing raven-black hair
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16274_0.jpg" width="600" alt="Ilustración retro de anime shoujo japonés - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Virena](https://x.com/vireonixx)
+- **Fuente:** [Twitter Post](https://x.com/vireonixx/status/2076125026273972480)
+- **Publicado:** 12 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16274&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 4: Retrato a lápiz semirrealista detallado
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Una indicación para generar un retrato altamente detallado y semirrealista con texturas de lápiz y pastel.
+
+#### 📝 Prompt
+
+```
+Masterpiece, best quality, ultra-detailed, highly detailed digital illustration, realistic pencil painting, soft pastel illustration, elegant semi-realistic portrait, fine graphite and colored pencil texture, delicate cross-hatching, smooth blended
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16275_0.jpg" width="600" alt="Retrato a lápiz semirrealista detallado - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16275_1.jpg" width="600" alt="Retrato a lápiz semirrealista detallado - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16275_2.jpg" width="600" alt="Retrato a lápiz semirrealista detallado - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16275_3.jpg" width="600" alt="Retrato a lápiz semirrealista detallado - Image 4">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Simply Ray](https://x.com/kingofdairyque)
+- **Fuente:** [Twitter Post](https://x.com/kingofdairyque/status/2076114275043815468)
+- **Publicado:** 12 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16275&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 5: Comparación de rostro en primer plano en pantalla dividida
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Una imagen en pantalla dividida que muestra una comparación de antes y después del rostro de una mujer joven en primer plano extremo.
+
+#### 📝 Prompt
+
+```
+Extreme close-up split-screen comparison image of a young woman's face, cropped tightly on the eye, brow, cheek, and nose area, labeled "Before" on the left panel and "After" on the right panel.
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16276_0.jpg" width="600" alt="Comparación de rostro en primer plano en pantalla dividida - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Hania Ai](https://x.com/HaniaAi12)
+- **Fuente:** [Twitter Post](https://x.com/HaniaAi12/status/2076105598517809506)
+- **Publicado:** 12 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16276&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 6: Jugador de fútbol con camiseta de Argentina en el campo
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Una indicación que describe a un apasionado jugador de fútbol vistiendo la icónica camiseta número 10 de Argentina dando todo en el campo.
+
+#### 📝 Prompt
+
+```
+Speed meets passion in every step Wearing the iconic Argentina No.10 jersey and giving everything on the pitch The dream never stops.
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16277_0.jpg" width="600" alt="Jugador de fútbol con camiseta de Argentina en el campo - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Fatima Batool✨](https://x.com/Fati_092)
+- **Fuente:** [Twitter Post](https://x.com/Fati_092/status/2076094688415912035)
+- **Publicado:** 12 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16277&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 7: Hoja de arte conceptual de personaje de alta moda
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Una indicación para crear una hoja de concepto de personaje moderna con un estilo de anime digital de alto contraste.
+
+#### 📝 Prompt
+
+```
+Create a premium, modern high-fashion CHARACTER CONCEPT ART SHEET in a 16:9 widescreen layout on a pure white background, following this exact structured composition and visual aesthetic:
+
+[STYLE]: high-contrast digital anime
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16278_0.jpg" width="600" alt="Hoja de arte conceptual de personaje de alta moda - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [PixieVerse](https://x.com/itsPixieVerse)
+- **Fuente:** [Twitter Post](https://x.com/itsPixieVerse/status/2076082579070242959)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16278&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 8: Escena cinematográfica de frasco de perfume de rosa de lujo
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Una indicación para una imagen surrealista y fotorrealista de un frasco de perfume de lujo flotante con niebla y rocío.
+
+#### 📝 Prompt
+
+```
+{
+  "style": "cinematic, editorial, luxury commercial, high-fashion, surreal, floating, photorealistic, ultra-realistic",
+  "subject": "A luxury glass perfume bottle labeled 'ROSE DAMASCENA' suspended in mid-air, with fine mist and dew on the glass. A single,"}
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16279_0.jpg" width="600" alt="Escena cinematográfica de frasco de perfume de rosa de lujo - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [sada](https://x.com/sada_ai)
+- **Fuente:** [Twitter Post](https://x.com/sada_ai/status/2076068191730807211)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16279&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 9: Indicación para recrear estilo de ilustración de moda
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Una indicación que instruye la recreación del estilo, composición y detalles de una ilustración de moda.
+
+#### 📝 Prompt
+
+```
+Use the fashion illustration as the primary style reference. Recreate its composition, pose, framing, proportions, oversized couture outfit, color palette, lighting, brushwork, textures, painterly rendering, and background
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16280_0.jpg" width="600" alt="Indicación para recrear estilo de ilustración de moda - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Nina](https://x.com/ninaxmee)
+- **Fuente:** [Twitter Post](https://x.com/ninaxmee/status/2076026985646825729)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16280&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 10: Póster surrealista de Mona Lisa para Veuve Clicquot
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un póster editorial ultra premium para Veuve Clicquot que presenta a la Mona Lisa en una escena surrealista de obra maestra de museo.
+
+#### 📝 Prompt
+
+```
+Create an ultra-premium editorial advertising poster for Veuve Clicquot Ponsardin, designed as a museum-masterpiece surreal scene in which the Mona Lisa remains seated in her original classical pose inside her
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16281_0.jpg" width="600" alt="Póster surrealista de Mona Lisa para Veuve Clicquot - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2076022697381998689)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16281&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 11: Póster surrealista de Mona Lisa para Veuve Clicquot
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un póster editorial ultra premium para Veuve Clicquot que presenta a la Mona Lisa en una escena surrealista de obra maestra de museo.
+
+#### 📝 Prompt
+
+```
+Create an ultra-premium editorial advertising poster for Veuve Clicquot Ponsardin, designed as a museum-masterpiece surreal scene in which the Mona Lisa, still inside her
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16282_0.jpg" width="600" alt="Póster surrealista de Mona Lisa para Veuve Clicquot - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16282_1.jpg" width="600" alt="Póster surrealista de Mona Lisa para Veuve Clicquot - Image 2">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2076017840768086327)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16282&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 12: Póster editorial de Veuve Clicquot con mujer aristocrática
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un póster editorial ultra premium para Veuve Clicquot que presenta a una mujer aristocrática hiperrealista con una estética de dignidad de coronación mientras se abre una botella de champán.
+
+#### 📝 Prompt
+
+```
+Create an ultra-premium editorial advertising poster for Veuve Clicquot Ponsardin in a coronation-dignity aesthetic, featuring a hyper-real aristocratic woman captured in a moment of poised royal composure just as a champagne bottle opens
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16283_0.jpg" width="600" alt="Póster editorial de Veuve Clicquot con mujer aristocrática - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2076008110859370653)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16283&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 13: Sendero de piedra junto al lago fantástico en la hora azul
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Una indicación para una pintura digital de un paisaje fantástico que presenta un sendero de piedra junto a un lago en la hora azul.
+
+#### 📝 Prompt
+
+```
+Fantasy landscape digital painting of a lakeside stone path at blue hour, viewed in a vertical wide-to-medium scenic composition from a
+```
+
+#### 📌 Detalles
+
+- **Autor:** [Viki](https://x.com/churvikv)
+- **Fuente:** [Twitter Post](https://x.com/churvikv/status/2076000695371567106)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16284&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 14: Póster publicitario de lluvia dorada de Ferrero Rocher
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Una indicación para un póster publicitario de lujo hiperrealista que presenta partículas doradas cayendo sobre pralinés de Ferrero Rocher.
+
+#### 📝 Prompt
+
+```
+Create an ultra-premium advertising poster for Ferrero Rocher Hazelnut Praline, designed as a hyper-real luxury confectionery campaign with a naturally falling vertical stream of fine golden particles descending from above onto
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16285_0.jpg" width="600" alt="Póster publicitario de lluvia dorada de Ferrero Rocher - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075995438206091324)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16285&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 15: Polaroid vintage de una mujer japonesa
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Una indicación para generar una foto Polaroid vintage con un borde blanco, signos de desgaste y que presenta a una joven mujer japonesa.
+
+#### 📝 Prompt
+
+```
+A vintage Polaroid instant photograph with a classic thick white border, slightly curled at the edges. The image has been handled roughly—a faint fingerprint visible on the glossy surface, a tiny scratch near the top. A young Japanese woman with
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16286_0.jpg" width="600" alt="Polaroid vintage de una mujer japonesa - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16286_1.jpg" width="600" alt="Polaroid vintage de una mujer japonesa - Image 2">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Ciri](https://x.com/Ciri_ai)
+- **Fuente:** [Twitter Post](https://x.com/Ciri_ai/status/2075991287623532942)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16286&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 16: Anuncio de Edición Coleccionista de Kinder Joy
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para crear un anuncio premium realista y humorístico que presenta un huevo Kinder Joy gigante.
+
+#### 📝 Prompt
+
+```
+Create an ultra-realistic, hilarious, premium-quality "Kinder Joy Collector's Edition" advertisement featuring [Uploaded Character Reference]. A giant opened Kinder Joy egg sits inside a
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16287_0.jpg" width="600" alt="Anuncio de Edición Coleccionista de Kinder Joy - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16287_1.jpg" width="600" alt="Anuncio de Edición Coleccionista de Kinder Joy - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16287_2.jpg" width="600" alt="Anuncio de Edición Coleccionista de Kinder Joy - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16287_3.jpg" width="600" alt="Anuncio de Edición Coleccionista de Kinder Joy - Image 4">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Nexora](https://x.com/frametheory058)
+- **Fuente:** [Twitter Post](https://x.com/frametheory058/status/2075990451145028070)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16287&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 17: Serie de Retratos de Humo y Polvo Estelar
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para un retrato cinematográfico de una mujer fusionándose con humo, polvo, luz de estrellas y neblina.
+
+#### 📝 Prompt
+
+```
+Create an ultra-premium cinematic editorial portrait featuring a hyper-real woman whose face and body are seamlessly merging with delicate smoke, drifting micro-dust, soft starlight, and flowing translucent mist.
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16288_0.jpg" width="600" alt="Serie de Retratos de Humo y Polvo Estelar - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075989993361932417)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16288&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 18: Rediseño de anime con cel shading inspirado en Nippon Animation
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para rediseñar una imagen en una ilustración de anime con cel shading, con una estética de los años 80-90 de Nippon Animation.
+
+#### 📝 Prompt
+
+```
+Restyle this image into a cel-shaded anime-style illustration inspired by 1980s–1990s Nippon Animation, featuring bold clean outlines, warm muted color palette, strong contrast between light and shadow, soft gradient backgrounds with minimal
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16289_0.jpg" width="600" alt="Rediseño de anime con cel shading inspirado en Nippon Animation - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16289_1.jpg" width="600" alt="Rediseño de anime con cel shading inspirado en Nippon Animation - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16289_2.jpg" width="600" alt="Rediseño de anime con cel shading inspirado en Nippon Animation - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16289_3.jpg" width="600" alt="Rediseño de anime con cel shading inspirado en Nippon Animation - Image 4">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Saul Goodman](https://x.com/Goodmanprotocol)
+- **Fuente:** [Twitter Post](https://x.com/Goodmanprotocol/status/2075986406913331541)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16289&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 19: Campaña Publicitaria de Fantasía Oscura para Mantequilla de Maní
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para crear un anuncio cinematográfico, ultrarealista y de fantasía oscura para mantequilla de maní.
+
+#### 📝 Prompt
+
+```
+Create an ultra-premium cinematic advertising artwork for Pic’s Peanut Butter, built as a monumental dark fantasy food campaign with extreme realism and overwhelming visual impact. The composition must feel like a
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16290_0.jpg" width="600" alt="Campaña Publicitaria de Fantasía Oscura para Mantequilla de Maní - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075985852468253041)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16290&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 20: Retrato Cinematográfico Fusionado con el Océano
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para un póster editorial hiperrealista donde un retrato humano se fusiona con el mar para formar una única entidad viviente.
+
+#### 📝 Prompt
+
+```
+Create an ultra-premium cinematic editorial poster featuring a hyper-real portrait seamlessly fused with the ocean surface, as if the sea and the human figure are forming one living body. The image must feel poetic, visually
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16291_0.jpg" width="600" alt="Retrato Cinematográfico Fusionado con el Océano - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16291_1.jpg" width="600" alt="Retrato Cinematográfico Fusionado con el Océano - Image 2">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075985769790054689)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16291&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 21: Anuncio Minimalista de Coca Cola con una Mujer
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para un anuncio comercial minimalista que presenta una lata de Coca Cola de gran tamaño y una mujer vestida de blanco.
+
+#### 📝 Prompt
+
+```
+Minimalist commercial ad featuring an oversized Coca Cola can, ultra clean design. A young woman in an all white outfit leans casually against the giant can in a relaxed confident pose, eyes closed, holding a glass bottle of Coca Cola.
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16292_0.jpg" width="600" alt="Anuncio Minimalista de Coca Cola con una Mujer - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Mr Das](https://x.com/MrDasOnX)
+- **Fuente:** [Twitter Post](https://x.com/MrDasOnX/status/2075985198488170964)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16292&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 22: Prompt de Referencia de Identidad Facial
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt que instruye a una IA para usar una única imagen cargada como la única referencia para preservar la identidad facial de una persona.
+
+#### 📝 Prompt
+
+```
+Use the uploaded image as the ONLY facial identity reference. Preserve the person's real facial
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16293_0.jpg" width="600" alt="Prompt de Referencia de Identidad Facial - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Abkr Sadiq](https://x.com/abs_uiux)
+- **Fuente:** [Twitter Post](https://x.com/abs_uiux/status/2075984262805790803)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16293&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 23: Anuncio Cinematográfico de Fantasía Oscura para Mantequilla de Maní
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para crear un anuncio cinematográfico premium, de estilo fantasía oscura, para mantequilla de maní, con un realismo extremo.
+
+#### 📝 Prompt
+
+```
+Create an ultra-premium cinematic advertising artwork for Pic’s Peanut Butter, built as a monumental dark fantasy food campaign with extreme realism and overwhelming visual impact.
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16294_0.jpg" width="600" alt="Anuncio Cinematográfico de Fantasía Oscura para Mantequilla de Maní - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075982376497537459)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16294&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 24: Póster Publicitario Ultra Premium de Mantequilla de Maní
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para generar un póster publicitario hiperrealista y elegante para una marca de mantequilla de maní.
+
+#### 📝 Prompt
+
+```
+Create an ultra-premium advertising poster for Pic’s Peanut Butter, designed as a hyper-real product campaign with a restrained, elegant peanut-butter fluid motion
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16295_0.jpg" width="600" alt="Póster Publicitario Ultra Premium de Mantequilla de Maní - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075979179825500639)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16295&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 25: Elegancia Editorial en Ilustración de Moda
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Generar una imagen editorial de moda usando un estilo de ilustración específico y una foto de referencia.
+
+#### 📝 Prompt
+
+```
+{
+  "model": "gpt-image-2",
+  "size": "1024x1280",
+  "references": {
+    "style": "attached_fashion_illustration",
+    "identity": "attached_reference_photo"
+  },
+  "prompt": "Use the fashion illustration as style reference and the reference photo for identity."
+}
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16296_0.jpg" width="600" alt="Elegancia Editorial en Ilustración de Moda - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Zar⭕on](https://x.com/Xaroon_x)
+- **Fuente:** [Twitter Post](https://x.com/Xaroon_x/status/2075968105986113879)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16296&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 26: Póster de Campaña Editorial Ultra Premium para Puma
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para generar un póster editorial de cuatro paneles al estilo de portada de moda para PUMA, con una estética de revista en ángulo bajo y blanco frío.
+
+#### 📝 Prompt
+
+```
+Create an ultra-premium editorial campaign poster for PUMA in a refined four-panel fashion-cover layout, reimagined in a cold-white low-angle magazine aesthetic. The composition must feel like a world-class sports-fashion editorial
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16297_0.jpg" width="600" alt="Póster de Campaña Editorial Ultra Premium para Puma - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16297_1.jpg" width="600" alt="Póster de Campaña Editorial Ultra Premium para Puma - Image 2">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075963309355069927)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16297&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 27: Referencia para Retrato de Moda en Blanco y Negro
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para crear retratos de moda en blanco y negro de primer plano que preserven la identidad facial a partir de una imagen de referencia cargada.
+
+#### 📝 Prompt
+
+```
+Close-up black and white fashion portraits using the uploaded photo as the facial identity reference, preserve the exact facial structure, hairstyle, skin texture, and overall likeness from the uploaded image. The subject is wearing sporty
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16298_0.jpg" width="600" alt="Referencia para Retrato de Moda en Blanco y Negro - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16298_1.jpg" width="600" alt="Referencia para Retrato de Moda en Blanco y Negro - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16298_2.jpg" width="600" alt="Referencia para Retrato de Moda en Blanco y Negro - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16298_3.jpg" width="600" alt="Referencia para Retrato de Moda en Blanco y Negro - Image 4">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Harboris](https://x.com/harboriis)
+- **Fuente:** [Twitter Post](https://x.com/harboriis/status/2075963151900954638)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16298&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 28: Retrato selfie ultrarealista de smartphone
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para generar un selfie realista tomado con un teléfono móvil de una mujer joven del este de Asia, con detalles específicos de cabello y estilo.
+
+#### 📝 Prompt
+
+```
+Ultra-realistic smartphone selfie, looks genuinely taken with a mobile phone, not a DSLR. A beautiful young East Asian woman with fair porcelain skin, long silky black hair in low twin ponytails with soft wispy bangs, wearing oversized round
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16299_0.jpg" width="600" alt="Retrato selfie ultrarealista de smartphone - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16299_1.jpg" width="600" alt="Retrato selfie ultrarealista de smartphone - Image 2">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Aqsa](https://x.com/Aqsahere_)
+- **Fuente:** [Twitter Post](https://x.com/Aqsahere_/status/2075962886443122958)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16299&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 29: Prompt de Imagen de Referencia de Identidad Exacta
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt que instruye a una IA para usar una imagen cargada como referencia de identidad exacta, preservando los rasgos faciales con alta precisión.
+
+#### 📝 Prompt
+
+```
+Use the uploaded image as the exact identity reference. Preserve the person's identity with extremely high accuracy. Keep the face 100% recognizable. Do not change the hairstyle, beard, facial structure, eyes, eyebrows, nose,
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16300_0.jpg" width="600" alt="Prompt de Imagen de Referencia de Identidad Exacta - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Mr. Tariq](https://x.com/AiWithTariq)
+- **Fuente:** [Twitter Post](https://x.com/AiWithTariq/status/2075959603452596419)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16300&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 30: Boceto ultrarealista en grafito de una mujer
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para generar un boceto premium en lápiz de grafito de una mujer del sur de Asia, preservando la identidad facial a partir de una imagen de referencia.
+
+#### 📝 Prompt
+
+```
+Use the uploaded image as the exact identity reference. Preserve the woman's face with perfect accuracy.
+
+Create a premium ultra-realistic graphite pencil sketch in 9:16 format.
+
+A breathtaking young South Asian woman walking
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16301_0.jpg" width="600" alt="Boceto ultrarealista en grafito de una mujer - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Arina Ai](https://x.com/Arina_hoqe)
+- **Fuente:** [Twitter Post](https://x.com/Arina_hoqe/status/2075954576013050306)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16301&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 31: Prompt para Póster Minimalista de Película de Cine de Arte
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para crear un póster minimalista de película de cine de arte que presenta un retrato lateral sombrío de perfil.
+
+#### 📝 Prompt
+
+```
+Minimalist art-house movie poster featuring a close-up portrait of [HUMAN] wearing [CLOTHING], shown in side profile and partially swallowed by shadow, with loose hair strands drifting across the face.
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16302_0.jpg" width="600" alt="Prompt para Póster Minimalista de Película de Cine de Arte - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16302_1.jpg" width="600" alt="Prompt para Póster Minimalista de Película de Cine de Arte - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16302_2.jpg" width="600" alt="Prompt para Póster Minimalista de Película de Cine de Arte - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16302_3.jpg" width="600" alt="Prompt para Póster Minimalista de Película de Cine de Arte - Image 4">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Al-Shamus](https://x.com/im_shahid7)
+- **Fuente:** [Twitter Post](https://x.com/im_shahid7/status/2075952076551791099)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16302&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 32: Collage de Retrato de Moda Coreana Japonesa en Cafetería
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un collage en cuadrícula 2x2 de la misma chica en una acogedora cafetería con iluminación cinematográfica ámbar y calidad DSLR.
+
+#### 📝 Prompt
+
+```
+Ultra-realistic Korean/Japanese-inspired fashion portrait collage (2×2 grid) of the same girl with an identical face in all four photos. Warm cozy café interior with cinematic amber lighting, shallow depth of field, DSLR quality, soft bokeh
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16303_0.jpg" width="600" alt="Collage de Retrato de Moda Coreana Japonesa en Cafetería - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Eesha](https://x.com/MissDelulu9)
+- **Fuente:** [Twitter Post](https://x.com/MissDelulu9/status/2075950480203886847)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16303&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 33: Póster Editorial de Moda de Lujo en Cuatro Paneles
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para generar un póster editorial de alta gama que presenta cuatro grandes marcas de moda en una composición de calidad museística.
+
+#### 📝 Prompt
+
+```
+Create an ultra-premium 4-panel editorial couture cover poster featuring four iconic fashion houses: Louis Vuitton, Hermès, CHANEL, and Gucci. The composition must feel like a museum-grade luxury anthology and a high-fashion
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16304_0.jpg" width="600" alt="Póster Editorial de Moda de Lujo en Cuatro Paneles - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075948265586164017)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16304&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 34: Hoja de Consistencia de Personaje para Creador de Estilo de Vida
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para generar una hoja de personaje en 2K que preserve la identidad y el estilo de un creador de estilo de vida ficticio.
+
+#### 📝 Prompt
+
+```
+Create a new original 2K 16:9 character consistency sheet for the same fictional lifestyle creator from the reference image. Preserve her core identity, hair color, outfit concept, KOL fashion mood, and accessories
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16305_0.jpg" width="600" alt="Hoja de Consistencia de Personaje para Creador de Estilo de Vida - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [insMind](https://x.com/insmind_com)
+- **Fuente:** [Twitter Post](https://x.com/insmind_com/status/2075945776014880788)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16305&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 35: Póster Publicitario Vintage de Coca-Cola de los Años 60
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para generar un póster publicitario vintage estadounidense de los años 1960 que muestra a una mujer sosteniendo una botella de Coca-Cola en un estilo nostálgico y optimista.
+
+#### 📝 Prompt
+
+```
+Authentic 1960s American advertising poster for [COCA COLA], vintage mid-century commercial illustration, [woman] holding a frosty glass bottle of [COCA COLA], bright optimistic lifestyle scene, nostalgic Americana atmosphere, bold [COLOR 1]
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16306_0.jpg" width="600" alt="Póster Publicitario Vintage de Coca-Cola de los Años 60 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16306_1.jpg" width="600" alt="Póster Publicitario Vintage de Coca-Cola de los Años 60 - Image 2">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [H A J R A](https://x.com/codewithhajra)
+- **Fuente:** [Twitter Post](https://x.com/codewithhajra/status/2075944807898263926)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16306&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 36: Póster de Acción Cinematográfica de Fútbol
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un póster ultrarealista que representa a una persona esprintando a toda velocidad en un entorno futbolístico.
+
+#### 📝 Prompt
+
+```
+Create an ultra-realistic cinematic football action poster of uploaded person sprinting at full speed
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16307_0.jpg" width="600" alt="Póster de Acción Cinematográfica de Fútbol - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Zyrella](https://x.com/Zyrellix)
+- **Fuente:** [Twitter Post](https://x.com/Zyrellix/status/2075943812627636479)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16307&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 37: Imagen de Branding de Adidas de Streetwear en Técnica Mixta
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para crear una imagen comercial vibrante que combina fotografía y garabatos con una temática de streetwear.
+
+#### 📝 Prompt
+
+```
+Create a vibrant, mixed-media image that blends photography with illustrative doodles. It has a strong commercial streetwear vibe, heavily featuring Adidas branding.
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16308_0.jpg" width="600" alt="Imagen de Branding de Adidas de Streetwear en Técnica Mixta - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16308_1.jpg" width="600" alt="Imagen de Branding de Adidas de Streetwear en Técnica Mixta - Image 2">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Zyro](https://x.com/Itswsm105f)
+- **Fuente:** [Twitter Post](https://x.com/Itswsm105f/status/2075941001886351722)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16308&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 38: Diseño de Póster de Nación de Fútbol Ultrarealista
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para crear un póster dramático y vertical que presenta un primer plano de perfil lateral de un rostro con piel de porcelana y rasgos elegantes.
+
+#### 📝 Prompt
+
+```
+Ultra-realistic premium football nation poster design, vertical composition. A dramatic close-up side profile of a beautiful human face on the right side, smooth white porcelain skin texture, closed eye with long elegant eyelashes, lips painted
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16309_0.jpg" width="600" alt="Diseño de Póster de Nación de Fútbol Ultrarealista - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16309_1.jpg" width="600" alt="Diseño de Póster de Nación de Fútbol Ultrarealista - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16309_2.jpg" width="600" alt="Diseño de Póster de Nación de Fútbol Ultrarealista - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16309_3.jpg" width="600" alt="Diseño de Póster de Nación de Fútbol Ultrarealista - Image 4">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Anissa](https://x.com/SimplyAnnisa)
+- **Fuente:** [Twitter Post](https://x.com/SimplyAnnisa/status/2075932408575344689)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16309&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 39: Retrato Cinematográfico de Tres Cuartos del Cuerpo
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para un retrato fotorrealista y cinematográfico recortado por debajo de las rodillas, utilizando una foto de referencia para la identidad facial.
+
+#### 📝 Prompt
+
+```
+A cinematic, photorealistic three-quarter body portrait captured at eye level, with the subject filling most of the vertical frame and cropped below the knees. Use the attached reference photo for facial identity and preserve
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16310_0.jpg" width="600" alt="Retrato Cinematográfico de Tres Cuartos del Cuerpo - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Dilshad Hussain](https://x.com/DilshadAI1)
+- **Fuente:** [Twitter Post](https://x.com/DilshadAI1/status/2075929892966056443)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16310&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 40: Composición Editorial Minimalista Premium
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para crear una imagen editorial minimalista utilizando una referencia de identidad subida sobre un fondo cálido y suave de color marfil.
+
+#### 📝 Prompt
+
+```
+Use the uploaded image as the identity reference
+
+Create a premium minimalist editorial composition in a vertical 1:1 aspect ratio with a soft warm ivory background.
+
+LAYOUT:
+
+- Place the ORIGINAL
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16311_0.jpg" width="600" alt="Composición Editorial Minimalista Premium - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [lovimg_com](https://x.com/lovimg_com)
+- **Fuente:** [Twitter Post](https://x.com/lovimg_com/status/2075929706323702011)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16311&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 41: Portada de Revista de Alta Costura en Rocas Costeras
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para una portada de revista de alta costura que presenta a una joven asiática con cabello fluyendo sobre una roca costera escarpada.
+
+#### 📝 Prompt
+
+```
+A breathtaking high-fashion magazine cover featuring a young Asian woman with delicate facial features and long flowing dark hair blowing in the ocean wind. She stands confidently on a rugged coastal rock
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16312_0.jpg" width="600" alt="Portada de Revista de Alta Costura en Rocas Costeras - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16312_1.jpg" width="600" alt="Portada de Revista de Alta Costura en Rocas Costeras - Image 2">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [lovimg_com](https://x.com/lovimg_com)
+- **Fuente:** [Twitter Post](https://x.com/lovimg_com/status/2075928870172414080)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16312&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 42: Retrato de Estudio de una Niña con Lazo de Cinta
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un retrato de estudio profesional ultrarealista de una joven feliz con cabello castaño oscuro y un lazo blanco de cinta, sentada sobre un fondo gris.
+
+#### 📝 Prompt
+
+```
+Ultra-realistic professional studio portrait of a happy little girl (around 3–5 years old) with shoulder-length dark brown hair, soft wispy bangs, and a white ribbon bow. She is sitting casually on a seamless gray studio backdrop
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16313_0.jpg" width="600" alt="Retrato de Estudio de una Niña con Lazo de Cinta - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
+- **Fuente:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2075928757521854751)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16313&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 43: Anuncio Hero Premium de Producto de Gran Consumo
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para crear un anuncio hero premium para un producto de gran consumo (FMCG) preservando todos sus detalles originales.
+
+#### 📝 Prompt
+
+```
+Create a premium 4:5 FMCG hero advertisement from the uploaded product image. Preserve the product exactly—no changes to shape, packaging, branding, logo, colors, labels, proportions, materials, or
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16314_0.jpg" width="600" alt="Anuncio Hero Premium de Producto de Gran Consumo - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16314_1.jpg" width="600" alt="Anuncio Hero Premium de Producto de Gran Consumo - Image 2">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [lovimg_com](https://x.com/lovimg_com)
+- **Fuente:** [Twitter Post](https://x.com/lovimg_com/status/2075928705432768995)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16314&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 44: Retrato Anime de una Chica Samurái Feroz
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Una ilustración anime ultradetallada de una feroz guerrera samurái en un retrato heroico desde un ángulo bajo.
+
+#### 📝 Prompt
+
+```
+masterpiece, best quality, ultra-detailed anime illustration, fierce samurai girl warrior, low-angle heroic portrait, centered composition, intense glowing eyes with sharp red eyeliner, pale skin, long
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16315_0.jpg" width="600" alt="Retrato Anime de una Chica Samurái Feroz - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16315_1.jpg" width="600" alt="Retrato Anime de una Chica Samurái Feroz - Image 2">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [lovimg_com](https://x.com/lovimg_com)
+- **Fuente:** [Twitter Post](https://x.com/lovimg_com/status/2075928552789434728)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16315&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 45: Retrato Selfie Ultrarealista desde Ángulo Bajo
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para generar un selfie dramático tomado con smartphone de una joven mujer del este de Asia contra un cielo azul.
+
+#### 📝 Prompt
+
+```
+Ultra-realistic smartphone selfie of a beautiful young East Asian woman taken from a dramatic low-angle perspective against a vivid blue sky with soft white clouds. She has long straight jet-black hair
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16316_0.jpg" width="600" alt="Retrato Selfie Ultrarealista desde Ángulo Bajo - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [lovimg_com](https://x.com/lovimg_com)
+- **Fuente:** [Twitter Post](https://x.com/lovimg_com/status/2075928428688318595)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16316&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 46: Retrato a lápiz de grafito de una mujer del sur de Asia
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un retrato ultrarealista a lápiz de grafito de una mujer del sur de Asia con piel clara, ojos color ámbar-marrón, gafas y un moño desordenado.
+
+#### 📝 Prompt
+
+```
+Ultra-realistic graphite pencil portrait of a beautiful South Asian woman with fair skin, amber-brown eyes behind black acetate glasses with warm amber lenses, elegant messy bun, fine cross-hatching
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16317_0.jpg" width="600" alt="Retrato a lápiz de grafito de una mujer del sur de Asia - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [lovimg_com](https://x.com/lovimg_com)
+- **Fuente:** [Twitter Post](https://x.com/lovimg_com/status/2075928000185700855)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16317&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 47: Diario de vacaciones de verano en estilo imagen dentro de imagen
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para generar una imagen de vista cenital de un diario de vacaciones de verano abierto en un estilo de imagen dentro de imagen.
+
+#### 📝 Prompt
+
+```
+Make the character from the uploaded reference image the protagonist. Create a picture-in-picture style image seen directly from above, showing a summer-vacation picture-diary notebook lying open as a
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16318_0.jpg" width="600" alt="Diario de vacaciones de verano en estilo imagen dentro de imagen - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [lovimg_com](https://x.com/lovimg_com)
+- **Fuente:** [Twitter Post](https://x.com/lovimg_com/status/2075927895399399685)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16318&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 48: Modelo asiática en pose de pasarela con marco rojo
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un anuncio de alta costura que presenta a una modelo asiática delgada con una zancada dinámica emergiendo de un marco circular rojo minimalista.
+
+#### 📝 Prompt
+
+```
+High-fashion commercial ad. A slim Asian model capturing a dynamic runway walking pose directly out of a giant minimalist red circular frame. Her body is frozen in a sharp, stylish stride, showcasing a
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16319_0.jpg" width="600" alt="Modelo asiática en pose de pasarela con marco rojo - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [lovimg_com](https://x.com/lovimg_com)
+- **Fuente:** [Twitter Post](https://x.com/lovimg_com/status/2075927463834865810)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16319&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 49: Mujer japonesa en sesión de fotos de estudio de moda
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para una sesión de fotos de alta costura que presenta a una mujer japonesa en un estudio arquitectónico contemporáneo con paredes curvas de hormigón.
+
+#### 📝 Prompt
+
+```
+A stunning young Japanese woman in a high-end fashion studio photoshoot, standing gracefully in a contemporary architectural studio designed with large curved concrete walls, textured charcoal surfaces
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16320_0.jpg" width="600" alt="Mujer japonesa en sesión de fotos de estudio de moda - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16320_1.jpg" width="600" alt="Mujer japonesa en sesión de fotos de estudio de moda - Image 2">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [lovimg_com](https://x.com/lovimg_com)
+- **Fuente:** [Twitter Post](https://x.com/lovimg_com/status/2075927347891683344)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16320&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 50: Portada de revista de licores de prestigio con mujer coreana
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Una portada de revista ultrarealista para una campaña de licores que presenta a una mujer coreana sofisticada con una chaqueta burdeos sosteniendo una copa de coñac.
+
+#### 📝 Prompt
+
+```
+Ultra-realistic prestige spirits campaign magazine cover featuring a sophisticated Korean woman in a deep burgundy velvet blazer and black silk shirt, holding a crystal tumbler of Hennessy VS cognac with ice, the amber liquid glowing warmly
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16321_0.jpg" width="600" alt="Portada de revista de licores de prestigio con mujer coreana - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Zephyra Leigh](https://x.com/ZephyraLeigh)
+- **Fuente:** [Twitter Post](https://x.com/ZephyraLeigh/status/2075921078854238397)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16321&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 51: Pareja bailando con balón de fútbol en sala de estar moderna
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para una imagen de una pareja joven bailando con energía y pasándose un balón de fútbol en una sala de estar moderna.
+
+#### 📝 Prompt
+
+```
+A young couple performs the same energetic dance while holding and passing a football. They begin in a modern living
+```
+
+#### 📌 Detalles
+
+- **Autor:** [Synthia](https://x.com/AIwithSynthia)
+- **Fuente:** [Twitter Post](https://x.com/AIwithSynthia/status/2075916693537448384)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16322&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 52: Póster mágico y nostálgico de la barra de chocolate Dove
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un póster publicitario ultra premium que presenta una barra de chocolate Dove hiperrealista en el centro de un salpicado de leche y crema a alta velocidad.
+
+#### 📝 Prompt
+
+```
+Create an ultra-premium advertising poster for Dove Chocolate Bars, designed as a magical nostalgic composition where a hyper-real Dove chocolate bar stands at the center of a high-speed milk-cream splash structure that forms
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16323_0.jpg" width="600" alt="Póster mágico y nostálgico de la barra de chocolate Dove - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075915971387375649)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16323&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 53: Retrato de estudio realista de mujer en suéter
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para un retrato de estudio ultrarealista de una mujer sentada en una silla moderna, vistiendo un suéter color naranja óxido.
+
+#### 📝 Prompt
+
+```
+Ultra-realistic premium studio portrait of the same woman from the reference image with a perfect face match, sitting elegantly on a modern black designer lounge chair. She is wearing a stylish rust-orange knitted sweater, black wide-leg
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16324_0.jpg" width="600" alt="Retrato de estudio realista de mujer en suéter - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Soaima](https://x.com/soaima70480)
+- **Fuente:** [Twitter Post](https://x.com/soaima70480/status/2075913803556925785)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16324&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 54: Retrato de estudio minimalista con fondo gris
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para un retrato de estudio limpio de una persona de pie de forma natural con una expresión relajada.
+
+#### 📝 Prompt
+
+```
+Create a clean, minimalist studio portrait with a light gray seamless background. The person is standing naturally, facing the camera with a relaxed expression. One hand is casually in the pocket while the other rests by the side.
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16325_0.jpg" width="600" alt="Retrato de estudio minimalista con fondo gris - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16325_1.jpg" width="600" alt="Retrato de estudio minimalista con fondo gris - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16325_2.jpg" width="600" alt="Retrato de estudio minimalista con fondo gris - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16325_3.jpg" width="600" alt="Retrato de estudio minimalista con fondo gris - Image 4">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Laraib Fatima‎](https://x.com/AiwithLariab)
+- **Fuente:** [Twitter Post](https://x.com/AiwithLariab/status/2075913003317580061)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16325&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 55: Fotografía de moda de vanguardia ultra realista
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para crear fotografía de moda de alta gama, calidad de revista, con una estética escultórica y de vanguardia.
+
+#### 📝 Prompt
+
+```
+Core Theme & Style Ultra-realistic high-end magazine-level fashion photography, in the style of top avant-garde visual masters, seamlessly blending human sculptural aesthetics with haute couture, 8K, ultimate physical texture.
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16326_0.jpg" width="600" alt="Fotografía de moda de vanguardia ultra realista - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [sada](https://x.com/sada_ai)
+- **Fuente:** [Twitter Post](https://x.com/sada_ai/status/2075911366893027450)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16326&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 56: Póster de escena en miniatura caprichosa de cerveza Lindemans
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un póster publicitario editorial ultra premium que presenta una botella de cerveza Lindemans como el centro de una escena en miniatura caprichosa.
+
+#### 📝 Prompt
+
+```
+Create an ultra-premium editorial advertising poster for Lindemans Fruit Lambic Beer, designed as a hyper-real product campaign where one authentic Lindemans bottle becomes the center of a whimsical miniature
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16327_0.jpg" width="600" alt="Póster de escena en miniatura caprichosa de cerveza Lindemans - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16327_1.jpg" width="600" alt="Póster de escena en miniatura caprichosa de cerveza Lindemans - Image 2">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075909711623594014)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16327&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 57: Póster de aventura urbana de fresa en papel recortado
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un concepto de póster publicitario editorial que presenta un caramelo Chupa Chups transformado en una ciudad en miniatura de papel recortado.
+
+#### 📝 Prompt
+
+```
+Create an ultra-premium editorial advertising poster for Chupa Chups Lollipops, reimagined as a “Strawberry Urban Adventure” papercraft world where a single lollipop becomes an entire miniature city
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16328_0.jpg" width="600" alt="Póster de aventura urbana de fresa en papel recortado - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16328_1.jpg" width="600" alt="Póster de aventura urbana de fresa en papel recortado - Image 2">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075903856089927974)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16328&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 58: Tríptico de retratos anime de una chica
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para generar un tríptico vertical de retratos anime de primer plano que presentan a la misma chica con diferentes peinados, gafas, poses y accesorios.
+
+#### 📝 Prompt
+
+```
+Three-panel anime/manga portrait of the same girl with an identical face in every panel. Only the hairstyle, glasses, pose, expression, and accessories change. Vertical triptych, close-up bust portraits, bold clean line art, soft cel shading, minimal
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16329_0.jpg" width="600" alt="Tríptico de retratos anime de una chica - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16329_1.jpg" width="600" alt="Tríptico de retratos anime de una chica - Image 2">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Eesha](https://x.com/MissDelulu9)
+- **Fuente:** [Twitter Post](https://x.com/MissDelulu9/status/2075903171743142115)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16329&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 59: Luchadora iluminada por luces de neón
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para una imagen de cuerpo completo de una luchadora iluminada por luces de neón moradas y azules.
+
+#### 📝 Prompt
+
+```
+full body view of a female fighter, illuminated by purple and blue neon lights. --ar 2:3 --sref 74117661 --profile 989pqwr --stylize 1000 --preview
+```
+
+#### 📌 Detalles
+
+- **Autor:** [Kōda](https://x.com/aimikoda)
+- **Fuente:** [Twitter Post](https://x.com/aimikoda/status/2075900130985730412)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16330&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 60: Cuento para dormir infantil ganador de premios
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para que una IA escriba un cuento para dormir cálido, mágico y emocionalmente atractivo para niños de 5 a 8 años.
+
+#### 📝 Prompt
+
+```
+You are an award-winning children's author.
+
+Write a premium bedtime story for children aged 5–8.
+
+The story should feel like a modern classic that parents genuinely enjoy reading aloud.
+
+Requirements:
+
+• Warm, magical and emotionally engaging
+• Rich but
+```
+
+#### 📌 Detalles
+
+- **Autor:** [Neurohelper AI | Every AI. One Subscription.](https://x.com/neurohelperai)
+- **Fuente:** [Twitter Post](https://x.com/neurohelperai/status/2075899600389480476)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16331&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 61: Póster Publicitario Editorial Vans Old Skool
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para crear un póster editorial hiperrealista e ingenioso para los zapatos Vans, combinando un zapato con la mano de una mujer.
+
+#### 📝 Prompt
+
+```
+Create an ultra-premium editorial advertising poster for Vans featuring the Vans Old Skool Skate Casual Shoes, designed as a witty hyper-real product image where a single shoe and a woman’s hand combine into a
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16332_0.jpg" width="600" alt="Póster Publicitario Editorial Vans Old Skool - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075899380583035008)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16332&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 62: Prompt para Póster Cinematográfico Minimalista de Cine de Autor
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para crear un póster cinematográfico minimalista de cine de autor que presenta un retrato de perfil sombrío con cabello flotante.
+
+#### 📝 Prompt
+
+```
+Minimalist art-house movie poster featuring a close-up portrait of [HUMAN] wearing [CLOTHING], shown in side profile and partially swallowed by shadow, with loose hair strands drifting across the face. Use [PALETTE], abstract blocks of light
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16333_0.jpg" width="600" alt="Prompt para Póster Cinematográfico Minimalista de Cine de Autor - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16333_1.jpg" width="600" alt="Prompt para Póster Cinematográfico Minimalista de Cine de Autor - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16333_2.jpg" width="600" alt="Prompt para Póster Cinematográfico Minimalista de Cine de Autor - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16333_3.jpg" width="600" alt="Prompt para Póster Cinematográfico Minimalista de Cine de Autor - Image 4">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Simply Ray](https://x.com/kingofdairyque)
+- **Fuente:** [Twitter Post](https://x.com/kingofdairyque/status/2075898789634711940)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16333&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 63: Editorial de Moda de Lujo de una Mujer Coreana
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt ultra fotorrealista para una campaña de estudio de moda de lujo que presenta a una hermosa joven coreana.
+
+#### 📝 Prompt
+
+```
+Ultra-photorealistic luxury fashion editorial, premium studio campaign, a beautiful young Korean woman with flawless porcelain skin, delicate facial features, naturally glossy lips, expressive almond-shaped eyes, and long voluminous
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16334_0.jpg" width="600" alt="Editorial de Moda de Lujo de una Mujer Coreana - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16334_1.jpg" width="600" alt="Editorial de Moda de Lujo de una Mujer Coreana - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16334_2.jpg" width="600" alt="Editorial de Moda de Lujo de una Mujer Coreana - Image 3">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Nexora](https://x.com/frametheory058)
+- **Fuente:** [Twitter Post](https://x.com/frametheory058/status/2075894057881239856)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16334&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 64: Póster Cultural Michelangelo Florencia
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para crear un póster cultural premium que presenta a Miguel Ángel como el alma de Florencia.
+
+#### 📝 Prompt
+
+```
+Create an ultra-premium commemorative cultural poster for the theme “One Person, One City”, featuring Michelangelo as the artistic soul of Florence, reimagined in a
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16335_0.jpg" width="600" alt="Póster Cultural Michelangelo Florencia - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16335_1.jpg" width="600" alt="Póster Cultural Michelangelo Florencia - Image 2">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075893441645748310)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16335&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 65: Retrato Motivacional de Lujo Ultra Realista
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para crear un retrato realista que preserve rasgos faciales específicos y coloque al sujeto en una silla de madera minimalista.
+
+#### 📝 Prompt
+
+```
+Ultra realistic luxury motivational portrait using my uploaded face as the exact identity. Preserve my facial features, skin tone, hairstyle, eye shape, and expression with high accuracy. Place me sitting confidently on a minimalist wooden chair
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16336_0.jpg" width="600" alt="Retrato Motivacional de Lujo Ultra Realista - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Snow](https://x.com/iamrealsnow)
+- **Fuente:** [Twitter Post](https://x.com/iamrealsnow/status/2075891544532656638)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16336&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 66: Prompt para Retrato Ultra Realista
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para generar una imagen de retrato vertical ultra realista.
+
+#### 📝 Prompt
+
+```
+Ultra-realistic
+```
+
+#### 📌 Detalles
+
+- **Autor:** [vucreates.ai](https://x.com/Zdu7Zdu)
+- **Fuente:** [Twitter Post](https://x.com/Zdu7Zdu/status/2075888135733674360)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16337&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 67: Póster de Campaña LOEWE con Gorra de Béisbol
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un póster editorial ultra premium para LOEWE que presenta una gorra de béisbol en un entorno arquitectónico blanco frío.
+
+#### 📝 Prompt
+
+```
+Create an ultra-premium editorial campaign poster for LOEWE featuring the Loewe Anagram Cotton Baseball Cap, reimagined in a cold-white architectural setting with strong fashion authority and refined minimalism.
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16338_0.jpg" width="600" alt="Póster de Campaña LOEWE con Gorra de Béisbol - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16338_1.jpg" width="600" alt="Póster de Campaña LOEWE con Gorra de Béisbol - Image 2">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075886932643528723)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16338&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 68: Foto de moda callejera de una mujer india
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para una fotografía de moda callejera de cuerpo completo de una joven india con el cabello peinado, apoyada contra un pilar de hormigón texturizado.
+
+#### 📝 Prompt
+
+```
+A full-body street fashion photograph of a young Indian woman with dark, styled bun hair, leaning casually against a large, textured concrete pillar marked with large, dramatic yellow paint
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16339_0.jpg" width="600" alt="Foto de moda callejera de una mujer india - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16339_1.jpg" width="600" alt="Foto de moda callejera de una mujer india - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16339_2.jpg" width="600" alt="Foto de moda callejera de una mujer india - Image 3">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Red chili 🌶️](https://x.com/Redchili105)
+- **Fuente:** [Twitter Post](https://x.com/Redchili105/status/2075883592853717170)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16339&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 69: Retrato Cinematográfico de una Mujer Melancólica en Coche
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un retrato ultra realista de una joven de cabello largo y oscuro en un coche, llevando un suéter color crema y con aspecto cansado.
+
+#### 📝 Prompt
+
+```
+Ultra-realistic cinematic portrait of a beautiful young woman sitting inside a car, long dark brown hair partially covering one eye, soft porcelain skin, oversized cream sweater, resting her cheek on her hand, dreamy melancholic
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16340_0.jpg" width="600" alt="Retrato Cinematográfico de una Mujer Melancólica en Coche - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16340_1.jpg" width="600" alt="Retrato Cinematográfico de una Mujer Melancólica en Coche - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16340_2.jpg" width="600" alt="Retrato Cinematográfico de una Mujer Melancólica en Coche - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16340_3.jpg" width="600" alt="Retrato Cinematográfico de una Mujer Melancólica en Coche - Image 4">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [ToroJushiAi](https://x.com/ToroJushiAi)
+- **Fuente:** [Twitter Post](https://x.com/ToroJushiAi/status/2075882793511375110)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16340&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 70: Retrato con Rasgos Faciales Específicos
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para generar un retrato utilizando una imagen de referencia para mantener rasgos faciales específicos, color de ojos y cabello.
+
+#### 📝 Prompt
+
+```
+Use the uploaded reference image as the identity reference. Keep the exact same facial features, green eyes, soft light-brown wavy hair, natural
+```
+
+#### 📌 Detalles
+
+- **Autor:** [Calira](https://x.com/CaliraVal)
+- **Fuente:** [Twitter Post](https://x.com/CaliraVal/status/2075882642172715175)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16341&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 71: Café de Gatos con Librería y Camarera en Estilo Anime
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para generar una imagen en estilo anime de un café de gatos con librería y camarera.
+
+#### 📝 Prompt
+
+```
+bookstore maid cat cafés, anime style
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16342_0.jpg" width="600" alt="Café de Gatos con Librería y Camarera en Estilo Anime - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Catacious Yedeković](https://x.com/pisiefend1)
+- **Fuente:** [Twitter Post](https://x.com/pisiefend1/status/2075882361317675027)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16342&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 72: Póster de Campaña Max Mara Abrigo Teddy Bear
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un póster de campaña editorial para Max Mara que presenta el Abrigo Icono Teddy Bear fusionado con la cabeza de un camello.
+
+#### 📝 Prompt
+
+```
+Create an ultra-premium museum-grade editorial campaign poster for MAX MARA featuring the Teddy Bear Icon Coat, portrayed as a monumental luxury object merged with the noble realism of a camel head. The image must feel
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16343_0.jpg" width="600" alt="Póster de Campaña Max Mara Abrigo Teddy Bear - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16343_1.jpg" width="600" alt="Póster de Campaña Max Mara Abrigo Teddy Bear - Image 2">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075880939696373805)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16343&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 73: Moodboard de Estilo de Vida Cinematográfico Ultra Premium
+
+![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
+
+#### 📖 Descripción
+
+Un prompt para un collage hiper fotorrealista de estética femenina suave, inspirado en revistas editoriales de lujo.
+
+#### 📝 Prompt
+
+```
+ULTRA-PREMIUM CINEMATIC LIFESTYLE MOODBOARD | Editorial Luxury Collage | Hyper-Photorealistic | Soft Feminine Aesthetic | Museum-Grade Fine Art | Vogue Italia × Harper's Bazaar × Kinfolk × Pinterest Editorial Inspiration
+```
+
+#### 🖼️ Imágenes generadas
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16344_0.jpg" width="600" alt="Moodboard de Estilo de Vida Cinematográfico Ultra Premium - Image 1">
+</div>
+
+#### 📌 Detalles
+
+- **Autor:** [Noori](https://x.com/Noorulayat)
+- **Fuente:** [Twitter Post](https://x.com/Noorulayat/status/2075880116434219187)
+- **Publicado:** 11 de julio de 2026
+- **Idiomas:** ES-ES
+
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16344&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 74: Muñeca coleccionable premium hecha a mano a partir de foto
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -405,7 +3091,7 @@ Use the uploaded photo as the sole identity reference. Preserve the highest poss
 
 ---
 
-### No. 2: Foto de moda de hombre en cafetería al aire libre
+### No. 75: Foto de moda de hombre en cafetería al aire libre
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -438,7 +3124,7 @@ An ultra-realistic lifestyle fashion photograph of a confident young man sitting
 
 ---
 
-### No. 3: Guion gráfico a escena filmada
+### No. 76: Guion gráfico a escena filmada
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -463,7 +3149,7 @@ Use image_1 as the visual storyboard anchor for shot order, camera grammar, stag
 
 ---
 
-### No. 4: Retrato de estudio premium de mujer con suéter óxido
+### No. 77: Retrato de estudio premium de mujer con suéter óxido
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -496,7 +3182,7 @@ Ultra-realistic premium studio portrait of the same woman from the reference ima
 
 ---
 
-### No. 5: Retrato de belleza cinematográfico ultra realista
+### No. 78: Retrato de belleza cinematográfico ultra realista
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -529,7 +3215,7 @@ Ultra-realistic IMAX-level Netflix-style cinematic chiaroscuro beauty portrait, 
 
 ---
 
-### No. 6: Personaje de fotograma de película IMAX fotorrealista
+### No. 79: Personaje de fotograma de película IMAX fotorrealista
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -568,7 +3254,7 @@ Re-render this character as a photoreal live-action IMAX 70mm movie still. Anamo
 
 ---
 
-### No. 7: Retrato cinematográfico de una joven asiática
+### No. 80: Retrato cinematográfico de una joven asiática
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -601,7 +3287,7 @@ An 8K ultra-high-definition cinematic portrait of a young Asian woman with radia
 
 ---
 
-### No. 8: Póster ultra premium de la fragancia Chanel Nº5
+### No. 81: Póster ultra premium de la fragancia Chanel Nº5
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -634,7 +3320,7 @@ Create an ultra-premium fragrance poster for Chanel No.5, composed in a cold whi
 
 ---
 
-### No. 9: Póster en plano cenital de fragancia Hermès
+### No. 82: Póster en plano cenital de fragancia Hermès
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -667,7 +3353,7 @@ Create an ultra-premium fragrance poster for Hermès Terre d’Hermès, designed
 
 ---
 
-### No. 10: Póster ultra premium de botella de vino RIO
+### No. 83: Póster ultra premium de botella de vino RIO
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -706,7 +3392,7 @@ Create an ultra-premium advertising poster for RIO, centered on a hyper-real 187
 
 ---
 
-### No. 11: Póster publicitario de aceite Shell Racing
+### No. 84: Póster publicitario de aceite Shell Racing
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -745,7 +3431,7 @@ Create an ultra-premium top-tier racing advertising poster for Shell, centered o
 
 ---
 
-### No. 12: Póster de cuento con técnica de papel cortado onírico
+### No. 85: Póster de cuento con técnica de papel cortado onírico
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -784,7 +3470,7 @@ Create an ultra-premium dreamy papercut storybook poster for “How to Train You
 
 ---
 
-### No. 13: Logo como escultura arquitectónica colosal
+### No. 86: Logo como escultura arquitectónica colosal
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -835,7 +3521,7 @@ Transform the uploaded 2D logo into a colossal, freestanding architectural sculp
 
 ---
 
-### No. 14: Discípulo errante de la espada en un minuto
+### No. 87: Discípulo errante de la espada en un minuto
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -868,7 +3554,7 @@ Show what happens in 1 minute. Ren — wandering sword disciple, black-and-crims
 
 ---
 
-### No. 15: Campaña de joyería Cartier con camaleón
+### No. 88: Campaña de joyería Cartier con camaleón
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -901,7 +3587,7 @@ Create an ultra-premium high-jewelry campaign poster for Cartier, centered on th
 
 ---
 
-### No. 16: Póster del Espectáculo de la Tormenta de Fractura de Hielo de Hockey
+### No. 89: Póster del Espectáculo de la Tormenta de Fractura de Hielo de Hockey
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -946,7 +3632,7 @@ Create an ultra-premium sports poster for ice hockey, reimagined as an ice-fract
 
 ---
 
-### No. 17: Póster del Retrato del Sueño del Bosque a la Luz de la Luna
+### No. 90: Póster del Retrato del Sueño del Bosque a la Luz de la Luna
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -979,7 +3665,7 @@ Create an ultra-premium dream-portrait poster in a moonlit forest style, combini
 
 ---
 
-### No. 18: Póster de Cuento Recortado en Papel Onírico
+### No. 91: Póster de Cuento Recortado en Papel Onírico
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -1012,7 +3698,7 @@ Create an ultra-premium dreamy papercut storybook poster for “How to Train You
 
 ---
 
-### No. 19: Hombre del Sur de Asia Seguro en un Sillón de Cuero
+### No. 92: Hombre del Sur de Asia Seguro en un Sillón de Cuero
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -1045,7 +3731,7 @@ Ultra-realistic cinematic portrait of a confident young South Asian man sitting 
 
 ---
 
-### No. 20: Campaña de Moda del Bolso BVLGARI Serpenti
+### No. 93: Campaña de Moda del Bolso BVLGARI Serpenti
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -1078,7 +3764,7 @@ Create an ultra-premium luxury fashion campaign poster for BVLGARI, centered on 
 
 ---
 
-### No. 21: Póster Cinematográfico de Futbolista
+### No. 94: Póster Cinematográfico de Futbolista
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -1123,7 +3809,7 @@ Create a premium cinematic sports poster in a 4:5 vertical format featuring a le
 
 ---
 
-### No. 22: Collage Cinematográfico Premium de un Personaje Femenino
+### No. 95: Collage Cinematográfico Premium de un Personaje Femenino
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -1162,7 +3848,7 @@ Create a premium 9:16 vertical cinematic collage featuring the exact same female
 
 ---
 
-### No. 23: Póster de Hockey con Oso Polar de Hielo
+### No. 96: Póster de Hockey con Oso Polar de Hielo
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -1201,7 +3887,7 @@ Create an ultra-premium sports poster for ice hockey, reimagined as an ice-fract
 
 ---
 
-### No. 24: Póster de la Galería de Retratos de Fragancia Victoriana
+### No. 97: Póster de la Galería de Retratos de Fragancia Victoriana
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -1234,7 +3920,7 @@ Create an ultra-premium luxury fragrance collection poster for Penhaligon’s Po
 
 ---
 
-### No. 25: Indicación para Anuncio Premium de Producto de Gran Consumo
+### No. 98: Indicación para Anuncio Premium de Producto de Gran Consumo
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -1285,7 +3971,7 @@ Create a premium 4:5 FMCG hero advertisement from the uploaded product image. Pr
 
 ---
 
-### No. 26: Anuncio Minimalista de Oreo con una Mujer
+### No. 99: Anuncio Minimalista de Oreo con una Mujer
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -1318,7 +4004,7 @@ Minimalist commercial ad featuring an oversized Oreo cookie, ultra clean design.
 
 ---
 
-### No. 27: Póster de la Campaña de Fragancia Aristocrática Nocturna
+### No. 100: Póster de la Campaña de Fragancia Aristocrática Nocturna
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -1351,7 +4037,7 @@ Create an ultra-premium nocturnal aristocratic fragrance campaign poster for Pen
 
 ---
 
-### No. 28: Póster Publicitario Premium de Tiger Beer
+### No. 101: Póster Publicitario Premium de Tiger Beer
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -1384,7 +4070,7 @@ Create an ultra-premium advertising poster for Tiger Beer, combining a hyper-rea
 
 ---
 
-### No. 29: Póster Publicitario Premium de Tiger Beer
+### No. 102: Póster Publicitario Premium de Tiger Beer
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -1423,7 +4109,7 @@ Create an ultra-premium advertising poster for Tiger Beer, combining a hyper-rea
 
 ---
 
-### No. 30: Póster de Patrimonio Ultra Premium de la Acrópolis
+### No. 103: Póster de Patrimonio Ultra Premium de la Acrópolis
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -1456,7 +4142,7 @@ Create an ultra-premium heritage art poster for Athens, centered on the Acropoli
 
 ---
 
-### No. 31: Foto de Cosplay de Anime en Escalera de Piedra
+### No. 104: Foto de Cosplay de Anime en Escalera de Piedra
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -1495,7 +4181,7 @@ A photograph of a beautiful young East Asian woman in her early 20s cosplaying a
 
 ---
 
-### No. 32: Collage editorial cyberpunk grunge con ojo de estrella
+### No. 105: Collage editorial cyberpunk grunge con ojo de estrella
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -1528,7 +4214,7 @@ An editorial collage-style image with grunge and urban cyberpunk influences. In 
 
 ---
 
-### No. 33: Póster Científico de Nikola Tesla de Nivel Nobel
+### No. 106: Póster Científico de Nikola Tesla de Nivel Nobel
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -1567,7 +4253,7 @@ Create an ultra-premium Nobel-level history-of-science poster dedicated to Nikol
 
 ---
 
-### No. 34: Póster de Retrato Cinematográfico Premium de Bebé
+### No. 107: Póster de Retrato Cinematográfico Premium de Bebé
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -1600,7 +4286,7 @@ Create a premium cinematic baby portrait poster using the uploaded baby photo as
 
 ---
 
-### No. 35: Portada de Álbum Punk Cyber Grunge
+### No. 108: Portada de Álbum Punk Cyber Grunge
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -1639,7 +4325,7 @@ Cyber-grunge and industrial punk album cover, medium shot of the attached model 
 
 ---
 
-### No. 36: Retrato de Perfil en Camisa de Lino Translúcida
+### No. 109: Retrato de Perfil en Camisa de Lino Translúcida
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -1672,7 +4358,7 @@ She with body measurements fitting 36C-24-36, standing sideways in a loose, ligh
 
 ---
 
-### No. 37: Póster científico de Nikola Tesla de nivel Nobel
+### No. 110: Póster científico de Nikola Tesla de nivel Nobel
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -1705,7 +4391,7 @@ Create an ultra-premium Nobel-level history-of-science poster dedicated to Nikol
 
 ---
 
-### No. 38: Escena de joven viajera con pegatinas kawaii
+### No. 111: Escena de joven viajera con pegatinas kawaii
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -1744,7 +4430,7 @@ Reference the character from the provided image. Create a high-quality photo of 
 
 ---
 
-### No. 39: Póster de Cerveza Guinness con Espuma de Ballet
+### No. 112: Póster de Cerveza Guinness con Espuma de Ballet
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -1777,7 +4463,7 @@ Create an ultra-premium advertising poster for Guinness, featuring a hyper-reali
 
 ---
 
-### No. 40: Escena de Oasis Bañado por el Sol de Verano
+### No. 113: Escena de Oasis Bañado por el Sol de Verano
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -1810,7 +4496,7 @@ A Summer Sunlit Oasis depiction of [SUBJECT], bathed in golden light and vibrant
 
 ---
 
-### No. 41: Póster de Libro Ilustrado Pastel de Té Lipton
+### No. 114: Póster de Libro Ilustrado Pastel de Té Lipton
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -1843,7 +4529,7 @@ Create an ultra-premium advertising poster for Lipton Black Tea Beverages in a F
 
 ---
 
-### No. 42: Póster de Lujo Sagrado de Leche Nestlé con Niña
+### No. 115: Póster de Lujo Sagrado de Leche Nestlé con Niña
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -1876,7 +4562,7 @@ Create an ultra-premium pure white sacred luxury poster for Nestle Milk, centere
 
 ---
 
-### No. 43: Póster Minimalista de Vino de Frutas Español
+### No. 116: Póster Minimalista de Vino de Frutas Español
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -1909,7 +4595,7 @@ Create an ultra-premium minimalist poster for Oran Spanish fruit red wine, inspi
 
 ---
 
-### No. 44: Póster Patrimonial del Museo de Angkor Wat
+### No. 117: Póster Patrimonial del Museo de Angkor Wat
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -1942,7 +4628,7 @@ Create an ultra-premium museum-collection heritage poster for Cambodia, centered
 
 ---
 
-### No. 45: Ilustración de Póster Vectorial Plano y Juguetón
+### No. 118: Ilustración de Póster Vectorial Plano y Juguetón
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -1975,7 +4661,7 @@ Playful flat-vector poster illustration of the reference image posing with [subj
 
 ---
 
-### No. 46: Póster de Pase de Abordaje de Great Wall Airlines
+### No. 119: Póster de Pase de Abordaje de Great Wall Airlines
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -2008,7 +4694,7 @@ Create an ultra-premium airline co-branded commemorative boarding pass poster fo
 
 ---
 
-### No. 47: Sujeto Suspendido con Objetos Simbólicos en Órbita
+### No. 120: Sujeto Suspendido con Objetos Simbólicos en Órbita
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -2041,2675 +4727,11 @@ A [subject] suspended in mid-air while symbolic objects orbit gracefully around 
 
 ---
 
-### No. 48: Mujer Coreana en Estudio de Moda Zafiro
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un prompt para una foto editorial de moda de lujo de una joven coreana en un estudio monocromático azul zafiro.
-
-#### 📝 Prompt
-
-```
-A breathtaking young Korean woman in a luxury fashion editorial photoshoot, standing inside an elegant monochromatic studio designed entirely around rich sapphire-blue tones. The studio features seamless curved walls, glossy reflective flooring,
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16251_0.jpg" width="600" alt="Mujer Coreana en Estudio de Moda Zafiro - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16251_1.jpg" width="600" alt="Mujer Coreana en Estudio de Moda Zafiro - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16251_2.jpg" width="600" alt="Mujer Coreana en Estudio de Moda Zafiro - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16251_3.jpg" width="600" alt="Mujer Coreana en Estudio de Moda Zafiro - Image 4">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Johnn](https://x.com/john_my07)
-- **Fuente:** [Twitter Post](https://x.com/john_my07/status/2075569490159710300)
-- **Publicado:** 10 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16251&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 49: Fotografía de moda de alta gama ultrarealista
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un prompt para crear fotografía de moda ultrarealista, a nivel de revista, con iluminación dramática y tensión romántica.
-
-#### 📝 Prompt
-
-```
-Core Theme & Style Ultra-realistic high-end magazine-level fashion photography, in the style of top lighting masters, showcasing the ultimate fluid extension of posture and the heavy tension of romantic ambiance, 8K, ultimate physical texture.
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16252_0.jpg" width="600" alt="Fotografía de moda de alta gama ultrarealista - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [sada](https://x.com/sada_ai)
-- **Fuente:** [Twitter Post](https://x.com/sada_ai/status/2075564276606259662)
-- **Publicado:** 10 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16252&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 50: Kaelis Moreau, Surfista con Poderes de Llama Líquida
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un personaje inspirado en Portgas D. Ace, reinventado como un surfista profesional cuyo poder de Llama Líquida fluye a través de las olas.
-
-#### 📝 Prompt
-
-```
-Meet Kaelis Moreau. A character inspired by Portgas D. Ace from One Piece, reimagined as a professional surfer with Liquid Flame powers. A professional surfer who turns the ocean into his battlefield. His Liquid Flame power flows through every wave.
-```
-
-#### 📌 Detalles
-
-- **Autor:** [ARPRTMA](https://x.com/aripratama293)
-- **Fuente:** [Twitter Post](https://x.com/aripratama293/status/2075559401021399386)
-- **Publicado:** 10 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16253&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 51: Póster Conmemorativo Ferroviario del Taj Mahal
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un prompt para generar un póster ultra-premium para una campaña de billetes de tren de edición especial que presenta el Taj Mahal.
-
-#### 📝 Prompt
-
-```
-Create an ultra-premium official commemorative railway pass poster for India, centered on the Taj Mahal, designed as a prestigious national rail authority special-edition ticket campaign.
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16254_0.jpg" width="600" alt="Póster Conmemorativo Ferroviario del Taj Mahal - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16254_1.jpg" width="600" alt="Póster Conmemorativo Ferroviario del Taj Mahal - Image 2">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075555659924590996)
-- **Publicado:** 10 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16254&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 52: Mujer en la Orilla del Mar Durante la Hora Dorada
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un prompt para generar una imagen de una joven de cabello oscuro sonriendo junto al océano al atardecer.
-
-#### 📝 Prompt
-
-```
-Beautiful young woman enjoying a peaceful moment by the seaside during golden hour, short shoulder-length dark hair gently blowing in the ocean breeze, eyes closed with a warm natural smile, wearing an oversized beige utility jacket over a black
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16255_0.jpg" width="600" alt="Mujer en la Orilla del Mar Durante la Hora Dorada - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Aqsa](https://x.com/Aqsahere_)
-- **Fuente:** [Twitter Post](https://x.com/Aqsahere_/status/2075552491219882234)
-- **Publicado:** 10 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16255&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 53: Restauración y Mejora de Fotos Antiguas
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un prompt para restaurar y mejorar fotos antiguas dañadas, eliminando imperfecciones y reconstruyendo áreas desvanecidas.
-
-#### 📝 Prompt
-
-```
-Restore and enhance an old damaged photo. Remove scratches, stains, and noise. Reconstruct faded or torn areas while
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16256_0.jpg" width="600" alt="Restauración y Mejora de Fotos Antiguas - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Laraib Fatima‎](https://x.com/AiwithLariab)
-- **Fuente:** [Twitter Post](https://x.com/AiwithLariab/status/2075549421073469614)
-- **Publicado:** 10 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16256&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 54: Rostro de porcelana surrealista con manos carmesí
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un retrato ultrarealista de un rostro de porcelana simétrico con los ojos cerrados, del cual emergen múltiples manos rojas.
-
-#### 📝 Prompt
-
-```
-Ultra-realistic surreal conceptual portrait of a flawless matte porcelain-white female face with closed eyes and pale white lips, centered in a perfectly symmetrical composition. Multiple vivid crimson red human hands emerge from behind
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16257_0.jpg" width="600" alt="Rostro de porcelana surrealista con manos carmesí - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16257_1.jpg" width="600" alt="Rostro de porcelana surrealista con manos carmesí - Image 2">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Snow](https://x.com/iamrealsnow)
-- **Fuente:** [Twitter Post](https://x.com/iamrealsnow/status/2075548997117432275)
-- **Publicado:** 10 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16257&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 55: Póster de Campaña de Belleza YSL Touche Éclat
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un póster editorial de campaña de belleza para YSL Touche Éclat en un estilo suave, luminoso y lujoso de luz matutina.
-
-#### 📝 Prompt
-
-```
-Create an ultra-premium 3x3 editorial beauty campaign poster for YSL Touche Eclat, reimagined in a bare-skin morning-light luxury style. The composition must feel soft, luminous, intimate, elevated, and unmistakably
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16258_0.jpg" width="600" alt="Póster de Campaña de Belleza YSL Touche Éclat - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16258_1.jpg" width="600" alt="Póster de Campaña de Belleza YSL Touche Éclat - Image 2">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075548321041744006)
-- **Publicado:** 10 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16258&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 56: Pintura al Óleo con Empaste de un Pantano al Atardecer
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un prompt para generar una pintura al óleo con empaste de un pantano al atardecer con juncos, un estanque reflectante y aves en vuelo.
-
-#### 📝 Prompt
-
-```
-Impasto oil painting of a marsh at sunset, with tall reeds and cattails dominating the left foreground, a calm reflective pond in the lower half, a low glowing sun near the horizon, and three dark birds flying across the upper sky. Vertical composition
-```
-
-#### 📌 Detalles
-
-- **Autor:** [Viki](https://x.com/churvikv)
-- **Fuente:** [Twitter Post](https://x.com/churvikv/status/2075544981872234812)
-- **Publicado:** 10 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16259&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 57: Póster de Campaña Cinematográfica de Chanel N°5
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un prompt para crear un póster cinematográfico que presenta un frasco gigante de perfume Chanel en un evento de cierre de calle.
-
-#### 📝 Prompt
-
-```
-Create an ultra-premium cinematic campaign poster for Chanel N°5, staged as a landmark street-closure event in the City of London. The image must center on a gigantic hyper-real Chanel N°5 perfume bottle strapped
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16260_0.jpg" width="600" alt="Póster de Campaña Cinematográfica de Chanel N°5 - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075541289664487686)
-- **Publicado:** 10 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16260&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 58: Escena de Fotografía Surrealista Aérea con Clones
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Una toma aérea ultra-cinematográfica y surrealista de una persona rodeada por sus clones en una calle vacía.
-
-#### 📝 Prompt
-
-```
-Ultra cinematic surreal clone photography, aerial high-angle shot of the SAME PERSON from the uploaded reference image standing still in the center of a large empty street/pathway while multiple copies of HER walk around in different
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16261_0.jpg" width="600" alt="Escena de Fotografía Surrealista Aérea con Clones - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Harboris](https://x.com/harboriis)
-- **Fuente:** [Twitter Post](https://x.com/harboriis/status/2075538682996777082)
-- **Publicado:** 10 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16261&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 59: Póster de Activación Urbana de Monster Energy en Hong Kong
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un prompt para generar un póster de activación urbana ultra-premium que presenta una lata gigante de dibujos animados de Monster Energy en el Central de Hong Kong.
-
-#### 📝 Prompt
-
-```
-Create an ultra-premium official urban activation poster for Monster Energy in Hong Kong Central, built around a gigantic exaggerated cartoon-style Monster Energy can as the only stylized element inside an otherwise
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16262_0.jpg" width="600" alt="Póster de Activación Urbana de Monster Energy en Hong Kong - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075537833713111520)
-- **Publicado:** 10 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16262&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 60: Referencia de Rostro e Identidad para un Hombre
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un prompt que instruye a la IA a usar una imagen de referencia cargada para preservar los rasgos faciales exactos y la identidad de un hombre.
-
-#### 📝 Prompt
-
-```
-the uploaded reference image as the face and identity reference for the man. Preserve his exact facial identity, facial structure, eyes, nose, lips, eyebrows, hairstyle, skin tone, proportions, expression style, and overall recognizable
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16263_0.jpg" width="600" alt="Referencia de Rostro e Identidad para un Hombre - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Soaima](https://x.com/soaima70480)
-- **Fuente:** [Twitter Post](https://x.com/soaima70480/status/2075535872032698835)
-- **Publicado:** 10 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16263&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 61: Guía Visual de Ángulos de Cámara
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Una indicación para generar una guía visual educativa clara que muestre varios ángulos de cámara usando un sujeto consistente en paneles etiquetados.
-
-#### 📝 Prompt
-
-```
-Create a clear visual guide showing the most important camera angles. Use the same subject in multiple labeled panels:
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16264_0.jpg" width="600" alt="Guía Visual de Ángulos de Cámara - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Pierrick Chevallier | IA](https://x.com/CharaspowerAI)
-- **Fuente:** [Twitter Post](https://x.com/CharaspowerAI/status/2075535585180082524)
-- **Publicado:** 10 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16264&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 62: Retrato en la Hora Dorada en un Prado Verde
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un retrato ultra realista de una mujer joven con piel de porcelana y pecas en un prado durante la hora dorada.
-
-#### 📝 Prompt
-
-```
-A breathtaking, ultra-realistic outdoor portrait of a young woman standing in the middle of an expansive green meadow during golden hour. She has fair porcelain skin with a natural rosy flush, subtle freckles, soft pink lips
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16265_0.jpg" width="600" alt="Retrato en la Hora Dorada en un Prado Verde - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16265_1.jpg" width="600" alt="Retrato en la Hora Dorada en un Prado Verde - Image 2">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Jahan Zaib](https://x.com/jzaib4269)
-- **Fuente:** [Twitter Post](https://x.com/jzaib4269/status/2075535502183453173)
-- **Publicado:** 10 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16265&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 63: Fondo de Pantalla de Collage Digital de Ídolo K-pop
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Una indicación para un fondo de pantalla móvil vertical en estilo collage digital, que presenta a una joven ídolo femenina de K-pop mostrando detalles de ropa elegante.
-
-#### 📝 Prompt
-
-```
-A vertical mobile wallpaper, digital collage style, magazine editorial. A young female K-pop idol posing facing the camera, showcasing stylish clothing details. Detailed stripes on her off-shoulder knitwear, edgy platform leather boots. Trendy
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16266_0.jpg" width="600" alt="Fondo de Pantalla de Collage Digital de Ídolo K-pop - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16266_1.jpg" width="600" alt="Fondo de Pantalla de Collage Digital de Ídolo K-pop - Image 2">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Simply Ray](https://x.com/kingofdairyque)
-- **Fuente:** [Twitter Post](https://x.com/kingofdairyque/status/2075535110418612530)
-- **Publicado:** 10 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16266&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 64: Póster de Campaña para Panadería Premium de Cruasán
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Una indicación para crear un póster de campaña de panadería que presenta un Pain au Chocolat relleno de chocolate fundido en un entorno de marca con madera cálida.
-
-#### 📝 Prompt
-
-```
-Create an ultra-premium bakery campaign poster for Croissant, focusing on a molten chocolate-filled Pain au Chocolat as the hero product within the same established brand world of warm wooden
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16267_0.jpg" width="600" alt="Póster de Campaña para Panadería Premium de Cruasán - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16267_1.jpg" width="600" alt="Póster de Campaña para Panadería Premium de Cruasán - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16267_2.jpg" width="600" alt="Póster de Campaña para Panadería Premium de Cruasán - Image 3">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075532297651286110)
-- **Publicado:** 10 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16267&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 65: Mujer chocando los cinco con su reflejo de la infancia
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un retrato cinematográfico de una mujer rubia chocando los cinco con su yo más joven en un espejo.
-
-#### 📝 Prompt
-
-```
-A cinematic portrait photograph of a young woman in her mid-20s with long straight blonde hair, side profile, high-fiving her own reflection in a large arched black-framed mirror. The mirror reflection shows her as a 5-year-old child version of herself with
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16268_0.jpg" width="600" alt="Mujer chocando los cinco con su reflejo de la infancia - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16268_1.jpg" width="600" alt="Mujer chocando los cinco con su reflejo de la infancia - Image 2">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Hania Ai](https://x.com/HaniaAi12)
-- **Fuente:** [Twitter Post](https://x.com/HaniaAi12/status/2075531577820692883)
-- **Publicado:** 10 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16268&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 66: Retrato Cinematográfico de Hombre Atlético
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Una indicación para un retrato de estudio cinematográfico de cuerpo completo de un hombre atlético.
-
-#### 📝 Prompt
-
-```
-Full-body cinematic studio portrait of an athletic man
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16269_0.jpg" width="600" alt="Retrato Cinematográfico de Hombre Atlético - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16269_1.jpg" width="600" alt="Retrato Cinematográfico de Hombre Atlético - Image 2">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Zar⭕on](https://x.com/Xaroon_x)
-- **Fuente:** [Twitter Post](https://x.com/Xaroon_x/status/2075531198760210491)
-- **Publicado:** 10 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16269&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 67: Vlogger de Viajes Explorando Momentos Cándidos en Londres
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Una indicación para generar una imagen de una vlogger de viajes femenina y elegante con cabello ondulado oscuro en Londres, vistiendo ropa urbana en tonos tierra.
-
-#### 📝 Prompt
-
-```
-Generate image of young female travel vlogger exploring London across multiple candid moments, extremely beautiful with long dark wavy hair, wearing stylish earth-tone oversized streetwear with a crossbody bag, expressive and spontaneous personality, captured
-```
-
-#### 📌 Detalles
-
-- **Autor:** [Heisenberg](https://x.com/rovvmut_)
-- **Fuente:** [Twitter Post](https://x.com/rovvmut_/status/2075528649353163156)
-- **Publicado:** 10 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16270&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 68: Partido de Tenis de Anime Cinematográfico al Atardecer
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Una indicación para generar un video de un partido de tenis al estilo anime en una cancha exterior al atardecer con iluminación cálida.
-
-#### 📝 Prompt
-
-```
-Create a cinematic anime tennis match video at sunset on an outdoor court with chain-link fence, warm golden light, soft
-```
-
-#### 📌 Detalles
-
-- **Autor:** [Shore Lyn](https://x.com/Shorelyn_)
-- **Fuente:** [Twitter Post](https://x.com/Shorelyn_/status/2075528545242325503)
-- **Publicado:** 10 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16271&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 69: Póster cinematográfico de firma ultrarealista
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Una instrucción para transformar una referencia de personaje en un póster cinematográfico preservando los detalles de identidad.
-
-#### 📝 Prompt
-
-```
-Transform my uploaded character reference into an ultra-realistic cinematic signature poster inspired by the uploaded master reference. Preserve my identity exactly—facial structure, skin texture, hairstyle, expression, proportions, age, and all
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16144_0.jpg" width="600" alt="Póster cinematográfico de firma ultrarealista - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16144_1.jpg" width="600" alt="Póster cinematográfico de firma ultrarealista - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16144_2.jpg" width="600" alt="Póster cinematográfico de firma ultrarealista - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16144_3.jpg" width="600" alt="Póster cinematográfico de firma ultrarealista - Image 4">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Nexora](https://x.com/frametheory058)
-- **Fuente:** [Twitter Post](https://x.com/frametheory058/status/2075412226685710588)
-- **Publicado:** 10 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16144&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 70: Autorretrato con luz solar de una mujer joven
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Una instrucción para generar un retrato de una mujer joven con detalles en el cabello, ojos, maquillaje y ropa, bajo una suave luz solar interior.
-
-#### 📝 Prompt
-
-```
-Beautiful young woman taking a sunlit indoor selfie, long silky dark brown hair with soft layers and a center part, warm hazel-brown eyes, subtle natural makeup, glowing skin, gentle confident smile. Wearing a fitted taupe off-shoulder knit top
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16145_0.jpg" width="600" alt="Autorretrato con luz solar de una mujer joven - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16145_1.jpg" width="600" alt="Autorretrato con luz solar de una mujer joven - Image 2">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Aqsa](https://x.com/Aqsahere_)
-- **Fuente:** [Twitter Post](https://x.com/Aqsahere_/status/2075410282243850310)
-- **Publicado:** 10 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16145&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 71: Pareja indonesia en un desastre de pasillo de supermercado
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Una foto de película de 35mm de una joven pareja indonesia experimentando un contratiempo gracioso en un pasillo de supermercado.
-
-#### 📝 Prompt
-
-```
-Shot on 35mm film, Kodak Portra 400, soft fluorescent supermarket light, soft grain, Dutch tilted angle. A young Indonesian couple is caught in the middle of a hilarious grocery aisle disaster. The woman, in a simple white blouse and jeans,
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16146_0.jpg" width="600" alt="Pareja indonesia en un desastre de pasillo de supermercado - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [simeon-sanai](https://x.com/Naiknelofar788)
-- **Fuente:** [Twitter Post](https://x.com/Naiknelofar788/status/2075405548150047031)
-- **Publicado:** 10 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16146&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 72: Retrato de fantasía onírica de una niña pequeña
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Una instrucción para crear un retrato de fantasía realista de una niña pequeña del sur de Asia en una calle de la ciudad durante la hora dorada.
-
-#### 📝 Prompt
-
-```
-Create a dreamy, ultra-realistic fantasy portrait of a cute South Asian toddler girl standing in the middle of a wide modern city road during golden hour. She has adorable chubby cheeks, big expressive eyes, a sweet smile, black curly
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16147_0.jpg" width="600" alt="Retrato de fantasía onírica de una niña pequeña - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
-- **Fuente:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2075402792743891302)
-- **Publicado:** 10 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16147&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 73: Póster de moda cinematográfico con doble exposición
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Una instrucción para crear un póster de moda cinematográfico realista y de alta gama con doble exposición utilizando una referencia facial específica subida.
-
-#### 📝 Prompt
-
-```
-Using uploaded face 100% realistic. Create a high-end cinematic double-exposure fashion poster using the uploaded reference photo for the same face, hairstyle, beard, skin tone, and facial features. Composition: a large
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16148_0.jpg" width="600" alt="Póster de moda cinematográfico con doble exposición - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Dilshad Hussain](https://x.com/DilshadAI1)
-- **Fuente:** [Twitter Post](https://x.com/DilshadAI1/status/2075402163375964608)
-- **Publicado:** 10 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16148&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 74: Retrato grunge nocturno de una mujer joven
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Una instrucción para crear un retrato fotográfico urbano nocturno de una mujer joven con una estética alternativa y grunge.
-
-#### 📝 Prompt
-
-```
-Using the attached photo as the reference, create a nighttime urban photographic portrait of a young woman with an alternative, grunge aesthetic. She has straight shoulder-length hair parted down the middle, light-colored eyes with bold black
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16149_0.jpg" width="600" alt="Retrato grunge nocturno de una mujer joven - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16149_1.jpg" width="600" alt="Retrato grunge nocturno de una mujer joven - Image 2">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Meem](https://x.com/mehvishs25)
-- **Fuente:** [Twitter Post](https://x.com/mehvishs25/status/2075402082308575687)
-- **Publicado:** 10 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16149&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 75: Instrucción para storyboard de trayectoria de movimiento en una sola escena
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Una instrucción para un storyboard panorámico continuo que presenta al mismo personaje en cada punto narrativo.
-
-#### 📝 Prompt
-
-```
-{
-  "type": "single-scene motion-path storyboard: ONE continuous panoramic environment, the SAME character"
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16150_0.jpg" width="600" alt="Instrucción para storyboard de trayectoria de movimiento en una sola escena - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Mr.Iancu](https://x.com/Iancu_ai)
-- **Fuente:** [Twitter Post](https://x.com/Iancu_ai/status/2075397931683733960)
-- **Publicado:** 10 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16150&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 76: Portada de revista de automóviles de lujo con una mujer coreana
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Una instrucción para generar una imagen ultrarealista de la portada de una revista de automóviles de lujo con una mujer coreana feroz vestida de azul cobalto.
-
-#### 📝 Prompt
-
-```
-Use the reference photo while keeping the face completely unchanged and identical to the original subject, Ultra-realistic luxury automotive magazine cover featuring a fierce Korean woman in a bold cobalt-blue structured
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16151_0.jpg" width="600" alt="Portada de revista de automóviles de lujo con una mujer coreana - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Zephyra Leigh](https://x.com/ZephyraLeigh)
-- **Fuente:** [Twitter Post](https://x.com/ZephyraLeigh/status/2075392667182080297)
-- **Publicado:** 10 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16151&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 77: Póster alpino cinematográfico de gafas Oakley
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un retrato invernal de primer plano extremo donde las lentes de las gafas de esquí enmarcan una vista alpina panorámica.
-
-#### 📝 Prompt
-
-```
-Create an ultra-premium cinematic advertising poster for Oakley Line Miner ski goggles, designed as an extreme close-up winter portrait where the goggle lens becomes a panoramic window into a distant alpine
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16152_0.jpg" width="600" alt="Póster alpino cinematográfico de gafas Oakley - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075328513612341360)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16152&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 78: Póster alpino de fantasía invernal de Lay's
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un póster publicitario cinematográfico ultra premium que presenta un envase gigante de patatas fritas Lay's en un paisaje alpino nevado para esquí.
-
-#### 📝 Prompt
-
-```
-Create an ultra-premium cinematic advertising poster for Lay’s potato chips, designed as a hyper-real giant-perspective winter fantasy where a colossal Lay’s chip canister becomes part of a snowy alpine ski landscape.
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16153_0.jpg" width="600" alt="Póster alpino de fantasía invernal de Lay's - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075327796885471627)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16153&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 79: Póster de fantasía montañosa cinematográfico de zapatilla Salomon
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Una instrucción para crear un póster publicitario de fantasía montañosa hiperrealista y monumental que presenta la zapatilla Salomon X Ultra Mid GTX.
-
-#### 📝 Prompt
-
-```
-Create an ultra-premium cinematic advertising poster for Salomon X Ultra Mid GTX, designed as a monumental giant-perspective mountain fantasy grounded in hyper-real realism. The shoe must be the absolute hero object, transformed
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16154_0.jpg" width="600" alt="Póster de fantasía montañosa cinematográfico de zapatilla Salomon - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075322266079183221)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16154&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 80: Land Rover Defender en carrera de barro en la selva
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un póster cinematográfico aéreo cenital de un Land Rover Defender corriendo a través del barro en una selva tropical.
-
-#### 📝 Prompt
-
-```
-Create an ultra-premium cinematic campaign image for the Land Rover Defender, designed as a same-series top-down aerial action poster with a stronger rainforest mud-sprint direction. The core image is a single Land Rover
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16155_0.jpg" width="600" alt="Land Rover Defender en carrera de barro en la selva - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16155_1.jpg" width="600" alt="Land Rover Defender en carrera de barro en la selva - Image 2">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075318334720184713)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16155&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 81: Guerrero zorro en secuencia de la hoja Kitsune
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Una instrucción para una imagen minimalista de un guerrero zorro contra un fondo blanco, enfatizando una acción limpia y sin desorden.
-
-#### 📝 Prompt
-
-```
-One fox warrior. A minimal white studio backdrop. Every slash reads clean because nothing in the frame is fighting for attention.
-```
-
-#### 📌 Detalles
-
-- **Autor:** [Nexlow](https://x.com/NexlowX)
-- **Fuente:** [Twitter Post](https://x.com/NexlowX/status/2075317064462373036)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16156&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 82: Toyota FJ Cruiser en tormenta del desierto
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Una imagen clave cinematográfica de un Toyota FJ Cruiser cargando a través de una tormenta desértica hostil.
-
-#### 📝 Prompt
-
-```
-Create an ultra-premium cinematic key visual for the Toyota FJ Cruiser in a hyper-realistic desert storm environment. The concept is an epic survival scene: the FJ Cruiser is charging through a hostile desert while a
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16157_0.jpg" width="600" alt="Toyota FJ Cruiser en tormenta del desierto - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16157_1.jpg" width="600" alt="Toyota FJ Cruiser en tormenta del desierto - Image 2">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075310936076812614)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16157&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 83: Póster de personaje de nivel museo de la Bruja Escarlata
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Una instrucción para generar un póster de personaje premium de la Bruja Escarlata con energía caótica carmesí y partículas místicas.
-
-#### 📝 Prompt
-
-```
-Create an ultra-premium flagship character poster for Scarlet Witch, designed as a museum-grade portrait fused with crimson chaos-energy fission, ink-wash dissolution, and ultra-fine mystical particles.
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16158_0.jpg" width="600" alt="Póster de personaje de nivel museo de la Bruja Escarlata - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16158_1.jpg" width="600" alt="Póster de personaje de nivel museo de la Bruja Escarlata - Image 2">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075288831717421418)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16158&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 84: Póster Botánico Minimalista para Vino
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un prompt para crear un póster botánico minimalista de ultra lujo para un vino tinto español, donde la silueta de la botella se sugiere mediante ramas.
-
-#### 📝 Prompt
-
-```
-Create an ultra-premium minimalist botanical poster for Oran Spanish Fruity Red Wine, designed as a refined collector-level still life where the silhouette of a wine bottle is delicately suggested by restrained branches
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16159_0.jpg" width="600" alt="Póster Botánico Minimalista para Vino - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075276997782393333)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16159&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 85: Fotografía de Alta Velocidad de Salpicadura de Camarón Crujiente
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un prompt para crear un póster de comida de lujo minimalista que presenta camarón crujiente con el movimiento explosivo de la salsa.
-
-#### 📝 Prompt
-
-```
-Create an ultra-premium high-speed splash photography + white-background ultra-luxury minimalist food poster centered on the perfect relationship between crispy shrimp and explosive sauce motion.
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16160_0.jpg" width="600" alt="Fotografía de Alta Velocidad de Salpicadura de Camarón Crujiente - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16160_1.jpg" width="600" alt="Fotografía de Alta Velocidad de Salpicadura de Camarón Crujiente - Image 2">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075270569961148536)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16160&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 86: Póster Gourmet de Explosión de Pasta Escultórica
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un prompt para crear un póster premium de un tenedor levantando pasta en una composición suspendida y explosiva.
-
-#### 📝 Prompt
-
-```
-Create an ultra-premium gourmet poster focused on the microsecond when a fork lifts pasta upward and the ingredients burst into a suspended floating composition, transforming a simple dish into a sculptural food explosion.
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16161_0.jpg" width="600" alt="Póster Gourmet de Explosión de Pasta Escultórica - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075266659422715961)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16161&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 87: Tentáculos de Calamar Crujientes Erupcionando del Empaque
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un prompt para crear un póster comercial de comida minimalista y dramático que presenta tentáculos de calamar crujientes erupcionando violentamente del empaque.
-
-#### 📝 Prompt
-
-```
-Create an ultra-premium commercial food poster centered on the theme of crispy squid tentacles violently bursting out of the packaging, designed as a dramatic minimalist hero image with explosive visual structure and extremely
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16162_0.jpg" width="600" alt="Tentáculos de Calamar Crujientes Erupcionando del Empaque - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075266279309537325)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16162&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 88: Mujer Japonesa en Sesión de Fotos de Estudio de Moda
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un prompt para una sesión de fotos de estudio de moda de alta gama que presenta a una joven mujer japonesa en un entorno arquitectónico contemporáneo.
-
-#### 📝 Prompt
-
-```
-A stunning young Japanese woman in a high-end fashion studio photoshoot, standing gracefully in a contemporary architectural studio designed with large curved concrete walls, textured charcoal surfaces, and soft geometric
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16163_0.jpg" width="600" alt="Mujer Japonesa en Sesión de Fotos de Estudio de Moda - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16163_1.jpg" width="600" alt="Mujer Japonesa en Sesión de Fotos de Estudio de Moda - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16163_2.jpg" width="600" alt="Mujer Japonesa en Sesión de Fotos de Estudio de Moda - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16163_3.jpg" width="600" alt="Mujer Japonesa en Sesión de Fotos de Estudio de Moda - Image 4">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Johnn](https://x.com/john_my07)
-- **Fuente:** [Twitter Post](https://x.com/john_my07/status/2075263017210593454)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16163&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 89: Retrato Onírico de una Mujer en la Hora Dorada
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un prompt para generar un retrato de primer plano de una mujer joven al aire libre durante la hora dorada bajo un cielo azul cobalto.
-
-#### 📝 Prompt
-
-```
-A dreamy, ultra-aesthetic close-up portrait of a beautiful young woman outdoors beneath a vivid cobalt-blue sky during golden hour.
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16164_0.jpg" width="600" alt="Retrato Onírico de una Mujer en la Hora Dorada - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Isabel](https://x.com/IsabelJaenGarc1)
-- **Fuente:** [Twitter Post](https://x.com/IsabelJaenGarc1/status/2075262541870309862)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16164&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 90: Corredor Callejero Cyberpunk en Callejón de Neón
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un prompt para generar una imagen de un corredor cyberpunk y su aeromoto en un callejón urbano lluvioso e iluminado con neones.
-
-#### 📝 Prompt
-
-```
-A lone cyberpunk street racer standing beside a sleek black hoverbike in a rain-soaked megacity alley, surrounded by towering holographic billboards, glowing kanji signs, tangled cables, and steam vents. Wet asphalt mirrors
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16165_0.jpg" width="600" alt="Corredor Callejero Cyberpunk en Callejón de Neón - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [LANDCÄSTER](https://x.com/LANDCASTER_92)
-- **Fuente:** [Twitter Post](https://x.com/LANDCASTER_92/status/2075261216751005805)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16165&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 91: Prompt para Póster de Moda de Nike Air Force 1
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un prompt para crear un póster de moda estilizado, desde un ángulo bajo, para las zapatillas Nike Air Force 1.
-
-#### 📝 Prompt
-
-```
-Create an ultra-premium same-series colorful collaboration fashion poster for Nike Air Force 1, using the action logic and body perspective of the reference image as the structural base. The image should be a highly stylized extreme low-angle
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16166_0.jpg" width="600" alt="Prompt para Póster de Moda de Nike Air Force 1 - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075260627304775879)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16166&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 92: Póster de Arte de Moda para Nike Air Force 1
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un prompt para crear un póster de arte-modad audaz y orientado a las tendencias, que presenta la zapatilla Nike Air Force 1 desde una perspectiva de ángulo extremadamente bajo.
-
-#### 📝 Prompt
-
-```
-Create an ultra-premium trend-driven colorful collaboration poster for Nike Air Force 1, designed as a bold fashion-art campaign where the sneaker becomes the absolute hero through an extreme low-angle, strong-perspective, near-lens composition.
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16167_0.jpg" width="600" alt="Póster de Arte de Moda para Nike Air Force 1 - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075258479921774815)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16167&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 93: Retrato Editorial de Moda Realista de Mujer Asiática Oriental
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un prompt para crear un retrato de moda realista de cuerpo completo de una mujer asiática oriental en un entorno de estudio.
-
-#### 📝 Prompt
-
-```
-Create a realistic full-body studio fashion editorial portrait of an adult East Asian woman standing against a clean pale gray wall and gray studio floor. She is positioned slightly right of center, facing the camera with a poised, calm
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16168_0.jpg" width="600" alt="Retrato Editorial de Moda Realista de Mujer Asiática Oriental - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16168_1.jpg" width="600" alt="Retrato Editorial de Moda Realista de Mujer Asiática Oriental - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16168_2.jpg" width="600" alt="Retrato Editorial de Moda Realista de Mujer Asiática Oriental - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16168_3.jpg" width="600" alt="Retrato Editorial de Moda Realista de Mujer Asiática Oriental - Image 4">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [ToroJushiAi](https://x.com/ToroJushiAi)
-- **Fuente:** [Twitter Post](https://x.com/ToroJushiAi/status/2075251771035828510)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16168&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 94: Toma de Acción de Zapato Salomon desde un Ángulo Ultra Bajo
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un prompt para crear un póster comercial agresivo, desde un ángulo bajo, de un zapato Salomon cargando hacia la cámara.
-
-#### 📝 Prompt
-
-```
-Create an ultra-premium commercial poster for Salomon X Ultra Mid GTX, redesigned as an ultra-low-angle, outsole-charging-directly-at-the-camera flagship action shot. The shoe must feel more aggressive, more invasive, and more explosive
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16169_0.jpg" width="600" alt="Toma de Acción de Zapato Salomon desde un Ángulo Ultra Bajo - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16169_1.jpg" width="600" alt="Toma de Acción de Zapato Salomon desde un Ángulo Ultra Bajo - Image 2">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075250070744862730)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16169&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 95: Retrato Editorial de Superestrella de Fútbol en la Hora Dorada
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un retrato editorial ultra cinematográfico de una superestrella de fútbol mundialmente famosa, solo en una calle de ciudad moderna durante la hora dorada.
-
-#### 📝 Prompt
-
-```
-Ultra-cinematic editorial portrait of a world-famous football superstar standing alone on a quiet modern city street during golden hour, wearing a premium black wool overcoat over a black turtleneck, luxury minimalist fashion, clean haircut
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16170_0.jpg" width="600" alt="Retrato Editorial de Superestrella de Fútbol en la Hora Dorada - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16170_1.jpg" width="600" alt="Retrato Editorial de Superestrella de Fútbol en la Hora Dorada - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16170_2.jpg" width="600" alt="Retrato Editorial de Superestrella de Fútbol en la Hora Dorada - Image 3">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Taaruk](https://x.com/Taaruk_)
-- **Fuente:** [Twitter Post](https://x.com/Taaruk_/status/2075249252339687695)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16170&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 96: Cabello Rubio Miel en Media Cola Alta
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un prompt que describe cabello suave rubio miel con matices vainilla, peinado en una media cola alta sedosa con brillo reflectante.
-
-#### 📝 Prompt
-
-```
-Soft honey-blonde hair with pale vanilla undertones, styled in a high half-ponytail that cascades down her back in silky sheets. The texture is glass-smooth with subtle reflective shine. A few feather-light strands float around her cheeks
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16171_0.jpg" width="600" alt="Cabello Rubio Miel en Media Cola Alta - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Soaima](https://x.com/soaima70480)
-- **Fuente:** [Twitter Post](https://x.com/soaima70480/status/2075246795056349186)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16171&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 97: Mujer India en Sari en Centro Comercial de Lujo
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Una imagen ultra realista de una joven mujer india de piel clara con un sari azul cielo perlado, joyas y mehndi, ambientada en un centro comercial de lujo con luces de bokeh suaves.
-
-#### 📝 Prompt
-
-```
-Fair Beautiful fair-skinned young Indian woman in a sky-blue pearl saree, matching blouse, elegant handbag, mehndi hands, soft curls, diamond jewelry, graceful side glance, Ultra-realistic, luxury shopping mall background, soft bokeh lights
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16172_0.jpg" width="600" alt="Mujer India en Sari en Centro Comercial de Lujo - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Talia](https://x.com/TaliaAariz)
-- **Fuente:** [Twitter Post](https://x.com/TaliaAariz/status/2075241375918883250)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16172&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 98: Póster para Coleccionista del Búho Blanco de Patek Philippe
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un prompt para generar un póster de museo ultra premium en negro y verde para un reloj Patek Philippe, fusionando atmósferas de exposición de horología e historia natural.
-
-#### 📝 Prompt
-
-```
-Create an ultra-premium black-green museum-class classical collector poster for Patek Philippe Ref.5738 “White Owl”, combining the atmosphere of a rare horology exhibition, a natural-history collector
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16173_0.jpg" width="600" alt="Póster para Coleccionista del Búho Blanco de Patek Philippe - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16173_1.jpg" width="600" alt="Póster para Coleccionista del Búho Blanco de Patek Philippe - Image 2">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075237539607388387)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16173&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 99: Fotografía de Producto de Cuidado de la Piel Azul de Lujo
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un prompt para una imagen minimalista y monocromática en azul de un frasco de cuidado de la piel de lujo sobre un pedestal con flores blancas suaves.
-
-#### 📝 Prompt
-
-```
-Luxury skincare product photography, pastel blue monochrome aesthetic, single baby-blue pump bottle standing on a round pedestal, soft white flowers beside bottle, clean gradient blue
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16174_0.jpg" width="600" alt="Fotografía de Producto de Cuidado de la Piel Azul de Lujo - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16174_1.jpg" width="600" alt="Fotografía de Producto de Cuidado de la Piel Azul de Lujo - Image 2">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Oops X](https://x.com/Oops007_X)
-- **Fuente:** [Twitter Post](https://x.com/Oops007_X/status/2075235923210715457)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16174&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 100: Retrato Vectorial Plano en Interior Aéreo
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Una ilustración de póster en vector plano de una mujer con vestido blanco, posando en un interior brillante con ventanas abstractas.
-
-#### 📝 Prompt
-
-```
-Playful flat-vector poster illustration of the reference woman in a graceful front-facing portrait pose, wearing a delicate white puff-sleeve dress and minimalist jewelry, set in a bright airy interior with soft abstract window shapes
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16175_0.jpg" width="600" alt="Retrato Vectorial Plano en Interior Aéreo - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Aqsa](https://x.com/Aqsahere_)
-- **Fuente:** [Twitter Post](https://x.com/Aqsahere_/status/2075232967232745877)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16175&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 101: Retrato en la Playa a la Hora Dorada
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un retrato fotorrealista ambientado en una playa durante la hora dorada.
-
-#### 📝 Prompt
-
-```
-photorealistic golden hour beach portrait
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16176_0.jpg" width="600" alt="Retrato en la Playa a la Hora Dorada - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16176_1.jpg" width="600" alt="Retrato en la Playa a la Hora Dorada - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16176_2.jpg" width="600" alt="Retrato en la Playa a la Hora Dorada - Image 3">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [AiVideoFree | AI Video Generator](https://x.com/AiVideoFreecom)
-- **Fuente:** [Twitter Post](https://x.com/AiVideoFreecom/status/2075229684229644727)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16176&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 102: Póster Premium de Explosión del Rolex Daytona
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un prompt para crear un póster comercial ultra-premium para un reloj Rolex Daytona con una explosión de laboratorio de alta velocidad agresiva y envuelta en polvo.
-
-#### 📝 Prompt
-
-```
-Create an ultra-premium commercial poster for Rolex Daytona, pushing the visual concept toward a more aggressive dust-wrapped high-speed laboratory explosion, while keeping the watch dial extremely clear, crisp, and premium.
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16177_0.jpg" width="600" alt="Póster Premium de Explosión del Rolex Daytona - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075229283736572035)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16177&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 103: Retrato de Moda de Lujo de una Mujer Negra Elegante
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un retrato ultra-realista de una mujer negra serena con piel de ébano impecable, posada simétricamente con los ojos cerrados.
-
-#### 📝 Prompt
-
-```
-Ultra-realistic luxury fashion portrait of an elegant Black woman with flawless deep matte ebony skin, posed symmetrically facing directly toward the camera with her eyes gently closed, conveying serenity, confidence, and timeless beauty.
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16178_0.jpg" width="600" alt="Retrato de Moda de Lujo de una Mujer Negra Elegante - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Snow](https://x.com/iamrealsnow)
-- **Fuente:** [Twitter Post](https://x.com/iamrealsnow/status/2075228788334747658)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16178&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 104: Retrato Editorial de Moda Masculina en Blanco y Negro
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un prompt para un retrato de moda masculina fotorrealista en blanco y negro que utiliza una imagen de referencia específica para el encuadre y recorte.
-
-#### 📝 Prompt
-
-```
-Photorealistic, hyperrealistic black-and-white men’s fashion editorial portrait using the uploaded dramatic B&W side portrait as the exact, non-negotiable reference for: vertical framing, medium close-up crop (upper torso to slightly above
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16179_0.jpg" width="600" alt="Retrato Editorial de Moda Masculina en Blanco y Negro - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16179_1.jpg" width="600" alt="Retrato Editorial de Moda Masculina en Blanco y Negro - Image 2">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Simply Ray](https://x.com/kingofdairyque)
-- **Fuente:** [Twitter Post](https://x.com/kingofdairyque/status/2075226498416431473)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16179&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 105: Póster de Estallido por Presión en Laboratorio del Rolex Submariner
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un prompt para generar un póster comercial de estilo laboratorio de alta velocidad para un reloj Rolex Submariner durante un estallido por presión submarina.
-
-#### 📝 Prompt
-
-```
-Create an ultra-premium high-speed laboratory-style commercial poster for Rolex Submariner, photographed as if in a world-class liquid research studio at the exact microsecond of a violent underwater pressure burst.
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16180_0.jpg" width="600" alt="Póster de Estallido por Presión en Laboratorio del Rolex Submariner - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16180_1.jpg" width="600" alt="Póster de Estallido por Presión en Laboratorio del Rolex Submariner - Image 2">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075224644098109861)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16180&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 106: Retrato de un Sadhu Indio Anciano
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un retrato hiperdetallado de un hombre Sadhu indio anciano con texturas de piel realistas, poros e imperfecciones.
-
-#### 📝 Prompt
-
-```
-Portrait of an elderly Indian Sadhu Man. Real human detailed natural looking skin and textures, visible pores, freckles, fine lines, small blemishes, subtle acne and pimple marks, scars, pore level detail, skin grain, real skin
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16181_0.jpg" width="600" alt="Retrato de un Sadhu Indio Anciano - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16181_1.jpg" width="600" alt="Retrato de un Sadhu Indio Anciano - Image 2">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Wandering Corner](https://x.com/WanderingC76)
-- **Fuente:** [Twitter Post](https://x.com/WanderingC76/status/2075224142459121719)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16181&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 107: Obra Maestra Editorial de Viajes Cinematográfica
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Una imagen de arte fino de grado museístico, hiperfotorrealista, estilizada como un editorial de viajes cinematográfico para una campaña de lujo.
-
-#### 📝 Prompt
-
-```
-ULTRA-PREMIUM MASTERPIECE CINEMATIC TRAVEL EDITORIAL | National Geographic × Vogue Arabia × Louis Vuitton Campaign × Leica × Hasselblad X2D | Museum-Grade Fine Art | Hyper-Photorealistic | 16K
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16182_0.jpg" width="600" alt="Obra Maestra Editorial de Viajes Cinematográfica - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Noah | AI](https://x.com/Noahsw695)
-- **Fuente:** [Twitter Post](https://x.com/Noahsw695/status/2075219329797570738)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16182&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 108: Retrato Onírico de una Mujer a la Hora Dorada
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un prompt para generar un retrato de primer plano de una mujer con piel clara y ojos gris-azules bajo un cielo cobalto durante la hora dorada.
-
-#### 📝 Prompt
-
-```
-A dreamy, ultra-aesthetic close-up portrait of a beautiful young woman outdoors beneath a vivid cobalt-blue sky during golden hour. She has soft fair skin with a natural radiant glow, expressive light gray-blue eyes, thick
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16183_0.jpg" width="600" alt="Retrato Onírico de una Mujer a la Hora Dorada - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16183_1.jpg" width="600" alt="Retrato Onírico de una Mujer a la Hora Dorada - Image 2">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Jahan Zaib](https://x.com/jzaib4269)
-- **Fuente:** [Twitter Post](https://x.com/jzaib4269/status/2075218166486118402)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16183&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 109: Póster Pastel Francés del Té Lipton
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un póster publicitario para el Té Negro Lipton en estilo de libro infantil pastel francés.
-
-#### 📝 Prompt
-
-```
-Create an ultra-premium advertising poster for Lipton Black Tea Beverages in a French pastel children’s picture-book style, using a layout inspired by a classic commercial print poster: a large illustrated
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16184_0.jpg" width="600" alt="Póster Pastel Francés del Té Lipton - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16184_1.jpg" width="600" alt="Póster Pastel Francés del Té Lipton - Image 2">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075213371453190506)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16184&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 110: Celebridad Corriendo con Salpicaduras de Café
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un compuesto digital humorístico y realista de una celebridad adulta a tamaño real corriendo enérgicamente mientras sostiene una taza de café para llevar con café salpicando.
-
-#### 📝 Prompt
-
-```
-Create a humorous, high-quality, realistic digital composite featuring a full-size adult celebrity running energetically while holding a takeaway coffee cup with coffee splashing out. A miniature
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16185_0.jpg" width="600" alt="Celebridad Corriendo con Salpicaduras de Café - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [lovimg_com](https://x.com/lovimg_com)
-- **Fuente:** [Twitter Post](https://x.com/lovimg_com/status/2075212819096645704)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16185&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 111: Interior de Fusión de Lámpara de Mesita Art Nouveau
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un prompt para generar una fotografía de diseño de interior profesional de una fusión orgánica Art Nouveau de mesita de noche de madera y lámpara de pie.
-
-#### 📝 Prompt
-
-```
-Core Subject: A professional architectural-digest interior design photograph of an organic, single-structure Art Nouveau multi-tiered wooden nightstand-floor lamp fusion, as seen in 2152.jpg.
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16186_0.jpg" width="600" alt="Interior de Fusión de Lámpara de Mesita Art Nouveau - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [lovimg_com](https://x.com/lovimg_com)
-- **Fuente:** [Twitter Post](https://x.com/lovimg_com/status/2075212605480730693)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16186&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 112: Retrato ultra-realista de una mujer en terciopelo negro
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un prompt para un retrato ultra-realista de una mujer con el pelo recogido suelto en un vestido de terciopelo negro bajo un foco de luz tras bambalinas.
-
-#### 📝 Prompt
-
-```
-Ultra-realistic portrait of a woman (from uploaded image), hair pinned up loosely with a few strands falling around her neck, wearing a richly textured black velvet gown. A single backstage spotlight bursts
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16187_0.jpg" width="600" alt="Retrato ultra-realista de una mujer en terciopelo negro - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [lovimg_com](https://x.com/lovimg_com)
-- **Fuente:** [Twitter Post](https://x.com/lovimg_com/status/2075212482872738109)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16187&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 113: Mujer con Cabello Húmedo en Lluvia de Neón
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un retrato ultra-realista de una mujer con cabello húmedo en un vestido de seda bajo un abrigo empapado por la lluvia con reflejos de neón.
-
-#### 📝 Prompt
-
-```
-Ultra-realistic portrait of a woman (from uploaded image), damp hair loosely framing her face, wearing a dark silk dress under a translucent rain-soaked coat. Neon reflections in pink and cyan flicker
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16188_0.jpg" width="600" alt="Mujer con Cabello Húmedo en Lluvia de Neón - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [lovimg_com](https://x.com/lovimg_com)
-- **Fuente:** [Twitter Post](https://x.com/lovimg_com/status/2075212358813688275)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16188&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 114: Retrato de un niño pequeño en un parque forestal lluvioso
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un retrato cinematográfico y ultra realista de un niño pequeño jugando en un bosque lluvioso durante la hora azul.
-
-#### 📝 Prompt
-
-```
-An ultra-realistic, cinematic portrait of an adorable 2-year-old toddler with chubby cheeks, expressive blue eyes, and neatly combed dark brown hair, standing and playing in a rainy forest park during the blue hour.
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16189_0.jpg" width="600" alt="Retrato de un niño pequeño en un parque forestal lluvioso - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16189_1.jpg" width="600" alt="Retrato de un niño pequeño en un parque forestal lluvioso - Image 2">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
-- **Fuente:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2075211428727063026)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16189&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 115: Póster de lujo sagrado de Nestle Milk
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un póster ultra premium que presenta a una joven madura del este de Asia fusionada con leche fluida, ascendiendo en vuelo.
-
-#### 📝 Prompt
-
-```
-Create an ultra-premium pure white sacred luxury poster for Nestle Milk, centered on the theme of a mature East Asian girl ascending in flight and seamlessly fused with flowing milk, as if she is being born from light, purity
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16190_0.jpg" width="600" alt="Póster de lujo sagrado de Nestle Milk - Image 1">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Fuente:** [Twitter Post](https://x.com/ou_zhen599/status/2075206557449744726)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16190&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 116: Paquete de pegatinas de dibujos animados 3D al estilo Pixar
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Una indicación para generar un paquete de pegatinas de dibujos animados 3D de alta calidad que preserve el parecido de una persona en un estilo lindo al estilo Pixar.
-
-#### 📝 Prompt
-
-```
-A high-quality 3D cartoon sticker pack of the person in the reference image, preserving their exact facial features, skin tone, hair style, hair color, and overall likeness as shown in the reference photo, rendered in a cute Pixar-style 3D cartoon
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16191_0.jpg" width="600" alt="Paquete de pegatinas de dibujos animados 3D al estilo Pixar - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16191_1.jpg" width="600" alt="Paquete de pegatinas de dibujos animados 3D al estilo Pixar - Image 2">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [H A J R A](https://x.com/codewithhajra)
-- **Fuente:** [Twitter Post](https://x.com/codewithhajra/status/2075204811931222474)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16191&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 117: Paisaje de lago alpino y arroyo forestal
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Un paisaje cinematográfico fotorrealista de un tranquilo lago alpino que se encuentra con un arroyo forestal bajo un cielo soleado de verano.
-
-#### 📝 Prompt
-
-```
-An ultra-realistic, photorealistic, cinematic landscape photograph capturing a confluence of a tranquil alpine lake and a winding forest stream, set under a brilliant, sunlit summer sky with puffy white clouds. The foreground is a rich, dense
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16192_0.jpg" width="600" alt="Paisaje de lago alpino y arroyo forestal - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16192_1.jpg" width="600" alt="Paisaje de lago alpino y arroyo forestal - Image 2">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [My NFT ART](https://x.com/MyNft_Art)
-- **Fuente:** [Twitter Post](https://x.com/MyNft_Art/status/2075201271481430473)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16192&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 118: Retrato editorial de Vogue de una mujer japonesa
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Una indicación para un retrato cinematográfico en blanco y negro al estilo Vogue de una mujer japonesa en un perfil de tres cuartos.
-
-#### 📝 Prompt
-
-```
-Ultra-realistic, cinematic, black-and-white Vogue editorial portrait of a beautiful Japanese woman. Three-quarter profile, shoulders turned away from camera, head gently tilted upward and looking off-frame with a calm, dreamy
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16193_0.jpg" width="600" alt="Retrato editorial de Vogue de una mujer japonesa - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16193_1.jpg" width="600" alt="Retrato editorial de Vogue de una mujer japonesa - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16193_2.jpg" width="600" alt="Retrato editorial de Vogue de una mujer japonesa - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16193_3.jpg" width="600" alt="Retrato editorial de Vogue de una mujer japonesa - Image 4">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Haybrook](https://x.com/BrookHayppuo)
-- **Fuente:** [Twitter Post](https://x.com/BrookHayppuo/status/2075192241602363537)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16193&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 119: Hoja de diseño de personaje de streetwear para creador masculino
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Una hoja de diseño de personaje de cuerpo completo con vista de giro para un creador masculino con streetwear de vanguardia y una chaqueta techwear.
-
-#### 📝 Prompt
-
-```
-Character design sheet, full body turnaround, male creator, striking avant-garde streetwear. Wearing an oversized matte-black asymmetrical techwear jacket with subtle neon green piping, dark charcoal
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16194_0.jpg" width="600" alt="Hoja de diseño de personaje de streetwear para creador masculino - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16194_1.jpg" width="600" alt="Hoja de diseño de personaje de streetwear para creador masculino - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16194_2.jpg" width="600" alt="Hoja de diseño de personaje de streetwear para creador masculino - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16194_3.jpg" width="600" alt="Hoja de diseño de personaje de streetwear para creador masculino - Image 4">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [C G B E A S T 💎](https://x.com/Boluwatifeolad7)
-- **Fuente:** [Twitter Post](https://x.com/Boluwatifeolad7/status/2075191098184442310)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16194&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 120: Retrato de cuerpo completo con vestido blanco
-
-![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
-
-#### 📖 Descripción
-
-Una indicación para un retrato de cuerpo completo al estilo DSLR de una mujer joven con rasgos faciales originales, vistiendo un vestido blanco fluido sin mangas con mangas abullonadas y cabello oscuro ondulado largo.
-
-#### 📝 Prompt
-
-```
-Create this girl with her original face features and dslr photograph a full-body portrait image with a 9:16 aspect ratio, featuring a young woman in an identical flowing white off-the-shoulder dress with puffed sleeves. Her long, dark, wavy hair should flow
-```
-
-#### 🖼️ Imágenes generadas
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16195_0.jpg" width="600" alt="Retrato de cuerpo completo con vestido blanco - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16195_1.jpg" width="600" alt="Retrato de cuerpo completo con vestido blanco - Image 2">
-</div>
-
-#### 📌 Detalles
-
-- **Autor:** [Hania Ai](https://x.com/HaniaAi12)
-- **Fuente:** [Twitter Post](https://x.com/HaniaAi12/status/2075188478644814095)
-- **Publicado:** 9 de julio de 2026
-- **Idiomas:** ES-ES
-
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=16195&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
 ## 📚 Más prompts disponibles
 
 <div align="center">
 
-### 🎯 2572 prompts más no mostrados aquí
+### 🎯 2645 prompts más no mostrados aquí
 
 Debido al limite de longitud de contenido de GitHub, este README solo muestra los primeros 120 prompts regulares.
 
@@ -4784,6 +4806,6 @@ Licenciado bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[📝 Enviar un prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Dar estrella a este repositorio](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Este README se genera automáticamente. Última actualización: 2026-07-11T04:41:22.684Z</sub>
+<sub>🤖 Este README se genera automáticamente. Última actualización: 2026-07-12T04:48:52.640Z</sub>
 
 </div>

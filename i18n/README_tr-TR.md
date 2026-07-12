@@ -5,7 +5,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-gpt-image-2-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](docs/CONTRIBUTING.md)
-[![Prompts](https://img.shields.io/badge/prompts-2600%2B-blue.svg)](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-2700%2B-blue.svg)](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
 
 > 🎨 OpenAI'nin GPT Image 2'si için yaratıcı istemler koleksiyonu — with **real previews generated via Atlas Cloud**.
 
@@ -148,9 +148,9 @@ Raycast'te kullanıldığında, hızlı yinelemeler için argümanları dinamik 
 
 | Metrik | Sayı |
 |--------|-------|
-| 📝 Toplam İstem | **2698** |
+| 📝 Toplam İstem | **2771** |
 | ⭐ Öne Çıkan | **6** |
-| 🔄 Son Güncelleme | **11 Temmuz 2026 Cumartesi 04:41:23 UTC** |
+| 🔄 Son Güncelleme | **12 Temmuz 2026 Pazar 04:48:53 UTC** |
 
 </div>
 
@@ -372,7 +372,2693 @@ Aynı Çince ifadenin beş ünlü kaligrafi stilinde işlendiği dikey bir refer
 
 > 📝 Yayın tarihine göre sıralandı (en yeni önce)
 
-### No. 1: Fotoğraftan El Yapımı Premium Koleksiyonluk Bebek
+### No. 1: Koreli Kadın ile Sessiz Lüks Dergi Kapağı
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Bottega Veneta kıyafeti içinde zarif bir Koreli kadının yer aldığı, son derece gerçekçi bir dergi kapağı.
+
+#### 📝 İstem
+
+```
+Ultra-realistic quiet luxury brand magazine cover featuring a refined Korean woman in a head-to-toe Bottega Veneta look — a clay-toned oversized woven leather jacket over a chocolate brown silk blouse — cradling the iconic Bottega Veneta
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16272_0.jpg" width="600" alt="Koreli Kadın ile Sessiz Lüks Dergi Kapağı - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Zephyra Leigh](https://x.com/ZephyraLeigh)
+- **Kaynak:** [Twitter Post](https://x.com/ZephyraLeigh/status/2076139293249302628)
+- **Yayınlandı:** 12 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16272&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 2: Mimari Moda Stüdyosunda Japon Kadın
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Çağdaş bir mimari stüdyoda Japon bir kadının yer aldığı, yüksek kaliteli bir moda fotoğraf çekimi için talimat.
+
+#### 📝 İstem
+
+```
+A stunning young Japanese woman in a high-end fashion studio photoshoot, standing gracefully in a contemporary architectural studio designed with large curved concrete walls, textured charcoal surfaces, and soft geometric shadows.
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16273_0.jpg" width="600" alt="Mimari Moda Stüdyosunda Japon Kadın - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16273_1.jpg" width="600" alt="Mimari Moda Stüdyosunda Japon Kadın - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Kashberg](https://x.com/Kashberg_0)
+- **Kaynak:** [Twitter Post](https://x.com/Kashberg_0/status/2076138056378458388)
+- **Yayınlandı:** 12 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16273&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 3: Retro Japon Anime Shoujo İllüstrasyonu
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Geç 80'ler/erken 90'lar shoujo tarzında bir kadının detaylı, retro Japon anime illüstrasyonunu oluşturmak için talimat.
+
+#### 📝 İstem
+
+```
+Create an ultra-detailed retro Japanese anime illustration inspired by authentic late-1980s and early-1990s shoujo cel animation. Depict a beautiful young woman with porcelain skin, striking crystal-blue eyes, long flowing raven-black hair
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16274_0.jpg" width="600" alt="Retro Japon Anime Shoujo İllüstrasyonu - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Virena](https://x.com/vireonixx)
+- **Kaynak:** [Twitter Post](https://x.com/vireonixx/status/2076125026273972480)
+- **Yayınlandı:** 12 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16274&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 4: Detaylı Yarı-Gerçekçi Kurşun Kalem Portresi
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Kurşun kalem ve pastel dokularla, oldukça detaylı, yarı-gerçekçi bir portre oluşturmak için talimat.
+
+#### 📝 İstem
+
+```
+Masterpiece, best quality, ultra-detailed, highly detailed digital illustration, realistic pencil painting, soft pastel illustration, elegant semi-realistic portrait, fine graphite and colored pencil texture, delicate cross-hatching, smooth blended
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16275_0.jpg" width="600" alt="Detaylı Yarı-Gerçekçi Kurşun Kalem Portresi - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16275_1.jpg" width="600" alt="Detaylı Yarı-Gerçekçi Kurşun Kalem Portresi - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16275_2.jpg" width="600" alt="Detaylı Yarı-Gerçekçi Kurşun Kalem Portresi - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16275_3.jpg" width="600" alt="Detaylı Yarı-Gerçekçi Kurşun Kalem Portresi - Image 4">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Simply Ray](https://x.com/kingofdairyque)
+- **Kaynak:** [Twitter Post](https://x.com/kingofdairyque/status/2076114275043815468)
+- **Yayınlandı:** 12 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16275&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 5: Ekranı Bölünmüş Yakın Çekim Yüz Karşılaştırması
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Genç bir kadının yüzünün aşırı yakın çekimde önce ve sonra karşılaştırmasını gösteren, ekranı bölünmüş bir görsel.
+
+#### 📝 İstem
+
+```
+Extreme close-up split-screen comparison image of a young woman's face, cropped tightly on the eye, brow, cheek, and nose area, labeled "Before" on the left panel and "After" on the right panel.
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16276_0.jpg" width="600" alt="Ekranı Bölünmüş Yakın Çekim Yüz Karşılaştırması - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Hania Ai](https://x.com/HaniaAi12)
+- **Kaynak:** [Twitter Post](https://x.com/HaniaAi12/status/2076105598517809506)
+- **Yayınlandı:** 12 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16276&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 6: Sahada Arjantin forması giyen futbolcu
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+İkonik Arjantin 10 numaralı formasını giyen, tutkulu bir futbolcunun sahada her şeyini verdiğini betimleyen talimat.
+
+#### 📝 İstem
+
+```
+Speed meets passion in every step Wearing the iconic Argentina No.10 jersey and giving everything on the pitch The dream never stops.
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16277_0.jpg" width="600" alt="Sahada Arjantin forması giyen futbolcu - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Fatima Batool✨](https://x.com/Fati_092)
+- **Kaynak:** [Twitter Post](https://x.com/Fati_092/status/2076094688415912035)
+- **Yayınlandı:** 12 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16277&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 7: Yüksek Moda Karakter Konsept Sanatı Sayfası
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Yüksek kontrastlı dijital anime tarzında, modern bir karakter konsept sayfası oluşturmak için talimat.
+
+#### 📝 İstem
+
+```
+Create a premium, modern high-fashion CHARACTER CONCEPT ART SHEET in a 16:9 widescreen layout on a pure white background, following this exact structured composition and visual aesthetic:
+
+[STYLE]: high-contrast digital anime
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16278_0.jpg" width="600" alt="Yüksek Moda Karakter Konsept Sanatı Sayfası - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [PixieVerse](https://x.com/itsPixieVerse)
+- **Kaynak:** [Twitter Post](https://x.com/itsPixieVerse/status/2076082579070242959)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16278&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 8: Lüks Gül Parfüm Şişesi Sinematik Sahnesi
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Sis ve çiy ile süzülen lüks bir parfüm şişesinin foto-gerçekçi, sürreal bir görüntüsü için talimat.
+
+#### 📝 İstem
+
+```
+{
+  "style": "cinematic, editorial, luxury commercial, high-fashion, surreal, floating, photorealistic, ultra-realistic",
+  "subject": "A luxury glass perfume bottle labeled 'ROSE DAMASCENA' suspended in mid-air, with fine mist and dew on the glass. A single,"}
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16279_0.jpg" width="600" alt="Lüks Gül Parfüm Şişesi Sinematik Sahnesi - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [sada](https://x.com/sada_ai)
+- **Kaynak:** [Twitter Post](https://x.com/sada_ai/status/2076068191730807211)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16279&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 9: Moda İllüstrasyonu Tarzı Yeniden Oluşturma Talimatı
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Bir moda illüstrasyonunun tarzını, kompozisyonunu ve detaylarını yeniden oluşturmak için talimat veren bir prompt.
+
+#### 📝 İstem
+
+```
+Use the fashion illustration as the primary style reference. Recreate its composition, pose, framing, proportions, oversized couture outfit, color palette, lighting, brushwork, textures, painterly rendering, and background
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16280_0.jpg" width="600" alt="Moda İllüstrasyonu Tarzı Yeniden Oluşturma Talimatı - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Nina](https://x.com/ninaxmee)
+- **Kaynak:** [Twitter Post](https://x.com/ninaxmee/status/2076026985646825729)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16280&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 10: Mona Lisa Veuve Clicquot Sürreal Poster
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Sürreal bir müze-başyapıt sahnesinde Mona Lisa'nın yer aldığı, Veuve Clicquot için ultra-premium editoryal reklam posteri.
+
+#### 📝 İstem
+
+```
+Create an ultra-premium editorial advertising poster for Veuve Clicquot Ponsardin, designed as a museum-masterpiece surreal scene in which the Mona Lisa remains seated in her original classical pose inside her
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16281_0.jpg" width="600" alt="Mona Lisa Veuve Clicquot Sürreal Poster - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2076022697381998689)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16281&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 11: Veuve Clicquot Mona Lisa Sürreal Poster
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Müze-başyapıt sürreal bir sahnede Mona Lisa'nın yer aldığı, Veuve Clicquot için ultra-premium editoryal reklam posteri.
+
+#### 📝 İstem
+
+```
+Create an ultra-premium editorial advertising poster for Veuve Clicquot Ponsardin, designed as a museum-masterpiece surreal scene in which the Mona Lisa, still inside her
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16282_0.jpg" width="600" alt="Veuve Clicquot Mona Lisa Sürreal Poster - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16282_1.jpg" width="600" alt="Veuve Clicquot Mona Lisa Sürreal Poster - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2076017840768086327)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16282&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 12: Aristokrat kadınlı Veuve Clicquot editoryal posteri
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Bir şampanya şişesi açılırken, taç giyme töreni haysiyeti estetiğinde hiper-gerçekçi aristokrat bir kadının yer aldığı, Veuve Clicquot için ultra-premium editoryal reklam posteri.
+
+#### 📝 İstem
+
+```
+Create an ultra-premium editorial advertising poster for Veuve Clicquot Ponsardin in a coronation-dignity aesthetic, featuring a hyper-real aristocratic woman captured in a moment of poised royal composure just as a champagne bottle opens
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16283_0.jpg" width="600" alt="Aristokrat kadınlı Veuve Clicquot editoryal posteri - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2076008110859370653)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16283&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 13: Mavi Saatte Fantezi Göl Kenarı Taş Yolu
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Mavi saatte bir göl kenarı taş yolunun yer aldığı bir fantezi manzarası için dijital resim talimatı.
+
+#### 📝 İstem
+
+```
+Fantasy landscape digital painting of a lakeside stone path at blue hour, viewed in a vertical wide-to-medium scenic composition from a
+```
+
+#### 📌 Detaylar
+
+- **Yazar:** [Viki](https://x.com/churvikv)
+- **Kaynak:** [Twitter Post](https://x.com/churvikv/status/2076000695371567106)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16284&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 14: Ferrero Rocher Altın Yağmuru Reklam Posteri
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Altın parçacıkların Ferrero Rocher pralinlerinin üzerine düştüğü, hiper-gerçekçi lüks bir reklam posteri için talimat.
+
+#### 📝 İstem
+
+```
+Create an ultra-premium advertising poster for Ferrero Rocher Hazelnut Praline, designed as a hyper-real luxury confectionery campaign with a naturally falling vertical stream of fine golden particles descending from above onto
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16285_0.jpg" width="600" alt="Ferrero Rocher Altın Yağmuru Reklam Posteri - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075995438206091324)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16285&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 15: Japon Bir Kadının Vintage Polaroid Fotoğrafı
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Beyaz kenarlıklı, aşınma izleri taşıyan ve genç bir Japon kadını içeren vintage bir Polaroid fotoğraf oluşturmak için talimat.
+
+#### 📝 İstem
+
+```
+A vintage Polaroid instant photograph with a classic thick white border, slightly curled at the edges. The image has been handled roughly—a faint fingerprint visible on the glossy surface, a tiny scratch near the top. A young Japanese woman with
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16286_0.jpg" width="600" alt="Japon Bir Kadının Vintage Polaroid Fotoğrafı - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16286_1.jpg" width="600" alt="Japon Bir Kadının Vintage Polaroid Fotoğrafı - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Ciri](https://x.com/Ciri_ai)
+- **Kaynak:** [Twitter Post](https://x.com/Ciri_ai/status/2075991287623532942)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16286&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 16: Kinder Joy Koleksiyon Ürünü Reklamı
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Dev bir Kinder Joy yumurtasını konu alan, gerçekçi ve mizahi bir premium reklam oluşturmak için bir prompt.
+
+#### 📝 İstem
+
+```
+Create an ultra-realistic, hilarious, premium-quality "Kinder Joy Collector's Edition" advertisement featuring [Uploaded Character Reference]. A giant opened Kinder Joy egg sits inside a
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16287_0.jpg" width="600" alt="Kinder Joy Koleksiyon Ürünü Reklamı - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16287_1.jpg" width="600" alt="Kinder Joy Koleksiyon Ürünü Reklamı - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16287_2.jpg" width="600" alt="Kinder Joy Koleksiyon Ürünü Reklamı - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16287_3.jpg" width="600" alt="Kinder Joy Koleksiyon Ürünü Reklamı - Image 4">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Nexora](https://x.com/frametheory058)
+- **Kaynak:** [Twitter Post](https://x.com/frametheory058/status/2075990451145028070)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16287&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 17: Duman ve Yıldız Tozu Portre Serisi
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Duman, toz, yıldız ışığı ve sisle bütünleşen bir kadının sinematik portresi için bir prompt.
+
+#### 📝 İstem
+
+```
+Create an ultra-premium cinematic editorial portrait featuring a hyper-real woman whose face and body are seamlessly merging with delicate smoke, drifting micro-dust, soft starlight, and flowing translucent mist.
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16288_0.jpg" width="600" alt="Duman ve Yıldız Tozu Portre Serisi - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075989993361932417)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16288&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 18: Nippon Animation'dan ilham alan cel-shaded anime yeniden stilleme
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Bir görseli, 1980'ler-1990'lar Nippon Animation estetiğine sahip cel-shaded bir anime illüstrasyonuna dönüştürmek için bir prompt.
+
+#### 📝 İstem
+
+```
+Restyle this image into a cel-shaded anime-style illustration inspired by 1980s–1990s Nippon Animation, featuring bold clean outlines, warm muted color palette, strong contrast between light and shadow, soft gradient backgrounds with minimal
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16289_0.jpg" width="600" alt="Nippon Animation'dan ilham alan cel-shaded anime yeniden stilleme - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16289_1.jpg" width="600" alt="Nippon Animation'dan ilham alan cel-shaded anime yeniden stilleme - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16289_2.jpg" width="600" alt="Nippon Animation'dan ilham alan cel-shaded anime yeniden stilleme - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16289_3.jpg" width="600" alt="Nippon Animation'dan ilham alan cel-shaded anime yeniden stilleme - Image 4">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Saul Goodman](https://x.com/Goodmanprotocol)
+- **Kaynak:** [Twitter Post](https://x.com/Goodmanprotocol/status/2075986406913331541)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16289&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 19: Karanlık Fantezi Fıstık Ezmesi Reklam Kampanyası
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Fıstık ezmesi için sinematik, ultra gerçekçi bir karanlık fantezi reklamı oluşturmak için bir prompt.
+
+#### 📝 İstem
+
+```
+Create an ultra-premium cinematic advertising artwork for Pic’s Peanut Butter, built as a monumental dark fantasy food campaign with extreme realism and overwhelming visual impact. The composition must feel like a
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16290_0.jpg" width="600" alt="Karanlık Fantezi Fıstık Ezmesi Reklam Kampanyası - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075985852468253041)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16290&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 20: Okyanusla Birleşen Sinematik Portre
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Bir insan portresinin denizle birleşerek tek bir canlı varlık oluşturduğu, hiper gerçekçi editoryal poster için bir prompt.
+
+#### 📝 İstem
+
+```
+Create an ultra-premium cinematic editorial poster featuring a hyper-real portrait seamlessly fused with the ocean surface, as if the sea and the human figure are forming one living body. The image must feel poetic, visually
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16291_0.jpg" width="600" alt="Okyanusla Birleşen Sinematik Portre - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16291_1.jpg" width="600" alt="Okyanusla Birleşen Sinematik Portre - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075985769790054689)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16291&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 21: Kadın Figürlü Minimalist Coca Cola Reklamı
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Beyaz giyimli bir kadın ve devasa bir Coca Cola kutusu içeren minimalist bir ticari reklam için bir prompt.
+
+#### 📝 İstem
+
+```
+Minimalist commercial ad featuring an oversized Coca Cola can, ultra clean design. A young woman in an all white outfit leans casually against the giant can in a relaxed confident pose, eyes closed, holding a glass bottle of Coca Cola.
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16292_0.jpg" width="600" alt="Kadın Figürlü Minimalist Coca Cola Reklamı - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Mr Das](https://x.com/MrDasOnX)
+- **Kaynak:** [Twitter Post](https://x.com/MrDasOnX/status/2075985198488170964)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16292&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 22: Yüz Kimliği Referansı Prompt'u
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Bir yapay zekaya, bir kişinin yüz kimliğini korumak için tek bir yüklenen görseli tek referans olarak kullanmasını talimat veren bir prompt.
+
+#### 📝 İstem
+
+```
+Use the uploaded image as the ONLY facial identity reference. Preserve the person's real facial
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16293_0.jpg" width="600" alt="Yüz Kimliği Referansı Prompt'u - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Abkr Sadiq](https://x.com/abs_uiux)
+- **Kaynak:** [Twitter Post](https://x.com/abs_uiux/status/2075984262805790803)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16293&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 23: Karanlık Fantezi Fıstık Ezmesi Sinematik Reklamı
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Aşırı gerçekçilikle, premium, karanlık fantezi tarzında sinematik bir fıstık ezmesi reklamı oluşturmak için bir prompt.
+
+#### 📝 İstem
+
+```
+Create an ultra-premium cinematic advertising artwork for Pic’s Peanut Butter, built as a monumental dark fantasy food campaign with extreme realism and overwhelming visual impact.
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16294_0.jpg" width="600" alt="Karanlık Fantezi Fıstık Ezmesi Sinematik Reklamı - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075982376497537459)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16294&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 24: Ultra-Premium Fıstık Ezmesi Reklam Posteri
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Bir fıstık ezmesi markası için hiper gerçekçi, şık bir reklam posteri oluşturmak için bir prompt.
+
+#### 📝 İstem
+
+```
+Create an ultra-premium advertising poster for Pic’s Peanut Butter, designed as a hyper-real product campaign with a restrained, elegant peanut-butter fluid motion
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16295_0.jpg" width="600" alt="Ultra-Premium Fıstık Ezmesi Reklam Posteri - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075979179825500639)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16295&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 25: Moda İllüstrasyonu Editoryal Zarafet
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Belirli bir illüstrasyon stili ve referans fotoğrafı kullanarak editoryal bir moda görseli oluşturmak.
+
+#### 📝 İstem
+
+```
+{
+  "model": "gpt-image-2",
+  "size": "1024x1280",
+  "references": {
+    "style": "attached_fashion_illustration",
+    "identity": "attached_reference_photo"
+  },
+  "prompt": "Use the fashion illustration as style reference and the reference photo for identity."
+}
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16296_0.jpg" width="600" alt="Moda İllüstrasyonu Editoryal Zarafet - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Zar⭕on](https://x.com/Xaroon_x)
+- **Kaynak:** [Twitter Post](https://x.com/Xaroon_x/status/2075968105986113879)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16296&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 26: Puma Ultra-Premium Editoryal Kampanya Posteri
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Soğuk beyaz, alçak açılı dergi estetiğine sahip, dört panelli moda kapak tarzında bir PUMA editoryal posteri oluşturmak için bir prompt.
+
+#### 📝 İstem
+
+```
+Create an ultra-premium editorial campaign poster for PUMA in a refined four-panel fashion-cover layout, reimagined in a cold-white low-angle magazine aesthetic. The composition must feel like a world-class sports-fashion editorial
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16297_0.jpg" width="600" alt="Puma Ultra-Premium Editoryal Kampanya Posteri - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16297_1.jpg" width="600" alt="Puma Ultra-Premium Editoryal Kampanya Posteri - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075963309355069927)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16297&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 27: Siyah Beyaz Moda Portre Referansı
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Yüklenen bir referans görselinden yüz kimliğini koruyan, yakın plan siyah beyaz moda portreleri oluşturmak için bir prompt.
+
+#### 📝 İstem
+
+```
+Close-up black and white fashion portraits using the uploaded photo as the facial identity reference, preserve the exact facial structure, hairstyle, skin texture, and overall likeness from the uploaded image. The subject is wearing sporty
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16298_0.jpg" width="600" alt="Siyah Beyaz Moda Portre Referansı - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16298_1.jpg" width="600" alt="Siyah Beyaz Moda Portre Referansı - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16298_2.jpg" width="600" alt="Siyah Beyaz Moda Portre Referansı - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16298_3.jpg" width="600" alt="Siyah Beyaz Moda Portre Referansı - Image 4">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Harboris](https://x.com/harboriis)
+- **Kaynak:** [Twitter Post](https://x.com/harboriis/status/2075963151900954638)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16298&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 28: Ultra-gerçekçi akıllı telefon selfie portresi
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Belirli saç ve stil detaylarına sahip genç bir Doğu Asyalı kadının gerçekçi bir cep telefonu selfiesini oluşturmak için bir prompt.
+
+#### 📝 İstem
+
+```
+Ultra-realistic smartphone selfie, looks genuinely taken with a mobile phone, not a DSLR. A beautiful young East Asian woman with fair porcelain skin, long silky black hair in low twin ponytails with soft wispy bangs, wearing oversized round
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16299_0.jpg" width="600" alt="Ultra-gerçekçi akıllı telefon selfie portresi - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16299_1.jpg" width="600" alt="Ultra-gerçekçi akıllı telefon selfie portresi - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Aqsa](https://x.com/Aqsahere_)
+- **Kaynak:** [Twitter Post](https://x.com/Aqsahere_/status/2075962886443122958)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16299&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 29: Tam Kimlik Referans Görseli Prompt'u
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Bir yapay zekaya, yüksek doğrulukla yüz özelliklerini koruyarak, yüklenen bir görseli tam bir kimlik referansı olarak kullanmasını talimat veren bir prompt.
+
+#### 📝 İstem
+
+```
+Use the uploaded image as the exact identity reference. Preserve the person's identity with extremely high accuracy. Keep the face 100% recognizable. Do not change the hairstyle, beard, facial structure, eyes, eyebrows, nose,
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16300_0.jpg" width="600" alt="Tam Kimlik Referans Görseli Prompt'u - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Mr. Tariq](https://x.com/AiWithTariq)
+- **Kaynak:** [Twitter Post](https://x.com/AiWithTariq/status/2075959603452596419)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16300&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 30: Bir kadının ultra-gerçekçi grafit eskizi
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Bir referans görselinden yüz kimliğini koruyarak, Güney Asyalı bir kadının premium grafit kalem eskizini oluşturmak için bir prompt.
+
+#### 📝 İstem
+
+```
+Use the uploaded image as the exact identity reference. Preserve the woman's face with perfect accuracy.
+
+Create a premium ultra-realistic graphite pencil sketch in 9:16 format.
+
+A breathtaking young South Asian woman walking
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16301_0.jpg" width="600" alt="Bir kadının ultra-gerçekçi grafit eskizi - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Arina Ai](https://x.com/Arina_hoqe)
+- **Kaynak:** [Twitter Post](https://x.com/Arina_hoqe/status/2075954576013050306)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16301&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 31: Minimalist Sanat Filmi Afişi İsteği
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Gölgeli bir yandan profilin yer aldığı minimalist bir sanat filmi afişi oluşturmak için bir istek.
+
+#### 📝 İstem
+
+```
+Minimalist art-house movie poster featuring a close-up portrait of [HUMAN] wearing [CLOTHING], shown in side profile and partially swallowed by shadow, with loose hair strands drifting across the face.
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16302_0.jpg" width="600" alt="Minimalist Sanat Filmi Afişi İsteği - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16302_1.jpg" width="600" alt="Minimalist Sanat Filmi Afişi İsteği - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16302_2.jpg" width="600" alt="Minimalist Sanat Filmi Afişi İsteği - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16302_3.jpg" width="600" alt="Minimalist Sanat Filmi Afişi İsteği - Image 4">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Al-Shamus](https://x.com/im_shahid7)
+- **Kaynak:** [Twitter Post](https://x.com/im_shahid7/status/2075952076551791099)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16302&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 32: Kafe Ortamında Kore-Japon Moda Portresi Kolajı
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Sinematik kehribar ışıklarla aydınlatılmış, samimi bir kafede aynı kızın DSLR kalitesinde 2x2 ızgaralı kolajı.
+
+#### 📝 İstem
+
+```
+Ultra-realistic Korean/Japanese-inspired fashion portrait collage (2×2 grid) of the same girl with an identical face in all four photos. Warm cozy café interior with cinematic amber lighting, shallow depth of field, DSLR quality, soft bokeh
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16303_0.jpg" width="600" alt="Kafe Ortamında Kore-Japon Moda Portresi Kolajı - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Eesha](https://x.com/MissDelulu9)
+- **Kaynak:** [Twitter Post](https://x.com/MissDelulu9/status/2075950480203886847)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16303&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 33: Dört Panelli Lüks Moda Editoryal Afişi
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Müze kalitesinde bir düzenleme içinde dört büyük moda markasını sergileyen üst düzey bir editoryal afiş oluşturmak için istek.
+
+#### 📝 İstem
+
+```
+Create an ultra-premium 4-panel editorial couture cover poster featuring four iconic fashion houses: Louis Vuitton, Hermès, CHANEL, and Gucci. The composition must feel like a museum-grade luxury anthology and a high-fashion
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16304_0.jpg" width="600" alt="Dört Panelli Lüks Moda Editoryal Afişi - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075948265586164017)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16304&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 34: Yaşam Tarzı İçerik Üreticisi için Karakter Tutarlılığı Sayfası
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Kurgusal bir yaşam tarzı içerik üreticisinin kimliğini ve stilini koruyan 2K karakter sayfası oluşturmak için bir istek.
+
+#### 📝 İstem
+
+```
+Create a new original 2K 16:9 character consistency sheet for the same fictional lifestyle creator from the reference image. Preserve her core identity, hair color, outfit concept, KOL fashion mood, and accessories
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16305_0.jpg" width="600" alt="Yaşam Tarzı İçerik Üreticisi için Karakter Tutarlılığı Sayfası - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [insMind](https://x.com/insmind_com)
+- **Kaynak:** [Twitter Post](https://x.com/insmind_com/status/2075945776014880788)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16305&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 35: 1960'lar Coca-Cola Vintage Reklam Afişi
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Nostaljik ve iyimser bir tarzda, bir Coca-Cola şişesi tutan bir kadının yer aldığı 1960'lar Amerikan vintage reklam afişi oluşturmak için istek.
+
+#### 📝 İstem
+
+```
+Authentic 1960s American advertising poster for [COCA COLA], vintage mid-century commercial illustration, [woman] holding a frosty glass bottle of [COCA COLA], bright optimistic lifestyle scene, nostalgic Americana atmosphere, bold [COLOR 1]
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16306_0.jpg" width="600" alt="1960'lar Coca-Cola Vintage Reklam Afişi - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16306_1.jpg" width="600" alt="1960'lar Coca-Cola Vintage Reklam Afişi - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [H A J R A](https://x.com/codewithhajra)
+- **Kaynak:** [Twitter Post](https://x.com/codewithhajra/status/2075944807898263926)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16306&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 36: Sinematik Futbol Aksiyon Afişi
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Futbol ortamında tam hızla koşan bir kişiyi betimleyen ultra gerçekçi bir afiş.
+
+#### 📝 İstem
+
+```
+Create an ultra-realistic cinematic football action poster of uploaded person sprinting at full speed
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16307_0.jpg" width="600" alt="Sinematik Futbol Aksiyon Afişi - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Zyrella](https://x.com/Zyrellix)
+- **Kaynak:** [Twitter Post](https://x.com/Zyrellix/status/2075943812627636479)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16307&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 37: Karma Medya Streetwear Adidas Markalı Görsel
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Streetwear temasıyla fotoğraf ve karalamaları harmanlayan canlı bir ticari görsel oluşturmak için istek.
+
+#### 📝 İstem
+
+```
+Create a vibrant, mixed-media image that blends photography with illustrative doodles. It has a strong commercial streetwear vibe, heavily featuring Adidas branding.
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16308_0.jpg" width="600" alt="Karma Medya Streetwear Adidas Markalı Görsel - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16308_1.jpg" width="600" alt="Karma Medya Streetwear Adidas Markalı Görsel - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Zyro](https://x.com/Itswsm105f)
+- **Kaynak:** [Twitter Post](https://x.com/Itswsm105f/status/2075941001886351722)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16308&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 38: Ultra Gerçekçi Futbol Milleti Afiş Tasarımı
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Porselen tenli ve zarif hatlara sahip bir yüzün yakın plan yandan profilinin yer aldığı dramatik, dikey bir afiş oluşturmak için istek.
+
+#### 📝 İstem
+
+```
+Ultra-realistic premium football nation poster design, vertical composition. A dramatic close-up side profile of a beautiful human face on the right side, smooth white porcelain skin texture, closed eye with long elegant eyelashes, lips painted
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16309_0.jpg" width="600" alt="Ultra Gerçekçi Futbol Milleti Afiş Tasarımı - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16309_1.jpg" width="600" alt="Ultra Gerçekçi Futbol Milleti Afiş Tasarımı - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16309_2.jpg" width="600" alt="Ultra Gerçekçi Futbol Milleti Afiş Tasarımı - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16309_3.jpg" width="600" alt="Ultra Gerçekçi Futbol Milleti Afiş Tasarımı - Image 4">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Anissa](https://x.com/SimplyAnnisa)
+- **Kaynak:** [Twitter Post](https://x.com/SimplyAnnisa/status/2075932408575344689)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16309&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 39: Sinematik Dörtte Üç Vücut Portresi
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Yüz kimliği için bir referans fotoğraf kullanılarak, dizlerin altından kadrajlanmış, fotoğraf gerçekçiliğinde ve sinematik bir portre için istek.
+
+#### 📝 İstem
+
+```
+A cinematic, photorealistic three-quarter body portrait captured at eye level, with the subject filling most of the vertical frame and cropped below the knees. Use the attached reference photo for facial identity and preserve
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16310_0.jpg" width="600" alt="Sinematik Dörtte Üç Vücut Portresi - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Dilshad Hussain](https://x.com/DilshadAI1)
+- **Kaynak:** [Twitter Post](https://x.com/DilshadAI1/status/2075929892966056443)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16310&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 40: Premium Minimalist Editoryal Kompozisyon
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Yumuşak sıcak fildişi bir arka plan üzerinde yüklenmiş bir kimlik referansı kullanarak minimalist bir editoryal görsel oluşturmak için istek.
+
+#### 📝 İstem
+
+```
+Use the uploaded image as the identity reference
+
+Create a premium minimalist editorial composition in a vertical 1:1 aspect ratio with a soft warm ivory background.
+
+LAYOUT:
+
+- Place the ORIGINAL
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16311_0.jpg" width="600" alt="Premium Minimalist Editoryal Kompozisyon - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2075929706323702011)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16311&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 41: Sahil Kayalıklarında Yüksek Moda Dergi Kapağı
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Engebeli bir sahil kayalığı üzerinde uçuşan saçlı genç bir Asyalı kadının yer aldığı yüksek moda dergi kapağı için istek.
+
+#### 📝 İstem
+
+```
+A breathtaking high-fashion magazine cover featuring a young Asian woman with delicate facial features and long flowing dark hair blowing in the ocean wind. She stands confidently on a rugged coastal rock
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16312_0.jpg" width="600" alt="Sahil Kayalıklarında Yüksek Moda Dergi Kapağı - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16312_1.jpg" width="600" alt="Sahil Kayalıklarında Yüksek Moda Dergi Kapağı - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2075928870172414080)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16312&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 42: Kurdeleli Fiyonklu Bir Kızın Stüdyo Portresi
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Koyu kahverengi saçlı ve beyaz kurdeleli fiyonklu, mutlu genç bir kızın gri fon önünde oturduğu ultra gerçekçi profesyonel stüdyo portresi.
+
+#### 📝 İstem
+
+```
+Ultra-realistic professional studio portrait of a happy little girl (around 3–5 years old) with shoulder-length dark brown hair, soft wispy bangs, and a white ribbon bow. She is sitting casually on a seamless gray studio backdrop
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16313_0.jpg" width="600" alt="Kurdeleli Fiyonklu Bir Kızın Stüdyo Portresi - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
+- **Kaynak:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2075928757521854751)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16313&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 43: Premium TÜK Ürünü Ana Reklamı
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Orijinal tüm detaylarını korurken bir TÜK ürünü için premium bir ana reklam oluşturmak için istek.
+
+#### 📝 İstem
+
+```
+Create a premium 4:5 FMCG hero advertisement from the uploaded product image. Preserve the product exactly—no changes to shape, packaging, branding, logo, colors, labels, proportions, materials, or
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16314_0.jpg" width="600" alt="Premium TÜK Ürünü Ana Reklamı - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16314_1.jpg" width="600" alt="Premium TÜK Ürünü Ana Reklamı - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2075928705432768995)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16314&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 44: Yırtıcı Samuray Kız Anime Portresi
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Alçak açılı kahramansı bir portrede, yırtıcı bir samuray kız savaşçının ultra detaylı anime illüstrasyonu.
+
+#### 📝 İstem
+
+```
+masterpiece, best quality, ultra-detailed anime illustration, fierce samurai girl warrior, low-angle heroic portrait, centered composition, intense glowing eyes with sharp red eyeliner, pale skin, long
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16315_0.jpg" width="600" alt="Yırtıcı Samuray Kız Anime Portresi - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16315_1.jpg" width="600" alt="Yırtıcı Samuray Kız Anime Portresi - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2075928552789434728)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16315&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 45: Ultra Gerçekçi Alçak Açılı Selfie Portresi
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Mavi gökyüzü önünde genç bir Doğu Asyalı kadının dramatik bir akıllı telefon selfiesi oluşturmak için istek.
+
+#### 📝 İstem
+
+```
+Ultra-realistic smartphone selfie of a beautiful young East Asian woman taken from a dramatic low-angle perspective against a vivid blue sky with soft white clouds. She has long straight jet-black hair
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16316_0.jpg" width="600" alt="Ultra Gerçekçi Alçak Açılı Selfie Portresi - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2075928428688318595)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16316&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 46: Güney Asyalı Kadının Grafit Portresi
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Açık tenli, kehribar-kahverengi gözlü, gözlüklü ve dağınık topuz saçlı bir Güney Asyalı kadının ultra gerçekçi grafit kalem portresi.
+
+#### 📝 İstem
+
+```
+Ultra-realistic graphite pencil portrait of a beautiful South Asian woman with fair skin, amber-brown eyes behind black acetate glasses with warm amber lenses, elegant messy bun, fine cross-hatching
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16317_0.jpg" width="600" alt="Güney Asyalı Kadının Grafit Portresi - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2075928000185700855)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16317&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 47: Resim İçinde Resim Yaz Tatili Günlüğü
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Resim içinde resim tarzında, açık bir yaz tatili günlüğünün tepeden görünümünü oluşturmak için bir görüntü oluşturma istemi.
+
+#### 📝 İstem
+
+```
+Make the character from the uploaded reference image the protagonist. Create a picture-in-picture style image seen directly from above, showing a summer-vacation picture-diary notebook lying open as a
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16318_0.jpg" width="600" alt="Resim İçinde Resim Yaz Tatili Günlüğü - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2075927895399399685)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16318&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 48: Kırmızı Çerçevede Podyum Pozu Veren Asyalı Model
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Minimalist kırmızı dairesel bir çerçeveden dinamik bir adımla çıkan, ince yapılı bir Asyalı modelin yer aldığı yüksek moda reklamı.
+
+#### 📝 İstem
+
+```
+High-fashion commercial ad. A slim Asian model capturing a dynamic runway walking pose directly out of a giant minimalist red circular frame. Her body is frozen in a sharp, stylish stride, showcasing a
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16319_0.jpg" width="600" alt="Kırmızı Çerçevede Podyum Pozu Veren Asyalı Model - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2075927463834865810)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16319&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 49: Moda Stüdyosunda Japon Kadın Fotoğraf Çekimi
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Kavisli beton duvarlara sahip çağdaş bir mimari stüdyoda, Japon bir kadının yer aldığı yüksek moda fotoğraf çekimi için bir istem.
+
+#### 📝 İstem
+
+```
+A stunning young Japanese woman in a high-end fashion studio photoshoot, standing gracefully in a contemporary architectural studio designed with large curved concrete walls, textured charcoal surfaces
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16320_0.jpg" width="600" alt="Moda Stüdyosunda Japon Kadın Fotoğraf Çekimi - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16320_1.jpg" width="600" alt="Moda Stüdyosunda Japon Kadın Fotoğraf Çekimi - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2075927347891683344)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16320&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 50: Koreli Kadınlı Prestijli İçki Dergisi Kapağı
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Bordo bir blazer giymiş, bir konyak bardağı tutan sofistike bir Koreli kadının yer aldığı, bir içki kampanyası için ultra gerçekçi dergi kapağı.
+
+#### 📝 İstem
+
+```
+Ultra-realistic prestige spirits campaign magazine cover featuring a sophisticated Korean woman in a deep burgundy velvet blazer and black silk shirt, holding a crystal tumbler of Hennessy VS cognac with ice, the amber liquid glowing warmly
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16321_0.jpg" width="600" alt="Koreli Kadınlı Prestijli İçki Dergisi Kapağı - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Zephyra Leigh](https://x.com/ZephyraLeigh)
+- **Kaynak:** [Twitter Post](https://x.com/ZephyraLeigh/status/2075921078854238397)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16321&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 51: Modern Oturma Odasında Futbol Topuyla Dans Eden Çift
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Modern bir oturma odasında enerjik bir şekilde dans eden ve bir futbol topunu birbirine atan genç bir çiftin görüntüsü için bir istem.
+
+#### 📝 İstem
+
+```
+A young couple performs the same energetic dance while holding and passing a football. They begin in a modern living
+```
+
+#### 📌 Detaylar
+
+- **Yazar:** [Synthia](https://x.com/AIwithSynthia)
+- **Kaynak:** [Twitter Post](https://x.com/AIwithSynthia/status/2075916693537448384)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16322&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 52: Dove Çikolata Barı Büyülü Nostaljik Poster
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Yüksek hızlı bir süt-krema sıçramasının merkezinde, hiper gerçekçi bir Dove çikolata barının yer aldığı ultra premium reklam posteri.
+
+#### 📝 İstem
+
+```
+Create an ultra-premium advertising poster for Dove Chocolate Bars, designed as a magical nostalgic composition where a hyper-real Dove chocolate bar stands at the center of a high-speed milk-cream splash structure that forms
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16323_0.jpg" width="600" alt="Dove Çikolata Barı Büyülü Nostaljik Poster - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075915971387375649)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16323&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 53: Kazaklı Kadının Gerçekçi Stüdyo Portresi
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Pas-kavuniçi rengi bir kazak giyen, modern bir sandalyede oturan bir kadının ultra gerçekçi stüdyo portresi için bir istem.
+
+#### 📝 İstem
+
+```
+Ultra-realistic premium studio portrait of the same woman from the reference image with a perfect face match, sitting elegantly on a modern black designer lounge chair. She is wearing a stylish rust-orange knitted sweater, black wide-leg
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16324_0.jpg" width="600" alt="Kazaklı Kadının Gerçekçi Stüdyo Portresi - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Soaima](https://x.com/soaima70480)
+- **Kaynak:** [Twitter Post](https://x.com/soaima70480/status/2075913803556925785)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16324&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 54: Gri Fonlu Minimalist Stüdyo Portresi
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Rahat bir ifadeyle doğal bir şekilde ayakta duran bir kişinin temiz bir stüdyo portresi için bir istem.
+
+#### 📝 İstem
+
+```
+Create a clean, minimalist studio portrait with a light gray seamless background. The person is standing naturally, facing the camera with a relaxed expression. One hand is casually in the pocket while the other rests by the side.
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16325_0.jpg" width="600" alt="Gri Fonlu Minimalist Stüdyo Portresi - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16325_1.jpg" width="600" alt="Gri Fonlu Minimalist Stüdyo Portresi - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16325_2.jpg" width="600" alt="Gri Fonlu Minimalist Stüdyo Portresi - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16325_3.jpg" width="600" alt="Gri Fonlu Minimalist Stüdyo Portresi - Image 4">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Laraib Fatima‎](https://x.com/AiwithLariab)
+- **Kaynak:** [Twitter Post](https://x.com/AiwithLariab/status/2075913003317580061)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16325&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 55: Ultra Gerçekçi Avangart Moda Fotoğrafçılığı
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Heykelsi, avangart bir estetiğe sahip, yüksek kaliteli, dergi seviyesinde moda fotoğrafçılığı oluşturmak için bir istem.
+
+#### 📝 İstem
+
+```
+Core Theme & Style Ultra-realistic high-end magazine-level fashion photography, in the style of top avant-garde visual masters, seamlessly blending human sculptural aesthetics with haute couture, 8K, ultimate physical texture.
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16326_0.jpg" width="600" alt="Ultra Gerçekçi Avangart Moda Fotoğrafçılığı - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [sada](https://x.com/sada_ai)
+- **Kaynak:** [Twitter Post](https://x.com/sada_ai/status/2075911366893027450)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16326&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 56: Lindemans Bira Şakacı Minyatür Poster
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Bir Lindemans bira şişesinin, şakacı bir minyatür sahnenin merkezi olarak yer aldığı ultra premium editoryal reklam posteri.
+
+#### 📝 İstem
+
+```
+Create an ultra-premium editorial advertising poster for Lindemans Fruit Lambic Beer, designed as a hyper-real product campaign where one authentic Lindemans bottle becomes the center of a whimsical miniature
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16327_0.jpg" width="600" alt="Lindemans Bira Şakacı Minyatür Poster - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16327_1.jpg" width="600" alt="Lindemans Bira Şakacı Minyatür Poster - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075909711623594014)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16327&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 57: Çilekli Şehir Macerası Kağıt İşi Posteri
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Bir Chupa Chups lolipopunun minyatür bir kağıt işi şehrine dönüştürüldüğü bir editoryal reklam posteri konsepti.
+
+#### 📝 İstem
+
+```
+Create an ultra-premium editorial advertising poster for Chupa Chups Lollipops, reimagined as a “Strawberry Urban Adventure” papercraft world where a single lollipop becomes an entire miniature city
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16328_0.jpg" width="600" alt="Çilekli Şehir Macerası Kağıt İşi Posteri - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16328_1.jpg" width="600" alt="Çilekli Şehir Macerası Kağıt İşi Posteri - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075903856089927974)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16328&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 58: Bir Kızın Anime Üçlü Portresi
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Aynı kızın değişen saç stilleri, gözlükler, pozlar ve aksesuarlarla yakın çekim anime portrelerinden oluşan dikey bir üçlü oluşturmak için bir istem.
+
+#### 📝 İstem
+
+```
+Three-panel anime/manga portrait of the same girl with an identical face in every panel. Only the hairstyle, glasses, pose, expression, and accessories change. Vertical triptych, close-up bust portraits, bold clean line art, soft cel shading, minimal
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16329_0.jpg" width="600" alt="Bir Kızın Anime Üçlü Portresi - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16329_1.jpg" width="600" alt="Bir Kızın Anime Üçlü Portresi - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Eesha](https://x.com/MissDelulu9)
+- **Kaynak:** [Twitter Post](https://x.com/MissDelulu9/status/2075903171743142115)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16329&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 59: Neon Işıklarındaki Kadın Dövüşçü
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Mor ve mavi neon ışıklarıyla aydınlatılmış, tam vücut bir kadın dövüşçü görüntüsü için bir istem.
+
+#### 📝 İstem
+
+```
+full body view of a female fighter, illuminated by purple and blue neon lights. --ar 2:3 --sref 74117661 --profile 989pqwr --stylize 1000 --preview
+```
+
+#### 📌 Detaylar
+
+- **Yazar:** [Kōda](https://x.com/aimikoda)
+- **Kaynak:** [Twitter Post](https://x.com/aimikoda/status/2075900130985730412)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16330&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 60: Ödüllü Çocuk Yatmadan Önce Hikayesi
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+5-8 yaş arası çocuklar için sıcak, büyülü ve duygusal olarak etkileyici bir yatmadan önce hikayesi yazması için bir Yapay Zeka istemi.
+
+#### 📝 İstem
+
+```
+You are an award-winning children's author.
+
+Write a premium bedtime story for children aged 5–8.
+
+The story should feel like a modern classic that parents genuinely enjoy reading aloud.
+
+Requirements:
+
+• Warm, magical and emotionally engaging
+• Rich but
+```
+
+#### 📌 Detaylar
+
+- **Yazar:** [Neurohelper AI | Every AI. One Subscription.](https://x.com/neurohelperai)
+- **Kaynak:** [Twitter Post](https://x.com/neurohelperai/status/2075899600389480476)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16331&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 61: Vans Old Skool Editoryal Reklam Afişi
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Vans ayakkabıları için, bir ayakkabıyı bir kadın eliyle birleştiren, hiper-gerçekçi ve nükteli bir editoryal afiş oluşturma istemi.
+
+#### 📝 İstem
+
+```
+Create an ultra-premium editorial advertising poster for Vans featuring the Vans Old Skool Skate Casual Shoes, designed as a witty hyper-real product image where a single shoe and a woman’s hand combine into a
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16332_0.jpg" width="600" alt="Vans Old Skool Editoryal Reklam Afişi - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075899380583035008)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16332&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 62: Minimalist Sanat Evi Film Afişi İstemi
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Uçuşan saçlı, gölgeli bir yan profilden portre içeren minimalist bir sanat evi film afişi oluşturma istemi.
+
+#### 📝 İstem
+
+```
+Minimalist art-house movie poster featuring a close-up portrait of [HUMAN] wearing [CLOTHING], shown in side profile and partially swallowed by shadow, with loose hair strands drifting across the face. Use [PALETTE], abstract blocks of light
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16333_0.jpg" width="600" alt="Minimalist Sanat Evi Film Afişi İstemi - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16333_1.jpg" width="600" alt="Minimalist Sanat Evi Film Afişi İstemi - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16333_2.jpg" width="600" alt="Minimalist Sanat Evi Film Afişi İstemi - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16333_3.jpg" width="600" alt="Minimalist Sanat Evi Film Afişi İstemi - Image 4">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Simply Ray](https://x.com/kingofdairyque)
+- **Kaynak:** [Twitter Post](https://x.com/kingofdairyque/status/2075898789634711940)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16333&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 63: Koreli Kadın Lüks Moda Editoryalı
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Güzel, genç bir Koreli kadını konu alan, lüks bir moda stüdyo kampanyası için ultra-fotoğraf gerçekçiliğinde istem.
+
+#### 📝 İstem
+
+```
+Ultra-photorealistic luxury fashion editorial, premium studio campaign, a beautiful young Korean woman with flawless porcelain skin, delicate facial features, naturally glossy lips, expressive almond-shaped eyes, and long voluminous
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16334_0.jpg" width="600" alt="Koreli Kadın Lüks Moda Editoryalı - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16334_1.jpg" width="600" alt="Koreli Kadın Lüks Moda Editoryalı - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16334_2.jpg" width="600" alt="Koreli Kadın Lüks Moda Editoryalı - Image 3">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Nexora](https://x.com/frametheory058)
+- **Kaynak:** [Twitter Post](https://x.com/frametheory058/status/2075894057881239856)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16334&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 64: Michelangelo Floransa Kültür Afişi
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Michelangelo'yu Floransa'nın ruhu olarak gösteren, premium bir kültür afişi oluşturma istemi.
+
+#### 📝 İstem
+
+```
+Create an ultra-premium commemorative cultural poster for the theme “One Person, One City”, featuring Michelangelo as the artistic soul of Florence, reimagined in a
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16335_0.jpg" width="600" alt="Michelangelo Floransa Kültür Afişi - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16335_1.jpg" width="600" alt="Michelangelo Floransa Kültür Afişi - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075893441645748310)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16335&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 65: Ultra Gerçekçi Lüks Motivasyon Portresi
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Belirli yüz özelliklerini koruyan ve kişiyi minimalist ahşap bir sandalyeye yerleştiren gerçekçi bir portre oluşturma istemi.
+
+#### 📝 İstem
+
+```
+Ultra realistic luxury motivational portrait using my uploaded face as the exact identity. Preserve my facial features, skin tone, hairstyle, eye shape, and expression with high accuracy. Place me sitting confidently on a minimalist wooden chair
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16336_0.jpg" width="600" alt="Ultra Gerçekçi Lüks Motivasyon Portresi - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Snow](https://x.com/iamrealsnow)
+- **Kaynak:** [Twitter Post](https://x.com/iamrealsnow/status/2075891544532656638)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16336&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 66: Ultra Gerçekçi Portre İstemi
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Ultra gerçekçi, dikey bir portre görseli oluşturma istemi.
+
+#### 📝 İstem
+
+```
+Ultra-realistic
+```
+
+#### 📌 Detaylar
+
+- **Yazar:** [vucreates.ai](https://x.com/Zdu7Zdu)
+- **Kaynak:** [Twitter Post](https://x.com/Zdu7Zdu/status/2075888135733674360)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16337&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 67: LOEWE Beyzbol Şapkalı Kampanya Afişi
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Soğuk-beyaz mimari bir ortamda bir beyzbol şapkası içeren, LOEWE için ultra-premium editoryal afiş.
+
+#### 📝 İstem
+
+```
+Create an ultra-premium editorial campaign poster for LOEWE featuring the Loewe Anagram Cotton Baseball Cap, reimagined in a cold-white architectural setting with strong fashion authority and refined minimalism.
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16338_0.jpg" width="600" alt="LOEWE Beyzbol Şapkalı Kampanya Afişi - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16338_1.jpg" width="600" alt="LOEWE Beyzbol Şapkalı Kampanya Afişi - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075886932643528723)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16338&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 68: Hintli Kadın Sokak Moda Fotoğrafı
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Şekillendirilmiş saçlı, genç bir Hintli kadının, dokulu bir beton sütuna yaslanmış haldeki tam boy sokak moda fotoğrafı için istem.
+
+#### 📝 İstem
+
+```
+A full-body street fashion photograph of a young Indian woman with dark, styled bun hair, leaning casually against a large, textured concrete pillar marked with large, dramatic yellow paint
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16339_0.jpg" width="600" alt="Hintli Kadın Sokak Moda Fotoğrafı - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16339_1.jpg" width="600" alt="Hintli Kadın Sokak Moda Fotoğrafı - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16339_2.jpg" width="600" alt="Hintli Kadın Sokak Moda Fotoğrafı - Image 3">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Red chili 🌶️](https://x.com/Redchili105)
+- **Kaynak:** [Twitter Post](https://x.com/Redchili105/status/2075883592853717170)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16339&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 69: Arabada Melankolik Bir Kadının Sinematik Portresi
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Arabada, krem renkli bir kazak giyen, uzun koyu saçlı, yorgun görünen genç bir kadının ultra-gerçekçi portresi.
+
+#### 📝 İstem
+
+```
+Ultra-realistic cinematic portrait of a beautiful young woman sitting inside a car, long dark brown hair partially covering one eye, soft porcelain skin, oversized cream sweater, resting her cheek on her hand, dreamy melancholic
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16340_0.jpg" width="600" alt="Arabada Melankolik Bir Kadının Sinematik Portresi - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16340_1.jpg" width="600" alt="Arabada Melankolik Bir Kadının Sinematik Portresi - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16340_2.jpg" width="600" alt="Arabada Melankolik Bir Kadının Sinematik Portresi - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16340_3.jpg" width="600" alt="Arabada Melankolik Bir Kadının Sinematik Portresi - Image 4">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [ToroJushiAi](https://x.com/ToroJushiAi)
+- **Kaynak:** [Twitter Post](https://x.com/ToroJushiAi/status/2075882793511375110)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16340&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 70: Belirli Yüz Özellikleriyle Portre
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Belirli yüz özelliklerini, göz rengini ve saçı korumak için bir referans görsel kullanarak portre oluşturma istemi.
+
+#### 📝 İstem
+
+```
+Use the uploaded reference image as the identity reference. Keep the exact same facial features, green eyes, soft light-brown wavy hair, natural
+```
+
+#### 📌 Detaylar
+
+- **Yazar:** [Calira](https://x.com/CaliraVal)
+- **Kaynak:** [Twitter Post](https://x.com/CaliraVal/status/2075882642172715175)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16341&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 71: Anime Tarzı Kitapçı Kafe Hizmetçi Kedi Kafe
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Anime tarzında bir kitapçı kafe hizmetçi kedi kafe görseli oluşturma istemi.
+
+#### 📝 İstem
+
+```
+bookstore maid cat cafés, anime style
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16342_0.jpg" width="600" alt="Anime Tarzı Kitapçı Kafe Hizmetçi Kedi Kafe - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Catacious Yedeković](https://x.com/pisiefend1)
+- **Kaynak:** [Twitter Post](https://x.com/pisiefend1/status/2075882361317675027)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16342&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 72: Max Mara Teddy Bear Ceket Kampanya Afişi
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Teddy Bear Icon Ceket'in bir deve başıyla birleştirildiği, Max Mara için editoryal kampanya afişi.
+
+#### 📝 İstem
+
+```
+Create an ultra-premium museum-grade editorial campaign poster for MAX MARA featuring the Teddy Bear Icon Coat, portrayed as a monumental luxury object merged with the noble realism of a camel head. The image must feel
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16343_0.jpg" width="600" alt="Max Mara Teddy Bear Ceket Kampanya Afişi - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16343_1.jpg" width="600" alt="Max Mara Teddy Bear Ceket Kampanya Afişi - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075880939696373805)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16343&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 73: Ultra Premium Sinematik Yaşam Tarzı Ruh Hali Panosu
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Lüks editoryal dergilerden ilham alan, hiper-fotoğraf gerçekçiliğinde, yumuşak feminen estetik kolaj için istem.
+
+#### 📝 İstem
+
+```
+ULTRA-PREMIUM CINEMATIC LIFESTYLE MOODBOARD | Editorial Luxury Collage | Hyper-Photorealistic | Soft Feminine Aesthetic | Museum-Grade Fine Art | Vogue Italia × Harper's Bazaar × Kinfolk × Pinterest Editorial Inspiration
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16344_0.jpg" width="600" alt="Ultra Premium Sinematik Yaşam Tarzı Ruh Hali Panosu - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Noori](https://x.com/Noorulayat)
+- **Kaynak:** [Twitter Post](https://x.com/Noorulayat/status/2075880116434219187)
+- **Yayınlandı:** 11 Temmuz 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16344&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 74: Fotoğraftan El Yapımı Premium Koleksiyonluk Bebek
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -405,7 +3091,7 @@ Use the uploaded photo as the sole identity reference. Preserve the highest poss
 
 ---
 
-### No. 2: Açık Havada Kahve Dükkanında Moda Fotoğrafı
+### No. 75: Açık Havada Kahve Dükkanında Moda Fotoğrafı
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -438,7 +3124,7 @@ An ultra-realistic lifestyle fashion photograph of a confident young man sitting
 
 ---
 
-### No. 3: Görsel Senaryodan Çekilmiş Sahneye
+### No. 76: Görsel Senaryodan Çekilmiş Sahneye
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -463,7 +3149,7 @@ Use image_1 as the visual storyboard anchor for shot order, camera grammar, stag
 
 ---
 
-### No. 4: Pas Rengi Kazaklı Kadının Premium Stüdyo Portresi
+### No. 77: Pas Rengi Kazaklı Kadının Premium Stüdyo Portresi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -496,7 +3182,7 @@ Ultra-realistic premium studio portrait of the same woman from the reference ima
 
 ---
 
-### No. 5: Ultra Gerçekçi Sinematik Güzellik Portresi
+### No. 78: Ultra Gerçekçi Sinematik Güzellik Portresi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -529,7 +3215,7 @@ Ultra-realistic IMAX-level Netflix-style cinematic chiaroscuro beauty portrait, 
 
 ---
 
-### No. 6: Foto-Gerçekçi IMAX Film Karesi Karakteri
+### No. 79: Foto-Gerçekçi IMAX Film Karesi Karakteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -568,7 +3254,7 @@ Re-render this character as a photoreal live-action IMAX 70mm movie still. Anamo
 
 ---
 
-### No. 7: Genç Asyalı Bir Kadının Sinematik Portresi
+### No. 80: Genç Asyalı Bir Kadının Sinematik Portresi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -601,7 +3287,7 @@ An 8K ultra-high-definition cinematic portrait of a young Asian woman with radia
 
 ---
 
-### No. 8: Ultra-Premium Chanel No 5 Parfüm Posteri
+### No. 81: Ultra-Premium Chanel No 5 Parfüm Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -634,7 +3320,7 @@ Create an ultra-premium fragrance poster for Chanel No.5, composed in a cold whi
 
 ---
 
-### No. 9: Hermès Parfüm Posteri Flat Lay
+### No. 82: Hermès Parfüm Posteri Flat Lay
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -667,7 +3353,7 @@ Create an ultra-premium fragrance poster for Hermès Terre d’Hermès, designed
 
 ---
 
-### No. 10: Ultra-Premium RIO Şarap Şişesi Posteri
+### No. 83: Ultra-Premium RIO Şarap Şişesi Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -706,7 +3392,7 @@ Create an ultra-premium advertising poster for RIO, centered on a hyper-real 187
 
 ---
 
-### No. 11: Shell Yarış Motor Yağı Reklam Posteri
+### No. 84: Shell Yarış Motor Yağı Reklam Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -745,7 +3431,7 @@ Create an ultra-premium top-tier racing advertising poster for Shell, centered o
 
 ---
 
-### No. 12: Rüya Gibi Kağıt Kesme Hikaye Kitabı Posteri
+### No. 85: Rüya Gibi Kağıt Kesme Hikaye Kitabı Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -784,7 +3470,7 @@ Create an ultra-premium dreamy papercut storybook poster for “How to Train You
 
 ---
 
-### No. 13: Logo, devasa mimari heykel olarak
+### No. 86: Logo, devasa mimari heykel olarak
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -835,7 +3521,7 @@ Transform the uploaded 2D logo into a colossal, freestanding architectural sculp
 
 ---
 
-### No. 14: Bir Dakikada Gezgin Kılıç Müridi
+### No. 87: Bir Dakikada Gezgin Kılıç Müridi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -868,7 +3554,7 @@ Show what happens in 1 minute. Ren — wandering sword disciple, black-and-crims
 
 ---
 
-### No. 15: Bukalemunlu Cartier Mücevher Kampanyası
+### No. 88: Bukalemunlu Cartier Mücevher Kampanyası
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -901,7 +3587,7 @@ Create an ultra-premium high-jewelry campaign poster for Cartier, centered on th
 
 ---
 
-### No. 16: Buz Hokeyi Buz-Kırılma Fırtınası Görseli Posteri
+### No. 89: Buz Hokeyi Buz-Kırılma Fırtınası Görseli Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -946,7 +3632,7 @@ Create an ultra-premium sports poster for ice hockey, reimagined as an ice-fract
 
 ---
 
-### No. 17: Mehtaplı Orman Rüya Portresi Posteri
+### No. 90: Mehtaplı Orman Rüya Portresi Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -979,7 +3665,7 @@ Create an ultra-premium dream-portrait poster in a moonlit forest style, combini
 
 ---
 
-### No. 18: Rüya Gibi Kağıt Kesim Hikaye Kitabı Posteri
+### No. 91: Rüya Gibi Kağıt Kesim Hikaye Kitabı Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1012,7 +3698,7 @@ Create an ultra-premium dreamy papercut storybook poster for “How to Train You
 
 ---
 
-### No. 19: Deri Koltuktaki Kendinden Emin Güney Asyalı Adam
+### No. 92: Deri Koltuktaki Kendinden Emin Güney Asyalı Adam
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1045,7 +3731,7 @@ Ultra-realistic cinematic portrait of a confident young South Asian man sitting 
 
 ---
 
-### No. 20: BVLGARI Serpenti Çantası Moda Kampanyası
+### No. 93: BVLGARI Serpenti Çantası Moda Kampanyası
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1078,7 +3764,7 @@ Create an ultra-premium luxury fashion campaign poster for BVLGARI, centered on 
 
 ---
 
-### No. 21: Sinematik Futbol Oyuncusu Posteri
+### No. 94: Sinematik Futbol Oyuncusu Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1123,7 +3809,7 @@ Create a premium cinematic sports poster in a 4:5 vertical format featuring a le
 
 ---
 
-### No. 22: Kadın Karakterin Premium Sinematik Kolajı
+### No. 95: Kadın Karakterin Premium Sinematik Kolajı
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1162,7 +3848,7 @@ Create a premium 9:16 vertical cinematic collage featuring the exact same female
 
 ---
 
-### No. 23: Buz Kutup Ayılı Buz Hokeyi Posteri
+### No. 96: Buz Kutup Ayılı Buz Hokeyi Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1201,7 +3887,7 @@ Create an ultra-premium sports poster for ice hockey, reimagined as an ice-fract
 
 ---
 
-### No. 24: Viktorya Dönemi Parfüm Portre Galerisi Posteri
+### No. 97: Viktorya Dönemi Parfüm Portre Galerisi Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1234,7 +3920,7 @@ Create an ultra-premium luxury fragrance collection poster for Penhaligon’s Po
 
 ---
 
-### No. 25: Premium TÜK Reklamı Kahramanı İlanı Prompt'u
+### No. 98: Premium TÜK Reklamı Kahramanı İlanı Prompt'u
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1285,7 +3971,7 @@ Create a premium 4:5 FMCG hero advertisement from the uploaded product image. Pr
 
 ---
 
-### No. 26: Kadınlı Minimalist Oreo Reklamı
+### No. 99: Kadınlı Minimalist Oreo Reklamı
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1318,7 +4004,7 @@ Minimalist commercial ad featuring an oversized Oreo cookie, ultra clean design.
 
 ---
 
-### No. 27: Gece Aristokrat Parfüm Kampanyası Posteri
+### No. 100: Gece Aristokrat Parfüm Kampanyası Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1351,7 +4037,7 @@ Create an ultra-premium nocturnal aristocratic fragrance campaign poster for Pen
 
 ---
 
-### No. 28: Tiger Beer Premium Reklam Posteri
+### No. 101: Tiger Beer Premium Reklam Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1384,7 +4070,7 @@ Create an ultra-premium advertising poster for Tiger Beer, combining a hyper-rea
 
 ---
 
-### No. 29: Tiger Beer Premium Reklam Posteri
+### No. 102: Tiger Beer Premium Reklam Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1423,7 +4109,7 @@ Create an ultra-premium advertising poster for Tiger Beer, combining a hyper-rea
 
 ---
 
-### No. 30: Akropolis'in Ultra-Premium Miras Posteri
+### No. 103: Akropolis'in Ultra-Premium Miras Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1456,7 +4142,7 @@ Create an ultra-premium heritage art poster for Athens, centered on the Acropoli
 
 ---
 
-### No. 31: Taş Merdiven Üzerinde Anime Cosplay Fotoğrafı
+### No. 104: Taş Merdiven Üzerinde Anime Cosplay Fotoğrafı
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1495,7 +4181,7 @@ A photograph of a beautiful young East Asian woman in her early 20s cosplaying a
 
 ---
 
-### No. 32: Yıldız Gözlü Grunge Cyberpunk Editoryal Kolaj
+### No. 105: Yıldız Gözlü Grunge Cyberpunk Editoryal Kolaj
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1528,7 +4214,7 @@ An editorial collage-style image with grunge and urban cyberpunk influences. In 
 
 ---
 
-### No. 33: Nobel Seviyesinde Nikola Tesla Bilim Posteri
+### No. 106: Nobel Seviyesinde Nikola Tesla Bilim Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1567,7 +4253,7 @@ Create an ultra-premium Nobel-level history-of-science poster dedicated to Nikol
 
 ---
 
-### No. 34: Premium Sinematik Bebek Portresi Posteri
+### No. 107: Premium Sinematik Bebek Portresi Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1600,7 +4286,7 @@ Create a premium cinematic baby portrait poster using the uploaded baby photo as
 
 ---
 
-### No. 35: Cyber Grunge Punk Albüm Kapağı
+### No. 108: Cyber Grunge Punk Albüm Kapağı
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1639,7 +4325,7 @@ Cyber-grunge and industrial punk album cover, medium shot of the attached model 
 
 ---
 
-### No. 36: Yarı Saydam Keten Gömlek İçinde Yan Portre
+### No. 109: Yarı Saydam Keten Gömlek İçinde Yan Portre
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1672,7 +4358,7 @@ She with body measurements fitting 36C-24-36, standing sideways in a loose, ligh
 
 ---
 
-### No. 37: Nobel seviyesinde Nikola Tesla bilim posteri
+### No. 110: Nobel seviyesinde Nikola Tesla bilim posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1705,7 +4391,7 @@ Create an ultra-premium Nobel-level history-of-science poster dedicated to Nikol
 
 ---
 
-### No. 38: Kawaii Çıkartmalı Genç Gezgin Sahnesi
+### No. 111: Kawaii Çıkartmalı Genç Gezgin Sahnesi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1744,7 +4430,7 @@ Reference the character from the provided image. Create a high-quality photo of 
 
 ---
 
-### No. 39: Guinness Bale Köpüğü Bira Posteri
+### No. 112: Guinness Bale Köpüğü Bira Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1777,7 +4463,7 @@ Create an ultra-premium advertising poster for Guinness, featuring a hyper-reali
 
 ---
 
-### No. 40: Yaz Güneşli Vaha Sahnesi
+### No. 113: Yaz Güneşli Vaha Sahnesi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1810,7 +4496,7 @@ A Summer Sunlit Oasis depiction of [SUBJECT], bathed in golden light and vibrant
 
 ---
 
-### No. 41: Lipton Çayı Pastel Resimli Kitap Posteri
+### No. 114: Lipton Çayı Pastel Resimli Kitap Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1843,7 +4529,7 @@ Create an ultra-premium advertising poster for Lipton Black Tea Beverages in a F
 
 ---
 
-### No. 42: Kız Figürlü Nestle Sütü Kutsal Lüks Posteri
+### No. 115: Kız Figürlü Nestle Sütü Kutsal Lüks Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1876,7 +4562,7 @@ Create an ultra-premium pure white sacred luxury poster for Nestle Milk, centere
 
 ---
 
-### No. 43: Minimalist İspanyol Meyve Şarabı Posteri
+### No. 116: Minimalist İspanyol Meyve Şarabı Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1909,7 +4595,7 @@ Create an ultra-premium minimalist poster for Oran Spanish fruit red wine, inspi
 
 ---
 
-### No. 44: Angkor Wat Müze Mirası Posteri
+### No. 117: Angkor Wat Müze Mirası Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1942,7 +4628,7 @@ Create an ultra-premium museum-collection heritage poster for Cambodia, centered
 
 ---
 
-### No. 45: Oyunbaz Düz Vektör Poster İllüstrasyonu
+### No. 118: Oyunbaz Düz Vektör Poster İllüstrasyonu
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1975,7 +4661,7 @@ Playful flat-vector poster illustration of the reference image posing with [subj
 
 ---
 
-### No. 46: Büyük Duvar Havayolları Biniş Kartı Posteri
+### No. 119: Büyük Duvar Havayolları Biniş Kartı Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -2008,7 +4694,7 @@ Create an ultra-premium airline co-branded commemorative boarding pass poster fo
 
 ---
 
-### No. 47: Sembolik Nesnelerle Yörüngede Asılı Özne
+### No. 120: Sembolik Nesnelerle Yörüngede Asılı Özne
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -2041,2675 +4727,11 @@ A [subject] suspended in mid-air while symbolic objects orbit gracefully around 
 
 ---
 
-### No. 48: Safir Moda Stüdyosunda Koreli Kadın
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Tek renkli safir mavisi bir stüdyoda genç bir Koreli kadının lüks moda editoryal fotoğrafı için bir prompt.
-
-#### 📝 İstem
-
-```
-A breathtaking young Korean woman in a luxury fashion editorial photoshoot, standing inside an elegant monochromatic studio designed entirely around rich sapphire-blue tones. The studio features seamless curved walls, glossy reflective flooring,
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16251_0.jpg" width="600" alt="Safir Moda Stüdyosunda Koreli Kadın - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16251_1.jpg" width="600" alt="Safir Moda Stüdyosunda Koreli Kadın - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16251_2.jpg" width="600" alt="Safir Moda Stüdyosunda Koreli Kadın - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16251_3.jpg" width="600" alt="Safir Moda Stüdyosunda Koreli Kadın - Image 4">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Johnn](https://x.com/john_my07)
-- **Kaynak:** [Twitter Post](https://x.com/john_my07/status/2075569490159710300)
-- **Yayınlandı:** 10 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16251&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 49: Ultra Gerçekçi Yüksek Kaliteli Moda Fotoğrafçılığı
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Dramatik ışıklandırma ve romantik gerilimle, ultra gerçekçi, dergi seviyesinde moda fotoğrafçılığı oluşturmak için bir prompt.
-
-#### 📝 İstem
-
-```
-Core Theme & Style Ultra-realistic high-end magazine-level fashion photography, in the style of top lighting masters, showcasing the ultimate fluid extension of posture and the heavy tension of romantic ambiance, 8K, ultimate physical texture.
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16252_0.jpg" width="600" alt="Ultra Gerçekçi Yüksek Kaliteli Moda Fotoğrafçılığı - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [sada](https://x.com/sada_ai)
-- **Kaynak:** [Twitter Post](https://x.com/sada_ai/status/2075564276606259662)
-- **Yayınlandı:** 10 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16252&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 50: Sıvı Alev Güçleriyle Kaelis Moreau Sörfçü
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Portgas D. Ace'den esinlenen, Liquid Flame gücü dalgalar boyunca akan profesyonel bir sörfçü olarak yeniden hayal edilmiş bir karakter.
-
-#### 📝 İstem
-
-```
-Meet Kaelis Moreau. A character inspired by Portgas D. Ace from One Piece, reimagined as a professional surfer with Liquid Flame powers. A professional surfer who turns the ocean into his battlefield. His Liquid Flame power flows through every wave.
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [ARPRTMA](https://x.com/aripratama293)
-- **Kaynak:** [Twitter Post](https://x.com/aripratama293/status/2075559401021399386)
-- **Yayınlandı:** 10 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16253&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 51: Tac Mahal Anıt Tren Yolu Posteri
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Tac Mahal'i konu alan, özel baskı bir tren bileti kampanyası için ultra premium bir poster oluşturmak için bir prompt.
-
-#### 📝 İstem
-
-```
-Create an ultra-premium official commemorative railway pass poster for India, centered on the Taj Mahal, designed as a prestigious national rail authority special-edition ticket campaign.
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16254_0.jpg" width="600" alt="Tac Mahal Anıt Tren Yolu Posteri - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16254_1.jpg" width="600" alt="Tac Mahal Anıt Tren Yolu Posteri - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075555659924590996)
-- **Yayınlandı:** 10 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16254&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 52: Altın Saatte Deniz Kenarındaki Kadın
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Gün batımında okyanus kenarında gülümseyen, koyu saçlı genç bir kadın görüntüsü oluşturmak için bir prompt.
-
-#### 📝 İstem
-
-```
-Beautiful young woman enjoying a peaceful moment by the seaside during golden hour, short shoulder-length dark hair gently blowing in the ocean breeze, eyes closed with a warm natural smile, wearing an oversized beige utility jacket over a black
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16255_0.jpg" width="600" alt="Altın Saatte Deniz Kenarındaki Kadın - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Aqsa](https://x.com/Aqsahere_)
-- **Kaynak:** [Twitter Post](https://x.com/Aqsahere_/status/2075552491219882234)
-- **Yayınlandı:** 10 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16255&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 53: Eski Fotoğraf Restorasyonu ve İyileştirmesi
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Kusurları kaldırarak ve solmuş alanları yeniden yapılandırarak eski, hasarlı fotoğrafları restore etmek ve iyileştirmek için bir prompt.
-
-#### 📝 İstem
-
-```
-Restore and enhance an old damaged photo. Remove scratches, stains, and noise. Reconstruct faded or torn areas while
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16256_0.jpg" width="600" alt="Eski Fotoğraf Restorasyonu ve İyileştirmesi - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Laraib Fatima‎](https://x.com/AiwithLariab)
-- **Kaynak:** [Twitter Post](https://x.com/AiwithLariab/status/2075549421073469614)
-- **Yayınlandı:** 10 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16256&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 54: Kırmızı ellerle sürreal porselen yüz
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Kapalı gözleri olan, simetrik bir porselen yüzün, içinden birden fazla kırmızı elin çıktığı ultra gerçekçi portresi.
-
-#### 📝 İstem
-
-```
-Ultra-realistic surreal conceptual portrait of a flawless matte porcelain-white female face with closed eyes and pale white lips, centered in a perfectly symmetrical composition. Multiple vivid crimson red human hands emerge from behind
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16257_0.jpg" width="600" alt="Kırmızı ellerle sürreal porselen yüz - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16257_1.jpg" width="600" alt="Kırmızı ellerle sürreal porselen yüz - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Snow](https://x.com/iamrealsnow)
-- **Kaynak:** [Twitter Post](https://x.com/iamrealsnow/status/2075548997117432275)
-- **Yayınlandı:** 10 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16257&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 55: YSL Touche Eclat Güzellik Kampanyası Posteri
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Yumuşak, parlak ve lüks bir sabah ışığı tarzında, YSL Touche Eclat için editoryal bir güzellik kampanyası posteri.
-
-#### 📝 İstem
-
-```
-Create an ultra-premium 3x3 editorial beauty campaign poster for YSL Touche Eclat, reimagined in a bare-skin morning-light luxury style. The composition must feel soft, luminous, intimate, elevated, and unmistakably
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16258_0.jpg" width="600" alt="YSL Touche Eclat Güzellik Kampanyası Posteri - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16258_1.jpg" width="600" alt="YSL Touche Eclat Güzellik Kampanyası Posteri - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075548321041744006)
-- **Yayınlandı:** 10 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16258&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 56: Gün Batımında Bir Bataklığın Empasto Yağlı Boya Tablosu
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Gün batımında, sazlıkları, yansıtıcı bir göleti ve uçuşan kuşları olan bir bataklığın empasto yağlı boya tablosu oluşturmak için bir prompt.
-
-#### 📝 İstem
-
-```
-Impasto oil painting of a marsh at sunset, with tall reeds and cattails dominating the left foreground, a calm reflective pond in the lower half, a low glowing sun near the horizon, and three dark birds flying across the upper sky. Vertical composition
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [Viki](https://x.com/churvikv)
-- **Kaynak:** [Twitter Post](https://x.com/churvikv/status/2075544981872234812)
-- **Yayınlandı:** 10 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16259&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 57: Chanel N°5 Sinematik Kampanya Posteri
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Bir sokak kapatma etkinliğinde dev bir Chanel parfüm şişesi içeren sinematik bir poster oluşturmak için bir prompt.
-
-#### 📝 İstem
-
-```
-Create an ultra-premium cinematic campaign poster for Chanel N°5, staged as a landmark street-closure event in the City of London. The image must center on a gigantic hyper-real Chanel N°5 perfume bottle strapped
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16260_0.jpg" width="600" alt="Chanel N°5 Sinematik Kampanya Posteri - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075541289664487686)
-- **Yayınlandı:** 10 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16260&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 58: Havadan Sürreal Klon Fotoğrafçılığı Sahnesi
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Boş bir sokakta, kişinin klonlarıyla çevrili olduğu ultra sinematik, sürreal bir hava çekimi.
-
-#### 📝 İstem
-
-```
-Ultra cinematic surreal clone photography, aerial high-angle shot of the SAME PERSON from the uploaded reference image standing still in the center of a large empty street/pathway while multiple copies of HER walk around in different
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16261_0.jpg" width="600" alt="Havadan Sürreal Klon Fotoğrafçılığı Sahnesi - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Harboris](https://x.com/harboriis)
-- **Kaynak:** [Twitter Post](https://x.com/harboriis/status/2075538682996777082)
-- **Yayınlandı:** 10 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16261&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 59: Monster Energy Hong Kong Kentsel Aktivasyon Posteri
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Hong Kong Central'da dev bir çizgi film Monster Energy kutusu içeren ultra premium bir kentsel aktivasyon posteri oluşturmak için bir prompt.
-
-#### 📝 İstem
-
-```
-Create an ultra-premium official urban activation poster for Monster Energy in Hong Kong Central, built around a gigantic exaggerated cartoon-style Monster Energy can as the only stylized element inside an otherwise
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16262_0.jpg" width="600" alt="Monster Energy Hong Kong Kentsel Aktivasyon Posteri - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075537833713111520)
-- **Yayınlandı:** 10 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16262&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 60: Bir Erkek İçin Yüz ve Kimlik Referansı
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Yüklenen bir referans görselini kullanarak bir erkeğin tam yüz özelliklerini ve kimliğini koruması için Yapay Zekaya talimat veren bir prompt.
-
-#### 📝 İstem
-
-```
-the uploaded reference image as the face and identity reference for the man. Preserve his exact facial identity, facial structure, eyes, nose, lips, eyebrows, hairstyle, skin tone, proportions, expression style, and overall recognizable
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16263_0.jpg" width="600" alt="Bir Erkek İçin Yüz ve Kimlik Referansı - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Soaima](https://x.com/soaima70480)
-- **Kaynak:** [Twitter Post](https://x.com/soaima70480/status/2075535872032698835)
-- **Yayınlandı:** 10 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16263&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 61: Kamera Açıları Görsel Rehberi
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Tutarlı bir özne kullanılarak çeşitli kamera açılarını etiketli panellerde gösteren net, eğitici bir görsel rehber oluşturma istemi.
-
-#### 📝 İstem
-
-```
-Create a clear visual guide showing the most important camera angles. Use the same subject in multiple labeled panels:
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16264_0.jpg" width="600" alt="Kamera Açıları Görsel Rehberi - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Pierrick Chevallier | IA](https://x.com/CharaspowerAI)
-- **Kaynak:** [Twitter Post](https://x.com/CharaspowerAI/status/2075535585180082524)
-- **Yayınlandı:** 10 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16264&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 62: Yeşil Çayırda Altın Saat Portresi
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Altın saatte, porselen tenli ve çilli genç bir kadının bir çayırda yer alan ultra gerçekçi portresi.
-
-#### 📝 İstem
-
-```
-A breathtaking, ultra-realistic outdoor portrait of a young woman standing in the middle of an expansive green meadow during golden hour. She has fair porcelain skin with a natural rosy flush, subtle freckles, soft pink lips
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16265_0.jpg" width="600" alt="Yeşil Çayırda Altın Saat Portresi - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16265_1.jpg" width="600" alt="Yeşil Çayırda Altın Saat Portresi - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Jahan Zaib](https://x.com/jzaib4269)
-- **Kaynak:** [Twitter Post](https://x.com/jzaib4269/status/2075535502183453173)
-- **Yayınlandı:** 10 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16265&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 63: K-pop Idol Dijital Kolaj Duvar Kağıdı
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Şık giyim detaylarını sergileyen genç bir kadın K-pop idolünü dijital kolaj tarzında, dikey bir mobil duvar kağıdı için istem.
-
-#### 📝 İstem
-
-```
-A vertical mobile wallpaper, digital collage style, magazine editorial. A young female K-pop idol posing facing the camera, showcasing stylish clothing details. Detailed stripes on her off-shoulder knitwear, edgy platform leather boots. Trendy
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16266_0.jpg" width="600" alt="K-pop Idol Dijital Kolaj Duvar Kağıdı - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16266_1.jpg" width="600" alt="K-pop Idol Dijital Kolaj Duvar Kağıdı - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Simply Ray](https://x.com/kingofdairyque)
-- **Kaynak:** [Twitter Post](https://x.com/kingofdairyque/status/2075535110418612530)
-- **Yayınlandı:** 10 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16266&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 64: Kruvasan için Premium Fırın Kampanya Posteri
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Sıcak, ahşap bir marka ortamında, erimiş çikolata dolgulu bir Pain au Chocolat'ı (çikolatalı kruvasan) öne çıkaran bir fırın kampanya posteri oluşturma istemi.
-
-#### 📝 İstem
-
-```
-Create an ultra-premium bakery campaign poster for Croissant, focusing on a molten chocolate-filled Pain au Chocolat as the hero product within the same established brand world of warm wooden
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16267_0.jpg" width="600" alt="Kruvasan için Premium Fırın Kampanya Posteri - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16267_1.jpg" width="600" alt="Kruvasan için Premium Fırın Kampanya Posteri - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16267_2.jpg" width="600" alt="Kruvasan için Premium Fırın Kampanya Posteri - Image 3">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075532297651286110)
-- **Yayınlandı:** 10 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16267&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 65: Çocukluk yansımasına 'beşlik' çakan kadın
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Bir aynada kendisinin daha genç haliyle 'beşlik' çakan sarışın bir kadının sinematik portresi.
-
-#### 📝 İstem
-
-```
-A cinematic portrait photograph of a young woman in her mid-20s with long straight blonde hair, side profile, high-fiving her own reflection in a large arched black-framed mirror. The mirror reflection shows her as a 5-year-old child version of herself with
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16268_0.jpg" width="600" alt="Çocukluk yansımasına 'beşlik' çakan kadın - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16268_1.jpg" width="600" alt="Çocukluk yansımasına 'beşlik' çakan kadın - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Hania Ai](https://x.com/HaniaAi12)
-- **Kaynak:** [Twitter Post](https://x.com/HaniaAi12/status/2075531577820692883)
-- **Yayınlandı:** 10 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16268&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 66: Sinematik Atletik Erkek Portresi
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Atletik bir erkeğin tam vücut, sinematik stüdyo portresi için istem.
-
-#### 📝 İstem
-
-```
-Full-body cinematic studio portrait of an athletic man
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16269_0.jpg" width="600" alt="Sinematik Atletik Erkek Portresi - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16269_1.jpg" width="600" alt="Sinematik Atletik Erkek Portresi - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Zar⭕on](https://x.com/Xaroon_x)
-- **Kaynak:** [Twitter Post](https://x.com/Xaroon_x/status/2075531198760210491)
-- **Yayınlandı:** 10 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16269&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 67: Londra'yı Keşfeden Seyahat Vlogger'ının Doğal Anları
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Koyu dalgalı saçlı, toprak tonlarında sokak giyimi giyen şık bir kadın seyahat vlogger'ının Londra'da görüntüsünü oluşturma istemi.
-
-#### 📝 İstem
-
-```
-Generate image of young female travel vlogger exploring London across multiple candid moments, extremely beautiful with long dark wavy hair, wearing stylish earth-tone oversized streetwear with a crossbody bag, expressive and spontaneous personality, captured
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [Heisenberg](https://x.com/rovvmut_)
-- **Kaynak:** [Twitter Post](https://x.com/rovvmut_/status/2075528649353163156)
-- **Yayınlandı:** 10 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16270&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 68: Gün Batımında Sinematik Anime Tenis Maçı
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Sıcak ışıklandırmalı, gün batımındaki açık hava kortunda anime tarzı bir tenis maçı videosu oluşturma istemi.
-
-#### 📝 İstem
-
-```
-Create a cinematic anime tennis match video at sunset on an outdoor court with chain-link fence, warm golden light, soft
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [Shore Lyn](https://x.com/Shorelyn_)
-- **Kaynak:** [Twitter Post](https://x.com/Shorelyn_/status/2075528545242325503)
-- **Yayınlandı:** 10 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16271&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 69: Ultra-gerçekçi sinematik imza poster
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Bir karakter referansını, kimlik detaylarını koruyarak sinematik bir postere dönüştürmek için bir prompt.
-
-#### 📝 İstem
-
-```
-Transform my uploaded character reference into an ultra-realistic cinematic signature poster inspired by the uploaded master reference. Preserve my identity exactly—facial structure, skin texture, hairstyle, expression, proportions, age, and all
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16144_0.jpg" width="600" alt="Ultra-gerçekçi sinematik imza poster - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16144_1.jpg" width="600" alt="Ultra-gerçekçi sinematik imza poster - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16144_2.jpg" width="600" alt="Ultra-gerçekçi sinematik imza poster - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16144_3.jpg" width="600" alt="Ultra-gerçekçi sinematik imza poster - Image 4">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Nexora](https://x.com/frametheory058)
-- **Kaynak:** [Twitter Post](https://x.com/frametheory058/status/2075412226685710588)
-- **Yayınlandı:** 10 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16144&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 70: Genç Bir Kadının Güneş Işığında Selfie Portresi
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Yumuşak iç mekan güneş ışığında, detaylı saç, göz, makyaj ve kıyafetlere sahip genç bir kadın portresi oluşturmak için bir prompt.
-
-#### 📝 İstem
-
-```
-Beautiful young woman taking a sunlit indoor selfie, long silky dark brown hair with soft layers and a center part, warm hazel-brown eyes, subtle natural makeup, glowing skin, gentle confident smile. Wearing a fitted taupe off-shoulder knit top
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16145_0.jpg" width="600" alt="Genç Bir Kadının Güneş Işığında Selfie Portresi - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16145_1.jpg" width="600" alt="Genç Bir Kadının Güneş Işığında Selfie Portresi - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Aqsa](https://x.com/Aqsahere_)
-- **Kaynak:** [Twitter Post](https://x.com/Aqsahere_/status/2075410282243850310)
-- **Yayınlandı:** 10 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16145&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 71: Market Reyonundaki Felakette Endonezyalı Çift
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Bir süpermarket reyonunda komik bir talihsizlik yaşayan genç bir Endonezyalı çiftin 35mm film fotoğrafı.
-
-#### 📝 İstem
-
-```
-Shot on 35mm film, Kodak Portra 400, soft fluorescent supermarket light, soft grain, Dutch tilted angle. A young Indonesian couple is caught in the middle of a hilarious grocery aisle disaster. The woman, in a simple white blouse and jeans,
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16146_0.jpg" width="600" alt="Market Reyonundaki Felakette Endonezyalı Çift - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [simeon-sanai](https://x.com/Naiknelofar788)
-- **Kaynak:** [Twitter Post](https://x.com/Naiknelofar788/status/2075405548150047031)
-- **Yayınlandı:** 10 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16146&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 72: Bir Yürümeye Başlayan Çocuğun Rüya Gibi Fantezi Portresi
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Altın saatte, bir şehir yolunda, Güney Asyalı bir kız çocuğunun gerçekçi bir fantezi portresini oluşturmak için bir prompt.
-
-#### 📝 İstem
-
-```
-Create a dreamy, ultra-realistic fantasy portrait of a cute South Asian toddler girl standing in the middle of a wide modern city road during golden hour. She has adorable chubby cheeks, big expressive eyes, a sweet smile, black curly
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16147_0.jpg" width="600" alt="Bir Yürümeye Başlayan Çocuğun Rüya Gibi Fantezi Portresi - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
-- **Kaynak:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2075402792743891302)
-- **Yayınlandı:** 10 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16147&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 73: Sinematik Çift Pozlamalı Moda Posteri
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Belirli bir yüklenmiş yüz referansı kullanarak, gerçekçi, yüksek kaliteli sinematik çift pozlamalı bir moda posteri oluşturmak için bir prompt.
-
-#### 📝 İstem
-
-```
-Using uploaded face 100% realistic. Create a high-end cinematic double-exposure fashion poster using the uploaded reference photo for the same face, hairstyle, beard, skin tone, and facial features. Composition: a large
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16148_0.jpg" width="600" alt="Sinematik Çift Pozlamalı Moda Posteri - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Dilshad Hussain](https://x.com/DilshadAI1)
-- **Kaynak:** [Twitter Post](https://x.com/DilshadAI1/status/2075402163375964608)
-- **Yayınlandı:** 10 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16148&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 74: Genç Bir Kadının Gece Çekilmiş Grunge Portresi
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Alternatif, grunge estetiğine sahip genç bir kadının gece şehir portresi oluşturmak için bir prompt.
-
-#### 📝 İstem
-
-```
-Using the attached photo as the reference, create a nighttime urban photographic portrait of a young woman with an alternative, grunge aesthetic. She has straight shoulder-length hair parted down the middle, light-colored eyes with bold black
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16149_0.jpg" width="600" alt="Genç Bir Kadının Gece Çekilmiş Grunge Portresi - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16149_1.jpg" width="600" alt="Genç Bir Kadının Gece Çekilmiş Grunge Portresi - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Meem](https://x.com/mehvishs25)
-- **Kaynak:** [Twitter Post](https://x.com/mehvishs25/status/2075402082308575687)
-- **Yayınlandı:** 10 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16149&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 75: Tek Sahne Hareket Yolu Senaryosu Prompt'u
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Her anlatısal kırılmada aynı karakteri içeren sürekli bir panoramik senaryo panosu için bir prompt.
-
-#### 📝 İstem
-
-```
-{
-  "type": "single-scene motion-path storyboard: ONE continuous panoramic environment, the SAME character"
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16150_0.jpg" width="600" alt="Tek Sahne Hareket Yolu Senaryosu Prompt'u - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Mr.Iancu](https://x.com/Iancu_ai)
-- **Kaynak:** [Twitter Post](https://x.com/Iancu_ai/status/2075397931683733960)
-- **Yayınlandı:** 10 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16150&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 76: Koreli Kadınlı Lüks Otomotiv Dergi Kapağı
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Kobalt mavisi bir kıyafet içinde, kararlı bir Koreli kadının yer aldığı lüks bir otomotiv dergisi kapağı için ultra-gerçekçi bir görüntü oluşturma prompt'u.
-
-#### 📝 İstem
-
-```
-Use the reference photo while keeping the face completely unchanged and identical to the original subject, Ultra-realistic luxury automotive magazine cover featuring a fierce Korean woman in a bold cobalt-blue structured
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16151_0.jpg" width="600" alt="Koreli Kadınlı Lüks Otomotiv Dergi Kapağı - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Zephyra Leigh](https://x.com/ZephyraLeigh)
-- **Kaynak:** [Twitter Post](https://x.com/ZephyraLeigh/status/2075392667182080297)
-- **Yayınlandı:** 10 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16151&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 77: Sinematik Oakley Gözlüklü Alpin Posteri
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Kayak gözlüğü lenslerinin panoramik bir alpin manzarasını çerçevelediği, aşırı yakın çekim bir kış portresi.
-
-#### 📝 İstem
-
-```
-Create an ultra-premium cinematic advertising poster for Oakley Line Miner ski goggles, designed as an extreme close-up winter portrait where the goggle lens becomes a panoramic window into a distant alpine
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16152_0.jpg" width="600" alt="Sinematik Oakley Gözlüklü Alpin Posteri - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075328513612341360)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16152&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 78: Lay's Kış Fantezisi Alpin Kayak Posteri
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Karlı bir alpin kayak manzarasında dev bir Lay's cips tenekesi içeren ultra-premium sinematik bir reklam posteri.
-
-#### 📝 İstem
-
-```
-Create an ultra-premium cinematic advertising poster for Lay’s potato chips, designed as a hyper-real giant-perspective winter fantasy where a colossal Lay’s chip canister becomes part of a snowy alpine ski landscape.
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16153_0.jpg" width="600" alt="Lay's Kış Fantezisi Alpin Kayak Posteri - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075327796885471627)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16153&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 79: Sinematik Salomon Ayakkabılı Dağ Fantezisi Posteri
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Salomon X Ultra Mid GTX ayakkabısını öne çıkaran, hiper-gerçekçi, anıtsal bir dağ fantezisi reklam posteri oluşturmak için bir prompt.
-
-#### 📝 İstem
-
-```
-Create an ultra-premium cinematic advertising poster for Salomon X Ultra Mid GTX, designed as a monumental giant-perspective mountain fantasy grounded in hyper-real realism. The shoe must be the absolute hero object, transformed
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16154_0.jpg" width="600" alt="Sinematik Salomon Ayakkabılı Dağ Fantezisi Posteri - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075322266079183221)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16154&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 80: Land Rover Defender Yağmur Ormanı Çamur Sürati
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Bir yağmur ormanında çamur içinde koşan bir Land Rover Defender'ın sinematik tepeden görünümlü hava posteri.
-
-#### 📝 İstem
-
-```
-Create an ultra-premium cinematic campaign image for the Land Rover Defender, designed as a same-series top-down aerial action poster with a stronger rainforest mud-sprint direction. The core image is a single Land Rover
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16155_0.jpg" width="600" alt="Land Rover Defender Yağmur Ormanı Çamur Sürati - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16155_1.jpg" width="600" alt="Land Rover Defender Yağmur Ormanı Çamur Sürati - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075318334720184713)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16155&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 81: Kitsune Bıçak Sekansı Tilki Savaşçı
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Beyaz bir fon önünde, temiz, karmaşık olmayan aksiyonu vurgulayan minimalist bir tilki savaşçı görüntüsü için bir prompt.
-
-#### 📝 İstem
-
-```
-One fox warrior. A minimal white studio backdrop. Every slash reads clean because nothing in the frame is fighting for attention.
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [Nexlow](https://x.com/NexlowX)
-- **Kaynak:** [Twitter Post](https://x.com/NexlowX/status/2075317064462373036)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16156&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 82: Çöl Fırtınasında Toyota FJ Cruiser
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Tehlikeli bir çöl fırtınasının içinden geçen bir Toyota FJ Cruiser'ın sinematik ana görseli.
-
-#### 📝 İstem
-
-```
-Create an ultra-premium cinematic key visual for the Toyota FJ Cruiser in a hyper-realistic desert storm environment. The concept is an epic survival scene: the FJ Cruiser is charging through a hostile desert while a
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16157_0.jpg" width="600" alt="Çöl Fırtınasında Toyota FJ Cruiser - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16157_1.jpg" width="600" alt="Çöl Fırtınasında Toyota FJ Cruiser - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075310936076812614)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16157&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 83: Scarlet Witch Müze Kalitesinde Karakter Posteri
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Kızıl kaos enerjisi ve mistik parçacıklarla Scarlet Witch'in premium bir karakter posterini oluşturmak için bir prompt.
-
-#### 📝 İstem
-
-```
-Create an ultra-premium flagship character poster for Scarlet Witch, designed as a museum-grade portrait fused with crimson chaos-energy fission, ink-wash dissolution, and ultra-fine mystical particles.
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16158_0.jpg" width="600" alt="Scarlet Witch Müze Kalitesinde Karakter Posteri - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16158_1.jpg" width="600" alt="Scarlet Witch Müze Kalitesinde Karakter Posteri - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075288831717421418)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16158&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 84: Minimalist Botanik Şarap Posteri
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-İspanyol kırmızı şarabı için, şişe silüetinin dallarla ima edildiği ultra-premium minimalist bir botanik poster oluşturma prompt'u.
-
-#### 📝 İstem
-
-```
-Create an ultra-premium minimalist botanical poster for Oran Spanish Fruity Red Wine, designed as a refined collector-level still life where the silhouette of a wine bottle is delicately suggested by restrained branches
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16159_0.jpg" width="600" alt="Minimalist Botanik Şarap Posteri - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075276997782393333)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16159&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 85: Çıtır Karidesin Yüksek Hızlı Su Sıçratma Fotoğrafçılığı
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Patlayıcı sos hareketiyle çıtır karides içeren minimalist lüks bir yemek posteri oluşturma prompt'u.
-
-#### 📝 İstem
-
-```
-Create an ultra-premium high-speed splash photography + white-background ultra-luxury minimalist food poster centered on the perfect relationship between crispy shrimp and explosive sauce motion.
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16160_0.jpg" width="600" alt="Çıtır Karidesin Yüksek Hızlı Su Sıçratma Fotoğrafçılığı - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16160_1.jpg" width="600" alt="Çıtır Karidesin Yüksek Hızlı Su Sıçratma Fotoğrafçılığı - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075270569961148536)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16160&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 86: Heykelsi Makarna Patlaması Gurme Posteri
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Bir çatalın, havada asılı, patlayıcı bir kompozisyonda makarna kaldırdığı premium bir poster oluşturma prompt'u.
-
-#### 📝 İstem
-
-```
-Create an ultra-premium gourmet poster focused on the microsecond when a fork lifts pasta upward and the ingredients burst into a suspended floating composition, transforming a simple dish into a sculptural food explosion.
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16161_0.jpg" width="600" alt="Heykelsi Makarna Patlaması Gurme Posteri - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075266659422715961)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16161&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 87: Ambalajdan Fışkıran Çıtır Kalamar Tentakülleri
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Çıtır kalamar tentaküllerinin ambalajdan şiddetle fışkırdığı dramatik minimalist ticari bir yemek posteri oluşturma prompt'u.
-
-#### 📝 İstem
-
-```
-Create an ultra-premium commercial food poster centered on the theme of crispy squid tentacles violently bursting out of the packaging, designed as a dramatic minimalist hero image with explosive visual structure and extremely
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16162_0.jpg" width="600" alt="Ambalajdan Fışkıran Çıtır Kalamar Tentakülleri - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075266279309537325)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16162&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 88: Moda Stüdyosunda Japon Kadın Fotoğraf Çekimi
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Çağdaş mimari bir ortamda genç bir Japon kadının yer aldığı yüksek kaliteli bir moda stüdyo fotoğraf çekimi prompt'u.
-
-#### 📝 İstem
-
-```
-A stunning young Japanese woman in a high-end fashion studio photoshoot, standing gracefully in a contemporary architectural studio designed with large curved concrete walls, textured charcoal surfaces, and soft geometric
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16163_0.jpg" width="600" alt="Moda Stüdyosunda Japon Kadın Fotoğraf Çekimi - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16163_1.jpg" width="600" alt="Moda Stüdyosunda Japon Kadın Fotoğraf Çekimi - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16163_2.jpg" width="600" alt="Moda Stüdyosunda Japon Kadın Fotoğraf Çekimi - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16163_3.jpg" width="600" alt="Moda Stüdyosunda Japon Kadın Fotoğraf Çekimi - Image 4">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Johnn](https://x.com/john_my07)
-- **Kaynak:** [Twitter Post](https://x.com/john_my07/status/2075263017210593454)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16163&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 89: Bir Kadının Rüya Gibi Altın Saat Portresi
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Kobalt mavisi gökyüzü altında, altın saatte dış mekanda genç bir kadının yakın plan portresini oluşturma prompt'u.
-
-#### 📝 İstem
-
-```
-A dreamy, ultra-aesthetic close-up portrait of a beautiful young woman outdoors beneath a vivid cobalt-blue sky during golden hour.
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16164_0.jpg" width="600" alt="Bir Kadının Rüya Gibi Altın Saat Portresi - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Isabel](https://x.com/IsabelJaenGarc1)
-- **Kaynak:** [Twitter Post](https://x.com/IsabelJaenGarc1/status/2075262541870309862)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16164&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 90: Neon Sokakta Cyberpunk Sokak Yarışçısı
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Yağmurlu, neon ışıklı bir şehir sokağında bir cyberpunk yarışçısı ve hoverbike görüntüsü oluşturma prompt'u.
-
-#### 📝 İstem
-
-```
-A lone cyberpunk street racer standing beside a sleek black hoverbike in a rain-soaked megacity alley, surrounded by towering holographic billboards, glowing kanji signs, tangled cables, and steam vents. Wet asphalt mirrors
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16165_0.jpg" width="600" alt="Neon Sokakta Cyberpunk Sokak Yarışçısı - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [LANDCÄSTER](https://x.com/LANDCASTER_92)
-- **Kaynak:** [Twitter Post](https://x.com/LANDCASTER_92/status/2075261216751005805)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16165&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 91: Nike Air Force 1 Moda Posteri Prompt'u
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Nike Air Force 1 spor ayakkabıları için stilize, alçak açılı bir moda posteri oluşturma prompt'u.
-
-#### 📝 İstem
-
-```
-Create an ultra-premium same-series colorful collaboration fashion poster for Nike Air Force 1, using the action logic and body perspective of the reference image as the structural base. The image should be a highly stylized extreme low-angle
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16166_0.jpg" width="600" alt="Nike Air Force 1 Moda Posteri Prompt'u - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075260627304775879)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16166&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 92: Nike Air Force 1 Moda Sanat Posteri
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Nike Air Force 1 spor ayakkabısını aşırı alçak bir açıdan gösteren, cesur, trend odaklı bir moda-sanat posteri oluşturma prompt'u.
-
-#### 📝 İstem
-
-```
-Create an ultra-premium trend-driven colorful collaboration poster for Nike Air Force 1, designed as a bold fashion-art campaign where the sneaker becomes the absolute hero through an extreme low-angle, strong-perspective, near-lens composition.
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16167_0.jpg" width="600" alt="Nike Air Force 1 Moda Sanat Posteri - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075258479921774815)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16167&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 93: Gerçekçi Doğu Asyalı Moda Editoryal Portresi
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Stüdyo ortamında Doğu Asyalı bir kadının gerçekçi, tam boy moda portresini oluşturma prompt'u.
-
-#### 📝 İstem
-
-```
-Create a realistic full-body studio fashion editorial portrait of an adult East Asian woman standing against a clean pale gray wall and gray studio floor. She is positioned slightly right of center, facing the camera with a poised, calm
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16168_0.jpg" width="600" alt="Gerçekçi Doğu Asyalı Moda Editoryal Portresi - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16168_1.jpg" width="600" alt="Gerçekçi Doğu Asyalı Moda Editoryal Portresi - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16168_2.jpg" width="600" alt="Gerçekçi Doğu Asyalı Moda Editoryal Portresi - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16168_3.jpg" width="600" alt="Gerçekçi Doğu Asyalı Moda Editoryal Portresi - Image 4">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [ToroJushiAi](https://x.com/ToroJushiAi)
-- **Kaynak:** [Twitter Post](https://x.com/ToroJushiAi/status/2075251771035828510)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16168&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 94: Ultra Alçak Açılı Salomon Ayakkabı Aksiyon Çekimi
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Kameraya doğru hücum eden bir Salomon ayakkabısının agresif, alçak açılı ticari bir posterini oluşturma prompt'u.
-
-#### 📝 İstem
-
-```
-Create an ultra-premium commercial poster for Salomon X Ultra Mid GTX, redesigned as an ultra-low-angle, outsole-charging-directly-at-the-camera flagship action shot. The shoe must feel more aggressive, more invasive, and more explosive
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16169_0.jpg" width="600" alt="Ultra Alçak Açılı Salomon Ayakkabı Aksiyon Çekimi - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16169_1.jpg" width="600" alt="Ultra Alçak Açılı Salomon Ayakkabı Aksiyon Çekimi - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075250070744862730)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16169&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 95: Futbol Süperstarı Altın Saat Editoryal Portresi
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Altın saatte modern bir şehir sokağında yalnız duran dünyaca ünlü bir futbol süperstarının ultra-sinematik editoryal portresi.
-
-#### 📝 İstem
-
-```
-Ultra-cinematic editorial portrait of a world-famous football superstar standing alone on a quiet modern city street during golden hour, wearing a premium black wool overcoat over a black turtleneck, luxury minimalist fashion, clean haircut
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16170_0.jpg" width="600" alt="Futbol Süperstarı Altın Saat Editoryal Portresi - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16170_1.jpg" width="600" alt="Futbol Süperstarı Altın Saat Editoryal Portresi - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16170_2.jpg" width="600" alt="Futbol Süperstarı Altın Saat Editoryal Portresi - Image 3">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Taaruk](https://x.com/Taaruk_)
-- **Kaynak:** [Twitter Post](https://x.com/Taaruk_/status/2075249252339687695)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16170&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 96: Yüksek Yarım At Kuyruğunda Bal Rengi Sarı Saç
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Vanilya alt tonlu yumuşak bal rengi sarı saç, ipeksi yüksek yarım at kuyruğunda ve parlak yansımalı olarak tarif eden bir prompt.
-
-#### 📝 İstem
-
-```
-Soft honey-blonde hair with pale vanilla undertones, styled in a high half-ponytail that cascades down her back in silky sheets. The texture is glass-smooth with subtle reflective shine. A few feather-light strands float around her cheeks
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16171_0.jpg" width="600" alt="Yüksek Yarım At Kuyruğunda Bal Rengi Sarı Saç - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Soaima](https://x.com/soaima70480)
-- **Kaynak:** [Twitter Post](https://x.com/soaima70480/status/2075246795056349186)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16171&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 97: Lüks AVM'de Sareeli Hintli Kadın
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Gökyüzü mavisi incili saree, takılar ve kınalı elleriyle açık tenli genç bir Hintli kadının, yumuşak bokeh ışıklarıyla lüks bir alışveriş merkezinde geçen ultra-gerçekçi görüntüsü.
-
-#### 📝 İstem
-
-```
-Fair Beautiful fair-skinned young Indian woman in a sky-blue pearl saree, matching blouse, elegant handbag, mehndi hands, soft curls, diamond jewelry, graceful side glance, Ultra-realistic, luxury shopping mall background, soft bokeh lights
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16172_0.jpg" width="600" alt="Lüks AVM'de Sareeli Hintli Kadın - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Talia](https://x.com/TaliaAariz)
-- **Kaynak:** [Twitter Post](https://x.com/TaliaAariz/status/2075241375918883250)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16172&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 98: Patek Philippe Beyaz Baykuş Koleksiyoncu Posteri
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Patek Philippe saati için, saatçilik ve doğa tarihi sergi atmosferlerini harmanlayan ultra-premium siyah-yeşil müze sınıfı bir poster oluşturma prompt'u.
-
-#### 📝 İstem
-
-```
-Create an ultra-premium black-green museum-class classical collector poster for Patek Philippe Ref.5738 “White Owl”, combining the atmosphere of a rare horology exhibition, a natural-history collector
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16173_0.jpg" width="600" alt="Patek Philippe Beyaz Baykuş Koleksiyoncu Posteri - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16173_1.jpg" width="600" alt="Patek Philippe Beyaz Baykuş Koleksiyoncu Posteri - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075237539607388387)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16173&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 99: Lüks Mavi Cilt Bakım Ürünü Fotoğrafçılığı
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Bir kaide üzerinde yumuşak beyaz çiçeklerle birlikte duran lüks bir cilt bakım şişesinin minimalist, tek renk mavi bir görüntüsü için bir prompt.
-
-#### 📝 İstem
-
-```
-Luxury skincare product photography, pastel blue monochrome aesthetic, single baby-blue pump bottle standing on a round pedestal, soft white flowers beside bottle, clean gradient blue
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16174_0.jpg" width="600" alt="Lüks Mavi Cilt Bakım Ürünü Fotoğrafçılığı - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16174_1.jpg" width="600" alt="Lüks Mavi Cilt Bakım Ürünü Fotoğrafçılığı - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Oops X](https://x.com/Oops007_X)
-- **Kaynak:** [Twitter Post](https://x.com/Oops007_X/status/2075235923210715457)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16174&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 100: Havalı İç Mekanda Düz Vektör Portresi
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Soyut pencereleri olan aydınlık bir iç mekanda poz veren, beyaz elbiseli bir kadının düz vektör poster illüstrasyonu.
-
-#### 📝 İstem
-
-```
-Playful flat-vector poster illustration of the reference woman in a graceful front-facing portrait pose, wearing a delicate white puff-sleeve dress and minimalist jewelry, set in a bright airy interior with soft abstract window shapes
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16175_0.jpg" width="600" alt="Havalı İç Mekanda Düz Vektör Portresi - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Aqsa](https://x.com/Aqsahere_)
-- **Kaynak:** [Twitter Post](https://x.com/Aqsahere_/status/2075232967232745877)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16175&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 101: Altın Saat Plaj Portresi
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Altın saatte bir plajda geçen fotoğraf gerçekçiliğinde bir portre.
-
-#### 📝 İstem
-
-```
-photorealistic golden hour beach portrait
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16176_0.jpg" width="600" alt="Altın Saat Plaj Portresi - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16176_1.jpg" width="600" alt="Altın Saat Plaj Portresi - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16176_2.jpg" width="600" alt="Altın Saat Plaj Portresi - Image 3">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [AiVideoFree | AI Video Generator](https://x.com/AiVideoFreecom)
-- **Kaynak:** [Twitter Post](https://x.com/AiVideoFreecom/status/2075229684229644727)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16176&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 102: Rolex Daytona Patlama Premium Poster
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Agresif, toz kaplı yüksek hızlı laboratuvar patlamasıyla bir Rolex Daytona saati için ultra premium ticari bir poster oluşturmak için bir prompt.
-
-#### 📝 İstem
-
-```
-Create an ultra-premium commercial poster for Rolex Daytona, pushing the visual concept toward a more aggressive dust-wrapped high-speed laboratory explosion, while keeping the watch dial extremely clear, crisp, and premium.
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16177_0.jpg" width="600" alt="Rolex Daytona Patlama Premium Poster - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075229283736572035)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16177&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 103: Zarif Siyah Kadın Lüks Moda Portresi
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Kusursuz abanoz tenli, sakin, gözleri kapalı ve simetrik poz veren bir Siyah kadının ultra gerçekçi portresi.
-
-#### 📝 İstem
-
-```
-Ultra-realistic luxury fashion portrait of an elegant Black woman with flawless deep matte ebony skin, posed symmetrically facing directly toward the camera with her eyes gently closed, conveying serenity, confidence, and timeless beauty.
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16178_0.jpg" width="600" alt="Zarif Siyah Kadın Lüks Moda Portresi - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Snow](https://x.com/iamrealsnow)
-- **Kaynak:** [Twitter Post](https://x.com/iamrealsnow/status/2075228788334747658)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16178&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 104: Siyah Beyaz Erkek Modası Editoryal Portresi
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Kadraj ve kırpma için belirli bir referans görsel kullanılarak oluşturulan, fotoğraf gerçekçiliğinde siyah-beyaz bir erkek modası portresi için bir prompt.
-
-#### 📝 İstem
-
-```
-Photorealistic, hyperrealistic black-and-white men’s fashion editorial portrait using the uploaded dramatic B&W side portrait as the exact, non-negotiable reference for: vertical framing, medium close-up crop (upper torso to slightly above
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16179_0.jpg" width="600" alt="Siyah Beyaz Erkek Modası Editoryal Portresi - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16179_1.jpg" width="600" alt="Siyah Beyaz Erkek Modası Editoryal Portresi - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Simply Ray](https://x.com/kingofdairyque)
-- **Kaynak:** [Twitter Post](https://x.com/kingofdairyque/status/2075226498416431473)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16179&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 105: Rolex Submariner Laboratuvar Basınç Patlaması Poster
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Su altı basınç patlaması sırasında bir Rolex Submariner saati için yüksek hızlı laboratuvar tarzı ticari bir poster oluşturmak için bir prompt.
-
-#### 📝 İstem
-
-```
-Create an ultra-premium high-speed laboratory-style commercial poster for Rolex Submariner, photographed as if in a world-class liquid research studio at the exact microsecond of a violent underwater pressure burst.
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16180_0.jpg" width="600" alt="Rolex Submariner Laboratuvar Basınç Patlaması Poster - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16180_1.jpg" width="600" alt="Rolex Submariner Laboratuvar Basınç Patlaması Poster - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075224644098109861)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16180&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 106: Yaşlı Bir Hint Sadhu Portresi
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Gerçekçi cilt dokuları, gözenekleri ve lekeleriyle ayrıntılı bir şekilde işlenmiş yaşlı bir Hint Sadhu erkeğinin hiper detaylı portresi.
-
-#### 📝 İstem
-
-```
-Portrait of an elderly Indian Sadhu Man. Real human detailed natural looking skin and textures, visible pores, freckles, fine lines, small blemishes, subtle acne and pimple marks, scars, pore level detail, skin grain, real skin
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16181_0.jpg" width="600" alt="Yaşlı Bir Hint Sadhu Portresi - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16181_1.jpg" width="600" alt="Yaşlı Bir Hint Sadhu Portresi - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Wandering Corner](https://x.com/WanderingC76)
-- **Kaynak:** [Twitter Post](https://x.com/WanderingC76/status/2075224142459121719)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16181&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 107: Sinematik Seyahat Editoryal Şaheseri
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Bir lüks kampanya için sinematik bir seyahat editoryalı tarzında, müze kalitesinde sanat eseri niteliğinde hiper fotoğraf gerçekçiliğinde bir görüntü.
-
-#### 📝 İstem
-
-```
-ULTRA-PREMIUM MASTERPIECE CINEMATIC TRAVEL EDITORIAL | National Geographic × Vogue Arabia × Louis Vuitton Campaign × Leica × Hasselblad X2D | Museum-Grade Fine Art | Hyper-Photorealistic | 16K
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16182_0.jpg" width="600" alt="Sinematik Seyahat Editoryal Şaheseri - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Noah | AI](https://x.com/Noahsw695)
-- **Kaynak:** [Twitter Post](https://x.com/Noahsw695/status/2075219329797570738)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16182&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 108: Bir Kadının Rüya Gibi Altın Saat Portresi
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Altın saatte, kobalt mavisi bir gökyüzü altında, açık tenli ve gri-mavi gözlü bir kadının yakın plan portresini oluşturmak için bir prompt.
-
-#### 📝 İstem
-
-```
-A dreamy, ultra-aesthetic close-up portrait of a beautiful young woman outdoors beneath a vivid cobalt-blue sky during golden hour. She has soft fair skin with a natural radiant glow, expressive light gray-blue eyes, thick
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16183_0.jpg" width="600" alt="Bir Kadının Rüya Gibi Altın Saat Portresi - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16183_1.jpg" width="600" alt="Bir Kadının Rüya Gibi Altın Saat Portresi - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Jahan Zaib](https://x.com/jzaib4269)
-- **Kaynak:** [Twitter Post](https://x.com/jzaib4269/status/2075218166486118402)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16183&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 109: Lipton Çayı Fransız Pastel Posteri
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Fransız pastel çocuk kitabı tarzında Lipton Siyah Çayı için bir reklam posteri.
-
-#### 📝 İstem
-
-```
-Create an ultra-premium advertising poster for Lipton Black Tea Beverages in a French pastel children’s picture-book style, using a layout inspired by a classic commercial print poster: a large illustrated
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16184_0.jpg" width="600" alt="Lipton Çayı Fransız Pastel Posteri - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16184_1.jpg" width="600" alt="Lipton Çayı Fransız Pastel Posteri - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075213371453190506)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16184&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 110: Sıçrayan Kahve ile Koşan Ünlü
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Taşınabilir bir kahve bardağı tutarken enerjik bir şekilde koşan ve kahvesi etrafa sıçrayan, tam boyutlu bir yetişkin ünlünün mizahi ve gerçekçi dijital kompoziti.
-
-#### 📝 İstem
-
-```
-Create a humorous, high-quality, realistic digital composite featuring a full-size adult celebrity running energetically while holding a takeaway coffee cup with coffee splashing out. A miniature
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16185_0.jpg" width="600" alt="Sıçrayan Kahve ile Koşan Ünlü - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
-- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2075212819096645704)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16185&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 111: Art Nouveau Komodin Lamba Füzyonlu İç Mekan
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Organik Art Nouveau tarzı ahşap bir komodin ve ayaklı lambanın füzyonunu gösteren profesyonel bir iç mekan tasarım fotoğrafı oluşturmak için bir prompt.
-
-#### 📝 İstem
-
-```
-Core Subject: A professional architectural-digest interior design photograph of an organic, single-structure Art Nouveau multi-tiered wooden nightstand-floor lamp fusion, as seen in 2152.jpg.
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16186_0.jpg" width="600" alt="Art Nouveau Komodin Lamba Füzyonlu İç Mekan - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
-- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2075212605480730693)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16186&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 112: Siyah Kadife İçinde Bir Kadının Ultra Gerçekçi Portresi
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Sahne arkası spot ışığı altında, gevşek toplanmış saçlı ve siyah kadife bir elbise giyen bir kadının ultra gerçekçi portresi için bir prompt.
-
-#### 📝 İstem
-
-```
-Ultra-realistic portrait of a woman (from uploaded image), hair pinned up loosely with a few strands falling around her neck, wearing a richly textured black velvet gown. A single backstage spotlight bursts
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16187_0.jpg" width="600" alt="Siyah Kadife İçinde Bir Kadının Ultra Gerçekçi Portresi - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
-- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2075212482872738109)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16187&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 113: Neon Yağmurda Islak Saçlı Kadın
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Neon yansımaları olan, yağmura bulanmış bir paltoyla, ipek bir elbise giyen ve ıslak saçlı bir kadının ultra gerçekçi portresi.
-
-#### 📝 İstem
-
-```
-Ultra-realistic portrait of a woman (from uploaded image), damp hair loosely framing her face, wearing a dark silk dress under a translucent rain-soaked coat. Neon reflections in pink and cyan flicker
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16188_0.jpg" width="600" alt="Neon Yağmurda Islak Saçlı Kadın - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
-- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2075212358813688275)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16188&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 114: Yağmur Orman Parkında Yürümeye Başlayan Çocuk Portresi
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Mavi saatte yağmurlu bir ormanda oynayan bir yürümeye başlayan çocuğun sinematik, ultra gerçekçi portresi.
-
-#### 📝 İstem
-
-```
-An ultra-realistic, cinematic portrait of an adorable 2-year-old toddler with chubby cheeks, expressive blue eyes, and neatly combed dark brown hair, standing and playing in a rainy forest park during the blue hour.
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16189_0.jpg" width="600" alt="Yağmur Orman Parkında Yürümeye Başlayan Çocuk Portresi - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16189_1.jpg" width="600" alt="Yağmur Orman Parkında Yürümeye Başlayan Çocuk Portresi - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
-- **Kaynak:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2075211428727063026)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16189&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 115: Nestle Süt Kutsal Lüks Poster
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Olgun bir Doğu Asyalı kızın akan sütle birleşip uçuşa geçtiği ultra premium bir poster.
-
-#### 📝 İstem
-
-```
-Create an ultra-premium pure white sacred luxury poster for Nestle Milk, centered on the theme of a mature East Asian girl ascending in flight and seamlessly fused with flowing milk, as if she is being born from light, purity
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16190_0.jpg" width="600" alt="Nestle Süt Kutsal Lüks Poster - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2075206557449744726)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16190&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 116: Pixar Tarzı 3D Çizgi Film Sticker Paketi
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Bir kişinin benzerliğini sevimli bir Pixar tarzında koruyan yüksek kaliteli bir 3D çizgi film sticker paketi oluşturma komutu.
-
-#### 📝 İstem
-
-```
-A high-quality 3D cartoon sticker pack of the person in the reference image, preserving their exact facial features, skin tone, hair style, hair color, and overall likeness as shown in the reference photo, rendered in a cute Pixar-style 3D cartoon
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16191_0.jpg" width="600" alt="Pixar Tarzı 3D Çizgi Film Sticker Paketi - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16191_1.jpg" width="600" alt="Pixar Tarzı 3D Çizgi Film Sticker Paketi - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [H A J R A](https://x.com/codewithhajra)
-- **Kaynak:** [Twitter Post](https://x.com/codewithhajra/status/2075204811931222474)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16191&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 117: Alp Gölü ve Orman Deresi Manzarası
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Güneşli bir yaz gökyüzü altında, sakin bir alp gölünün bir orman deresiyle buluştuğu fotoğraf gerçekçiliğinde sinematik manzara.
-
-#### 📝 İstem
-
-```
-An ultra-realistic, photorealistic, cinematic landscape photograph capturing a confluence of a tranquil alpine lake and a winding forest stream, set under a brilliant, sunlit summer sky with puffy white clouds. The foreground is a rich, dense
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16192_0.jpg" width="600" alt="Alp Gölü ve Orman Deresi Manzarası - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16192_1.jpg" width="600" alt="Alp Gölü ve Orman Deresi Manzarası - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [My NFT ART](https://x.com/MyNft_Art)
-- **Kaynak:** [Twitter Post](https://x.com/MyNft_Art/status/2075201271481430473)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16192&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 118: Japon Bir Kadının Vogue Editoryal Portresi
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Üç çeyrek profildeki Japon bir kadının siyah beyaz, sinematik Vogue tarzı portresi için bir komut.
-
-#### 📝 İstem
-
-```
-Ultra-realistic, cinematic, black-and-white Vogue editorial portrait of a beautiful Japanese woman. Three-quarter profile, shoulders turned away from camera, head gently tilted upward and looking off-frame with a calm, dreamy
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16193_0.jpg" width="600" alt="Japon Bir Kadının Vogue Editoryal Portresi - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16193_1.jpg" width="600" alt="Japon Bir Kadının Vogue Editoryal Portresi - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16193_2.jpg" width="600" alt="Japon Bir Kadının Vogue Editoryal Portresi - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16193_3.jpg" width="600" alt="Japon Bir Kadının Vogue Editoryal Portresi - Image 4">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Haybrook](https://x.com/BrookHayppuo)
-- **Kaynak:** [Twitter Post](https://x.com/BrookHayppuo/status/2075192241602363537)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16193&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 119: Erkek Yaratıcı Sokak Giyim Karakter Tasarım Sayfası
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Teknoloji giyim ceketiyle avangart sokak giyimli bir erkek yaratıcı için tam vücut dönüş karakter tasarım sayfası.
-
-#### 📝 İstem
-
-```
-Character design sheet, full body turnaround, male creator, striking avant-garde streetwear. Wearing an oversized matte-black asymmetrical techwear jacket with subtle neon green piping, dark charcoal
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16194_0.jpg" width="600" alt="Erkek Yaratıcı Sokak Giyim Karakter Tasarım Sayfası - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16194_1.jpg" width="600" alt="Erkek Yaratıcı Sokak Giyim Karakter Tasarım Sayfası - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16194_2.jpg" width="600" alt="Erkek Yaratıcı Sokak Giyim Karakter Tasarım Sayfası - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16194_3.jpg" width="600" alt="Erkek Yaratıcı Sokak Giyim Karakter Tasarım Sayfası - Image 4">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [C G B E A S T 💎](https://x.com/Boluwatifeolad7)
-- **Kaynak:** [Twitter Post](https://x.com/Boluwatifeolad7/status/2075191098184442310)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16194&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 120: Beyaz Elbise İçinde Tam Vücut Portre
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Omuzdan dökülen, balon kollu, beyaz, akan bir elbise giyen, uzun koyu dalgalı saçlı, orijinal yüz hatlarına sahip genç bir kadının DSLR tarzı tam vücut portresi için bir komut.
-
-#### 📝 İstem
-
-```
-Create this girl with her original face features and dslr photograph a full-body portrait image with a 9:16 aspect ratio, featuring a young woman in an identical flowing white off-the-shoulder dress with puffed sleeves. Her long, dark, wavy hair should flow
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16195_0.jpg" width="600" alt="Beyaz Elbise İçinde Tam Vücut Portre - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16195_1.jpg" width="600" alt="Beyaz Elbise İçinde Tam Vücut Portre - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Hania Ai](https://x.com/HaniaAi12)
-- **Kaynak:** [Twitter Post](https://x.com/HaniaAi12/status/2075188478644814095)
-- **Yayınlandı:** 9 Temmuz 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16195&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
 ## 📚 Daha fazla istem mevcut
 
 <div align="center">
 
-### 🎯 2572 burada gösterilmeyen daha fazla istem
+### 🎯 2645 burada gösterilmeyen daha fazla istem
 
 GitHub icerik uzunlugu siniri nedeniyle bu README yalnizca ilk 120 normal promptu gosterir.
 
@@ -4784,6 +4806,6 @@ Detaylı yönergeler için [CONTRIBUTING.md](docs/CONTRIBUTING.md) dosyasına ba
 **[📝 Bir İstem Gönder](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Bu depoya yıldız verin](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Bu README otomatik olarak oluşturulmuştur. Son güncelleme: 2026-07-11T04:41:23.205Z</sub>
+<sub>🤖 Bu README otomatik olarak oluşturulmuştur. Son güncelleme: 2026-07-12T04:48:53.196Z</sub>
 
 </div>
