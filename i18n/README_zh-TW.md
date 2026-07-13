@@ -150,7 +150,7 @@ by {argument name="author" default="Steve Jobs"}
 |--------|-------|
 | 📝 提示詞總數 | **2771** |
 | ⭐ 精選 | **6** |
-| 🔄 最後更新 | **2026年7月12日 星期日 凌晨4:48:52 [UTC]** |
+| 🔄 最後更新 | **2026年7月13日 星期一 凌晨4:03:02 [UTC]** |
 
 </div>
 
@@ -4806,6 +4806,6 @@ A [subject] suspended in mid-air while symbolic objects orbit gracefully around 
 **[📝 提交提示詞](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ 給倉庫點星](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 此 README 自動生成。最後更新： 2026-07-12T04:48:52.089Z</sub>
+<sub>🤖 此 README 自動生成。最後更新： 2026-07-13T04:03:02.561Z</sub>
 
 </div>
