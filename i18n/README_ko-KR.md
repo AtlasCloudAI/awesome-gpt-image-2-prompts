@@ -5,7 +5,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-gpt-image-2-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](docs/CONTRIBUTING.md)
-[![Prompts](https://img.shields.io/badge/prompts-2700%2B-blue.svg)](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-2800%2B-blue.svg)](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
 
 > 🎨 OpenAI GPT Image 2를 위한 창의적인 프롬프트 컬렉션 — with **real previews generated via Atlas Cloud**.
 
@@ -148,9 +148,9 @@ Raycast에서 사용하면 인수를 동적으로 교체하여 빠르게 반복�
 
 | 지표 | 수 |
 |--------|-------|
-| 📝 총 프롬프트 수 | **2771** |
+| 📝 총 프롬프트 수 | **2837** |
 | ⭐ 추천 | **6** |
-| 🔄 마지막 업데이트 | **2026년 7월 13일 월요일 오전 4시 3분 2초 UTC** |
+| 🔄 마지막 업데이트 | **2026년 7월 14일 화요일 오전 6시 13분 9초 UTC** |
 
 </div>
 
@@ -372,7 +372,2408 @@ GPT Image 2에서 사용할 수 있도록 설계된 도시 음식 순위 포스�
 
 > 📝 게시일 기준 정렬(최신순)
 
-### No. 1: 한국 여성이 등장한 퀴트 럭셔리 매거진 커버
+### No. 1: 레트로 일본 애니메이션 소녀 초상화
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+80년대 후반/90년대 초반 셀 애니메이션 스타일의 우아한 젊은 여성의 디테일한 초상화를 생성하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create an ultra-detailed retro Japanese anime portrait inspired by authentic late-1980s and early-1990s shoujo cel animation. Illustrate a graceful young woman with porcelain skin, large warm taupe-brown eyes, soft peach blush, glossy coral lips
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16345_0.jpg" width="600" alt="레트로 일본 애니메이션 소녀 초상화 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Virena](https://x.com/vireonixx)
+- **출처:** [Twitter Post](https://x.com/vireonixx/status/2076858474185769307)
+- **게시일:** 2026년 7월 14일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16345&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 2: 얼굴 정체성을 유지한 초현실적 시네마틱 초상화
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+참조 대상의 특정 얼굴 특징과 헤어스타일을 보존하는 시네마틱 라이프스타일 초상화를 생성하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create an ultra-realistic cinematic lifestyle portrait using the uploaded woman's facial identity and hairstyle as the reference. Preserve her facial features, eye shape, eyebrows, lips, skin tone, and naturally voluminous dark brown wavy-curly
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16346_0.jpg" width="600" alt="얼굴 정체성을 유지한 초현실적 시네마틱 초상화 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16346_1.jpg" width="600" alt="얼굴 정체성을 유지한 초현실적 시네마틱 초상화 - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Meem](https://x.com/mehvishs25)
+- **출처:** [Twitter Post](https://x.com/mehvishs25/status/2076855677566570829)
+- **게시일:** 2026년 7월 14일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16346&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 3: 계층형 프리미엄 푸드 브랜드 시스템
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+다층적이고 고급스러운 푸드 브랜드 시각적 아이덴티티를 생성하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create a layered premium food brand system
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16347_0.jpg" width="600" alt="계층형 프리미엄 푸드 브랜드 시스템 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [SRKDAN](https://x.com/SRKDAN)
+- **출처:** [Twitter Post](https://x.com/SRKDAN/status/2076849201950928901)
+- **게시일:** 2026년 7월 14일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16347&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 4: 골든 아워 해변 실크 가운 초상화
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+골든 아워 해변에서 아름다운 여성의 럭셔리 에디토리얼 초상화를 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Golden-hour luxury editorial beach portrait, breathtakingly beautiful woman with sun-kissed luminous skin, dark silky hair swept by a gentle breeze, wearing a flowing backless burnt-orange silk halter gown clinging to her feminine curves, one arm lifted
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16348_0.jpg" width="600" alt="골든 아워 해변 실크 가운 초상화 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [sada](https://x.com/sada_ai)
+- **출처:** [Twitter Post](https://x.com/sada_ai/status/2076837447284228147)
+- **게시일:** 2026년 7월 14일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16348&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 5: 캘리포니아 시그니처 병 해변 샷
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+해변에서 손에 병을 든 클로즈업 핸드헬드 비디오 샷을 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Scene 1 (0:00–0:03) — Hero Open
+Close-up handheld shot of a hand holding the California Signature bottle, beach rocks in foreground, soft
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16349_0.jpg" width="600" alt="캘리포니아 시그니처 병 해변 샷 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Hania Ai](https://x.com/HaniaAi12)
+- **출처:** [Twitter Post](https://x.com/HaniaAi12/status/2076832541542371483)
+- **게시일:** 2026년 7월 14일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16349&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 6: 시네마틱 동양 판타지 사진 장면
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+구름 바다, 당나라 궁전, 날아다니는 두루미, 떠다니는 옥, 떨어지는 꽃잎, 부드러운 시네마틱 조명이 있는 몽환적인 동양 판타지 장면을 생성하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Dreamlike cloud sea, Tang Dynasty palace, Flying cranes, Floating jade & jewelry, Falling petals, Soft bloom lighting + cinematic depth
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16350_0.jpg" width="600" alt="시네마틱 동양 판타지 사진 장면 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16350_1.jpg" width="600" alt="시네마틱 동양 판타지 사진 장면 - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16350_2.jpg" width="600" alt="시네마틱 동양 판타지 사진 장면 - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16350_3.jpg" width="600" alt="시네마틱 동양 판타지 사진 장면 - Image 4">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [暗号](https://x.com/panxi110)
+- **출처:** [Twitter Post](https://x.com/panxi110/status/2076814797337964776)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16350&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 7: Miele Triflex HX2 프리미엄 캠페인 포스터
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+진공청소기의 투명한 단면도를 보여주는 프리미엄 캠페인 포스터를 생성하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create an ultra-premium flagship campaign poster for Miele Triflex HX2, designed as Poster 3 in a cohesive series, combining a laboratory-grade transparent cutaway housing with a deep-violet
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16351_0.jpg" width="600" alt="Miele Triflex HX2 프리미엄 캠페인 포스터 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
+- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2076742391588131014)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16351&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 8: Miele Triflex HX2 프리미엄 캠페인 포스터
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+현실적인 디테일과 역동적인 시각 효과를 가진 진공청소기를 특징으로 하는 하이엔드 광고 포스터를 생성하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create an ultra-premium flagship campaign poster for Miele Triflex HX2 in a “Copper Smoke Contrast” direction, built around extreme product realism, elegant airflow visualization, and dramatic particle-light
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16352_0.jpg" width="600" alt="Miele Triflex HX2 프리미엄 캠페인 포스터 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
+- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2076739105195778334)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16352&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 9: Miele 진공청소기 럭셔리 캠페인 보드
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Miele 진공청소기를 위한 프리미엄 4-패널 라이프스타일 포스터를 생성하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create an ultra-premium editorial campaign board for Miele Triflex HX1 / HX2 in a “Miele Red Signature” direction, designed as a luxury four-panel horizontal home-lifestyle poster system.
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16353_0.jpg" width="600" alt="Miele 진공청소기 럭셔리 캠페인 보드 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16353_1.jpg" width="600" alt="Miele 진공청소기 럭셔리 캠페인 보드 - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
+- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2076738655260139854)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16353&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 10: 프랑스를 위한 울트라 프리미엄 에디토리얼 여행 포스터
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+아틀라스 아이보리 박물관 스타일의 손으로 그린 지도에서 솟아나는 하이퍼리얼 미니어처를 특징으로 하는 프랑스 여행 포스터를 생성하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create an ultra-premium editorial travel poster for France in an “Atlas Ivory Museum” direction, built around a hyper-real miniature France emerging from a refined hand-drawn cartographic base. The image must feel
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16354_0.jpg" width="600" alt="프랑스를 위한 울트라 프리미엄 에디토리얼 여행 포스터 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16354_1.jpg" width="600" alt="프랑스를 위한 울트라 프리미엄 에디토리얼 여행 포스터 - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
+- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2076727924359840147)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16354&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 11: 스토리보드 패널로부터의 시네마틱 시퀀스
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+순서대로 일곱 개의 스토리보드 패널을 전환하는 15초 비디오를 생성하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Use Image as storyboard reference for cinematic sequence. use as first shot 01
+
+A 15-second dynamic cinematic sequence transitioning smoothly through all 7 storyboard panels in strict order. Visual style: surreal transition from
+```
+
+#### 📌 상세 정보
+
+- **작성자:** [Viki](https://x.com/churvikv)
+- **출처:** [Twitter Post](https://x.com/churvikv/status/2076716208272089368)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16355&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 12: 뉴발란스 사막 트레일 저널 캠페인 포스터
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+하이퍼리얼 사진과 손으로 그린 노트를 결합한 뉴발란스 신발 에디토리얼 포스터를 생성하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create an ultra-premium editorial campaign poster for New Balance 2002R in a “Desert Trail Journal” direction, blending hyper-real outdoor travel photography with expressive hand-drawn exploration notes.
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16356_0.jpg" width="600" alt="뉴발란스 사막 트레일 저널 캠페인 포스터 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16356_1.jpg" width="600" alt="뉴발란스 사막 트레일 저널 캠페인 포스터 - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
+- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2076708826829725705)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16356&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 13: 그래픽 티셔츠를 입은 미소 짓는 여성의 스튜디오 사진
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+그래픽 티셔츠와 데님 반바지를 입고 다리를 꼬고 앉아 미소 짓는 젊은 여성의 스튜디오 스타일 사진을 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+A high-quality, studio-style photograph featuring a young woman with a warm smile, sitting cross-legged on the floor. She is wearing a black T-shirt with a stylized graphic character on the front, paired with blue denim shorts, white socks.
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16357_0.jpg" width="600" alt="그래픽 티셔츠를 입은 미소 짓는 여성의 스튜디오 사진 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Meem](https://x.com/mehvishs25)
+- **출처:** [Twitter Post](https://x.com/mehvishs25/status/2076708450856509641)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16357&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 14: 초현실적 다중 노출 초상화 변환
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+참조 초상화를 폭풍우 같은 분위기의 초현실적 다중 노출 예술 작품으로 변환하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Use the reference image only for facial composition, hairstyle, pose, lighting, and overall artistic mood. Preserve the person's identity and facial features while transforming the portrait into a surreal double-exposure artwork with a stormy
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16358_0.jpg" width="600" alt="초현실적 다중 노출 초상화 변환 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [AI leverage](https://x.com/aileveraage)
+- **출처:** [Twitter Post](https://x.com/aileveraage/status/2076706904798372056)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16358&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 15: 사실적인 동아시아 귀부인 초상화
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+도자기 같은 피부와 표현력 있는 눈을 가진 아름다운 동아시아 귀부인의 사실적인 초상화를 생성하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create a realistic live-action portrait, 3:4 vertical ratio, of a very beautiful adult East Asian woman in her mid-20s with an elegant fantasy noblewoman look. She has fair porcelain skin, a delicate oval face, large expressive eyes,
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16359_0.jpg" width="600" alt="사실적인 동아시아 귀부인 초상화 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16359_1.jpg" width="600" alt="사실적인 동아시아 귀부인 초상화 - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [John](https://x.com/johnAGI168)
+- **출처:** [Twitter Post](https://x.com/johnAGI168/status/2076700178333979047)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16359&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 16: 중립 배경의 캐릭터 레퍼런스 시트
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+단순한 회색 스튜디오 배경 위에 전문적인 캐릭터 레퍼런스 시트를 생성하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create a high-end production character reference sheet on a seamless plain neutral-grey studio background. This is one single character shown consistently across multiple reference panels, not a group of different
+```
+
+#### 📌 상세 정보
+
+- **작성자:** [Dorksense](https://x.com/Dork_sense)
+- **출처:** [Twitter Post](https://x.com/Dork_sense/status/2076699111001395340)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16360&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 17: 리바이스 데님 에디토리얼 캠페인 포스터
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+데님 의류 캠페인을 위한 초고급, 대담하고 초현실적인 패션 포스터입니다.
+
+#### 📝 프롬프트
+
+```
+Create an ultra-premium editorial campaign poster for Levi’s Denim Apparel, designed as Poster 3 in a cohesive series. The image must feel bold, hyper-real, sculptural, emotionally charged, and fashion-forward, transforming denim into a layered
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16361_0.jpg" width="600" alt="리바이스 데님 에디토리얼 캠페인 포스터 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
+- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2076697231265288367)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16361&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 18: 부부의 연필 스케치
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+여성의 얼굴을 레퍼런스로 사용한, 사랑하는 부부의 초현실적인 연필 스케치입니다.
+
+#### 📝 프롬프트
+
+```
+Use the attached face reference image as the woman's identity reference. Preserve her face with perfect accuracy. Ultra-realistic charcoal pencil sketch of a loving married couple standing close together. The husband
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16362_0.jpg" width="600" alt="부부의 연필 스케치 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Arina Ai](https://x.com/Arina_hoqe)
+- **출처:** [Twitter Post](https://x.com/Arina_hoqe/status/2076686381582266692)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16362&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 19: 스트라이크 스포츠 에디토리얼 액션 포스터
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+밝은 야외 장면과 맑은 하늘을 배경으로 STRIKE SPORT 브랜드의 풀블리드 에디토리얼 액션 포스터를 제작하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create a 4:5 full-bleed editorial action poster for STRIKE SPORT. The brand’s visual identity follows these must-visible traits: a bright outdoor photograph with a clear open sky dominating a large portion of the frame; enormous warm-cream
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16363_0.jpg" width="600" alt="스트라이크 스포츠 에디토리얼 액션 포스터 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16363_1.jpg" width="600" alt="스트라이크 스포츠 에디토리얼 액션 포스터 - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16363_2.jpg" width="600" alt="스트라이크 스포츠 에디토리얼 액션 포스터 - Image 3">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Al-Shamus](https://x.com/im_shahid7)
+- **출처:** [Twitter Post](https://x.com/im_shahid7/status/2076683762172080615)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16363&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 20: 크리스티아누 호날두의 레트로 애니메이션 초상화
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+1980년대 후반/1990년대 초반 일본 스포츠 애니메이션 스타일로 크리스티아누 호날두의 디테일한 초상화를 생성하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create an ultra-detailed retro Japanese anime portrait inspired by authentic late-1980s and early-1990s shounen and sports anime cel animation. Illustrate Cristiano Ronaldo with his recognizable athletic facial structure, lightly tanned
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16364_0.jpg" width="600" alt="크리스티아누 호날두의 레트로 애니메이션 초상화 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16364_1.jpg" width="600" alt="크리스티아누 호날두의 레트로 애니메이션 초상화 - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Virena](https://x.com/vireonixx)
+- **출처:** [Twitter Post](https://x.com/vireonixx/status/2076680600678007099)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16364&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 21: 스마트폰을 쥔 거대한 손의 시네마틱 장면
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+푸른 빛 줄기를 배경으로 현대식 흰색 스마트폰을 쥔 거대한 인간의 손을 특징으로 하는 초현실적이고 초현실적인 시네마틱 장면입니다.
+
+#### 📝 프롬프트
+
+```
+surreal, ultra-realistic cinematic scene of a giant human hand holding a modern white smartphone vertically against a dark futuristic background with subtle blue glowing light trails.
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16365_0.jpg" width="600" alt="스마트폰을 쥔 거대한 손의 시네마틱 장면 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Tim_AI](https://x.com/Tim_AIProduct)
+- **출처:** [Twitter Post](https://x.com/Tim_AIProduct/status/2076677426193772679)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16365&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 22: 삼소나이트 캠페인 포스터
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+초현실적인 수하물과 운동적인 여성 여행자를 특징으로 하는 초고급 에디토리얼 포스터입니다.
+
+#### 📝 프롬프트
+
+```
+Create an ultra-premium editorial campaign poster for Samsonite Luggage, built around the theme “It Can Take You Anywhere.” The image must combine hyper-real luggage rendering, a real athletic Western female traveler, and a
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16366_0.jpg" width="600" alt="삼소나이트 캠페인 포스터 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16366_1.jpg" width="600" alt="삼소나이트 캠페인 포스터 - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
+- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2076673869155566031)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16366&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 23: 초현실적인 이중 노출 해변 초상화
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+따뜻한 황금빛과 주황색 톤의 고요한 해변에서 젊은 여성의 초현실적인 이중 노출 초상화입니다.
+
+#### 📝 프롬프트
+
+```
+A stunning, surreal double-exposure portrait of the young woman from image_1.png, set on a tranquil beach during sunset's golden hour. The sun hovers low over the horizon, bathing the sky and sea in warm golden and orange hues. She stands barefoot in the
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16367_0.jpg" width="600" alt="초현실적인 이중 노출 해변 초상화 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [sada](https://x.com/sada_ai)
+- **출처:** [Twitter Post](https://x.com/sada_ai/status/2076670870563733620)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16367&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 24: 뉴발란스 2002R 에디토리얼 캠페인 포스터
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+뉴발란스 스니커즈를 위한 초현실적이고 극적인 에디토리얼 포스터를 제작하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create an ultra-premium editorial campaign poster for New Balance 2002R, designed as Poster 3 in a cohesive series. The image must combine hyper-real sneaker rendering, a dramatic exaggerated
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16368_0.jpg" width="600" alt="뉴발란스 2002R 에디토리얼 캠페인 포스터 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16368_1.jpg" width="600" alt="뉴발란스 2002R 에디토리얼 캠페인 포스터 - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
+- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2076668697482240467)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16368&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 25: 여성과 함께한 미니멀리스트 펩시 캔 광고
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+과장된 크기의 펩시 캔과 세련된 검은색 의상을 입은 여성을 특징으로 하는 미니멀리스트 상업 광고입니다.
+
+#### 📝 프롬프트
+
+```
+Minimalist commercial ad featuring an oversized Pepsi can, ultra clean design. A young woman in a sleek all-black outfit leans casually against the giant can in a relaxed confident pose, eyes closed, holding a glass bottle of Pepsi. Soft
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16369_0.jpg" width="600" alt="여성과 함께한 미니멀리스트 펩시 캔 광고 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Mr Das](https://x.com/MrDasOnX)
+- **출처:** [Twitter Post](https://x.com/MrDasOnX/status/2076658344652353917)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16369&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 26: 두바이를 위한 리소그래피 여행 포스터
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+도시 랜드마크와 요소들을 단순화된 일러스트레이션으로 리소그래피 스타일의 현대적인 두바이 여행 포스터를 생성하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create a stylish modern travel poster inspired by risography about DUBAI. Use simplified illustrated images of the city: the Gwanganje Bridge, ocean waves, seagulls, beach umbrellas, fish baskets at the market, neon street signs and small abstract
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16370_0.jpg" width="600" alt="두바이를 위한 리소그래피 여행 포스터 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16370_1.jpg" width="600" alt="두바이를 위한 리소그래피 여행 포스터 - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16370_2.jpg" width="600" alt="두바이를 위한 리소그래피 여행 포스터 - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16370_3.jpg" width="600" alt="두바이를 위한 리소그래피 여행 포스터 - Image 4">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [simeon-sanai](https://x.com/Naiknelofar788)
+- **출처:** [Twitter Post](https://x.com/Naiknelofar788/status/2076658289572773985)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16370&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 27: 나무 아래 동아시아 여성의 골든 아워 초상화
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+골든 아워 동안 꽃이 만발한 나무 아래 앉아 어깨 너머로 뒤돌아보는 젊은 동아시아 여성의 초현실적인 DSLR 초상화입니다.
+
+#### 📝 프롬프트
+
+```
+Ultra-realistic DSLR portrait of a beautiful young East Asian woman sitting outdoors beneath a blooming tree during golden hour, looking back over her shoulder directly at the camera with a calm, dreamy
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16371_0.jpg" width="600" alt="나무 아래 동아시아 여성의 골든 아워 초상화 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16371_1.jpg" width="600" alt="나무 아래 동아시아 여성의 골든 아워 초상화 - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [lovimg_com](https://x.com/lovimg_com)
+- **출처:** [Twitter Post](https://x.com/lovimg_com/status/2076656004700545036)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16371&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 28: 요소들과 융합된 여성의 시네마틱 초상화
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+연기, 먼지, 별빛, 반투명 흐름과 형태가 혼합된 여성의 초현실적인 에디토리얼 초상화를 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create an ultra-premium cinematic editorial portrait featuring a hyper-real woman whose face and body are seamlessly merging with delicate smoke, drifting micro-dust, soft starlight, and flowing translucent
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16372_0.jpg" width="600" alt="요소들과 융합된 여성의 시네마틱 초상화 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [lovimg_com](https://x.com/lovimg_com)
+- **출처:** [Twitter Post](https://x.com/lovimg_com/status/2076655885901021525)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16372&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 29: 해수면과 융합된 시네마틱 초상화
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+인간 초상화와 해수면이 단일한 생동감 있는 형태로 융합되는 초현실적인 에디토리얼 포스터를 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create an ultra-premium cinematic editorial poster featuring a hyper-real portrait seamlessly fused with the ocean surface, as if the sea and the human figure are forming one living body.
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16373_0.jpg" width="600" alt="해수면과 융합된 시네마틱 초상화 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16373_1.jpg" width="600" alt="해수면과 융합된 시네마틱 초상화 - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [lovimg_com](https://x.com/lovimg_com)
+- **출처:** [Twitter Post](https://x.com/lovimg_com/status/2076655805609488869)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16373&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 30: 인물 레퍼런스 이미지 기반 캐릭터 시트
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+제공된 인물 레퍼런스 이미지를 기반으로 간단한 정사각형 캐릭터 시트를 생성하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Based on the 1 attached person reference image, create a 1:1 square simple character sheet image that serves both
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16374_0.jpg" width="600" alt="인물 레퍼런스 이미지 기반 캐릭터 시트 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [lovimg_com](https://x.com/lovimg_com)
+- **출처:** [Twitter Post](https://x.com/lovimg_com/status/2076655699195818217)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16374&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 31: 울트라 프리미엄 피넛버터 광고 포스터
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+우아하고 유동적인 피넛버터가 병을 감싸는 하이퍼리얼리즘 제품 캠페인 포스터를 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create an ultra-premium advertising poster for Pic's Peanut Butter, designed as a hyper-real product campaign with a restrained, elegant peanut-butter fluid motion wrapping around the jar.
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16375_0.jpg" width="600" alt="울트라 프리미엄 피넛버터 광고 포스터 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [lovimg_com](https://x.com/lovimg_com)
+- **출처:** [Twitter Post](https://x.com/lovimg_com/status/2076655611690012764)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16375&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 32: 슬라브 여성의 미술 초상화
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+전통 민속 의상을 입은 젊은 슬라브 여성의 디테일한 미술 초상화입니다.
+
+#### 📝 프롬프트
+
+```
+A single highly detailed fine art portrait of a young Slavic woman in traditional Eastern European folk costume, shown from the chest up in a graceful three-quarter profile with a calm, melancholic
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16376_0.jpg" width="600" alt="슬라브 여성의 미술 초상화 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16376_1.jpg" width="600" alt="슬라브 여성의 미술 초상화 - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [lovimg_com](https://x.com/lovimg_com)
+- **출처:** [Twitter Post](https://x.com/lovimg_com/status/2076655524846895426)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16376&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 33: 초현실적인 흑연 연필 스케치 초상화
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+참조 이미지의 얼굴 정체성을 보존한 젊은 여성의 프리미엄 흑연 연필 스케치를 생성하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Use the uploaded image as the exact identity reference. Preserve the woman's face with perfect accuracy.
+
+Create a premium ultra-realistic graphite pencil sketch in 9:16 format.
+
+A breathtaking young South
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16377_0.jpg" width="600" alt="초현실적인 흑연 연필 스케치 초상화 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [lovimg_com](https://x.com/lovimg_com)
+- **출처:** [Twitter Post](https://x.com/lovimg_com/status/2076655412095688939)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16377&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 34: 동아시아 여성의 부드러운 미니멀리즘 뷰티 초상화
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+부드럽고 미니멀한 실내 스타일의 사실적인 세로형 클로즈업 패션 초상화를 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create a photorealistic vertical close-up beauty fashion portrait in a soft, minimalist style, suitable for indoor shooting. The image features an East Asian adult woman, with the frame extending from her
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16378_0.jpg" width="600" alt="동아시아 여성의 부드러운 미니멀리즘 뷰티 초상화 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16378_1.jpg" width="600" alt="동아시아 여성의 부드러운 미니멀리즘 뷰티 초상화 - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [lovimg_com](https://x.com/lovimg_com)
+- **출처:** [Twitter Post](https://x.com/lovimg_com/status/2076655330340073968)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16378&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 35: 푹신한 코스프레 애니메이션 소녀 캐릭터 프롬프트
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+특정 의상과 액세서리 디테일을 가진 푹신한 코스프레의 애니메이션 스타일 소녀를 생성하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+1girl, [CHARACTER NAME AND FRANCHISE], [BASE ATTRIBUTES], [HAIR AND EYE FEATURES], [EXPRESSION AND AURA], fluffy cosplay, [COLOR] faux fur crop top, loose [COLOR] shorts, small [ANIMAL] tail, fur-trimmed
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16379_0.jpg" width="600" alt="푹신한 코스프레 애니메이션 소녀 캐릭터 프롬프트 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16379_1.jpg" width="600" alt="푹신한 코스프레 애니메이션 소녀 캐릭터 프롬프트 - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [lovimg_com](https://x.com/lovimg_com)
+- **출처:** [Twitter Post](https://x.com/lovimg_com/status/2076655224731938824)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16379&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 36: 동아시아 여성의 하이패션 에디토리얼 초상화
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+흘러내리는 머리와 우아한 이목구비를 가진 동아시아 여성의 사색적인 하이패션 스타일 클로즈업 초상화입니다.
+
+#### 📝 프롬프트
+
+```
+A high-fashion editorial close-up portrait of an East Asian woman with an elegant bone structure, looking thoughtfully slightly off-camera. She has long, voluminous, wavy dark brown hair gently blowing
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16380_0.jpg" width="600" alt="동아시아 여성의 하이패션 에디토리얼 초상화 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [lovimg_com](https://x.com/lovimg_com)
+- **출처:** [Twitter Post](https://x.com/lovimg_com/status/2076655120285319349)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16380&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 37: 초정밀 세미리얼 페인터리 일러스트레이션
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+흑연 스케치 베이스와 도자기 같은 피부 렌더링을 가진 세미리얼리즘 페인터리 일러스트레이션을 생성하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Ultra-fine, semi-realistic, painterly illustrations with a soft graphite sketch base that blends seamlessly with delicate digital painting, featuring a porcelain-like rendering of radiant skin, very light
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16381_0.jpg" width="600" alt="초정밀 세미리얼 페인터리 일러스트레이션 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16381_1.jpg" width="600" alt="초정밀 세미리얼 페인터리 일러스트레이션 - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [lovimg_com](https://x.com/lovimg_com)
+- **출처:** [Twitter Post](https://x.com/lovimg_com/status/2076654885442089288)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16381&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 38: 어린이 스토리북 여행 일러스트레이션
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+도시의 따뜻하고 부드러운 어린이책 스타일 여행 일러스트레이션을 생성하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create an adorable children's storybook travel illustration of **[CITY]**. The illustration should feel like a gentle picture book filled with warmth, kindness, curiosity, and peaceful everyday happiness.
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16382_0.jpg" width="600" alt="어린이 스토리북 여행 일러스트레이션 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16382_1.jpg" width="600" alt="어린이 스토리북 여행 일러스트레이션 - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [lovimg_com](https://x.com/lovimg_com)
+- **출처:** [Twitter Post](https://x.com/lovimg_com/status/2076654655241961934)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16382&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 39: 1960년대 코카콜라 빈티지 광고 포스터
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+밝고 낙관적인 장면에서 코카콜라 병을 든 여성을 특징으로 하는 1960년대 미국 빈티지 광고 포스터를 생성하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Authentic 1960s American advertising poster for [COCA COLA], vintage mid-century commercial illustration, [woman] holding a frosty glass bottle of [COCA COLA], bright optimistic lifestyle scene, nostalgic
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16383_0.jpg" width="600" alt="1960년대 코카콜라 빈티지 광고 포스터 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16383_1.jpg" width="600" alt="1960년대 코카콜라 빈티지 광고 포스터 - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [lovimg_com](https://x.com/lovimg_com)
+- **출처:** [Twitter Post](https://x.com/lovimg_com/status/2076654551416045599)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16383&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 40: 이미지 생성을 위한 얼굴 정체성 참조
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+정확한 얼굴 정체성을 보존하기 위해 업로드된 얼굴 이미지를 주요 참조 자료로 사용하도록 AI에 지시하는 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Use my uploaded face image as the primary facial identity reference. Preserve my exact facial identity with maximum accuracy. My face must remain instantly recognizable, including my face shape, jawline, hairstyle, hair texture, eyebrows
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16384_0.jpg" width="600" alt="이미지 생성을 위한 얼굴 정체성 참조 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Professor](https://x.com/Professor_134)
+- **출처:** [Twitter Post](https://x.com/Professor_134/status/2076653922304094663)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16384&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 41: 뉴발란스 2002R 울트라 프리미엄 에디토리얼 포스터
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+뉴발란스 신발을 위한 미니멀하고 고현실적인 에디토리얼 캠페인 포스터를 생성하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create an ultra-premium editorial campaign poster for New Balance 2002R, designed as Poster 2 in a cohesive series. The image must combine extreme product realism, bold emotional composition, minimalist
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16385_0.jpg" width="600" alt="뉴발란스 2002R 울트라 프리미엄 에디토리얼 포스터 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
+- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2076651217116348764)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16385&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 42: 오리 머리핀을 한 픽사 스타일 소녀
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+표정이 풍부한 눈과 파스텔 드레스를 입은 사랑스러운 어린 소녀의 사실적인 3D 픽사 스타일 카툰 일러스트레이션입니다.
+
+#### 📝 프롬프트
+
+```
+realistic 3D Pixar-style cartoon illustration of an adorable little girl with huge expressive brown eyes, rosy cheeks, black hair tied in a side ponytail with a small yellow duck hair clip, wearing a pastel mint-and-pink dress decorated
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16386_0.jpg" width="600" alt="오리 머리핀을 한 픽사 스타일 소녀 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
+- **출처:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2076650808570187809)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16386&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 43: 미니멀 서리얼리즘 축구 선수 초상화
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+액체 금속 리본을 가진 축구 선수의 미니멀 서리얼리즘 초상화를 생성하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Ultra-minimalist surreal football portrait of a professional player against a solid deep burgundy background, centered composition, wearing an authentic national team jersey, direct eye contact, neutral expression. A glossy liquid-metal ribbon
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16387_0.jpg" width="600" alt="미니멀 서리얼리즘 축구 선수 초상화 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16387_1.jpg" width="600" alt="미니멀 서리얼리즘 축구 선수 초상화 - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16387_2.jpg" width="600" alt="미니멀 서리얼리즘 축구 선수 초상화 - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16387_3.jpg" width="600" alt="미니멀 서리얼리즘 축구 선수 초상화 - Image 4">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Taaruk](https://x.com/Taaruk_)
+- **출처:** [Twitter Post](https://x.com/Taaruk_/status/2076649287841386704)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16387&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 44: 뉴발란스 2002R 에디토리얼 신발 포스터
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+하이퍼리얼 사진과 손으로 그린 스케치를 결합한 뉴발란스 2002R 신발의 울트라 프리미엄 에디토리얼 컨셉 포스터를 생성하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create an ultra-premium editorial footwear concept poster for New Balance 2002R , built around the fusion of hyper-real product photography and clean expressive hand-drawn design sketch language .
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16388_0.jpg" width="600" alt="뉴발란스 2002R 에디토리얼 신발 포스터 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
+- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2076646660680081427)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16388&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 45: 흑백 포토부스 표정 그리드
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+흑백 포토부스 스타일의 표정 4x4 그리드를 생성하기 위한 JSON 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+{" generation_request": {"meta_data": {"task_type": "black_and_white_photobooth_expression_grid_4x4", "language": "en", "priority": "highest", "version": ""}}}
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16389_0.jpg" width="600" alt="흑백 포토부스 표정 그리드 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16389_1.jpg" width="600" alt="흑백 포토부스 표정 그리드 - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [H A J R A](https://x.com/codewithhajra)
+- **출처:** [Twitter Post](https://x.com/codewithhajra/status/2076641129403978212)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16389&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 46: 럭셔리 드래곤볼 커먼 프로젝츠 포스터
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+커먼 프로젝츠 스니커즈와 드래곤볼을 하이퍼 리얼리즘 스타일로 융합한 하이 컨셉트 에디토리얼 포스터를 생성하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create an ultra-premium collaborative editorial poster for Common Projects Achilles, reimagined as a high-concept luxury crossover with Dragon Ball, centered on a hyper-real Common
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16390_0.jpg" width="600" alt="럭셔리 드래곤볼 커먼 프로젝츠 포스터 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
+- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2076640979894092149)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16390&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 47: 초현실적 시네마틱 패션 초상화
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+골든 아워에 계단 위에 있는 여성의 디테일한 패션 초상화를 제작하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create an ultra-realistic cinematic 8K fashion portrait of a beautiful young woman in a contemporary architectural setting during golden hour. She is seated on a wide concrete staircase outside a modern building with clean geometric lines and soft
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16391_0.jpg" width="600" alt="초현실적 시네마틱 패션 초상화 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16391_1.jpg" width="600" alt="초현실적 시네마틱 패션 초상화 - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Jack](https://x.com/j_smeaton99)
+- **출처:** [Twitter Post](https://x.com/j_smeaton99/status/2076640040550269049)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16391&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 48: 럭셔리 스니커즈 스트리트 파이터 크로스오버 포스터
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+커먼 프로젝츠 스니커즈를 스트리트 파이터 6와의 럭셔리 크로스오버로 재해석한 초고급 에디토리얼 포스터를 위한 이미지 생성 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create an ultra-premium collaborative editorial poster for Common Projects Achilles, reimagined as a high-concept luxury crossover with Street Fighter 6. The image must present five
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16392_0.jpg" width="600" alt="럭셔리 스니커즈 스트리트 파이터 크로스오버 포스터 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
+- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2076638076911419791)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16392&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 49: 여성의 초현실적 시네마틱 초상화
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+도자기 같은 피부와 주근깨를 가진 젊은 여성이 카메라를 돌아보는 클로즈업 초상화를 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+An ultra-realistic cinematic close-up portrait of a beautiful young woman, photographed from a three-quarter profile while gently looking back toward the camera. She has fair porcelain skin with a natural satin glow, subtle freckles across the
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16393_0.jpg" width="600" alt="여성의 초현실적 시네마틱 초상화 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16393_1.jpg" width="600" alt="여성의 초현실적 시네마틱 초상화 - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Sairah](https://x.com/Sairah_0)
+- **출처:** [Twitter Post](https://x.com/Sairah_0/status/2076637896304402467)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16393&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 50: 모던 계단 위의 시네마틱 패션 초상화
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+골든 아워에 콘크리트 계단 위에 있는 여성의 초현실적 8K 초상화입니다.
+
+#### 📝 프롬프트
+
+```
+Create an ultra-realistic cinematic 8K fashion portrait of a beautiful young woman in a contemporary architectural setting during golden hour. She is seated on a wide concrete staircase outside a modern building with clean geometric
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16394_0.jpg" width="600" alt="모던 계단 위의 시네마틱 패션 초상화 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16394_1.jpg" width="600" alt="모던 계단 위의 시네마틱 패션 초상화 - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Jack](https://x.com/j_smeaton99)
+- **출처:** [Twitter Post](https://x.com/j_smeaton99/status/2076635912243736676)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16394&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 51: 폭포 앞 비 속 여성 포토리얼리즘 초상화
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+비가 내리는 폭포 앞 젖은 길을 걷는 전통 복장의 젊은 여성의 포토리얼리즘 초상화입니다.
+
+#### 📝 프롬프트
+
+```
+Photorealistic portrait of a beautiful young woman walking on a wet stone path in front of a tall majestic waterfall, rainy weather. She is wearing a cute cotton dark pink flowy lenga with puffy sleeves blouse and white dupatta, holding a transparent clear umbrella.
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16395_0.jpg" width="600" alt="폭포 앞 비 속 여성 포토리얼리즘 초상화 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16395_1.jpg" width="600" alt="폭포 앞 비 속 여성 포토리얼리즘 초상화 - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Hania Ai](https://x.com/HaniaAi12)
+- **출처:** [Twitter Post](https://x.com/HaniaAi12/status/2076633275771269324)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16395&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 52: 초고급 스니커즈 에디토리얼 포스터
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+커먼 프로젝츠 아킬레스 스니커즈를 주인공 제품으로 한 하이퍼 리얼리즘 레트로 스타일의 에디토리얼 포스터를 제작하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create an ultra-premium editorial poster for Common Projects Achilles, centered on a hyper-real Common Projects Original Achilles Low sneaker as the absolute hero product. The image should reinterpret a retro graphic product-poster
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16396_0.jpg" width="600" alt="초고급 스니커즈 에디토리얼 포스터 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
+- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2076631856670507353)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16396&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 53: 빈티지 카 앞 여성의 시네마틱 드론 사진
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+머스타드 노란색 소련 시대 빈티지 세단 앞 흙길에 당당히 서 있는 여성의 초현실적 드론 사진입니다.
+
+#### 📝 프롬프트
+
+```
+Ultra realistic cinematic drone photograph of a beautiful young woman ( FACE GIVEN IN REFRANCE IMAGE ) standing confidently in front of a vintage mustard yellow Soviet-era sedan (Lada 2101 style) parked on a narrow dirt road in the
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16397_0.jpg" width="600" alt="빈티지 카 앞 여성의 시네마틱 드론 사진 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16397_1.jpg" width="600" alt="빈티지 카 앞 여성의 시네마틱 드론 사진 - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [auqib](https://x.com/auqibhabib)
+- **출처:** [Twitter Post](https://x.com/auqibhabib/status/2076631342293623042)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16397&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 54: 시네마틱 일본 논밭 영화 스틸
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+여름 시골 일본 논밭 풍경의 4분의 3 각도에서 바라본 시네마틱 영화 스틸입니다.
+
+#### 📝 프롬프트
+
+```
+Cinematic film still, rural Japanese rice paddy landscape in summer, three-quarter angle view down a narrow
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16398_0.jpg" width="600" alt="시네마틱 일본 논밭 영화 스틸 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16398_1.jpg" width="600" alt="시네마틱 일본 논밭 영화 스틸 - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16398_2.jpg" width="600" alt="시네마틱 일본 논밭 영화 스틸 - Image 3">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [TSUBAKI](https://x.com/AI__TSUBAKI)
+- **출처:** [Twitter Post](https://x.com/AI__TSUBAKI/status/2076624942553330149)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16398&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 55: 오피스 데스크 시네마틱 광고 스토리보드
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+프리미엄 오피스 데스크 제품 광고를 위한 전문적인 시네마틱 광고 스토리보드를 16:9 비율로 제작하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create a professional cinematic commercial storyboard in 16:9 landscape format, designed like a premium shot list presentation for a KAIRO OBSIDIAN DESK premium office collection product ad. Overall design: Ultra-premium workspace design art
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16399_0.jpg" width="600" alt="오피스 데스크 시네마틱 광고 스토리보드 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [𝐌](https://x.com/Strength04_X)
+- **출처:** [Twitter Post](https://x.com/Strength04_X/status/2076621381161398688)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16399&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 56: 15세기 모스크바 여행 포스터
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+크림색, 검정색, 보라색으로 된 아이소메트릭 모스크바 여행 포스터로, 양피지에 스크린 프린팅되고 손으로 해칭된 그림자가 있습니다.
+
+#### 📝 프롬프트
+
+```
+Moscow. Isometric view. Three colors — cream, black, purple. Screen-printed on parchment with hand-hatched shadows.
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16400_0.jpg" width="600" alt="15세기 모스크바 여행 포스터 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [WithChloe](https://x.com/Chloe_yara123)
+- **출처:** [Twitter Post](https://x.com/Chloe_yara123/status/2076619545062822396)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16400&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 57: DHL 익스프레스 캠페인 시리즈 포스터
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+DHL 익스프레스를 위한 과장된 원근법과 하이퍼 리얼 디테일을 가진 프리미엄 3D 카툰 포스터를 제작하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create the second poster in a unified campaign series for DHL Express, preserving the same premium visual DNA established in the first image: exaggerated perspective, hyper-real product detail, a custom high-end 3D cartoon
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16401_0.jpg" width="600" alt="DHL 익스프레스 캠페인 시리즈 포스터 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
+- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2076618445433795052)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16401&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 58: 기발한 미니어처 세계 환상
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+거대한 손으로 프레임된 작은 소녀가 미소 지으며 위를 바라보는 이미지를 생성하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create a whimsical miniature-world illusion where Main girl appears tiny, standing beneath a giant human hand with the thumb and index finger gently framing her from above without touching. She looks up with a warm genuine smile, hands behind her
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16402_0.jpg" width="600" alt="기발한 미니어처 세계 환상 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Soaima](https://x.com/soaima70480)
+- **출처:** [Twitter Post](https://x.com/soaima70480/status/2076617335432233202)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16402&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 59: DHL 익스프레스 프리미엄 광고 포스터
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+광각 원근법, 디테일한 물류 장면, 카툰 캐릭터, 도시 배송 장면을 포함한 하이엔드 DHL 익스프레스 포스터를 제작하기 위한 이미지 생성 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create an ultra-premium advertising poster for DHL Express, built around an exaggerated wide-angle perspective, hyper-real logistics product detail, a custom 3D cartoon delivery character, and a realistic urban delivery
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16403_0.jpg" width="600" alt="DHL 익스프레스 프리미엄 광고 포스터 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
+- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2076617133547827676)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16403&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 60: 럭셔리 플라워 티 ASMR 스토리보드 인포그래픽
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+ASMR 언박싱 및 티 브루잉 영상을 위한 깔끔하고 고급스러운 스토리보드 인포그래픽을 제작하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create a clean, premium storyboard infographic for a luxury flower tea ASMR unboxing and brewing video.
+
+Design specifications:
+
+White background with a modern minimalist layout.
+
+Title at the top:
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16404_0.jpg" width="600" alt="럭셔리 플라워 티 ASMR 스토리보드 인포그래픽 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [GPTProto Official](https://x.com/gptproto)
+- **출처:** [Twitter Post](https://x.com/gptproto/status/2076616706139591056)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16404&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 61: Bose 헤드폰 야생동물 광고 포스터
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+현실적인 자연 환경에 설정된 Bose 헤드폰을 위한 초고급 야생동물 광고 포스터로, 영화적 서스펜스와 조용한 유머가 담겨 있습니다.
+
+#### 📝 프롬프트
+
+```
+Create an ultra-premium wildlife advertising poster for Bose QuietComfort Ultra Wireless Over-Ear Headphones, set in an extremely realistic natural environment with refined cinematic suspense and quiet humor.
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16405_0.jpg" width="600" alt="Bose 헤드폰 야생동물 광고 포스터 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
+- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2076614121076994382)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16405&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 62: Bose 헤드폰 야생 서스펜스 포스터
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+이끼가 낀 녹색 열대우림을 배경으로 Bose 헤드폰을 위한 고급 서스펜스 포스터를 제작하는 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create an ultra-premium wildlife suspense poster for Bose QuietComfort Ultra Wireless Over-Ear Headphones in a moss-green rainforest direction with elegant
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16406_0.jpg" width="600" alt="Bose 헤드폰 야생 서스펜스 포스터 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16406_1.jpg" width="600" alt="Bose 헤드폰 야생 서스펜스 포스터 - Image 2">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
+- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2076609814634140152)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16406&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 63: 몬스터 헌터 랜서 애니메이션 일출 장면
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+몬스터 헌터 와일즈에서 랜서로 활동하는 캐릭터의 이미지를 생성하는 프롬프트로, 일출이 장면을 비추는 고품질 페인팅 애니메이션 스타일로 렌더링됩니다.
+
+#### 📝 프롬프트
+
+```
+Show this character as a lancer in monster hunter wilds. Make the image in a high quality painted anime style with great line weight and quality. Show the sun rising in the distance illuminating the scene.
+```
+
+#### 📌 상세 정보
+
+- **작성자:** [Kobb 🌽😎](https://x.com/KobbVT)
+- **출처:** [Twitter Post](https://x.com/KobbVT/status/2076604127371472955)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16407&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 64: 초현실적인 동아시아 여성 초상화
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+미소 짓는 동아시아 여성의 디테일하고 사실적인 초상화를 생성하기 위한 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Ultra-photorealistic beauty portrait of a fictional East Asian woman, front-facing, radiant genuine smile with visible teeth, soft dimples, clear porcelain skin, shoulder-length silky black hair with a center part, almond-shaped brown eyes
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16408_0.jpg" width="600" alt="초현실적인 동아시아 여성 초상화 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16408_1.jpg" width="600" alt="초현실적인 동아시아 여성 초상화 - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16408_2.jpg" width="600" alt="초현실적인 동아시아 여성 초상화 - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16408_3.jpg" width="600" alt="초현실적인 동아시아 여성 초상화 - Image 4">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Eesha](https://x.com/MissDelulu9)
+- **출처:** [Twitter Post](https://x.com/MissDelulu9/status/2076601579369845210)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16408&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 65: Bose 헤드폰 캠페인 포스터
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Bose QuietComfort Ultra 헤드폰을 위한 통합 캠페인 시리즈의 여섯 번째 포스터를 제작하는 프롬프트입니다.
+
+#### 📝 프롬프트
+
+```
+Create the sixth poster in a unified campaign series for Bose QuietComfort Ultra Wireless Over-Ear Headphones, strictly preserving the same clean graphic poster style established in the
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16409_0.jpg" width="600" alt="Bose 헤드폰 캠페인 포스터 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
+- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2076598903567528442)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16409&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 66: Bose 헤드폰 캠페인 포스터 시리즈
+
+![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
+
+#### 📖 설명
+
+Bose QuietComfort Ultra 헤드폰을 위한 시리즈의 다섯 번째 포스터를 생성하는 프롬프트로, 손으로 그린 듯한 미학과 초현실적인 제품 렌더링이 조화를 이룹니다.
+
+#### 📝 프롬프트
+
+```
+Create the fifth poster in a unified campaign series for Bose QuietComfort Ultra Wireless Over-Ear Headphones, combining a refined hand-drawn poster aesthetic with hyper-real product rendering
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16410_0.jpg" width="600" alt="Bose 헤드폰 캠페인 포스터 시리즈 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
+- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2076596427229430191)
+- **게시일:** 2026년 7월 13일
+- **언어:** KO-KR
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16410&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 67: 한국 여성이 등장한 퀴트 럭셔리 매거진 커버
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -405,7 +2806,7 @@ Ultra-realistic quiet luxury brand magazine cover featuring a refined Korean wom
 
 ---
 
-### No. 2: 건축적 패션 스튜디오의 일본 여성
+### No. 68: 건축적 패션 스튜디오의 일본 여성
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -444,7 +2845,7 @@ A stunning young Japanese woman in a high-end fashion studio photoshoot, standin
 
 ---
 
-### No. 3: 레트로 일본 애니메이션 소녀 일러스트
+### No. 69: 레트로 일본 애니메이션 소녀 일러스트
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -477,7 +2878,7 @@ Create an ultra-detailed retro Japanese anime illustration inspired by authentic
 
 ---
 
-### No. 4: 세미 리얼리즘 연필 초상화
+### No. 70: 세미 리얼리즘 연필 초상화
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -528,7 +2929,7 @@ Masterpiece, best quality, ultra-detailed, highly detailed digital illustration,
 
 ---
 
-### No. 5: 분할 화면 얼굴 클로즈업 비교
+### No. 71: 분할 화면 얼굴 클로즈업 비교
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -561,7 +2962,7 @@ Extreme close-up split-screen comparison image of a young woman's face, cropped 
 
 ---
 
-### No. 6: 경기장 위 아르헨티나 유니폼을 입은 축구 선수
+### No. 72: 경기장 위 아르헨티나 유니폼을 입은 축구 선수
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -594,7 +2995,7 @@ Speed meets passion in every step Wearing the iconic Argentina No.10 jersey and 
 
 ---
 
-### No. 7: 하이 패션 캐릭터 컨셉 아트 시트
+### No. 73: 하이 패션 캐릭터 컨셉 아트 시트
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -629,7 +3030,7 @@ Create a premium, modern high-fashion CHARACTER CONCEPT ART SHEET in a 16:9 wide
 
 ---
 
-### No. 8: 럭셔리 장미 향수 병의 시네마틱 장면
+### No. 74: 럭셔리 장미 향수 병의 시네마틱 장면
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -664,7 +3065,7 @@ Create a premium, modern high-fashion CHARACTER CONCEPT ART SHEET in a 16:9 wide
 
 ---
 
-### No. 9: 패션 일러스트레이션 스타일 재현 프롬프트
+### No. 75: 패션 일러스트레이션 스타일 재현 프롬프트
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -697,7 +3098,7 @@ Use the fashion illustration as the primary style reference. Recreate its compos
 
 ---
 
-### No. 10: 모나리자와 뷔브 클리코의 초현실적 포스터
+### No. 76: 모나리자와 뷔브 클리코의 초현실적 포스터
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -730,7 +3131,7 @@ Create an ultra-premium editorial advertising poster for Veuve Clicquot Ponsardi
 
 ---
 
-### No. 11: 뷔브 클리코 모나리자 초현실적 포스터
+### No. 77: 뷔브 클리코 모나리자 초현실적 포스터
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -769,7 +3170,7 @@ Create an ultra-premium editorial advertising poster for Veuve Clicquot Ponsardi
 
 ---
 
-### No. 12: 귀족 여성이 등장한 뷔브 클리코 에디토리얼 포스터
+### No. 78: 귀족 여성이 등장한 뷔브 클리코 에디토리얼 포스터
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -802,7 +3203,7 @@ Create an ultra-premium editorial advertising poster for Veuve Clicquot Ponsardi
 
 ---
 
-### No. 13: 블루 아워의 판타지 호숫가 돌길
+### No. 79: 블루 아워의 판타지 호숫가 돌길
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -827,7 +3228,7 @@ Fantasy landscape digital painting of a lakeside stone path at blue hour, viewed
 
 ---
 
-### No. 14: 페레로 로쉐 골든 레인 광고 포스터
+### No. 80: 페레로 로쉐 골든 레인 광고 포스터
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -860,7 +3261,7 @@ Create an ultra-premium advertising poster for Ferrero Rocher Hazelnut Praline, 
 
 ---
 
-### No. 15: 일본 여성의 빈티지 폴라로이드 사진
+### No. 81: 일본 여성의 빈티지 폴라로이드 사진
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -899,7 +3300,7 @@ A vintage Polaroid instant photograph with a classic thick white border, slightl
 
 ---
 
-### No. 16: 킨더 조이 컬렉터스 에디션 광고
+### No. 82: 킨더 조이 컬렉터스 에디션 광고
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -950,7 +3351,7 @@ Create an ultra-realistic, hilarious, premium-quality "Kinder Joy Collector's Ed
 
 ---
 
-### No. 17: 연기와 성운의 초상화 시리즈
+### No. 83: 연기와 성운의 초상화 시리즈
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -983,7 +3384,7 @@ Create an ultra-premium cinematic editorial portrait featuring a hyper-real woma
 
 ---
 
-### No. 18: 닛폰 애니메이션에서 영감을 받은 셀 셰이딩 애니메이션 리스타일
+### No. 84: 닛폰 애니메이션에서 영감을 받은 셀 셰이딩 애니메이션 리스타일
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1034,7 +3435,7 @@ Restyle this image into a cel-shaded anime-style illustration inspired by 1980s�
 
 ---
 
-### No. 19: 다크 판타지 피넛버터 광고 캠페인
+### No. 85: 다크 판타지 피넛버터 광고 캠페인
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1067,7 +3468,7 @@ Create an ultra-premium cinematic advertising artwork for Pic’s Peanut Butter,
 
 ---
 
-### No. 20: 바다와 융합된 시네마틱 초상화
+### No. 86: 바다와 융합된 시네마틱 초상화
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1106,7 +3507,7 @@ Create an ultra-premium cinematic editorial poster featuring a hyper-real portra
 
 ---
 
-### No. 21: 여성을 배경으로 한 미니멀리스트 코카콜라 광고
+### No. 87: 여성을 배경으로 한 미니멀리스트 코카콜라 광고
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1139,7 +3540,7 @@ Minimalist commercial ad featuring an oversized Coca Cola can, ultra clean desig
 
 ---
 
-### No. 22: 얼굴 정체성 참조 프롬프트
+### No. 88: 얼굴 정체성 참조 프롬프트
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1172,7 +3573,7 @@ Use the uploaded image as the ONLY facial identity reference. Preserve the perso
 
 ---
 
-### No. 23: 다크 판타지 피넛버터 시네마틱 광고
+### No. 89: 다크 판타지 피넛버터 시네마틱 광고
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1205,7 +3606,7 @@ Create an ultra-premium cinematic advertising artwork for Pic’s Peanut Butter,
 
 ---
 
-### No. 24: 울트라 프리미엄 피넛버터 광고 포스터
+### No. 90: 울트라 프리미엄 피넛버터 광고 포스터
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1238,7 +3639,7 @@ Create an ultra-premium advertising poster for Pic’s Peanut Butter, designed a
 
 ---
 
-### No. 25: 패션 일러스트레이션 에디토리얼 엘레강스
+### No. 91: 패션 일러스트레이션 에디토리얼 엘레강스
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1279,7 +3680,7 @@ Create an ultra-premium advertising poster for Pic’s Peanut Butter, designed a
 
 ---
 
-### No. 26: 푸마 울트라 프리미엄 에디토리얼 캠페인 포스터
+### No. 92: 푸마 울트라 프리미엄 에디토리얼 캠페인 포스터
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1318,7 +3719,7 @@ Create an ultra-premium editorial campaign poster for PUMA in a refined four-pan
 
 ---
 
-### No. 27: 흑백 패션 초상화 참조
+### No. 93: 흑백 패션 초상화 참조
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1369,7 +3770,7 @@ Close-up black and white fashion portraits using the uploaded photo as the facia
 
 ---
 
-### No. 28: 초현실적인 스마트폰 셀카 초상화
+### No. 94: 초현실적인 스마트폰 셀카 초상화
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1408,7 +3809,7 @@ Ultra-realistic smartphone selfie, looks genuinely taken with a mobile phone, no
 
 ---
 
-### No. 29: 정확한 정체성 참조 이미지 프롬프트
+### No. 95: 정확한 정체성 참조 이미지 프롬프트
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1441,7 +3842,7 @@ Use the uploaded image as the exact identity reference. Preserve the person's id
 
 ---
 
-### No. 30: 여성의 초현실적인 그래파이트 스케치
+### No. 96: 여성의 초현실적인 그래파이트 스케치
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1478,7 +3879,7 @@ A breathtaking young South Asian woman walking
 
 ---
 
-### No. 31: 미니멀리스트 아트하우스 영화 포스터 프롬프트
+### No. 97: 미니멀리스트 아트하우스 영화 포스터 프롬프트
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1529,7 +3930,7 @@ Minimalist art-house movie poster featuring a close-up portrait of [HUMAN] weari
 
 ---
 
-### No. 32: 카페에서의 한국식 일본식 패션 초상화 콜라주
+### No. 98: 카페에서의 한국식 일본식 패션 초상화 콜라주
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1562,7 +3963,7 @@ Ultra-realistic Korean/Japanese-inspired fashion portrait collage (2×2 grid) of
 
 ---
 
-### No. 33: 4패널 럭셔리 패션 에디토리얼 포스터
+### No. 99: 4패널 럭셔리 패션 에디토리얼 포스터
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1595,7 +3996,7 @@ Create an ultra-premium 4-panel editorial couture cover poster featuring four ic
 
 ---
 
-### No. 34: 라이프스타일 크리에이터를 위한 캐릭터 일관성 시트
+### No. 100: 라이프스타일 크리에이터를 위한 캐릭터 일관성 시트
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1628,7 +4029,7 @@ Create a new original 2K 16:9 character consistency sheet for the same fictional
 
 ---
 
-### No. 35: 1960년대 코카콜라 빈티지 광고 포스터
+### No. 101: 1960년대 코카콜라 빈티지 광고 포스터
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1667,7 +4068,7 @@ Authentic 1960s American advertising poster for [COCA COLA], vintage mid-century
 
 ---
 
-### No. 36: 시네마틱 축구 액션 포스터
+### No. 102: 시네마틱 축구 액션 포스터
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1700,7 +4101,7 @@ Create an ultra-realistic cinematic football action poster of uploaded person sp
 
 ---
 
-### No. 37: 믹스드 미디어 스트리트웨어 아디다스 브랜딩 이미지
+### No. 103: 믹스드 미디어 스트리트웨어 아디다스 브랜딩 이미지
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1739,7 +4140,7 @@ Create a vibrant, mixed-media image that blends photography with illustrative do
 
 ---
 
-### No. 38: 초현실적인 축구 국가대표 포스터 디자인
+### No. 104: 초현실적인 축구 국가대표 포스터 디자인
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1790,7 +4191,7 @@ Ultra-realistic premium football nation poster design, vertical composition. A d
 
 ---
 
-### No. 39: 시네마틱 3/4 전신 초상화
+### No. 105: 시네마틱 3/4 전신 초상화
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1823,7 +4224,7 @@ A cinematic, photorealistic three-quarter body portrait captured at eye level, w
 
 ---
 
-### No. 40: 프리미엄 미니멀리스트 에디토리얼 구성
+### No. 106: 프리미엄 미니멀리스트 에디토리얼 구성
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1862,7 +4263,7 @@ LAYOUT:
 
 ---
 
-### No. 41: 해안 암석 위의 하이패션 매거진 커버
+### No. 107: 해안 암석 위의 하이패션 매거진 커버
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1901,7 +4302,7 @@ A breathtaking high-fashion magazine cover featuring a young Asian woman with de
 
 ---
 
-### No. 42: 리본 장식을 한 소녀의 스튜디오 초상화
+### No. 108: 리본 장식을 한 소녀의 스튜디오 초상화
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1934,7 +4335,7 @@ Ultra-realistic professional studio portrait of a happy little girl (around 3–
 
 ---
 
-### No. 43: 프리미엄 FMCG 제품 히어로 광고
+### No. 109: 프리미엄 FMCG 제품 히어로 광고
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1973,7 +4374,7 @@ Create a premium 4:5 FMCG hero advertisement from the uploaded product image. Pr
 
 ---
 
-### No. 44: 사무라이 소녀 전사의 강렬한 애니메 초상화
+### No. 110: 사무라이 소녀 전사의 강렬한 애니메 초상화
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -2012,7 +4413,7 @@ masterpiece, best quality, ultra-detailed anime illustration, fierce samurai gir
 
 ---
 
-### No. 45: 초현실적인 로우앵글 셀카 초상화
+### No. 111: 초현실적인 로우앵글 셀카 초상화
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -2045,7 +4446,7 @@ Ultra-realistic smartphone selfie of a beautiful young East Asian woman taken fr
 
 ---
 
-### No. 46: 남아시아 여성의 그래파이트 초상화
+### No. 112: 남아시아 여성의 그래파이트 초상화
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -2078,7 +4479,7 @@ Ultra-realistic graphite pencil portrait of a beautiful South Asian woman with f
 
 ---
 
-### No. 47: 피처인피처 여름 방학 일기
+### No. 113: 피처인피처 여름 방학 일기
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -2111,7 +4512,7 @@ Make the character from the uploaded reference image the protagonist. Create a p
 
 ---
 
-### No. 48: 붉은 프레임 속 런웨이 포즈의 아시아 모델
+### No. 114: 붉은 프레임 속 런웨이 포즈의 아시아 모델
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -2144,7 +4545,7 @@ High-fashion commercial ad. A slim Asian model capturing a dynamic runway walkin
 
 ---
 
-### No. 49: 패션 스튜디오에서의 일본 여성 사진 촬영
+### No. 115: 패션 스튜디오에서의 일본 여성 사진 촬영
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -2183,7 +4584,7 @@ A stunning young Japanese woman in a high-end fashion studio photoshoot, standin
 
 ---
 
-### No. 50: 한국 여성이 등장하는 프레스티지 스피리츠 매거진 표지
+### No. 116: 한국 여성이 등장하는 프레스티지 스피리츠 매거진 표지
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -2216,7 +4617,7 @@ Ultra-realistic prestige spirits campaign magazine cover featuring a sophisticat
 
 ---
 
-### No. 51: 현대식 거실에서 축구공을 들고 춤추는 커플
+### No. 117: 현대식 거실에서 축구공을 들고 춤추는 커플
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -2241,7 +4642,7 @@ A young couple performs the same energetic dance while holding and passing a foo
 
 ---
 
-### No. 52: 도브 초콜릿 바의 마법 같은 향수 어린 포스터
+### No. 118: 도브 초콜릿 바의 마법 같은 향수 어린 포스터
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -2274,7 +4675,7 @@ Create an ultra-premium advertising poster for Dove Chocolate Bars, designed as 
 
 ---
 
-### No. 53: 스웨터를 입은 여성의 사실적인 스튜디오 초상화
+### No. 119: 스웨터를 입은 여성의 사실적인 스튜디오 초상화
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -2307,7 +4708,7 @@ Ultra-realistic premium studio portrait of the same woman from the reference ima
 
 ---
 
-### No. 54: 회색 배경의 미니멀리스트 스튜디오 초상화
+### No. 120: 회색 배경의 미니멀리스트 스튜디오 초상화
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -2358,2380 +4759,11 @@ Create a clean, minimalist studio portrait with a light gray seamless background
 
 ---
 
-### No. 55: 초현실적인 아방가르드 패션 사진
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-조각적이고 아방가르드한 미학을 지닌 고급 매거진 품질의 패션 사진을 제작하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Core Theme & Style Ultra-realistic high-end magazine-level fashion photography, in the style of top avant-garde visual masters, seamlessly blending human sculptural aesthetics with haute couture, 8K, ultimate physical texture.
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16326_0.jpg" width="600" alt="초현실적인 아방가르드 패션 사진 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [sada](https://x.com/sada_ai)
-- **출처:** [Twitter Post](https://x.com/sada_ai/status/2075911366893027450)
-- **게시일:** 2026년 7월 11일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16326&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 56: 린데만스 맥주의 기발한 미니어처 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-린데만스 맥주 병을 중심으로 한 기발한 미니어처 장면을 특징으로 하는 초고급 에디토리얼 광고 포스터입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium editorial advertising poster for Lindemans Fruit Lambic Beer, designed as a hyper-real product campaign where one authentic Lindemans bottle becomes the center of a whimsical miniature
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16327_0.jpg" width="600" alt="린데만스 맥주의 기발한 미니어처 포스터 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16327_1.jpg" width="600" alt="린데만스 맥주의 기발한 미니어처 포스터 - Image 2">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
-- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2075909711623594014)
-- **게시일:** 2026년 7월 11일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16327&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 57: 딸기 도시 모험 페이퍼크래프트 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-츄파춥스 막대 사탕이 미니어처 페이퍼크래프트 도시로 변형된 에디토리얼 광고 포스터 컨셉입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium editorial advertising poster for Chupa Chups Lollipops, reimagined as a “Strawberry Urban Adventure” papercraft world where a single lollipop becomes an entire miniature city
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16328_0.jpg" width="600" alt="딸기 도시 모험 페이퍼크래프트 포스터 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16328_1.jpg" width="600" alt="딸기 도시 모험 페이퍼크래프트 포스터 - Image 2">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
-- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2075903856089927974)
-- **게시일:** 2026년 7월 11일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16328&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 58: 소녀의 애니메이션 트립티크 초상화
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-동일한 소녀의 다양한 헤어스타일, 안경, 포즈, 액세서리를 특징으로 하는 클로즈업 애니메이션 초상화의 수직 트립티크를 생성하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Three-panel anime/manga portrait of the same girl with an identical face in every panel. Only the hairstyle, glasses, pose, expression, and accessories change. Vertical triptych, close-up bust portraits, bold clean line art, soft cel shading, minimal
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16329_0.jpg" width="600" alt="소녀의 애니메이션 트립티크 초상화 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16329_1.jpg" width="600" alt="소녀의 애니메이션 트립티크 초상화 - Image 2">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Eesha](https://x.com/MissDelulu9)
-- **출처:** [Twitter Post](https://x.com/MissDelulu9/status/2075903171743142115)
-- **게시일:** 2026년 7월 11일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16329&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 59: 네온 불빛 속 여성 파이터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-보라색과 파란색 네온 불빛에 비춰진 여성 파이터의 전신 이미지를 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-full body view of a female fighter, illuminated by purple and blue neon lights. --ar 2:3 --sref 74117661 --profile 989pqwr --stylize 1000 --preview
-```
-
-#### 📌 상세 정보
-
-- **작성자:** [Kōda](https://x.com/aimikoda)
-- **출처:** [Twitter Post](https://x.com/aimikoda/status/2075900130985730412)
-- **게시일:** 2026년 7월 11일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16330&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 60: 수상 경력이 있는 어린이 취침 동화
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-5-8세 어린이를 위한 따뜻하고 마법 같으며 감정적으로 매력적인 취침 동화를 AI가 작성하도록 하는 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-You are an award-winning children's author.
-
-Write a premium bedtime story for children aged 5–8.
-
-The story should feel like a modern classic that parents genuinely enjoy reading aloud.
-
-Requirements:
-
-• Warm, magical and emotionally engaging
-• Rich but
-```
-
-#### 📌 상세 정보
-
-- **작성자:** [Neurohelper AI | Every AI. One Subscription.](https://x.com/neurohelperai)
-- **출처:** [Twitter Post](https://x.com/neurohelperai/status/2075899600389480476)
-- **게시일:** 2026년 7월 11일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16331&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 61: Vans Old Skool 에디토리얼 광고 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-Vans 신발을 여성의 손과 결합한, 위트 넘치는 에디토리얼 포스터를 초현실적으로 제작하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium editorial advertising poster for Vans featuring the Vans Old Skool Skate Casual Shoes, designed as a witty hyper-real product image where a single shoe and a woman’s hand combine into a
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16332_0.jpg" width="600" alt="Vans Old Skool 에디토리얼 광고 포스터 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
-- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2075899380583035008)
-- **게시일:** 2026년 7월 11일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16332&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 62: 미니멀리스트 아트하우스 영화 포스터 프롬프트
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-흐르는 듯한 머리카락과 그림자진 측면 프로필 초상화가 특징인 미니멀리스트 아트하우스 영화 포스터를 제작하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Minimalist art-house movie poster featuring a close-up portrait of [HUMAN] wearing [CLOTHING], shown in side profile and partially swallowed by shadow, with loose hair strands drifting across the face. Use [PALETTE], abstract blocks of light
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16333_0.jpg" width="600" alt="미니멀리스트 아트하우스 영화 포스터 프롬프트 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16333_1.jpg" width="600" alt="미니멀리스트 아트하우스 영화 포스터 프롬프트 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16333_2.jpg" width="600" alt="미니멀리스트 아트하우스 영화 포스터 프롬프트 - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16333_3.jpg" width="600" alt="미니멀리스트 아트하우스 영화 포스터 프롬프트 - Image 4">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Simply Ray](https://x.com/kingofdairyque)
-- **출처:** [Twitter Post](https://x.com/kingofdairyque/status/2075898789634711940)
-- **게시일:** 2026년 7월 11일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16333&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 63: 한국 여성을 모델로 한 럭셔리 패션 에디토리얼
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-아름다운 젊은 한국 여성을 주인공으로 한 럭셔리 패션 스튜디오 캠페인을 위한 초사실적 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Ultra-photorealistic luxury fashion editorial, premium studio campaign, a beautiful young Korean woman with flawless porcelain skin, delicate facial features, naturally glossy lips, expressive almond-shaped eyes, and long voluminous
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16334_0.jpg" width="600" alt="한국 여성을 모델로 한 럭셔리 패션 에디토리얼 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16334_1.jpg" width="600" alt="한국 여성을 모델로 한 럭셔리 패션 에디토리얼 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16334_2.jpg" width="600" alt="한국 여성을 모델로 한 럭셔리 패션 에디토리얼 - Image 3">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Nexora](https://x.com/frametheory058)
-- **출처:** [Twitter Post](https://x.com/frametheory058/status/2075894057881239856)
-- **게시일:** 2026년 7월 11일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16334&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 64: 미켈란젤로 피렌체 문화 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-피렌체의 영혼으로서의 미켈란젤로를 담은 프리미엄 문화 포스터를 제작하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium commemorative cultural poster for the theme “One Person, One City”, featuring Michelangelo as the artistic soul of Florence, reimagined in a
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16335_0.jpg" width="600" alt="미켈란젤로 피렌체 문화 포스터 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16335_1.jpg" width="600" alt="미켈란젤로 피렌체 문화 포스터 - Image 2">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
-- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2075893441645748310)
-- **게시일:** 2026년 7월 11일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16335&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 65: 초현실적 럭셔리 동기부여 초상화
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-특정 얼굴 특징을 보존하고 피사체를 미니멀한 나무 의자에 앉힌 사실적인 초상화를 제작하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Ultra realistic luxury motivational portrait using my uploaded face as the exact identity. Preserve my facial features, skin tone, hairstyle, eye shape, and expression with high accuracy. Place me sitting confidently on a minimalist wooden chair
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16336_0.jpg" width="600" alt="초현실적 럭셔리 동기부여 초상화 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Snow](https://x.com/iamrealsnow)
-- **출처:** [Twitter Post](https://x.com/iamrealsnow/status/2075891544532656638)
-- **게시일:** 2026년 7월 11일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16336&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 66: 초현실적 초상화 프롬프트
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-초현실적인 세로형 초상화 이미지를 생성하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Ultra-realistic
-```
-
-#### 📌 상세 정보
-
-- **작성자:** [vucreates.ai](https://x.com/Zdu7Zdu)
-- **출처:** [Twitter Post](https://x.com/Zdu7Zdu/status/2075888135733674360)
-- **게시일:** 2026년 7월 11일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16337&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 67: 야구 모자를 쓴 LOEWE 캠페인 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-차가운 흰색 건축적 배경 속 야구 모자를 강조한 LOEWE의 초프리미엄 에디토리얼 포스터 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium editorial campaign poster for LOEWE featuring the Loewe Anagram Cotton Baseball Cap, reimagined in a cold-white architectural setting with strong fashion authority and refined minimalism.
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16338_0.jpg" width="600" alt="야구 모자를 쓴 LOEWE 캠페인 포스터 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16338_1.jpg" width="600" alt="야구 모자를 쓴 LOEWE 캠페인 포스터 - Image 2">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
-- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2075886932643528723)
-- **게시일:** 2026년 7월 11일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16338&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 68: 인도 여성의 스트리트 패션 사진
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-스타일링된 머리를 하고 질감 있는 콘크리트 기둥에 기대어 서 있는 젊은 인도 여성의 전신 스트리트 패션 사진을 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-A full-body street fashion photograph of a young Indian woman with dark, styled bun hair, leaning casually against a large, textured concrete pillar marked with large, dramatic yellow paint
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16339_0.jpg" width="600" alt="인도 여성의 스트리트 패션 사진 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16339_1.jpg" width="600" alt="인도 여성의 스트리트 패션 사진 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16339_2.jpg" width="600" alt="인도 여성의 스트리트 패션 사진 - Image 3">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Red chili 🌶️](https://x.com/Redchili105)
-- **출처:** [Twitter Post](https://x.com/Redchili105/status/2075883592853717170)
-- **게시일:** 2026년 7월 11일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16339&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 69: 차 안에서 우울한 여성의 시네마틱 초상화
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-크림색 스웨터를 입고 피곤해 보이는 긴 검은 머리의 젊은 여성이 차 안에 있는 초현실적 초상화 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Ultra-realistic cinematic portrait of a beautiful young woman sitting inside a car, long dark brown hair partially covering one eye, soft porcelain skin, oversized cream sweater, resting her cheek on her hand, dreamy melancholic
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16340_0.jpg" width="600" alt="차 안에서 우울한 여성의 시네마틱 초상화 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16340_1.jpg" width="600" alt="차 안에서 우울한 여성의 시네마틱 초상화 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16340_2.jpg" width="600" alt="차 안에서 우울한 여성의 시네마틱 초상화 - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16340_3.jpg" width="600" alt="차 안에서 우울한 여성의 시네마틱 초상화 - Image 4">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [ToroJushiAi](https://x.com/ToroJushiAi)
-- **출처:** [Twitter Post](https://x.com/ToroJushiAi/status/2075882793511375110)
-- **게시일:** 2026년 7월 11일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16340&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 70: 특정 얼굴 특징을 가진 초상화
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-참조 이미지를 사용하여 특정 얼굴 특징, 눈 색깔, 머리카락을 유지한 초상화를 생성하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Use the uploaded reference image as the identity reference. Keep the exact same facial features, green eyes, soft light-brown wavy hair, natural
-```
-
-#### 📌 상세 정보
-
-- **작성자:** [Calira](https://x.com/CaliraVal)
-- **출처:** [Twitter Post](https://x.com/CaliraVal/status/2075882642172715175)
-- **게시일:** 2026년 7월 11일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16341&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 71: 애니메이션 스타일 서점 메이드 캣 카페
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-서점 메이드 캣 카페의 애니메이션 스타일 이미지를 생성하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-bookstore maid cat cafés, anime style
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16342_0.jpg" width="600" alt="애니메이션 스타일 서점 메이드 캣 카페 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Catacious Yedeković](https://x.com/pisiefend1)
-- **출처:** [Twitter Post](https://x.com/pisiefend1/status/2075882361317675027)
-- **게시일:** 2026년 7월 11일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16342&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 72: 맥스마라 테디 베어 코트 캠페인 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-테디 베어 아이콘 코트를 낙타 머리와 융합한 맥스마라 에디토리얼 캠페인 포스터 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium museum-grade editorial campaign poster for MAX MARA featuring the Teddy Bear Icon Coat, portrayed as a monumental luxury object merged with the noble realism of a camel head. The image must feel
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16343_0.jpg" width="600" alt="맥스마라 테디 베어 코트 캠페인 포스터 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16343_1.jpg" width="600" alt="맥스마라 테디 베어 코트 캠페인 포스터 - Image 2">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
-- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2075880939696373805)
-- **게시일:** 2026년 7월 11일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16343&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 73: 초프리미엄 시네마틱 라이프스타일 무드보드
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-럭셔리 에디토리얼 잡지에서 영감을 받은, 부드러운 여성적 미학의 하이퍼 포토리얼리즘 콜라주를 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-ULTRA-PREMIUM CINEMATIC LIFESTYLE MOODBOARD | Editorial Luxury Collage | Hyper-Photorealistic | Soft Feminine Aesthetic | Museum-Grade Fine Art | Vogue Italia × Harper's Bazaar × Kinfolk × Pinterest Editorial Inspiration
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16344_0.jpg" width="600" alt="초프리미엄 시네마틱 라이프스타일 무드보드 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Noori](https://x.com/Noorulayat)
-- **출처:** [Twitter Post](https://x.com/Noorulayat/status/2075880116434219187)
-- **게시일:** 2026년 7월 11일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16344&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 74: 사진 기반 프리미엄 핸드메이드 수집용 인형
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-사진 참조를 바탕으로 인물의 얼굴 특징과 디테일을 보존한 인형 버전을 제작하는 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Use the uploaded photo as the sole identity reference. Preserve the highest possible resemblance to the original facial features, proportions, expression, and natural details. Create a premium handmade collectible doll version of the person, with
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16204_0.jpg" width="600" alt="사진 기반 프리미엄 핸드메이드 수집용 인형 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Soaima](https://x.com/soaima70480)
-- **출처:** [Twitter Post](https://x.com/soaima70480/status/2075776665842831390)
-- **게시일:** 2026년 7월 11일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16204&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 75: 야외 커피숍 남성 패션 사진
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-햇살 좋은 야외 카페에서 검은 머리에 선글라스를 쓴 자신감 넘치는 젊은 남성의 초현실적인 라이프스타일 패션 사진입니다.
-
-#### 📝 프롬프트
-
-```
-An ultra-realistic lifestyle fashion photograph of a confident young man sitting casually at an outdoor coffee shop on a sunny afternoon. He has thick wavy black hair, a neatly trimmed beard, and wears black rectangular sunglasses.
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16205_0.jpg" width="600" alt="야외 커피숍 남성 패션 사진 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [ORHAN](https://x.com/OrhanGhazi65942)
-- **출처:** [Twitter Post](https://x.com/OrhanGhazi65942/status/2075774979405414468)
-- **게시일:** 2026년 7월 11일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16205&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 76: 비주얼 스토리보드에서 촬영 장면으로
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-AI에게 스토리보드 이미지를 시네마틱 요소 가이드로 사용하여 최종 장면을 렌더링하도록 지시하는 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Use image_1 as the visual storyboard anchor for shot order, camera grammar, staging, prop/effect state, screen direction, and spatial continuity. Render the final filmed scene, not the sheet; do not add events outside this prompt.
-```
-
-#### 📌 상세 정보
-
-- **작성자:** [Shore Lyn](https://x.com/Shorelyn_)
-- **출처:** [Twitter Post](https://x.com/Shorelyn_/status/2075773932121264484)
-- **게시일:** 2026년 7월 11일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16206&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 77: 러스트색 스웨터를 입은 여성의 프리미엄 스튜디오 초상화
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-모던한 블랙 라운지 의자에 앉아 러스트-오렌지색 니트 스웨터를 입은 여성의 초현실적인 초상화입니다.
-
-#### 📝 프롬프트
-
-```
-Ultra-realistic premium studio portrait of the same woman from the reference image with a perfect face match, sitting elegantly on a modern black designer lounge chair. She is wearing a stylish rust-orange knitted sweater, black
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16207_0.jpg" width="600" alt="러스트색 스웨터를 입은 여성의 프리미엄 스튜디오 초상화 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
-- **출처:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2075756838331772984)
-- **게시일:** 2026년 7월 11일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16207&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 78: 초현실적인 시네마틱 뷰티 초상화
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-높은 얼굴 일관성을 가진 젊은 여성의 시네마틱 키아로스쿠로(명암법) 초상화를 생성하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Ultra-realistic IMAX-level Netflix-style cinematic chiaroscuro beauty portrait, 9:16 vertical composition, use the uploaded image as the primary facial reference with maximum face consistency, create a beautiful young adult woman captured in an
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16208_0.jpg" width="600" alt="초현실적인 시네마틱 뷰티 초상화 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Aiza](https://x.com/AizaAi12)
-- **출처:** [Twitter Post](https://x.com/AizaAi12/status/2075744709264523674)
-- **게시일:** 2026년 7월 11일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16208&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 79: 사실적인 IMAX 영화 스틸 컷 속 캐릭터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-캐릭터를 애너모픽 렌즈 느낌의 사실적인 실사 IMAX 70mm 영화 스틸 컷으로 재렌더링하는 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Re-render this character as a photoreal live-action IMAX 70mm movie still. Anamorphic lens feel, color-graded final still.
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16209_0.jpg" width="600" alt="사실적인 IMAX 영화 스틸 컷 속 캐릭터 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16209_1.jpg" width="600" alt="사실적인 IMAX 영화 스틸 컷 속 캐릭터 - Image 2">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [A.I.Warper](https://x.com/AIWarper)
-- **출처:** [Twitter Post](https://x.com/AIWarper/status/2075728865423659217)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16209&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 80: 젊은 아시아 여성의 시네마틱 초상화
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-빛나는 피부, 리본으로 묶은 부드러운 웨이브 머리, 온화한 미소, 크림-화이트 니트 캐미솔을 입은 젊은 아시아 여성의 8K 초고화질 시네마틱 초상화입니다.
-
-#### 📝 프롬프트
-
-```
-An 8K ultra-high-definition cinematic portrait of a young Asian woman with radiant, clear skin and soft wavy hair half-tied with a white silk ribbon, flashing a gentle, healing smile at the camera. She is wearing a cream-white knit camisole, with a sage green
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16210_0.jpg" width="600" alt="젊은 아시아 여성의 시네마틱 초상화 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [sada](https://x.com/sada_ai)
-- **출처:** [Twitter Post](https://x.com/sada_ai/status/2075694757368762868)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16210&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 81: 울트라 프리미엄 샤넬 넘버 5 향수 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-차가운 화이트 플로팅 스톤 에디토리얼 스타일로 샤넬 넘버 5를 위한 미니멀하고 수정처럼 맑은 럭셔리 향수 포스터를 생성하는 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium fragrance poster for Chanel No.5, composed in a cold white floating-stone editorial style. The image must feel minimal, crystalline, couture, and quietly monumental, like a world-class luxury perfume campaign where the
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16211_0.jpg" width="600" alt="울트라 프리미엄 샤넬 넘버 5 향수 포스터 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
-- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2075686317984514102)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16211&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 82: 에르메스 향수 포스터 플랫 레이
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-다크 앰버-시더 무드를 가진 에르메스 테르 데르메스 향수를 위한 탑다운 초현실적 포스터를 생성하는 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium fragrance poster for Hermès Terre d’Hermès, designed in a perfectly top-down flat-lay composition with extreme realism, material contrast, and a dark black-amber-cedar authority mood. The image must feel deep
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16212_0.jpg" width="600" alt="에르메스 향수 포스터 플랫 레이 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
-- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2075683059429757181)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16212&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 83: 울트라 프리미엄 RIO 와인 병 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-플로럴-프루트 스위트 와인 병을 특징으로 하는 미니멀하고 하이퍼리얼한 광고 포스터를 제작하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium advertising poster for RIO, centered on a hyper-real 187ml mini floral-fruit sweet wine bottle, designed in a minimalist dark-background luxury style with extreme detail and highly refined special effects. The image must feel
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16213_0.jpg" width="600" alt="울트라 프리미엄 RIO 와인 병 포스터 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16213_1.jpg" width="600" alt="울트라 프리미엄 RIO 와인 병 포스터 - Image 2">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
-- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2075682286830498186)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16213&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 84: 쉘 레이싱 오일 광고 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-흐르는 윤활유 변형을 특징으로 하는 쉘 모터 오일을 위한 하이퍼리얼한 광고 포스터를 제작하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium top-tier racing advertising poster for Shell, centered on a hyper-real Shell motor oil bottle with a large-scale flowing lubricant transformation dominating the composition. The image must capture the
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16214_0.jpg" width="600" alt="쉘 레이싱 오일 광고 포스터 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16214_1.jpg" width="600" alt="쉘 레이싱 오일 광고 포스터 - Image 2">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
-- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2075650055344951702)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16214&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 85: 몽환적인 페이퍼컷 스토리북 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-영화 '드래곤 길들이기'를 위한 프리미엄 페이퍼컷 스타일 포스터를 제작하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium dreamy papercut storybook poster for “How to Train Your Dragon”, blending the tenderness of a
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16215_0.jpg" width="600" alt="몽환적인 페이퍼컷 스토리북 포스터 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16215_1.jpg" width="600" alt="몽환적인 페이퍼컷 스토리북 포스터 - Image 2">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
-- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2075646700396638617)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16215&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 86: 거대 건축 조각품으로 변신한 로고
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-2D 로고를 장면의 주인공이 되는 기념비적인 건축 조각품으로 변환하는 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Transform the uploaded 2D logo into a colossal, freestanding architectural sculpture that serves as the unmistakable hero of the scene. The logo itself must become the monument-do not reinterpret
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16216_0.jpg" width="600" alt="거대 건축 조각품으로 변신한 로고 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16216_1.jpg" width="600" alt="거대 건축 조각품으로 변신한 로고 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16216_2.jpg" width="600" alt="거대 건축 조각품으로 변신한 로고 - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16216_3.jpg" width="600" alt="거대 건축 조각품으로 변신한 로고 - Image 4">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Saul Goodman](https://x.com/Goodmanprotocol)
-- **출처:** [Twitter Post](https://x.com/Goodmanprotocol/status/2075639742985797658)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16216&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 87: 일분 안에 완성하는 방랑 검제 제자
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-검은색과 진홍색 여행 장면 속 캐릭터 '렌', 방랑하는 검제 제자를 묘사한 이미지 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Show what happens in 1 minute. Ren — wandering sword disciple, black-and-crimson travel
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16217_0.jpg" width="600" alt="일분 안에 완성하는 방랑 검제 제자 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [SYD](https://x.com/SYDxStudio)
-- **출처:** [Twitter Post](https://x.com/SYDxStudio/status/2075637969789087950)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16217&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 88: 카멜레온과 함께하는 까르띠에 주얼리 캠페인
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-까르띠에의 LOVE 링과 사실적인 초록색 카멜레온을 특징으로 하는 하이 주얼리 캠페인 포스터를 제작하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium high-jewelry campaign poster for Cartier, centered on the Cartier LOVE Collection Ring, reimagined in an emerald-jewel authority style with a fully realistic green chameleon in an intimate, elegant
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16218_0.jpg" width="600" alt="카멜레온과 함께하는 까르띠에 주얼리 캠페인 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
-- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2075635831784763548)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16218&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 89: 아이스 하키 얼음 균열 폭풍 스펙터클 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-초현실적 요소로 재해석된, 얼음 균열 폭풍의 스펙터클을 담은 초고급 아이스 하키 스포츠 포스터입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium sports poster for ice hockey, reimagined as an ice-fracture storm spectacle. The image must combine one hyper-real
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16219_0.jpg" width="600" alt="아이스 하키 얼음 균열 폭풍 스펙터클 포스터 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16219_1.jpg" width="600" alt="아이스 하키 얼음 균열 폭풍 스펙터클 포스터 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16219_2.jpg" width="600" alt="아이스 하키 얼음 균열 폭풍 스펙터클 포스터 - Image 3">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
-- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2075632305474023879)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16219&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 90: 달빛 숲 꿈의 초상화 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-빛나는 꿈의 세계를 품은 초현실적 여성 인물을 담은, 고요하고 은빛 푸른 색조의 포스터 제작 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium dream-portrait poster in a moonlit forest style, combining a hyper-real female figure with a translucent nocturnal dream world glowing inside and around her body. The image must feel serene, sacred, silver-blue
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16220_0.jpg" width="600" alt="달빛 숲 꿈의 초상화 포스터 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
-- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2075631801947800049)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16220&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 91: 몽환적인 페이퍼컷 스토리북 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-부드럽고 손으로 제작한 팝업북 미학으로 '드래곤 길들이기'를 위한 고급 페이퍼컷 스타일 포스터 제작 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium dreamy papercut storybook poster for “How to Train Your Dragon”, blending the tenderness of a healing parent-child picture book with the handcrafted wonder of a luxury pop-up book.
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16221_0.jpg" width="600" alt="몽환적인 페이퍼컷 스토리북 포스터 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
-- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2075629673497948593)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16221&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 92: 가죽 소파에 앉은 자신감 넘치는 남아시아 남성
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-빈티지 가죽 소파에 자신감 있게 포즈를 취한 젊은 남아시아 남성의 시네마틱 초상화입니다.
-
-#### 📝 프롬프트
-
-```
-Ultra-realistic cinematic portrait of a confident young South Asian man sitting in a luxurious vintage brown leather Chesterfield armchair, leaning back with both hands resting behind his head in a relaxed, self-assured pose.
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16222_0.jpg" width="600" alt="가죽 소파에 앉은 자신감 넘치는 남아시아 남성 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [AI/Human Being](https://x.com/HumanBeing34061)
-- **출처:** [Twitter Post](https://x.com/HumanBeing34061/status/2075625879439593677)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16222&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 93: 불가리 세르펜티 백 패션 캠페인
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-초현실적인 불가리 백과 뱀을 특징으로 하는 럭셔리 패션 포스터 제작 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium luxury fashion campaign poster for BVLGARI, centered on the Serpenti Forever East-West bag in a classic emerald-green authority edition, combining a hyper-real handbag with a fully realistic serpent in an intimate, sculptural
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16223_0.jpg" width="600" alt="불가리 세르펜티 백 패션 캠페인 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
-- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2075623781058670680)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16223&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 94: 시네마틱 축구 선수 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-경기장 속 전설적인 축구 선수의 프리미엄 시네마틱 스포츠 포스터 제작 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create a premium cinematic sports poster in a 4:5 vertical format featuring a legendary football player standing confidently in front of a dramatic football stadium. The player wears a fitted black turtleneck sweater, looking upward with a calm,
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16224_0.jpg" width="600" alt="시네마틱 축구 선수 포스터 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16224_1.jpg" width="600" alt="시네마틱 축구 선수 포스터 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16224_2.jpg" width="600" alt="시네마틱 축구 선수 포스터 - Image 3">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Taaruk](https://x.com/Taaruk_)
-- **출처:** [Twitter Post](https://x.com/Taaruk_/status/2075620072266301631)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16224&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 95: 여성 캐릭터의 프리미엄 시네마틱 콜라주
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-동일한 여성을 다섯 개의 정렬된 패널에 걸쳐 담은 세로형 시네마틱 콜라주 제작 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create a premium 9:16 vertical cinematic collage featuring the exact same female character across five perfectly aligned horizontal panels with no text, no labels, no watermark, no logos, and no UI elements. Each panel shows the same woman wearing
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16225_0.jpg" width="600" alt="여성 캐릭터의 프리미엄 시네마틱 콜라주 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16225_1.jpg" width="600" alt="여성 캐릭터의 프리미엄 시네마틱 콜라주 - Image 2">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [H A J R A](https://x.com/codewithhajra)
-- **출처:** [Twitter Post](https://x.com/codewithhajra/status/2075616614972613084)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16225&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 96: 얼음 북극곰이 등장하는 아이스 하키 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-초현실적 하키 선수와 균열된 얼음으로 만들어진 북극곰을 특징으로 하는 프리미엄 스포츠 포스터 제작 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium sports poster for ice hockey, reimagined as an ice-fracture storm spectacle. The image must combine one hyper-real professional hockey athlete with a gigantic polar bear force formed from fractured ice, frozen
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16226_0.jpg" width="600" alt="얼음 북극곰이 등장하는 아이스 하키 포스터 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16226_1.jpg" width="600" alt="얼음 북극곰이 등장하는 아이스 하키 포스터 - Image 2">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
-- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2075614604571586914)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16226&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 97: 빅토리아 시대 향수 초상화 갤러리 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-빅토리아 시대 귀족 가족 초상화 갤러리 스타일의 럭셔리 향수 포스터 제작 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium luxury fragrance collection poster for Penhaligon’s Portraits, reimagined as a Victorian aristocratic family portrait gallery. The image must feel like a formal wall of inherited noble identity from a powerful old British
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16227_0.jpg" width="600" alt="빅토리아 시대 향수 초상화 갤러리 포스터 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
-- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2075607548703674563)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16227&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 98: 프리미엄 FMCG 히어로 광고 프롬프트
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-제품 이미지의 모든 세부 사항을 정확히 보존하면서 프리미엄 광고를 제작하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create a premium 4:5 FMCG hero advertisement from the uploaded product image. Preserve the product exactly—no changes to shape, packaging, branding, logo, colors, labels, proportions, materials, or textures.
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16228_0.jpg" width="600" alt="프리미엄 FMCG 히어로 광고 프롬프트 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16228_1.jpg" width="600" alt="프리미엄 FMCG 히어로 광고 프롬프트 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16228_2.jpg" width="600" alt="프리미엄 FMCG 히어로 광고 프롬프트 - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16228_3.jpg" width="600" alt="프리미엄 FMCG 히어로 광고 프롬프트 - Image 4">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Al-Shamus](https://x.com/im_shahid7)
-- **출처:** [Twitter Post](https://x.com/im_shahid7/status/2075606718193803714)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16228&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 99: 여성이 등장하는 미니멀리스트 오레오 광고
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-거대한 오레오 쿠키와 흰 옷을 입은 여성을 특징으로 하는 미니멀리스트 상업 광고입니다.
-
-#### 📝 프롬프트
-
-```
-Minimalist commercial ad featuring an oversized Oreo cookie, ultra clean design. A young woman in an all white outfit sits against the giant cookie with one leg crossed, smiling while holding an Oreo biscuit. Soft gradient blue background
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16229_0.jpg" width="600" alt="여성이 등장하는 미니멀리스트 오레오 광고 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Mr Das](https://x.com/MrDasOnX)
-- **출처:** [Twitter Post](https://x.com/MrDasOnX/status/2075605100765343747)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16229&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 100: 야간 귀족 향수 캠페인 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-초현실적인 향수 병, 검은 표범, 우아한 연기를 특징으로 하는 다크-럭셔리 향수 포스터 제작 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium nocturnal aristocratic fragrance campaign poster for Penhaligon’s, combining a hyper-real Penhaligon’s perfume bottle, a realistic black panther, and elegant smoke fusion in a refined British dark-luxury setting. The image must feel
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16230_0.jpg" width="600" alt="야간 귀족 향수 캠페인 포스터 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
-- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2075601312537026931)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16230&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 101: 타이거 맥주 프리미엄 광고 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-타이거 맥주 병, 포효하는 호랑이, 꽃의 에너지, 수묵화 미학을 담은 초현실적 세로형 광고 포스터 제작 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium advertising poster for Tiger Beer, combining a hyper-real Tiger Beer bottle, a realistic roaring tiger head, explosive floral energy, and extremely clean ink-wash aesthetics in one powerful vertical composition. The image must feel
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16231_0.jpg" width="600" alt="타이거 맥주 프리미엄 광고 포스터 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
-- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2075597659507945838)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16231&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 102: 타이거 맥주 프리미엄 광고 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-초현실적 타이거 맥주 병, 포효하는 호랑이 머리, 꽃의 에너지, 수묵화 미학을 특징으로 하는 세로형 광고 포스터 제작 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium advertising poster for Tiger Beer, combining a hyper-real Tiger Beer bottle, a realistic roaring tiger head, explosive floral energy, and extremely clean ink-wash aesthetics in one powerful vertical composition.
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16232_0.jpg" width="600" alt="타이거 맥주 프리미엄 광고 포스터 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16232_1.jpg" width="600" alt="타이거 맥주 프리미엄 광고 포스터 - Image 2">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
-- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2075597498098549129)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16232&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 103: 아크로폴리스의 초프리미엄 헤리티지 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-웅장한 연속 유화 붓터치를 사용하여 아테네 아크로폴리스의 헤리티지 아트 포스터를 제작하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium heritage art poster for Athens, centered on the Acropolis, with the main visual concept built around one grand continuous oil-brush stroke. The image must combine a hyper-real Acropolis landmark scene with extremely rich, thick,
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16233_0.jpg" width="600" alt="아크로폴리스의 초프리미엄 헤리티지 포스터 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
-- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2075592020744425616)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16233&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 104: 돌계단 위 애니메이션 코스프레 사진
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-황혼 무렵, 애니메이션 캐릭터 코스프레를 한 젊은 동아시아 여성의 사진을 생성하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-A photograph of a beautiful young East Asian woman in her early 20s cosplaying an anime-style character, standing on an outdoor stone staircase at dusk. She has long, wavy dark brown hair with side bangs
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16234_0.jpg" width="600" alt="돌계단 위 애니메이션 코스프레 사진 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16234_1.jpg" width="600" alt="돌계단 위 애니메이션 코스프레 사진 - Image 2">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [John](https://x.com/johnAGI168)
-- **출처:** [Twitter Post](https://x.com/johnAGI168/status/2075591097493918202)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16234&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 105: 별 모양 눈을 가진 그런지 사이버펑크 에디토리얼 콜라주
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-어두운 메이크업과 눈 위에 스타일화된 붉은 별을 가진 모델이 등장하는, 그런지와 도시적 사이버펑크 영향이 담긴 에디토리얼 콜라주 스타일 이미지입니다.
-
-#### 📝 프롬프트
-
-```
-An editorial collage-style image with grunge and urban cyberpunk influences. In the center is the attached model. Her makeup is dark, and she has a large, stylized red star superimposed over her right eye. She gazes to the side with an intense expression.
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16235_0.jpg" width="600" alt="별 모양 눈을 가진 그런지 사이버펑크 에디토리얼 콜라주 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [HER19845](https://x.com/her19845)
-- **출처:** [Twitter Post](https://x.com/her19845/status/2075587848720506905)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16235&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 106: 노벨급 니콜라 테슬라 과학 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-과학사 전시회를 위한 니콜라 테슬라의 프리미엄 기념 포스터를 생성하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium Nobel-level history-of-science poster dedicated to Nikola Tesla, designed as a monumental commemorative exhibition print honoring one of the
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16236_0.jpg" width="600" alt="노벨급 니콜라 테슬라 과학 포스터 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16236_1.jpg" width="600" alt="노벨급 니콜라 테슬라 과학 포스터 - Image 2">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
-- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2075586453443367157)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16236&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 107: 프리미엄 시네마틱 베이비 포트레이트 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-사진 참조를 사용하여 시네마틱한 베이비 포트레이트 포스터를 제작하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create a premium cinematic baby portrait poster using the uploaded baby photo as the exact face and identity reference. Preserve the baby's facial features, hairstyle, expression, skin tone, and eye details perfectly.
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16237_0.jpg" width="600" alt="프리미엄 시네마틱 베이비 포트레이트 포스터 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
-- **출처:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2075585186952307046)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16237&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 108: 사이버 그런지 펑크 앨범 커버
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-젖은 머리와 번진 메이크업을 한 반항적인 모델이 등장하는 사이버-그런지 인더스트리얼 펑크 앨범 커버를 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Cyber-grunge and industrial punk album cover, medium shot of the attached model with wet hair partially covering her face, staring defiantly at the camera, both thumbs raised in a defiant pose. Black makeup smeared around her eyes, lips coated in lip
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16238_0.jpg" width="600" alt="사이버 그런지 펑크 앨범 커버 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16238_1.jpg" width="600" alt="사이버 그런지 펑크 앨범 커버 - Image 2">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [HER19845](https://x.com/her19845)
-- **출처:** [Twitter Post](https://x.com/her19845/status/2075585080454697048)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16238&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 109: 반투명 리넨 셔츠를 입은 측면 초상화
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-그녀의 실루엣을 드러내는 역광의 반투명 리넨 셔츠를 입은 여성의 이미지를 생성하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-She with body measurements fitting 36C-24-36, standing sideways in a loose, lightweight linen shirt. The linen shirt is translucent yet opaque, and under backlighting, the curves of her front and back body are fully revealed, with an elegant pose
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16239_0.jpg" width="600" alt="반투명 리넨 셔츠를 입은 측면 초상화 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [sada](https://x.com/sada_ai)
-- **출처:** [Twitter Post](https://x.com/sada_ai/status/2075584280236073353)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16239&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 110: 노벨급 니콜라 테슬라 과학 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-과학사 전시회를 위한 니콜라 테슬라의 프리미엄 기념 포스터를 제작하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium Nobel-level history-of-science poster dedicated to Nikola Tesla, designed as a monumental commemorative exhibition print honoring one of the most visionary minds in modern civilization. The image must combine a
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16240_0.jpg" width="600" alt="노벨급 니콜라 테슬라 과학 포스터 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
-- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2075582528216502596)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16240&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 111: 카와이 스티커가 있는 젊은 여행객 풍경
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-햇살 가득한 거리에서 카와이 디지털 스티커로 장식된 배낭을 멘 젊은 여성 여행객의 사진을 생성하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Reference the character from the provided image. Create a high-quality photo of a young female traveler walking along a sunny street while carrying a large backpack. Decorate the scene with kawaii-style digital stickers and hand-drawn
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16241_0.jpg" width="600" alt="카와이 스티커가 있는 젊은 여행객 풍경 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16241_1.jpg" width="600" alt="카와이 스티커가 있는 젊은 여행객 풍경 - Image 2">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Simply Ray](https://x.com/kingofdairyque)
-- **출처:** [Twitter Post](https://x.com/kingofdairyque/status/2075579932688953783)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16241&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 112: 기네스 발레 거품 맥주 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-맥주의 거품이 발레리나 모양으로 변형되는 기네스 광고 포스터입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium advertising poster for Guinness, featuring a hyper-realistic pint glass of dark stout beer with a creamy foam head that transforms into the elegant shape of a ballet girl.
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16242_0.jpg" width="600" alt="기네스 발레 거품 맥주 포스터 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [lovimg_com](https://x.com/lovimg_com)
-- **출처:** [Twitter Post](https://x.com/lovimg_com/status/2075579896299241807)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16242&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 113: 여름 햇살 오아시스 풍경
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-주인공, 황금빛 빛, 해변, 그리고 선명한 색상 팔레트가 있는 생동감 넘치는 여름 풍경을 생성하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-A Summer Sunlit Oasis depiction of [SUBJECT], bathed in golden light and vibrant energy. Incorporate elements like sandy beaches and azure skies, using a bright palette of [COLOR1] and [COLOR2] --ar 3:2
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16243_0.jpg" width="600" alt="여름 햇살 오아시스 풍경 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [lovimg_com](https://x.com/lovimg_com)
-- **출처:** [Twitter Post](https://x.com/lovimg_com/status/2075579790116172168)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16243&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 114: 립톤 차 파스텔 그림책 스타일 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-프랑스식 파스텔 그림책 스타일과 클래식한 상업적 레이아웃으로 디자인된 립톤 홍차 광고 포스터입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium advertising poster for Lipton Black Tea Beverages in a French pastel children's picture-book style, using a layout inspired by a classic commercial print poster: a large
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16244_0.jpg" width="600" alt="립톤 차 파스텔 그림책 스타일 포스터 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [lovimg_com](https://x.com/lovimg_com)
-- **출처:** [Twitter Post](https://x.com/lovimg_com/status/2075579683874435288)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16244&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 115: 소녀가 등장하는 네슬레 밀크 신성한 럭셔리 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-성숙한 동아시아 소녀가 상승하며 흐르는 우유와 융합된 초프리미엄 순백색 럭셔리 포스터를 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium pure white sacred luxury poster for Nestle Milk, centered on the theme of a mature East Asian girl ascending in flight and seamlessly fused with flowing milk, as if she
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16245_0.jpg" width="600" alt="소녀가 등장하는 네슬레 밀크 신성한 럭셔리 포스터 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [lovimg_com](https://x.com/lovimg_com)
-- **출처:** [Twitter Post](https://x.com/lovimg_com/status/2075579594615443717)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16245&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 116: 미니멀리스트 스페인 과일 와인 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-식물 병 실루엣이 있는 스페인 과일 레드 와인을 위한 미니멀리스트 포스터를 제작하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium minimalist poster for Oran Spanish fruit red wine, inspired by a refined botanical bottle-silhouette composition. Use a large clean white or soft ivory background with generous
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16246_0.jpg" width="600" alt="미니멀리스트 스페인 과일 와인 포스터 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [lovimg_com](https://x.com/lovimg_com)
-- **출처:** [Twitter Post](https://x.com/lovimg_com/status/2075579491037114541)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16246&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 117: 앙코르 와트 박물관 문화유산 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-앙코르 와트의 학술적이고 고요한 아카이브 프린트 포스터를 제작하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium museum-collection heritage poster for Cambodia, centered on Angkor Wat, designed as a collectible archival print of exceptional cultural dignity. The image must feel scholarly, serene, monumental
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16247_0.jpg" width="600" alt="앙코르 와트 박물관 문화유산 포스터 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
-- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2075579472301232252)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16247&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 118: 장난기 넘치는 플랫 벡터 포스터 일러스트레이션
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-깔끔한 아웃라인과 기하학적 형태를 가진 플랫-벡터 스타일 포스터를 제작하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Playful flat-vector poster illustration of the reference image posing with [subject], in [interaction/pose], wearing [outfit], set in [environment]. Use clean, thick black outlines, simple rounded geometric
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16248_0.jpg" width="600" alt="장난기 넘치는 플랫 벡터 포스터 일러스트레이션 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [lovimg_com](https://x.com/lovimg_com)
-- **출처:** [Twitter Post](https://x.com/lovimg_com/status/2075576024776188342)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16248&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 119: 만리장이 항공기 탑승권 포스터
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-중국 만리장이를 주제로 한 고급 항공사 공동 브랜드 기념 탑승권 포스터를 제작하기 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-Create an ultra-premium airline co-branded commemorative boarding pass poster for China, centered on the Great Wall, designed as a limited-edition heritage collaboration between a flagship international airline and a
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16249_0.jpg" width="600" alt="만리장이 항공기 탑승권 포스터 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Loriel.AI](https://x.com/ou_zhen599)
-- **출처:** [Twitter Post](https://x.com/ou_zhen599/status/2075575971491754330)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16249&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 120: 상징적 물체를 공전하는 채워진 주체
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-상징적인 물체들이 궤도를 도는 채워진 주체의 초현실적이고 영화적인 이미지를 위한 프롬프트입니다.
-
-#### 📝 프롬프트
-
-```
-A [subject] suspended in mid-air while symbolic objects orbit gracefully around them, weightless composition, cinematic lighting, surreal realism, crisp focus, clean background, premium visual storytelling.
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16250_0.jpg" width="600" alt="상징적 물체를 공전하는 채워진 주체 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [lovimg_com](https://x.com/lovimg_com)
-- **출처:** [Twitter Post](https://x.com/lovimg_com/status/2075575552514355532)
-- **게시일:** 2026년 7월 10일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=16250&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
 ## 📚 더 많은 프롬프트
 
 <div align="center">
 
-### 🎯 2645 여기에 표시되지 않은 더 많은 프롬프트가 있습니다
+### 🎯 2711 여기에 표시되지 않은 더 많은 프롬프트가 있습니다
 
 GitHub 콘텐츠 길이 제한으로 인해 이 README에는 일반 프롬프트 상위 120개만 표시됩니다.
 
@@ -4806,6 +4838,6 @@ GitHub 콘텐츠 길이 제한으로 인해 이 README에는 일반 프롬프트
 **[📝 프롬프트 제출](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ 이 저장소에 스타 추가](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 이 README는 자동으로 생성됩니다. 마지막 업데이트: 2026-07-13T04:03:02.764Z</sub>
+<sub>🤖 이 README는 자동으로 생성됩니다. 마지막 업데이트: 2026-07-14T06:13:09.095Z</sub>
 
 </div>
