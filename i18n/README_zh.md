@@ -5,7 +5,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-gpt-image-2-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](docs/CONTRIBUTING.md)
-[![Prompts](https://img.shields.io/badge/prompts-2900%2B-blue.svg)](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-3000%2B-blue.svg)](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
 
 > 🎨 OpenAI GPT Image 2 创意提示词精选集合 — with **real previews generated via Atlas Cloud**.
 
@@ -148,9 +148,9 @@ by {argument name="author" default="Steve Jobs"}
 
 | 指标 | 数量 |
 |--------|-------|
-| 📝 提示词总数 | **2996** |
+| 📝 提示词总数 | **3059** |
 | ⭐ 精选 | **6** |
-| 🔄 最后更新 | **2026年7月17日星期五 UTC 05:57:32** |
+| 🔄 最后更新 | **2026年7月18日星期六 UTC 05:16:58** |
 
 </div>
 
@@ -372,7 +372,2263 @@ by {argument name="author" default="Steve Jobs"}
 
 > 📝 按发布日期排序（最新优先）
 
-### No. 1: 优雅蒸汽朋克自动机肖像
+### No. 1: 身穿PUBG T恤的自信青年肖像
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一张照片般真实的肖像，描绘了一位19岁面带微笑的青年，身穿亮黄色的PUBG T恤。
+
+#### 📝 提示词
+
+```
+A high-quality, photorealistic portrait of a confident 19 years young smiling directly at the camera. He is wearing a bright yellow short-sleeved t-shirt with "PUBG" printed in bold black letters across the chest, and black
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16570_0.jpg" width="600" alt="身穿PUBG T恤的自信青年肖像 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [FaKHaR ThInD](https://x.com/fakhar27695)
+- **来源:** [Twitter Post](https://x.com/fakhar27695/status/2078312037940154796)
+- **发布时间:** 2026年7月18日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16570&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 2: 动画角色设定集提示
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于在导演手册布局中为原创角色创建专业角色设定集的提示。
+
+#### 📝 提示词
+
+```
+Create a professional animation-production character reference sheet (director's bible layout) for an original character named Ryuuga
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16571_0.jpg" width="600" alt="动画角色设定集提示 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16571_1.jpg" width="600" alt="动画角色设定集提示 - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16571_2.jpg" width="600" alt="动画角色设定集提示 - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16571_3.jpg" width="600" alt="动画角色设定集提示 - Image 4">
+</div>
+
+#### 📌 详情
+
+- **作者:** [ARPRTMA](https://x.com/aripratama293)
+- **来源:** [Twitter Post](https://x.com/aripratama293/status/2078306216133181896)
+- **发布时间:** 2026年7月18日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16571&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 3: 巨型光泽惊喜蛋产品摄影
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一张超现实的产品照片，展示了一颗巨大的光泽红白惊喜蛋置于现代木质桌面上，背景是柔和的焦外虚化效果。
+
+#### 📝 提示词
+
+```
+an ultra-realistic, premium-quality product photography scene on a modern wooden desk with a warm, softly blurred office background (bokeh effect). Feature a giant glossy white-and-red surprise egg standing beside a highly detailed
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16572_0.jpg" width="600" alt="巨型光泽惊喜蛋产品摄影 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
+- **来源:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2078303316497559723)
+- **发布时间:** 2026年7月18日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16572&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 4: 黄金时段岩石海滩上的女子
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一张电影感、照片般真实的肖像，描绘了一位年轻女子在日落时分的宁静海滩上拥抱自己。
+
+#### 📝 提示词
+
+```
+A cinematic, ultra-photorealistic portrait of a beautiful young woman standing on a quiet rocky beach during golden hour, facing slightly sideways with her eyes gently closed, embracing herself with crossed arms as if enjoying the cool ocean
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16573_0.jpg" width="600" alt="黄金时段岩石海滩上的女子 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16573_1.jpg" width="600" alt="黄金时段岩石海滩上的女子 - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16573_2.jpg" width="600" alt="黄金时段岩石海滩上的女子 - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16573_3.jpg" width="600" alt="黄金时段岩石海滩上的女子 - Image 4">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Sairah](https://x.com/Sairah_0)
+- **来源:** [Twitter Post](https://x.com/Sairah_0/status/2078301855168479240)
+- **发布时间:** 2026年7月18日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16573&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 5: 电影感奢华时尚构图
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于生成包含水晶手袋、高跟鞋、美容必需品和珠宝等奢华时尚物品的电影感图像的提示。
+
+#### 📝 提示词
+
+```
+A cinematic luxury fashion composition featuring a designer crystal handbag, matching heels, premium beauty essentials, elegant jewelry, and a single graceful hand creating the perfect
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16574_0.jpg" width="600" alt="电影感奢华时尚构图 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16574_1.jpg" width="600" alt="电影感奢华时尚构图 - Image 2">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Zarlish](https://x.com/Zarlish_Shahid)
+- **来源:** [Twitter Post](https://x.com/Zarlish_Shahid/status/2078293272284266802)
+- **发布时间:** 2026年7月18日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16574&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 6: 皮克斯风格Q版早安场景
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个3D皮克斯风格的Q版场景，白色背景上排列着拼出“GOOD MORNING”的柔和色彩字母。
+
+#### 📝 提示词
+
+```
+A heartwarming 3D Pixar/Disney-inspired chibi scene on a clean white studio background featuring giant pastel 3D letters spelling "GOOD MORNING." Main Ingrid, with long wavy black hair, warm smile, brown sleeveless top, black athletic shorts
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16575_0.jpg" width="600" alt="皮克斯风格Q版早安场景 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Aiza](https://x.com/AizaAi12)
+- **来源:** [Twitter Post](https://x.com/AizaAi12/status/2078286088179728652)
+- **发布时间:** 2026年7月18日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16575&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 7: 黄昏海滩上怀抱迷你猪的女子
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个描述性提示，用于生成一位女子在日落时分的海滩上怀抱一只粉白相间迷你猪的图像。
+
+#### 📝 提示词
+
+```
+A woman, with the salty sea breeze of a summer dusk, sits sideways on the edge of a white lounge chair on the beach, barefoot on the soft sand, cradling a pink-and-white mini pig in her arms. The piglet lies on its back with its round belly up, its four tiny
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16576_0.jpg" width="600" alt="黄昏海滩上怀抱迷你猪的女子 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [sada](https://x.com/sada_ai)
+- **来源:** [Twitter Post](https://x.com/sada_ai/status/2078233763268714900)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16576&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 8: 超高端电影感分裂二元海报
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于创建电影感角色海报的提示，采用严格的分裂二元构图，以垂直发光分隔线为中心。
+
+#### 📝 提示词
+
+```
+Create an ultra-premium cinematic character poster built on a strict split-duality composition. The entire image is organized around one powerful vertical glowing divider running from the
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16577_0.jpg" width="600" alt="超高端电影感分裂二元海报 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
+- **来源:** [Twitter Post](https://x.com/ou_zhen599/status/2078198438043492678)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16577&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 9: 超高端神话墨彩奇幻艺术作品
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于以“灰烬獠牙经”风格创作神话墨彩奇幻艺术作品的提示，需保留特定构图。
+
+#### 📝 提示词
+
+```
+Create an ultra-premium mythic ink-fantasy artwork in the “Ash Fang Sutra” direction, fully preserving the exact logic of the composition
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16578_0.jpg" width="600" alt="超高端神话墨彩奇幻艺术作品 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
+- **来源:** [Twitter Post](https://x.com/ou_zhen599/status/2078193131745665151)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16578&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 10: 超高端暗黑奇幻肖像
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于以“余烬面纱空洞”风格创作暗黑奇幻肖像的提示，需保留纪念碑式的剪影。
+
+#### 📝 提示词
+
+```
+Create an ultra-premium dark fantasy portrait in the “Ember Veil Hollow” direction, fully preserving the exact core silhouette logic of the image: one monumental
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16579_0.jpg" width="600" alt="超高端暗黑奇幻肖像 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16579_1.jpg" width="600" alt="超高端暗黑奇幻肖像 - Image 2">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
+- **来源:** [Twitter Post](https://x.com/ou_zhen599/status/2078186136430854245)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16579&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 11: Lululemon运动内衣宣传海报
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于创建高端运动内衣宣传海报的提示，强调厚重质感和锐利细节。
+
+#### 📝 提示词
+
+```
+Create the sixth poster in the same premium Lululemon sports bra campaign series, developed as the “Impact Type Riot” edition, with heavy printed-grain texture and extremely sharp subject detail. The image must use a strict 2x2
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16580_0.jpg" width="600" alt="Lululemon运动内衣宣传海报 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
+- **来源:** [Twitter Post](https://x.com/ou_zhen599/status/2078164130603888733)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16580&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 12: 麦田中的电影感夏日肖像
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于生成电影感环境肖像的提示，描绘一位身穿白色T恤的年轻女子置身于广阔、微风吹拂的麦田中，背景是清澈的蓝天。
+
+#### 📝 提示词
+
+```
+Cinematic summer environmental portrait, vertical composition. Clear blue sky with luminous layered white clouds over an endless green wheat field swaying in a warm breeze. A young woman, ~20, fresh and unguarded, wears a white tee and a simple
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16581_0.jpg" width="600" alt="麦田中的电影感夏日肖像 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16581_1.jpg" width="600" alt="麦田中的电影感夏日肖像 - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16581_2.jpg" width="600" alt="麦田中的电影感夏日肖像 - Image 3">
+</div>
+
+#### 📌 详情
+
+- **作者:** [simeon-sanai](https://x.com/Naiknelofar788)
+- **来源:** [Twitter Post](https://x.com/Naiknelofar788/status/2078163965906145642)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16581&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 13: Lululemon运动内衣宣传海报
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于创建高端Lululemon运动内衣宣传系列第五张海报的提示。
+
+#### 📝 提示词
+
+```
+Create the fifth poster in the same premium Lululemon sports bra campaign series, developed as
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16582_0.jpg" width="600" alt="Lululemon运动内衣宣传海报 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
+- **来源:** [Twitter Post](https://x.com/ou_zhen599/status/2078160122925453782)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16582&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 14: 奢华时尚杂志社论版面
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于生成一张展示在大理石桌面上摊开的奢华时尚杂志图像的提示，杂志具有优雅的社论版面设计。
+
+#### 📝 提示词
+
+```
+An open luxury fashion magazine rests on a premium marble table, featuring an elegant editorial layout rather than an ordinary photo. The left page showcases a stunning full-page hero portrait
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16583_0.jpg" width="600" alt="奢华时尚杂志社论版面 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [H A J R A](https://x.com/codewithhajra)
+- **来源:** [Twitter Post](https://x.com/codewithhajra/status/2078155247445279222)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16583&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 15: Lululemon运动内衣宣传海报
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于创建高端Lululemon运动内衣宣传系列第四张海报的提示。
+
+#### 📝 提示词
+
+```
+Create the fourth poster in the same premium Lululemon sports bra campaign series, developed as the “After Motion Social Frame” version and strengthened with a much more
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16584_0.jpg" width="600" alt="Lululemon运动内衣宣传海报 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
+- **来源:** [Twitter Post](https://x.com/ou_zhen599/status/2078152425345839307)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16584&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 16: 中国古代电影感肖像
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一幅照片级写实、具有电影感的肖像，描绘了一位美丽的东亚女性身处古代中国室内场景中。
+
+#### 📝 提示词
+
+```
+Create a photorealistic 9:16 cinematic portrait of an exceptionally beautiful adult East Asian woman in an ancient Chinese interior, captured like an intimate frame from a high-budget historical fantasy film.
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16585_0.jpg" width="600" alt="中国古代电影感肖像 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [John](https://x.com/johnAGI168)
+- **来源:** [Twitter Post](https://x.com/johnAGI168/status/2078151491312025680)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16585&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 17: 金色时刻云海之上的漂浮图书馆
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一幅超写实图像，展现了一座宏伟的多层图书馆，在金色时刻漂浮在无尽的白云之上，并带有电影感的光影效果。
+
+#### 📝 提示词
+
+```
+ultra-realistic floating library suspended above endless white clouds during golden hour, with breathtaking cinematic lighting. A magnificent multi-level library built on floating
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16586_0.jpg" width="600" alt="金色时刻云海之上的漂浮图书馆 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16586_1.jpg" width="600" alt="金色时刻云海之上的漂浮图书馆 - Image 2">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Julia Clark](https://x.com/JuliaClarky)
+- **来源:** [Twitter Post](https://x.com/JuliaClarky/status/2078149885413801993)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16586&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 18: 年轻女性电影故事板拼贴
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于创作16:9比例故事板拼贴的提示，包含九个画面，均以一位形象一致的年轻东亚女性为主角。
+
+#### 📝 提示词
+
+```
+Create a 16:9 cinematic storyboard collage with 9 frames, no text, no numbers, no captions, featuring the same young East Asian woman consistently in every frame. Maintain
+```
+
+#### 📌 详情
+
+- **作者:** [Smiling Khan](https://x.com/AIwithkhan)
+- **来源:** [Twitter Post](https://x.com/AIwithkhan/status/2078149654001467732)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16587&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 19: 日落时分的热带奢华度假村
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一幅照片级写实的图像，描绘了一个拥有戏剧性日落天空和碧绿海水的豪华度假村。
+
+#### 📝 提示词
+
+```
+Photorealistic tropical luxury resort at sunset: dramatic orange-amber sky, deep silhouettes, vivid turquoise water. Infinity
+```
+
+#### 📌 详情
+
+- **作者:** [Viki](https://x.com/churvikv)
+- **来源:** [Twitter Post](https://x.com/churvikv/status/2078149007793107146)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16588&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 20: 雨夜餐厅电影感肖像
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个详细的提示，用于生成一幅超写实肖像，描绘一位女性在雨夜的复古餐厅中。
+
+#### 📝 提示词
+
+```
+Ultra-realistic cinematic portrait of a young woman sitting alone in the corner booth of a vintage diner on a rainy night, leaning against a rain-covered window as blurred city lights glow outside. Wet streets reflect red brake lights, white
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16589_0.jpg" width="600" alt="雨夜餐厅电影感肖像 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16589_1.jpg" width="600" alt="雨夜餐厅电影感肖像 - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16589_2.jpg" width="600" alt="雨夜餐厅电影感肖像 - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16589_3.jpg" width="600" alt="雨夜餐厅电影感肖像 - Image 4">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Taaruk](https://x.com/Taaruk_)
+- **来源:** [Twitter Post](https://x.com/Taaruk_/status/2078146654763700451)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16589&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 21: 波斯地毯上的优雅影棚时尚肖像
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于生成影棚时尚肖像的提示，描绘一位微笑的年轻女性坐在波斯地毯上，背景是纹理丰富的幕布。
+
+#### 📝 提示词
+
+```
+Elegant studio fashion portrait of a young woman with a warm, genuine smile, seated comfortably on a richly patterned Persian rug in deep blue and ivory tones against a textured wine-red backdrop. She wears a fitted olive-brown short-sleeve knit
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16590_0.jpg" width="600" alt="波斯地毯上的优雅影棚时尚肖像 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16590_1.jpg" width="600" alt="波斯地毯上的优雅影棚时尚肖像 - Image 2">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Johnn](https://x.com/john_my07)
+- **来源:** [Twitter Post](https://x.com/john_my07/status/2078141054076027237)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16590&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 22: C罗的剪纸风格编辑海报
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于生成高级分层剪纸风格海报的提示，以C罗为主角，背景是手工制作的足球场。
+
+#### 📝 提示词
+
+```
+Create a premium layered paper-cut editorial poster introduction [Ronaldo]. The same paper-cut character stands confidently in front of a handcrafted football stadium backdrop. Large paper typography displaying "[ronaldo]" appears
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16591_0.jpg" width="600" alt="C罗的剪纸风格编辑海报 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Al-Shamus](https://x.com/im_shahid7)
+- **来源:** [Twitter Post](https://x.com/im_shahid7/status/2078139175422001285)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16591&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 23: 超写实电影感生活方式视频
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于生成视频的提示，视频以一位形象一致的年轻东亚女性为主角，具有特定的发型和面部特征。
+
+#### 📝 提示词
+
+```
+Create an ultra-realistic cinematic lifestyle video featuring the same young East Asian woman throughout the entire sequence. Maintain identical facial features, long soft ash-brown wavy hair
+```
+
+#### 📌 详情
+
+- **作者:** [Synthia](https://x.com/AIwithSynthia)
+- **来源:** [Twitter Post](https://x.com/AIwithSynthia/status/2078135097690308793)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16592&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 24: 戴太阳镜的女性电影感肖像
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一幅具有电影感的肖像，描绘一位化着自然妆容、棕色头发、太阳镜戴在头上的年轻女性。
+
+#### 📝 提示词
+
+```
+A high-quality, cinematic portrait of a beautiful young woman with soft, natural makeup and shoulder-length brown hair with bangs, wearing stylish sunglasses on top of her head.
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16593_0.jpg" width="600" alt="戴太阳镜的女性电影感肖像 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Avelyrah](https://x.com/AvelyrahnAI)
+- **来源:** [Twitter Post](https://x.com/AvelyrahnAI/status/2078123789670604906)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16593&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 25: 杏仁可颂宇宙面包店海报
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于创作梦幻、粉色的宇宙风格面包店广告海报的提示，主题是杏仁可颂。
+
+#### 📝 提示词
+
+```
+Create an ultra-premium single-image advertising poster for Almond Croissant, designed as a dreamy pink cosmic bakery
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16594_0.jpg" width="600" alt="杏仁可颂宇宙面包店海报 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
+- **来源:** [Twitter Post](https://x.com/ou_zhen599/status/2078123698536784376)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16594&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 26: 穿绿色连衣裙的韩国女性写实照片
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一幅照片级写实的图像，描绘一位红棕色头发、身着浅绿色迷你连衣裙的年轻韩国女性正在微笑。
+
+#### 📝 提示词
+
+```
+A photorealistic photo of a stunning young Korean adult East Asian woman in her twenties, with long reddish-brown hair, gentle smile, wearing a fitted light pale green short-sleeved mini-dress, sitting with
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16595_0.jpg" width="600" alt="穿绿色连衣裙的韩国女性写实照片 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16595_1.jpg" width="600" alt="穿绿色连衣裙的韩国女性写实照片 - Image 2">
+</div>
+
+#### 📌 详情
+
+- **作者:** [David](https://x.com/tealdog2)
+- **来源:** [Twitter Post](https://x.com/tealdog2/status/2078117876318277798)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16595&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 27: 圣家堂与定制面孔的肖像
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于生成具有特定构图和姿势图像的提示，以圣家堂为背景，并包含一张定制面孔。
+
+#### 📝 提示词
+
+```
+Recreate the exact composition and pose of the reference image with the Sagrada Famíla centered in the background. Replace the subject with my exact face, hairstyle, beard, and facial features from the reference
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16596_0.jpg" width="600" alt="圣家堂与定制面孔的肖像 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16596_1.jpg" width="600" alt="圣家堂与定制面孔的肖像 - Image 2">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Zar⭕on](https://x.com/Xaroon_x)
+- **来源:** [Twitter Post](https://x.com/Xaroon_x/status/2078105805627482588)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16596&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 28: 白色套装超写实儿童肖像
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一幅高级影棚肖像，描绘一位身穿全白套装的时尚儿童，在现代奢华摄影中捕捉了多种创意姿势。
+
+#### 📝 提示词
+
+```
+premium ultra-realistic studio portrait featuring a stylish young child in an elegant all-white outfit, captured in a modern luxury photoshoot. The composition combines multiple creative poses in one frame: one large cinematic
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16597_0.jpg" width="600" alt="白色套装超写实儿童肖像 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16597_1.jpg" width="600" alt="白色套装超写实儿童肖像 - Image 2">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
+- **来源:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2078103448176955759)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16597&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 29: 月光下的猎人神射手背影
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个黑暗奇幻艺术提示，描绘一位男性弓箭手在神圣岩石上的背影。
+
+#### 📝 提示词
+
+```
+Create an ultra-detailed dark fantasy fine-art image of a single male archer seen from the back, standing on a rugged sacred rock in the lower center of the frame
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16598_0.jpg" width="600" alt="月光下的猎人神射手背影 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16598_1.jpg" width="600" alt="月光下的猎人神射手背影 - Image 2">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
+- **来源:** [Twitter Post](https://x.com/ou_zhen599/status/2078101470759846147)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16598&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 30: 史诗级登场电影感视频提示
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于生成照片级写实、高能量视频的提示，展现主角以史诗般的方式登场，并包含多个摄像机角度。
+
+#### 📝 提示词
+
+```
+Cinematic photorealistic viral "epic entrance" video, 15 seconds, single continuous story beat with 4 distinct camera angles, high-energy surreal-but-grounded style, shot for 9:16 vertical. Reference: SUBJECT (@img1), matching his
+```
+
+#### 📌 详情
+
+- **作者:** [Shara I Ai Video Creator](https://x.com/itsshara_ai)
+- **来源:** [Twitter Post](https://x.com/itsshara_ai/status/2078098252071862756)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16599&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 31: 极简都市咖啡生活时尚拼贴
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于创作融合摄影与插画的混合媒介时尚拼贴的提示。
+
+#### 📝 提示词
+
+```
+Design a mixed-media editorial fashion collage with the theme Minimalist Urban Coffee Lifestyle, blending ultra-realistic photography with hand-drawn digital illustrations, minimal artistic doodles, modern scrapbook elements, and touches of clean
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16600_0.jpg" width="600" alt="极简都市咖啡生活时尚拼贴 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Laraib Fatima‎](https://x.com/AiwithLariab)
+- **来源:** [Twitter Post](https://x.com/AiwithLariab/status/2078091096060727568)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16600&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 32: 带有瓷器图案的超现实主义美术肖像
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于创作超现实主义女性肖像的提示，其身体带有瓷器图案并生长着植物。
+
+#### 📝 提示词
+
+```
+Create an ultra-refined surreal fine-art portrait of an extraordinarily beautiful woman, replacing the animal subject while preserving the same visual logic of porcelain-patterned body and botanical growth. The composition must center on one monumental
+```
+
+#### 📌 详情
+
+- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
+- **来源:** [Twitter Post](https://x.com/ou_zhen599/status/2078082707742150812)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16601&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 33: FIFA国家队品牌套装便当网格贴纸
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一款面向国家队的垂直高级品牌套装贴纸，采用苹果风格的便当网格构图。
+
+#### 📝 提示词
+
+```
+Vertical 9:16 premium brand kit sticker for [TEAM NAME] national team, FIFA World Cup 2026. Apple-inspired Bento grid composition with strong bilateral
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16602_0.jpg" width="600" alt="FIFA国家队品牌套装便当网格贴纸 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16602_1.jpg" width="600" alt="FIFA国家队品牌套装便当网格贴纸 - Image 2">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Shams](https://x.com/ShamsAmin56)
+- **来源:** [Twitter Post](https://x.com/ShamsAmin56/status/2078076727650349538)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16602&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 34: 神情严肃的女性特写肖像
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于创作风格化女性特写肖像的提示，表情严肃，梳着光滑发髻，戴着一只皮手套。
+
+#### 📝 提示词
+
+```
+A scene featuring the woman Face: serious focused expression, lips slightly open. Hair: pulled back into sleek tight bun. Pose: close-up portrait, hand with leather glove near lips, stylized gesture. Outfit: fitted shirt with chunky silver
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16603_0.jpg" width="600" alt="神情严肃的女性特写肖像 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [dreamy digital arts](https://x.com/dreamydigiarts)
+- **来源:** [Twitter Post](https://x.com/dreamydigiarts/status/2078072226323345480)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16603&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 35: 折射彩虹光的水晶玻璃草莓
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于生成由多面水晶玻璃制成、折射彩虹光的草莓图像的提示。
+
+#### 📝 提示词
+
+```
+A breathtaking crystal strawberry sculpted entirely from flawless transparent crystal glass, with intricate faceted surfaces that refract rainbow light like a precious gemstone. Tiny crystal seeds sparkle
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16604_0.jpg" width="600" alt="折射彩虹光的水晶玻璃草莓 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [lovimg_com](https://x.com/lovimg_com)
+- **来源:** [Twitter Post](https://x.com/lovimg_com/status/2078064149167501407)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16604&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 36: 垂直编辑拼贴海报模板
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于创建9:16垂直编辑拼贴海报的模板，主题、标题、副标题、主体和背景均可自定义。
+
+#### 📝 提示词
+
+```
+Create a 9:16 vertical editorial collage poster.
+
+Theme: [THEME]
+Series title: [TITLE]
+Subtitle: [SUBTITLE]
+Main subject: [PERSON / PRODUCT / SCENE]
+Setting: [CITY STREET / COAST / FLOWER SHOP / CAFÉ /
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16605_0.jpg" width="600" alt="垂直编辑拼贴海报模板 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [lovimg_com](https://x.com/lovimg_com)
+- **来源:** [Twitter Post](https://x.com/lovimg_com/status/2078063999313436879)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16605&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 37: 女性向前行走的混合媒介插画
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一幅当代混合媒介编辑插画，描绘一名女性自信地行走，象征着自由与转变。
+
+#### 📝 提示词
+
+```
+A premium contemporary mixed-media editorial illustration of a woman as the attached image, walking confidently forward, symbolizing freedom, transformation, and inner awakening.
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16606_0.jpg" width="600" alt="女性向前行走的混合媒介插画 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [lovimg_com](https://x.com/lovimg_com)
+- **来源:** [Twitter Post](https://x.com/lovimg_com/status/2078063928672715091)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16606&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 38: 奢华时尚编辑网球联系表
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于生成韩国女性穿着高级网球服的联系表的提示，以网格形式排列。
+
+#### 📝 提示词
+
+```
+A luxury fashion editorial contact sheet featuring SIX different full-body photos of the SAME beautiful young Korean woman in modern premium tennis outfits. Arrange in a clean 2×3 grid collage, each panel
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16607_0.jpg" width="600" alt="奢华时尚编辑网球联系表 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [lovimg_com](https://x.com/lovimg_com)
+- **来源:** [Twitter Post](https://x.com/lovimg_com/status/2078063689811493064)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16607&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 39: 高级可口可乐罐广告海报
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于创作高级广告海报的提示，以深红色背景上居中放置、带有冷凝水的冰镇可口可乐罐为特色。
+
+#### 📝 提示词
+
+```
+A premium Coca-Cola advertising poster featuring a single ice-cold Coca-Cola can standing perfectly centered on a seamless deep crimson red background. The aluminum can is covered with realistic condensation droplets and illuminated by dramatic
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16608_0.jpg" width="600" alt="高级可口可乐罐广告海报 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Snow](https://x.com/iamrealsnow)
+- **来源:** [Twitter Post](https://x.com/iamrealsnow/status/2078063154161238311)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16608&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 40: 1977年欧洲摩托车广告画面
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于生成具有真实电影质感的、接地气的实拍电影画面的提示，风格模仿一部被遗忘的1977年欧洲摩托车广告。
+
+#### 📝 提示词
+
+```
+Grounded live-action cinema frame, authentic motion picture realism, photographed as a forgotten European motorcycle commercial released in 1977. Inspired by: European motorcycle advertisements from the mid-to-late 1970s, Royal
+```
+
+#### 📌 详情
+
+- **作者:** [Bobby bangsawan](https://x.com/Bou_bee)
+- **来源:** [Twitter Post](https://x.com/Bou_bee/status/2078059135149674542)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16609&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 41: 蓝色时刻玻璃倒影时尚肖像
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一幅超写实的编辑时尚肖像，描绘蓝色时刻一位女性在玻璃店面前的景象，具有倒影和双重曝光效果。
+
+#### 📝 提示词
+
+```
+Ultra-realistic editorial fashion portrait of a young woman standing beside a large glass storefront at blue hour in a modern city. The glass creates subtle reflections and layered double-exposure effects, while distant traffic produces soft red
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16610_0.jpg" width="600" alt="蓝色时刻玻璃倒影时尚肖像 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16610_1.jpg" width="600" alt="蓝色时刻玻璃倒影时尚肖像 - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16610_2.jpg" width="600" alt="蓝色时刻玻璃倒影时尚肖像 - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16610_3.jpg" width="600" alt="蓝色时刻玻璃倒影时尚肖像 - Image 4">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Taaruk](https://x.com/Taaruk_)
+- **来源:** [Twitter Post](https://x.com/Taaruk_/status/2078058334469660928)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16610&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 42: 电影感世界杯球迷肖像
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一幅夜晚独自坐在体育场台阶上的年轻女性球迷的超写实肖像。
+
+#### 📝 提示词
+
+```
+8K hyper-realistic cinematic sports portrait photography, master-level World Cup glory moment imagery. A young, beautiful, and charismatic female fan stands alone on the circular stepped terrace outside the World Cup stadium late at night.
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16611_0.jpg" width="600" alt="电影感世界杯球迷肖像 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [sada](https://x.com/sada_ai)
+- **来源:** [Twitter Post](https://x.com/sada_ai/status/2078058172808565124)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16611&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 43: 高级2x2编辑肖像拼贴
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于生成包含埃隆·马斯克、萨姆·奥尔特曼、克里斯蒂亚诺·罗纳尔多和唐纳德·特朗普肖像的拼贴画的提示。
+
+#### 📝 提示词
+
+```
+Create a premium 2×2 editorial portrait collage featuring four globally recognized personalities.
+
+Top Left: Elon Musk
+Top Right: Sam Altman
+Bottom Left: Cristiano Ronaldo
+Bottom Right: Donald Trump
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16612_0.jpg" width="600" alt="高级2x2编辑肖像拼贴 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Curious | Feeds •](https://x.com/curiousfeeds)
+- **来源:** [Twitter Post](https://x.com/curiousfeeds/status/2078056815598932215)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16612&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 44: 具有细致特征的中国女性肖像
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于生成具有特定面部和身体特征的年轻中国女性肖像的提示。
+
+#### 📝 提示词
+
+```
+subject: an adult Chinese woman in her mid-20s, smooth pale skin, delicate oval face, dark expressive eyes, soft matte rose-red lips, delicate lashes, elegant collarbones, and long silky black hair
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16613_0.jpg" width="600" alt="具有细致特征的中国女性肖像 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [lovimg_com](https://x.com/lovimg_com)
+- **来源:** [Twitter Post](https://x.com/lovimg_com/status/2078054109039730888)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16613&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 45: 东亚女孩的厚涂肖像画
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个详细的提示，用于生成具有厚涂和泼溅颜料纹理的近距离油画肖像。
+
+#### 📝 提示词
+
+```
+Masterpiece, best quality, 8K ultra detailed, thick impasto oil painting, splashing paint texture, close-up bust portrait of a beautiful young East Asian girl, soft fluffy pale blonde messy curly hair
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16614_0.jpg" width="600" alt="东亚女孩的厚涂肖像画 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [lovimg_com](https://x.com/lovimg_com)
+- **来源:** [Twitter Post](https://x.com/lovimg_com/status/2078053978789814561)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16614&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 46: 漂浮在深空中的披萨星球
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一幅披萨星球漂浮在太空中的图像，拥有金色的饼皮边缘、马苏里拉芝士海洋、番茄酱河流和新鲜的森林。
+
+#### 📝 提示词
+
+```
+pizza floating in deep space, featuring a perfectly baked golden crust forming the planetary edge, oceans of bubbling melted mozzarella cheese, rivers of rich tomato sauce, lush forests of fresh
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16615_0.jpg" width="600" alt="漂浮在深空中的披萨星球 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [lovimg_com](https://x.com/lovimg_com)
+- **来源:** [Twitter Post](https://x.com/lovimg_com/status/2078053751689195804)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16615&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 47: 受椰子启发的仿生建筑设计
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于生成受椰子启发、运用仿生原理设计的建筑图像的提示。
+
+#### 📝 提示词
+
+```
+Design a biomimetic building using a coconut as inspiration.
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16616_0.jpg" width="600" alt="受椰子启发的仿生建筑设计 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
+- **来源:** [Twitter Post](https://x.com/ou_zhen599/status/2078044940186296410)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16616&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 48: 奥古斯塔街的水墨旅行海报
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于生成奥古斯塔街当代水墨日志风格竖向旅行海报的提示。
+
+#### 📝 提示词
+
+```
+Create a sophisticated illustrated travel poster of [Rua Augusta] in a refined contemporary ink-and-wash travel journal style. Format: vertical 3:4 poster Design the image as an elegant hand-drawn travel scene that feels like a premium
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16617_0.jpg" width="600" alt="奥古斯塔街的水墨旅行海报 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16617_1.jpg" width="600" alt="奥古斯塔街的水墨旅行海报 - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16617_2.jpg" width="600" alt="奥古斯塔街的水墨旅行海报 - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16617_3.jpg" width="600" alt="奥古斯塔街的水墨旅行海报 - Image 4">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Saul Goodman](https://x.com/Goodmanprotocol)
+- **来源:** [Twitter Post](https://x.com/Goodmanprotocol/status/2078034009419047306)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16617&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 49: 身着优雅纱丽的南亚女性
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于生成身着现代传统纱丽、色彩柔和淡雅的女性写实时尚摄影的提示。
+
+#### 📝 提示词
+
+```
+A beautiful South Asian woman wearing an elegant saree, modern traditional style, soft pastel colors, detailed fabric texture, graceful pose, natural outdoor lighting, clean background, realistic skin tone, professional fashion photoshoot, ultra
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16618_0.jpg" width="600" alt="身着优雅纱丽的南亚女性 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Hina](https://x.com/Ai_with_Hina)
+- **来源:** [Twitter Post](https://x.com/Ai_with_Hina/status/2078032286742970680)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16618&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 50: 雀巢咖啡甜点搭配节九宫格海报
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于生成雀巢咖啡甜点搭配节高级九宫格促销网格海报的提示。
+
+#### 📝 提示词
+
+```
+Create a premium 9-panel promotional poster for Nescafé, “Nescafé Dessert Pairing Festival” edition, designed as a highly organized square campaign grid with one central brand tile and eight surrounding
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16619_0.jpg" width="600" alt="雀巢咖啡甜点搭配节九宫格海报 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
+- **来源:** [Twitter Post](https://x.com/ou_zhen599/status/2078027290601193517)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16619&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 51: 熟睡女性的特写肖像
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于生成一位年轻东亚女性在沙发上熟睡的特写肖像的提示。
+
+#### 📝 提示词
+
+```
+Close-up portrait, 85mm f/1.4, a young East Asian woman in her early 20s has fallen asleep sitting upright on the sofa, head tilted to one side against the
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16620_0.jpg" width="600" alt="熟睡女性的特写肖像 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16620_1.jpg" width="600" alt="熟睡女性的特写肖像 - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16620_2.jpg" width="600" alt="熟睡女性的特写肖像 - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16620_3.jpg" width="600" alt="熟睡女性的特写肖像 - Image 4">
+</div>
+
+#### 📌 详情
+
+- **作者:** [ToroJushiAi](https://x.com/ToroJushiAi)
+- **来源:** [Twitter Post](https://x.com/ToroJushiAi/status/2078026924085932342)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16620&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 52: 雀巢咖啡极简四联幅广告海报
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于生成雀巢咖啡极简概念广告海报的提示，采用2x2网格格式。
+
+#### 📝 提示词
+
+```
+Create a premium 4-panel campaign poster for Nescafé, built as a clean 2x2 grid of minimalist conceptual coffee ads. Each panel must feature a real Nescafé product or real coffee cup as the central hero, combined
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16621_0.jpg" width="600" alt="雀巢咖啡极简四联幅广告海报 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
+- **来源:** [Twitter Post](https://x.com/ou_zhen599/status/2078023882619990227)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16621&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 53: 带优雅线条的极简咖啡杯
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个饱和红色背景上单个咖啡杯的超写实图像，蒸汽形成一条连续的白色线条。
+
+#### 📝 提示词
+
+```
+A single coffee cup as the visual origin, ultra‑minimal saturated Nescafé red background, hyper‑real premium cup and steam details, one continuous white line rising from the cup forming an elegant
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16622_0.jpg" width="600" alt="带优雅线条的极简咖啡杯 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
+- **来源:** [Twitter Post](https://x.com/ou_zhen599/status/2078021233397182822)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16622&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 54: 乐事风味面孔巡游广告海报
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于创作乐事薯片广告极简竖向海报的提示，海报上有一个巨大的卡通角色。
+
+#### 📝 提示词
+
+```
+Create a premium vertical campaign poster for Lay’s potato chips series, “Lay’s Flavor Face Parade” edition, built around a bold minimalist composition with a giant original cartoon collaboration
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16623_0.jpg" width="600" alt="乐事风味面孔巡游广告海报 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
+- **来源:** [Twitter Post](https://x.com/ou_zhen599/status/2078016389776892288)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16623&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 55: 带有面条光束的超写实营多面包装
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于创作带有卡通角色的方便面戏剧性、聚焦品牌的图像的提示。
+
+#### 📝 提示词
+
+```
+Draw instant noodles alongside cartoon characters. A single dominant hero product, hyper‑real Indomie pack as the absolute focus, a dramatic flavor‑signal beam made of noodles and steam, saturated brand‑forward background with bold
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16624_0.jpg" width="600" alt="带有面条光束的超写实营多面包装 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16624_1.jpg" width="600" alt="带有面条光束的超写实营多面包装 - Image 2">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
+- **来源:** [Twitter Post](https://x.com/ou_zhen599/status/2078014053562359924)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16624&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 56: 教室中的写实角色扮演肖像
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于创作一位年轻东亚女性在日本教室中的写实角色扮演肖像的提示。
+
+#### 📝 提示词
+
+```
+Create a photorealistic live-action cosplay portrait in a 9:16 vertical aspect ratio. A very beautiful adult East Asian woman in her mid-20s poses inside a bright Japanese-style classroom, wearing an elaborate white-and-pastel-blue
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16625_0.jpg" width="600" alt="教室中的写实角色扮演肖像 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [John](https://x.com/johnAGI168)
+- **来源:** [Twitter Post](https://x.com/johnAGI168/status/2078014014433456349)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16625&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 57: 云妮洛普·冯·甜兹影棚肖像
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一张身着标志性糖果主题服装的云妮洛普·冯·甜兹逼真影棚肖像。
+
+#### 📝 提示词
+
+```
+Mid-closeup true-to-life studio portrait of Vanellope von Schweetz, plain mint green seamless backdrop, signature mint hoodie with candy-themed details over a chocolate brown skirt, striped leggings
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16626_0.jpg" width="600" alt="云妮洛普·冯·甜兹影棚肖像 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16626_1.jpg" width="600" alt="云妮洛普·冯·甜兹影棚肖像 - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16626_2.jpg" width="600" alt="云妮洛普·冯·甜兹影棚肖像 - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16626_3.jpg" width="600" alt="云妮洛普·冯·甜兹影棚肖像 - Image 4">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Anissa](https://x.com/SimplyAnnisa)
+- **来源:** [Twitter Post](https://x.com/SimplyAnnisa/status/2078012248618889362)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16626&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 58: 海滨奢华咖啡馆中的女性
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于生成一位优雅的深发榛绿色眼睛年轻女性在海滨咖啡馆中的图像的提示。
+
+#### 📝 提示词
+
+```
+A stunning young woman with long silky dark brown hair and soft curtain bangs, fair porcelain skin, hazel-green eyes, natural glam makeup with rosy blush and matte nude lips, sitting elegantly at a luxury seaside café overlooking crystal-clear water
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16627_0.jpg" width="600" alt="海滨奢华咖啡馆中的女性 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16627_1.jpg" width="600" alt="海滨奢华咖啡馆中的女性 - Image 2">
+</div>
+
+#### 📌 详情
+
+- **作者:** [DaniaSafvi](https://x.com/DaniaSafvi)
+- **来源:** [Twitter Post](https://x.com/DaniaSafvi/status/2078009719810105677)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16627&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 59: 黎明时分的女性肖像
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一位年轻东亚女性在黎明前光线中站在公寓窗边的中近景肖像。
+
+#### 📝 提示词
+
+```
+Medium close-up portrait, 85mm f/1.8, a young East Asian woman in her early 20s stands at the apartment window in pre-dawn light
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16628_0.jpg" width="600" alt="黎明时分的女性肖像 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16628_1.jpg" width="600" alt="黎明时分的女性肖像 - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16628_2.jpg" width="600" alt="黎明时分的女性肖像 - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16628_3.jpg" width="600" alt="黎明时分的女性肖像 - Image 4">
+</div>
+
+#### 📌 详情
+
+- **作者:** [ToroJushiAi](https://x.com/ToroJushiAi)
+- **来源:** [Twitter Post](https://x.com/ToroJushiAi/status/2077996723893334477)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16628&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 60: 复古日本动漫肖像与摩登时尚
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于创作融合80年代末/90年代少女动画风格与1960年代摩登时尚的精细动漫肖像的提示。
+
+#### 📝 提示词
+
+```
+Create an ultra-detailed retro Japanese anime portrait inspired by authentic late-1980s and early-1990s shoujo cel animation blended with iconic 1960s mod fashion editorials. Illustrate a graceful young woman with luminous porcelain skin, large
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16629_0.jpg" width="600" alt="复古日本动漫肖像与摩登时尚 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Virena](https://x.com/vireonixx)
+- **来源:** [Twitter Post](https://x.com/vireonixx/status/2077990674935501176)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16629&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 61: 神秘女子悬浮于古塔之上
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个场景提示：一位神秘女子悬浮于古老的宝塔之上，说出一句台词，并打了个响指。
+
+#### 📝 提示词
+
+```
+SHOT 1 (00.00–00.05) : A mystical woman floats above ancient pagodas. She declares, "魔障降临......启动诛邪令" After finishing the line, she snaps her fingers.
+```
+
+#### 📌 详情
+
+- **作者:** [AqibAi](https://x.com/Aqib__786Ai)
+- **来源:** [Twitter Post](https://x.com/Aqib__786Ai/status/2077989093586465071)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16630&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 62: 超奢华时尚大片衣橱作品集
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于生成六联版时尚大片的提示，要求模特形象一致，身份与特征保持不变。
+
+#### 📝 提示词
+
+```
+Ultra-luxury fashion editorial wardrobe portfolio featuring the same woman from the reference image in all 6 panels, preserving her exact facial features, identity, face shape, hairstyle, hair color, skin tone, body proportions, height, and
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16631_0.jpg" width="600" alt="超奢华时尚大片衣橱作品集 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Meem](https://x.com/mehvishs25)
+- **来源:** [Twitter Post](https://x.com/mehvishs25/status/2077987302211809337)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16631&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 63: 超写实美人肖像提示
+
+![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
+
+#### 📖 描述
+
+一个用于创作竖幅女性肖像的提示，要求达到照片级真实感并包含自然细节。
+
+#### 📝 提示词
+
+```
+Create an ultra realistic, photoreal real-life vertical 9:16 beauty portrait of me as a 100% real human woman (keep my face, exact identity, natural proportions). Real camera photo with visible pores, fine hairs, natural micro-texture, and true-to-life
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16632_0.jpg" width="600" alt="超写实美人肖像提示 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Nadia Ai](https://x.com/Nadia_with_Ai)
+- **来源:** [Twitter Post](https://x.com/Nadia_with_Ai/status/2077982282607124710)
+- **发布时间:** 2026年7月17日
+- **多语言:** ZH-CN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16632&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 64: 优雅蒸汽朋克自动机肖像
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -405,7 +2661,7 @@ An elegant female steampunk automaton with porcelain skin, piercing blue eyes, a
 
 ---
 
-### No. 2: 超写实电影感肖像
+### No. 65: 超写实电影感肖像
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -444,7 +2700,7 @@ Create an ultra-photorealistic cinematic portrait in a 3:4 vertical aspect ratio
 
 ---
 
-### No. 3: 超写实Q版摇头娃娃微距摄影
+### No. 66: 超写实Q版摇头娃娃微距摄影
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -483,7 +2739,7 @@ Create an ultra-realistic, cinematic macro photo using the uploaded person's fac
 
 ---
 
-### No. 4: 新艺术风格时尚肖像海报
+### No. 67: 新艺术风格时尚肖像海报
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -537,7 +2793,7 @@ Create an ultra-realistic, cinematic macro photo using the uploaded person's fac
 
 ---
 
-### No. 5: 穿越碎玻璃的戏剧性肖像
+### No. 68: 穿越碎玻璃的戏剧性肖像
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -570,7 +2826,7 @@ A dramatic portrait of a young woman with dark, intricately braided updo hair an
 
 ---
 
-### No. 6: 庭院回廊上与柴犬相伴的女子
+### No. 69: 庭院回廊上与柴犬相伴的女子
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -603,7 +2859,7 @@ A woman with a hint of smile in her eyes and slightly upturned lips, wearing a g
 
 ---
 
-### No. 7: 带特写的写实角色设定图
+### No. 70: 带特写的写实角色设定图
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -628,7 +2884,7 @@ Create a photorealistic character sheet. Include a closeup
 
 ---
 
-### No. 8: 倚靠石墙的橄榄色连衣裙女子
+### No. 71: 倚靠石墙的橄榄色连衣裙女子
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -661,7 +2917,7 @@ A woman with glistening eyes and a faint, enigmatic smile, leaning sideways agai
 
 ---
 
-### No. 9: 日清涂鸦之旅网格活动海报
+### No. 72: 日清涂鸦之旅网格活动海报
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -694,7 +2950,7 @@ Create a premium 4-panel campaign poster for Nissin, “Nissin Doodle Journey Gr
 
 ---
 
-### No. 10: OLOY热锅涂鸦盛宴高级竖版发布海报
+### No. 73: OLOY热锅涂鸦盛宴高级竖版发布海报
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -727,7 +2983,7 @@ Create a premium vertical launch poster for “OLOY湘水菜馆 新菜上新”,
 
 ---
 
-### No. 11: 宝塔之上神秘女子宣言
+### No. 74: 宝塔之上神秘女子宣言
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -752,7 +3008,7 @@ SHOT 1 (00.00–00.05) : A mystical woman floats above ancient pagodas. She decl
 
 ---
 
-### No. 12: 俯视旅行日记与圆形艺术
+### No. 75: 俯视旅行日记与圆形艺术
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -805,7 +3061,7 @@ Central artwork: Large circular composition, centered
 
 ---
 
-### No. 13: 高端OLOY咖啡馆室内概念板
+### No. 76: 高端OLOY咖啡馆室内概念板
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -838,7 +3094,7 @@ Create a premium branded interior concept presentation board for “OLOY Cafe”
 
 ---
 
-### No. 14: 带编号帧的电影故事板网格
+### No. 77: 带编号帧的电影故事板网格
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -863,7 +3119,7 @@ Create a 4x4 storyboard grid (16 frames total) with thin black borders separatin
 
 ---
 
-### No. 15: 极简主义庭院别墅建筑演示
+### No. 78: 极简主义庭院别墅建筑演示
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -888,7 +3144,7 @@ Create a premium architectural concept presentation board for a minimalist court
 
 ---
 
-### No. 16: 迪奥真我香水活动海报
+### No. 79: 迪奥真我香水活动海报
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -927,7 +3183,7 @@ Create a single vertical luxury fragrance campaign poster for Dior J'adore, base
 
 ---
 
-### No. 17: 面部特征与相似度参考图
+### No. 80: 面部特征与相似度参考图
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -960,7 +3216,7 @@ Use the uploaded reference image for the subject's facial features, hairstyle, b
 
 ---
 
-### No. 18: 超写实护肤品广告，女性模特
+### No. 81: 超写实护肤品广告，女性模特
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -999,7 +3255,7 @@ Use the uploaded reference image for the subject's facial features, hairstyle, b
 
 ---
 
-### No. 19: 奢华迪奥真我香水海报
+### No. 82: 奢华迪奥真我香水海报
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1024,7 +3280,7 @@ Create a single vertical luxury fragrance campaign poster for Dior J'adore, “J
 
 ---
 
-### No. 20: 好莱坞子弹时间动作场景，城市街道
+### No. 83: 好莱坞子弹时间动作场景，城市街道
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1057,7 +3313,7 @@ Create an ultra-realistic Hollywood blockbuster bullet-time action scene on a bu
 
 ---
 
-### No. 21: 攀爬咖啡吸管的迷你女性
+### No. 84: 攀爬咖啡吸管的迷你女性
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1090,7 +3346,7 @@ Ultra-realistic miniature fantasy photography of a tiny young woman climbing a t
 
 ---
 
-### No. 22: 香奈儿蔚蓝男士香水奢华广告海报
+### No. 85: 香奈儿蔚蓝男士香水奢华广告海报
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1123,7 +3379,7 @@ Create a high-end vertical luxury fragrance campaign poster for Chanel Bleu de
 
 ---
 
-### No. 23: 百科全书风格教育信息图
+### No. 86: 百科全书风格教育信息图
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1156,7 +3412,7 @@ Based on { TOPIC }, create a high-quality vertical “encyclopedia-style educati
 
 ---
 
-### No. 24: 高端烈酒杂志封面，韩国女性
+### No. 87: 高端烈酒杂志封面，韩国女性
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1189,7 +3445,7 @@ Use the reference photo while keeping the face completely unchanged and identica
 
 ---
 
-### No. 25: 奢华腕表流星喷发广告海报
+### No. 88: 奢华腕表流星喷发广告海报
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1228,7 +3484,7 @@ Create a single-image luxury campaign poster for Vacheron Constantin Overseas 45
 
 ---
 
-### No. 26: 超写实印度尼西亚女性肖像
+### No. 89: 超写实印度尼西亚女性肖像
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1279,7 +3535,7 @@ Create image: A hyper-photorealistic portrait of a stunningly beautiful 20-year-
 
 ---
 
-### No. 27: 超写实印度尼西亚女性智能手机自拍
+### No. 90: 超写实印度尼西亚女性智能手机自拍
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1330,7 +3586,7 @@ Ultra-realistic smartphone selfie, looks genuinely captured with a mobile phone,
 
 ---
 
-### No. 28: 江诗丹顿纵横四海腕表广告海报
+### No. 91: 江诗丹顿纵横四海腕表广告海报
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1363,7 +3619,7 @@ Create an ultra-premium advertising poster for Vacheron Constantin Overseas 4500
 
 ---
 
-### No. 29: 时尚办公室着装，搭配勃艮第红蕾丝
+### No. 92: 时尚办公室着装，搭配勃艮第红蕾丝
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1396,7 +3652,7 @@ She wears a crisp white long-sleeve button shirt with a structured collar, styli
 
 ---
 
-### No. 30: 黄金时段的现代阁楼客厅
+### No. 93: 黄金时段的现代阁楼客厅
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1421,7 +3677,7 @@ A modern loft living room at golden hour, concrete floors, tall windows, neutral
 
 ---
 
-### No. 31: 摄影写实风格女性编辑肖像
+### No. 94: 摄影写实风格女性编辑肖像
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1472,7 +3728,7 @@ Create a photorealistic editorial portrait. Waist-up portrait, eye-level view, f
 
 ---
 
-### No. 32: 男性复古街头风格照片
+### No. 95: 男性复古街头风格照片
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1511,7 +3767,7 @@ A full-length street style photograph of a stylish Black(use refrence of uploade
 
 ---
 
-### No. 33: 皮克斯风格3D头像情绪网格
+### No. 96: 皮克斯风格3D头像情绪网格
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1550,7 +3806,7 @@ A full-length street style photograph of a stylish Black(use refrence of uploade
 
 ---
 
-### No. 34: 南亚女孩写实影棚肖像
+### No. 97: 南亚女孩写实影棚肖像
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1583,7 +3839,7 @@ realistic studio portrait of a cute little South Asian girl (around 5–7 years 
 
 ---
 
-### No. 35: 超现实极简主义拼贴海报提示
+### No. 98: 超现实极简主义拼贴海报提示
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1634,7 +3890,7 @@ Surreal minimalist collage poster on a solid dark [COLOR] background, featuring 
 
 ---
 
-### No. 36: 身穿橙色衬衫男士的超写实肖像
+### No. 99: 身穿橙色衬衫男士的超写实肖像
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1667,7 +3923,7 @@ Ultra-realistic 8K full-body portrait of the same man from the reference photo, 
 
 ---
 
-### No. 37: ASICS Harajuku Y2K风格贴纸徽章混搭
+### No. 100: ASICS Harajuku Y2K风格贴纸徽章混搭
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1718,7 +3974,7 @@ Create a premium flat vector badge inspired by ASICS, designed like a collectibl
 
 ---
 
-### No. 38: 用于视频生成的角色设定参考表
+### No. 101: 用于视频生成的角色设定参考表
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1743,7 +3999,7 @@ Use Image as the fixed character sheet reference for strict character design, pr
 
 ---
 
-### No. 39: 迪奥风格时尚大片肖像
+### No. 102: 迪奥风格时尚大片肖像
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1776,7 +4032,7 @@ Create a high-end fashion editorial photograph in Dior style of a young woman ba
 
 ---
 
-### No. 40: 哈兰德的剪纸风格编辑海报
+### No. 103: 哈兰德的剪纸风格编辑海报
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1827,7 +4083,7 @@ Create a premium layered paper-cut editorial poster introducing [Haaland]. The s
 
 ---
 
-### No. 41: 黄金时刻的奇幻森林电影感画面
+### No. 104: 黄金时刻的奇幻森林电影感画面
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1860,7 +4116,7 @@ A breathtaking cinematic fantasy forest at golden hour, featuring an enormous an
 
 ---
 
-### No. 42: 南亚男士电影感时尚海报
+### No. 105: 南亚男士电影感时尚海报
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1893,7 +4149,7 @@ Using uploaded face 100% realistic. Create a high-end cinematic fashion poster c
 
 ---
 
-### No. 43: Y2K日本街头服饰徽章设计
+### No. 106: Y2K日本街头服饰徽章设计
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1944,7 +4200,7 @@ Using uploaded face 100% realistic. Create a high-end cinematic fashion poster c
 
 ---
 
-### No. 44: 奢华牙膏广告故事板
+### No. 107: 奢华牙膏广告故事板
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1977,7 +4233,7 @@ Create a premium commercial storyboard sheet for a luxury toothpaste advertiseme
 
 ---
 
-### No. 45: 花生漫画风格Q版足球巨星漫画
+### No. 108: 花生漫画风格Q版足球巨星漫画
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -2022,7 +4278,7 @@ A charming classic newspaper comic strip illustration in a nostalgic Peanuts-ins
 
 ---
 
-### No. 46: 基于参考图像的写实肖像
+### No. 109: 基于参考图像的写实肖像
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -2061,7 +4317,7 @@ Ultra-realistic photorealistic portrait of the same woman from the reference ima
 
 ---
 
-### No. 47: 韩国时尚大片型录（模特一致）
+### No. 110: 韩国时尚大片型录（模特一致）
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -2094,7 +4350,7 @@ Ultra-luxury Korean fashion editorial lookbook featuring the same fictional adul
 
 ---
 
-### No. 48: 梳着辫子系粉色蝴蝶结的亚洲女性
+### No. 111: 梳着辫子系粉色蝴蝶结的亚洲女性
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -2127,7 +4383,7 @@ A stunning young Asian woman with long, wavy chestnut-brown hair styled in loose
 
 ---
 
-### No. 49: 吉百利巧克力棒广告概念
+### No. 112: 吉百利巧克力棒广告概念
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -2172,7 +4428,7 @@ Premium Cadbury Dairy Milk chocolate bar floating with rich molten chocolate spl
 
 ---
 
-### No. 50: 原厂精准的车辆设计
+### No. 113: 原厂精准的车辆设计
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -2223,7 +4479,7 @@ Premium Cadbury Dairy Milk chocolate bar floating with rich molten chocolate spl
 
 ---
 
-### No. 51: 高级悬浮食物广告活动提示
+### No. 114: 高级悬浮食物广告活动提示
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -2274,7 +4530,7 @@ Use the uploaded image as the primary reference and preserve the exact food or b
 
 ---
 
-### No. 52: 阳光下的奢华购物拱廊
+### No. 115: 阳光下的奢华购物拱廊
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -2313,7 +4569,7 @@ Walking inside a luxury shopping arcade where sunlight streams through the huge 
 
 ---
 
-### No. 53: 湖边以欧洲城堡为背景的自拍
+### No. 116: 湖边以欧洲城堡为背景的自拍
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -2358,7 +4614,7 @@ Selfie-style photo, young woman with wavy brown bob, warm golden hour light, cre
 
 ---
 
-### No. 54: 复古模特复古杂志拼贴
+### No. 117: 复古模特复古杂志拼贴
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -2391,7 +4647,7 @@ vintage magazine collage, retro fashion model, sepia tones mixed with muted colo
 
 ---
 
-### No. 55: 夜店派对中带闪光灯效果的年轻女性
+### No. 118: 夜店派对中带闪光灯效果的年轻女性
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -2424,7 +4680,7 @@ young woman at night party, direct camera flash, overexposed highlights, shiny s
 
 ---
 
-### No. 56: 多款妆容分析图表
+### No. 119: 多款妆容分析图表
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -2457,7 +4713,7 @@ Create a makeup analysis graphic using this portrait, show multiple makeup looks
 
 ---
 
-### No. 57: 视觉妆容分析图表
+### No. 120: 视觉妆容分析图表
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -2490,2251 +4746,11 @@ Create a visual makeup analysis graphic using this portrait, identify undertone 
 
 ---
 
-### No. 58: 妆容分析图表信息图提示
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个用于创建信息图的提示，分析和比较肖像上不同的眼线和眼影风格。
-
-#### 📝 提示词
-
-```
-Create a makeup analysis graphic using this portrait, compare eyeliner and eyeshadow styles (soft, smoky, bold), highlight best option, infographic layout, no paragraphs
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16558_0.jpg" width="600" alt="妆容分析图表信息图提示 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Jannatul Ferdaus](https://x.com/jannatjes28)
-- **来源:** [Twitter Post](https://x.com/jannatjes28/status/2077666764872376769)
-- **发布时间:** 2026年7月16日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16558&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 59: 口红色调妆容分析图表
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个用于生成妆容分析图表的提示，比较肖像上的不同口红色调。
-
-#### 📝 提示词
-
-```
-Create a makeup analysis graphic using this portrait, show different lipstick shades applied side by side, highlight best matching color, clean visual grid, minimal labels
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16559_0.jpg" width="600" alt="口红色调妆容分析图表 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Jannatul Ferdaus](https://x.com/jannatjes28)
-- **来源:** [Twitter Post](https://x.com/jannatjes28/status/2077666550379905282)
-- **发布时间:** 2026年7月16日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16559&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 60: 手持咖啡的女性特写肖像
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一位年轻东亚女性坐在便利店柜台前的特写肖像，手持一杯热咖啡。
-
-#### 📝 提示词
-
-```
-Close-up portrait, 85mm f/1.8, a young East Asian woman in her early 20s sits at a 24-hour convenience store counter seat, paper cup of hot coffee
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16560_0.jpg" width="600" alt="手持咖啡的女性特写肖像 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16560_1.jpg" width="600" alt="手持咖啡的女性特写肖像 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16560_2.jpg" width="600" alt="手持咖啡的女性特写肖像 - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16560_3.jpg" width="600" alt="手持咖啡的女性特写肖像 - Image 4">
-</div>
-
-#### 📌 详情
-
-- **作者:** [ToroJushiAi](https://x.com/ToroJushiAi)
-- **来源:** [Twitter Post](https://x.com/ToroJushiAi/status/2077664540637200537)
-- **发布时间:** 2026年7月16日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16560&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 61: 严格面部保留提示
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个指示AI严格保留参考面部外观而不改变特定特征的提示。
-
-#### 📝 提示词
-
-```
-Strictly preserve the appearance 1:1. Use the face from my reference photo (face reference) and maintain 100% recognizability: do not change the face shape, nose shape, eyebrow shape, lips, eye shape and color, hair length, or hair color.
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16561_0.jpg" width="600" alt="严格面部保留提示 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16561_1.jpg" width="600" alt="严格面部保留提示 - Image 2">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Sairah](https://x.com/Sairah_0)
-- **来源:** [Twitter Post](https://x.com/Sairah_0/status/2077664383841530180)
-- **发布时间:** 2026年7月16日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16561&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 62: 阳光中凝固的咖啡飞溅
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个动态而逼真的场景：一位女性行走时，一小滴意外的咖啡飞溅在阳光中凝固。
-
-#### 📝 提示词
-
-```
-A tiny accidental splash from her takeaway coffee as she walks, freezing the droplets in sunlight. Very dynamic and believable.
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16562_0.jpg" width="600" alt="阳光中凝固的咖啡飞溅 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16562_1.jpg" width="600" alt="阳光中凝固的咖啡飞溅 - Image 2">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Cherry 2.O](https://x.com/Mind_Boticni)
-- **来源:** [Twitter Post](https://x.com/Mind_Boticni/status/2077653416206295379)
-- **发布时间:** 2026年7月16日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16562&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 63: 女性综合媒介时尚插画
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个用于生成当代综合媒介插画的提示，描绘一位自信行走的女性，象征着自由与蜕变。
-
-#### 📝 提示词
-
-```
-A premium contemporary mixed-media editorial illustration of a woman as the attached image, walking confidently forward, symbolizing freedom, transformation, and inner awakening. The subject is captured in a dynamic fashion-editorial stride with one leg
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16567_0.jpg" width="600" alt="女性综合媒介时尚插画 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16567_1.jpg" width="600" alt="女性综合媒介时尚插画 - Image 2">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Anissa](https://x.com/SimplyAnnisa)
-- **来源:** [Twitter Post](https://x.com/SimplyAnnisa/status/2077647782887018568)
-- **发布时间:** 2026年7月16日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16567&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 64: 女性全身时装插画
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个用于生成年轻女性全身时装插画的提示，包含特定的发型、面部特征和服装细节。
-
-#### 📝 提示词
-
-```
-Full-body fashion illustration of a beautiful young woman with long straight black hair and soft elegant facial features, wearing a cropped brown leather jacket over a plain white fitted T-shirt, high-waisted cream wide-leg trousers with a brown
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16563_0.jpg" width="600" alt="女性全身时装插画 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16563_1.jpg" width="600" alt="女性全身时装插画 - Image 2">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Eesha](https://x.com/MissDelulu9)
-- **来源:** [Twitter Post](https://x.com/MissDelulu9/status/2077645948290044339)
-- **发布时间:** 2026年7月16日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16563&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 65: 古塔上空的神秘女子
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一位神秘女子漂浮在古塔上空，宣告一句话语，并打了个响指。
-
-#### 📝 提示词
-
-```
-A mystical woman floats above ancient pagodas. She declares, "魔障降临......启动诛邪令" After finishing the line, she snaps her fingers. Crystal
-```
-
-#### 📌 详情
-
-- **作者:** [Sharon Riley](https://x.com/Just_sharon7)
-- **来源:** [Twitter Post](https://x.com/Just_sharon7/status/2077641745123451269)
-- **发布时间:** 2026年7月16日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16564&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 66: 世界杯足球上变形的球员
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个用于生成图像的提示：一名足球运动员站在一个足球上，该足球正转变为一个分层物体。
-
-#### 📝 提示词
-
-```
-Use the uploaded photo of football player on a World Cup 2026 official football, wearing the Spain national team kit, white shirt with maroon shorts with bronze detailing, and football boots. The ball transforms into a handcrafted layered
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16568_0.jpg" width="600" alt="世界杯足球上变形的球员 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Litiana Paeniu](https://x.com/LitianaPaeniu)
-- **来源:** [Twitter Post](https://x.com/LitianaPaeniu/status/2077630993607901583)
-- **发布时间:** 2026年7月16日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16568&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 67: 社论卡通插画提示
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个用于生成简洁矢量漫画风格的大胆社论卡通角色的提示。
-
-#### 📝 提示词
-
-```
-Create a bold editorial cartoon illustration of [MAIN CHARACTER] with an oversized [CARTOON HEAD], showing [FACIAL EXPRESSION]. The character wears [OUTFIT], performing [POSE], with [HAND GESTURE]. Draw in a clean vector comic style using thick
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16569_0.jpg" width="600" alt="社论卡通插画提示 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16569_1.jpg" width="600" alt="社论卡通插画提示 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16569_2.jpg" width="600" alt="社论卡通插画提示 - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16569_3.jpg" width="600" alt="社论卡通插画提示 - Image 4">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Duet | AI](https://x.com/Sheldon056)
-- **来源:** [Twitter Post](https://x.com/Sheldon056/status/2077612779855548721)
-- **发布时间:** 2026年7月16日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16569&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 68: 身穿葡萄牙队服的逼真足球巨星
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-用于生成一张超逼真奢华体育编辑图片的提示，描绘一位身穿薄荷绿葡萄牙队服的传奇足球巨星。
-
-#### 📝 提示词
-
-```
-Ultra-photorealistic luxury sports editorial, legendary football icon wearing a mint-green Portugal national team long-sleeve kit with number 7, premium textured fabric, clean modern styling, athletic physique, sharp facial features, perfectly
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16436_0.jpg" width="600" alt="身穿葡萄牙队服的逼真足球巨星 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16436_1.jpg" width="600" alt="身穿葡萄牙队服的逼真足球巨星 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16436_2.jpg" width="600" alt="身穿葡萄牙队服的逼真足球巨星 - Image 3">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Taaruk](https://x.com/Taaruk_)
-- **来源:** [Twitter Post](https://x.com/Taaruk_/status/2077587250733518887)
-- **发布时间:** 2026年7月16日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16436&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 69: 窗边身着象牙色连衣裙的女子
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-用于生成一张图片的提示，描绘一位身着合体针织连衣裙、倚靠在窗边的女子。
-
-#### 📝 提示词
-
-```
-A woman standing slightly sideways, with a languid smile, leaning against a floor-to-ceiling window. She wears an ivory knit fitted long dress with a deep V-neck that extends below the collarbone, the fine ribbed fabric hugging her silhouette and tracing
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16437_0.jpg" width="600" alt="窗边身着象牙色连衣裙的女子 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [sada](https://x.com/sada_ai)
-- **来源:** [Twitter Post](https://x.com/sada_ai/status/2077585290953478517)
-- **发布时间:** 2026年7月16日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16437&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 70: 高级艺术双人像构图
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-用于创作一幅肖像的提示，在同一画面中呈现同一人物的两个版本，左侧为大幅黑白特写。
-
-#### 📝 提示词
-
-```
-a premium artistic portrait composition of the same person from the reference photo. The artwork features two versions of the subject in one frame: on the left, a large black-and-white close-up portrait with a soft, natural smile; on
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16438_0.jpg" width="600" alt="高级艺术双人像构图 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
-- **来源:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2077584513249473009)
-- **发布时间:** 2026年7月16日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16438&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 71: 倚靠船舱甲板栏杆的女子
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一幅肖像，描绘一位眼神梦幻、面带挑逗微笑的女子，身着粉色连衣裙，倚靠在木质栏杆上。
-
-#### 📝 提示词
-
-```
-A woman with her chin slightly lifted, a dreamy and languid gaze, and a teasing smile curving at her lips, leaning sideways against the rough wooden railing of a cabin deck. She wears a dusty pink mercerized cotton fitted mini dress with a deep V-neck
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16439_0.jpg" width="600" alt="倚靠船舱甲板栏杆的女子 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [sada](https://x.com/sada_ai)
-- **来源:** [Twitter Post](https://x.com/sada_ai/status/2077584382253265324)
-- **发布时间:** 2026年7月16日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16439&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 72: 紧握象征物的复古宣传画风格手部
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-用于创作一幅复古宣传画风格木刻版画的提示，描绘一只紧握象征性物体的手。
-
-#### 📝 提示词
-
-```
-A bold vintage propaganda-style illustration featuring a strong human hand firmly gripping a [SUBJECT] held upright as a symbol of power, victory, passion, and achievement. Highly detailed woodcut engraving and linocut illustration with intricate
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16440_0.jpg" width="600" alt="紧握象征物的复古宣传画风格手部 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16440_1.jpg" width="600" alt="紧握象征物的复古宣传画风格手部 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16440_2.jpg" width="600" alt="紧握象征物的复古宣传画风格手部 - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16440_3.jpg" width="600" alt="紧握象征物的复古宣传画风格手部 - Image 4">
-</div>
-
-#### 📌 详情
-
-- **作者:** [simeon-sanai](https://x.com/Naiknelofar788)
-- **来源:** [Twitter Post](https://x.com/Naiknelofar788/status/2077568999731462451)
-- **发布时间:** 2026年7月16日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16440&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 73: 现代环境中的写实东亚女性
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一幅写实的中景画面，描绘一位年轻东亚女性，留着深色长发，身处明亮现代的环境中。
-
-#### 📝 提示词
-
-```
-A high-quality, realistic medium shot of a young East Asian woman with long, straight dark hair and bangs, standing in a bright, modern
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16441_0.jpg" width="600" alt="现代环境中的写实东亚女性 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Avelyrah](https://x.com/AvelyrahnAI)
-- **来源:** [Twitter Post](https://x.com/AvelyrahnAI/status/2077567286278586405)
-- **发布时间:** 2026年7月16日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16441&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 74: 微笑年轻男子的写实肖像
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-用于生成一幅写实肖像的提示，描绘一位身穿PUBG T恤、自信的19岁男子。
-
-#### 📝 提示词
-
-```
-Using uploaded face 100% realistic. A high-quality, photorealistic portrait of a confident 19 years young smiling directly at the camera. He is wearing a bright yellow short-sleeved t-shirt with "PUBG" printed in bold black
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16442_0.jpg" width="600" alt="微笑年轻男子的写实肖像 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Dilshad Hussain](https://x.com/DilshadAI1)
-- **来源:** [Twitter Post](https://x.com/DilshadAI1/status/2077565056599077010)
-- **发布时间:** 2026年7月16日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16442&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 75: 蓝宝石风暴 电影感短片
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-用于创作一部电影感短片的提示，采用反转水墨风格，以白墨绘制于黑色背景之上。
-
-#### 📝 提示词
-
-```
-Professional cinematic short — Sapphire Storm. Inverted sumi-e style, white ink on pure black
-```
-
-#### 📌 详情
-
-- **作者:** [Shami](https://x.com/ShamiWeb3)
-- **来源:** [Twitter Post](https://x.com/ShamiWeb3/status/2077560702450143459)
-- **发布时间:** 2026年7月16日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16443&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 76: 高级时装角色概念设计图
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-用于生成一张现代高级时装角色概念设计图的提示，采用精致的2D动漫风格，背景为白色。
-
-#### 📝 提示词
-
-```
-Create a premium, modern high-fashion CHARACTER CONCEPT ART SHEET in a 16:9 widescreen layout on a pure white background, following this exact structured composition and visual aesthetic:
-
-[STYLE]: highly polished 2D digital anime
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16444_0.jpg" width="600" alt="高级时装角色概念设计图 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [PixieVerse](https://x.com/itsPixieVerse)
-- **来源:** [Twitter Post](https://x.com/itsPixieVerse/status/2077526636162109842)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16444&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 77: 日落时分湖上空的雷暴
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-用于生成一幅戏剧性图像的提示，描绘日落时分湖上空的雷暴，伴有闪电和壮观的云层。
-
-#### 📝 提示词
-
-```
-thunderstorm over lake at sunset, lightning, dramatic clouds
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16445_0.jpg" width="600" alt="日落时分湖上空的雷暴 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Alexandre Koo](https://x.com/kooalexandre)
-- **来源:** [Twitter Post](https://x.com/kooalexandre/status/2077505398353895797)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16445&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 78: 日落时分日内瓦湖上空的雷暴
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-用于生成一幅戏剧性图像的提示，描绘日落时分日内瓦湖上空的雷暴，伴有闪电和壮观的云层。
-
-#### 📝 提示词
-
-```
-thunderstorm over Lake Geneva at sunset, lightning, dramatic clouds
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16446_0.jpg" width="600" alt="日落时分日内瓦湖上空的雷暴 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Alexandre Koo](https://x.com/kooalexandre)
-- **来源:** [Twitter Post](https://x.com/kooalexandre/status/2077502444326564035)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16446&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 79: 超高端茱莉蔻护肤品广告海报
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-用于创作一张超写实广告海报的提示，展示茱莉蔻产品，并带有金色花瓣光环。
-
-#### 📝 提示词
-
-```
-Create an ultra-premium advertising poster for Jurlique, centered on one hyper-real Jurlique skincare or botanical treatment product as the absolute hero, with a radiant halo of golden petals and luminous essential-oil essence unfolding behind it.
-```
-
-#### 📌 详情
-
-- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
-- **来源:** [Twitter Post](https://x.com/ou_zhen599/status/2077496257988419885)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16447&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 80: 街头纪实摄影模块化提示
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个用于生成非摆拍街头摄影的模块化提示，包含针对拍摄对象和环境的特定变量。
-
-#### 📝 提示词
-
-```
-input = [ stranger(s) / urban_context / unaware_action / capture_medium / juxtaposition ] run street_documentary_decisive_moment: subject_dna := unposed
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16448_0.jpg" width="600" alt="街头纪实摄影模块化提示 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16448_1.jpg" width="600" alt="街头纪实摄影模块化提示 - Image 2">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Gadgetify](https://x.com/Gdgtify)
-- **来源:** [Twitter Post](https://x.com/Gdgtify/status/2077487113637945777)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16448&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 81: 超高端百威海滩俱乐部广告
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-用于创作一张超写实、性感广告海报的提示，展示冰镇百威啤酒罐，置于奢华海滩俱乐部场景中。
-
-#### 📝 提示词
-
-```
-Create an ultra-premium advertising poster for Budweiser 330ml, combining hyper-real product photography with a sensual luxury beach-club moment. The image must center on multiple ice-cold Budweiser 330ml cans and a
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16449_0.jpg" width="600" alt="超高端百威海滩俱乐部广告 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
-- **来源:** [Twitter Post](https://x.com/ou_zhen599/status/2077471026842358001)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16449&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 82: iPhone写实风格AI图像关键词
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-用于生成iPhone风格写实图像的提示，包含毛孔、汗珠、镜头光晕等特定细节。
-
-#### 📝 提示词
-
-```
-iPhone realism keywords: pores, sweat, lens flare, awkward eye contact
-```
-
-#### 📌 详情
-
-- **作者:** [Issa](https://x.com/issatheblows)
-- **来源:** [Twitter Post](https://x.com/issatheblows/status/2077455999468708075)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16450&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 83: 基于参考图像的图像生成
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个提示，指示AI使用参考图像来生成具有特定面部特征、风格和相似度的图像。
-
-#### 📝 提示词
-
-```
-Use the uploaded reference image as the primary visual reference for the subject's facial features, hairstyle, expression, skin tone, clothing style, and overall likeness. Preserve the identity, pose inspiration, lighting mood, and cinematic
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16451_0.jpg" width="600" alt="基于参考图像的图像生成 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [AI leverage](https://x.com/aileveraage)
-- **来源:** [Twitter Post](https://x.com/aileveraage/status/2077444122357665926)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16451&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 84: 东亚女性肖像描述
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一份详细的JSON提示，描述一位年轻东亚女性的面部特征和发型。
-
-#### 📝 提示词
-
-```
-{
-  "subject": "A beautiful East Asian woman in her mid-20s with fair skin, sharp jawline, high cheekbones, and almond-shaped dark brown eyes with long lashes. She has shoulder-length straight black hair with subtle layers and curtain bangs,
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16452_0.jpg" width="600" alt="东亚女性肖像描述 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Aaliya](https://x.com/AIwithAliya)
-- **来源:** [Twitter Post](https://x.com/AIwithAliya/status/2077443971698368971)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16452&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 85: 奇幻画风鸣鸟肖像
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个提示，用于生成一幅精致、编辑风格的野生动物插图，描绘一只柔和的蓝色调鸣鸟。
-
-#### 📝 提示词
-
-```
-A whimsical, painterly wildlife portrait in a soft neutral-and-powder-blue color world, styled like a delicate editorial illustration with photorealistic feather detail and dreamy fine-art atmosphere. A small songbird stands at the edge of shallow
-```
-
-#### 📌 详情
-
-- **作者:** [Viki](https://x.com/churvikv)
-- **来源:** [Twitter Post](https://x.com/churvikv/status/2077439898814935407)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16453&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 86: 健力士啤酒杯海浪概念海报
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个广告海报概念，其中一只超写实的健力士啤酒杯变形为午夜的海浪。
-
-#### 📝 提示词
-
-```
-Create an ultra-premium advertising poster for Guinness, centered on a monumental hyper-real Guinness pint glass seamlessly transformed into a midnight ocean wave. The image must feel bold, cinematic, smooth, and unforgettable, with the dark stout body of
-```
-
-#### 📌 详情
-
-- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
-- **来源:** [Twitter Post](https://x.com/ou_zhen599/status/2077439201474404436)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16454&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 87: 复古赛车运动海报设计提示
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个用于生成复古风格赛车运动海报的提示，以低角度视角呈现一辆汽车，背景是极简主义的风景。
-
-#### 📝 提示词
-
-```
-Retro motorsport poster for [CAR], 4:5 vertical. Show a front-facing low-angle hero view of the [COLOR] [CAR], centered in the composition on [SCENERY]. Build the background with minimalist scenic depth and layered graphic design
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16455_0.jpg" width="600" alt="复古赛车运动海报设计提示 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16455_1.jpg" width="600" alt="复古赛车运动海报设计提示 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16455_2.jpg" width="600" alt="复古赛车运动海报设计提示 - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16455_3.jpg" width="600" alt="复古赛车运动海报设计提示 - Image 4">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Saul Goodman](https://x.com/Goodmanprotocol)
-- **来源:** [Twitter Post](https://x.com/Goodmanprotocol/status/2077436110607925535)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16455&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 88: 梦幻蓝调时刻女性肖像
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一张电影感模拟风格的照片，描绘一位在黄昏时分发丝随风飘扬的年轻女性。
-
-#### 📝 提示词
-
-```
-Ultra-cinematic dreamy analog portrait photography of a young woman standing outdoors at blue hour just after sunset, long dark brown hair softly tousled by a gentle breeze, loose strands naturally crossing her face, wearing an oversized faded
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16456_0.jpg" width="600" alt="梦幻蓝调时刻女性肖像 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16456_1.jpg" width="600" alt="梦幻蓝调时刻女性肖像 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16456_2.jpg" width="600" alt="梦幻蓝调时刻女性肖像 - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16456_3.jpg" width="600" alt="梦幻蓝调时刻女性肖像 - Image 4">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Taaruk](https://x.com/Taaruk_)
-- **来源:** [Twitter Post](https://x.com/Taaruk_/status/2077430885876732237)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16456&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 89: 超写实奢华时尚肖像
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个提示，用于生成一张超写实的时尚编辑肖像，描绘一位美丽的坐姿女性。
-
-#### 📝 提示词
-
-```
-Ultra-realistic luxury fashion editorial portrait of a strikingly beautiful woman in her late 20s with naturally balanced facial features, expressive almond-shaped eyes, defined cheekbones, full lips, and healthy radiant skin. She is seated
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16457_0.jpg" width="600" alt="超写实奢华时尚肖像 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16457_1.jpg" width="600" alt="超写实奢华时尚肖像 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16457_2.jpg" width="600" alt="超写实奢华时尚肖像 - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16457_3.jpg" width="600" alt="超写实奢华时尚肖像 - Image 4">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Johnn](https://x.com/john_my07)
-- **来源:** [Twitter Post](https://x.com/john_my07/status/2077427521684222276)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16457&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 90: 现代火车上的韩国女性肖像
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一张超写实、照片般逼真的肖像，描绘一位皮肤光滑、黑发、带着温柔微笑的年轻韩国女性，倚靠在火车墙壁上。
-
-#### 📝 提示词
-
-```
-A hyper-realistic photorealistic portrait of a beautiful young Korean woman with smooth skin, shoulder-length black hair with soft bangs, and a gentle smile. She is leaning casually against the interior wall of a modern train, looking
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16458_0.jpg" width="600" alt="现代火车上的韩国女性肖像 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16458_1.jpg" width="600" alt="现代火车上的韩国女性肖像 - Image 2">
-</div>
-
-#### 📌 详情
-
-- **作者:** [K](https://x.com/ChillaiKalan__)
-- **来源:** [Twitter Post](https://x.com/ChillaiKalan__/status/2077424077539783074)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16458&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 91: 淡粉色洗手间中的东亚女性
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一张照片般逼真的肖像，描绘一位美丽的东亚女性在时尚的淡粉色公共洗手间中摆姿势。
-
-#### 📝 提示词
-
-```
-Create a photorealistic live-action portrait in a 3:4 vertical aspect ratio. A very beautiful adult East Asian woman in her mid-20s poses inside a stylish pastel-pink public restroom, photographed from a slightly elevated
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16459_0.jpg" width="600" alt="淡粉色洗手间中的东亚女性 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [John](https://x.com/johnAGI168)
-- **来源:** [Twitter Post](https://x.com/johnAGI168/status/2077422689459855469)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16459&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 92: 女性超写实智能手机自拍
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个提示，用于生成一张年轻东亚女性飘扬头发的逼真智能手机自拍照。
-
-#### 📝 提示词
-
-```
-Ultra-realistic smartphone selfie, looks genuinely captured with a mobile phone, not a DSLR or AI render. A beautiful young East Asian woman with fair porcelain skin, long silky dark brown hair flowing naturally in a light breeze, soft wispy
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16460_0.jpg" width="600" alt="女性超写实智能手机自拍 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16460_1.jpg" width="600" alt="女性超写实智能手机自拍 - Image 2">
-</div>
-
-#### 📌 详情
-
-- **作者:** [𝗦𝗮𝗻𝗶𝗮](https://x.com/saniaspeaks_)
-- **来源:** [Twitter Post](https://x.com/saniaspeaks_/status/2077421786665480272)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16460&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 93: 足球队夺冠剪纸艺术
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一幅分层剪纸插图，描绘一支足球队在座无虚席的体育场庆祝胜利。
-
-#### 📝 提示词
-
-```
-A premium handcrafted layered paper-cut illustration of a football team celebrating a championship victory inside a packed stadium. The central football player wearing a vibrant royal blue jersey with the number 19 is lifted high on
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16461_0.jpg" width="600" alt="足球队夺冠剪纸艺术 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Al-Shamus](https://x.com/im_shahid7)
-- **来源:** [Twitter Post](https://x.com/im_shahid7/status/2077418399022645603)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16461&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 94: 身着绿色服装的女性电影感镜头
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个全身电影感镜头，描绘一位长黑发的东亚女性，身穿浅绿色露脐上衣和百褶裙。
-
-#### 📝 提示词
-
-```
-Full-body cinematic shot of a beautiful adult East Asian woman with long straight black hair, wearing a stylish light green crop top and a matching light green short pleated skirt. She appears small in comparison as she is in
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16462_0.jpg" width="600" alt="身着绿色服装的女性电影感镜头 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Arina Ai](https://x.com/Arina_hoqe)
-- **来源:** [Twitter Post](https://x.com/Arina_hoqe/status/2077415425735032865)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16462&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 95: 超高端健力士广告海报
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个用于创作高端广告海报的提示，以一座宏伟的神话风格酒馆图腾为背景，突出展示健力士酒瓶或酒杯。
-
-#### 📝 提示词
-
-```
-Create an ultra-premium advertising poster for Guinness, centered on one oversized Guinness bottle or pint glass as the absolute hero product, surrounded by a monumental mythic tavern totem built from flat-color printmaking, carved ornamental motifs, and
-```
-
-#### 📌 详情
-
-- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
-- **来源:** [Twitter Post](https://x.com/ou_zhen599/status/2077410754287083529)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16463&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 96: 印度尼西亚女性超写实特写肖像
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个提示，用于生成一张年轻印度尼西亚女性的超写实极致特写美颜肖像，她拥有白皙、暖色调的肌肤和光彩照人的肤色。
-
-#### 📝 提示词
-
-```
-Ultra-realistic extreme close-up beauty portrait of an exceptionally beautiful 20-year-old Indonesian woman, with fair warm-toned skin, smooth luminous complexion, realistic skin pores, subtle natural glow, and flawless healthy skin. She has long, deep
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16464_0.jpg" width="600" alt="印度尼西亚女性超写实特写肖像 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16464_1.jpg" width="600" alt="印度尼西亚女性超写实特写肖像 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16464_2.jpg" width="600" alt="印度尼西亚女性超写实特写肖像 - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16464_3.jpg" width="600" alt="印度尼西亚女性超写实特写肖像 - Image 4">
-</div>
-
-#### 📌 详情
-
-- **作者:** [By](https://x.com/rhodezio_ai)
-- **来源:** [Twitter Post](https://x.com/rhodezio_ai/status/2077400997518057611)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16464&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 97: 地中海年轻男性全身照
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个提示，用于生成一张正面、全身的照片，描绘一位具有地中海特征、模特般外表的年轻男性。
-
-#### 📝 提示词
-
-```
-A straight-on full-body photograph features a young adult man of Mediterranean descent, mid to late 20s, tan skin, model-like features
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16465_0.jpg" width="600" alt="地中海年轻男性全身照 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16465_1.jpg" width="600" alt="地中海年轻男性全身照 - Image 2">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Zar⭕on](https://x.com/Xaroon_x)
-- **来源:** [Twitter Post](https://x.com/Xaroon_x/status/2077396372097999198)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16465&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 98: 草垛上的女人与羔羊
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个图像提示：一位穿着针织连衣裙、面带微笑的女人，在栅栏旁抱着一只小羊羔。
-
-#### 📝 提示词
-
-```
-A woman with crescent-shaped eyes and a warm, sweet smile, crouching on a haystack beside a wooden pasture fence, holding a fluffy baby lamb in her arms. She wears a cream white chunky-knit fitted mini dress with a deep V-neck that extends to the upper
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16466_0.jpg" width="600" alt="草垛上的女人与羔羊 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [sada](https://x.com/sada_ai)
-- **来源:** [Twitter Post](https://x.com/sada_ai/status/2077386840563175833)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16466&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 99: 带参考面孔的时尚电影海报
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个提示：创作一张高端电影感时尚海报拼贴，主角是一位特定的南亚年轻男性，需确保其面部特征与参考照片高度一致。
-
-#### 📝 提示词
-
-```
-Using uploaded face 100% realistic. Create a high-end cinematic fashion poster collage featuring the same young South Asian man from the reference photo, keeping his face highly accurate, natural, and consistent
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16467_0.jpg" width="600" alt="带参考面孔的时尚电影海报 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Tajammal Hussain](https://x.com/TajammalHu68715)
-- **来源:** [Twitter Post](https://x.com/TajammalHu68715/status/2077386669876273294)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16467&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 100: 蚂蚁解剖结构与功能信息图
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个提示：生成一张优质教育信息图，以自然历史指南书的风格展示蚂蚁的解剖结构。
-
-#### 📝 提示词
-
-```
-{"type": "image_prompt", "title": "Ant Anatomy Regions & Function", "style": {"overall": "premium natural-history guidebook meets modern editorial infographic", "tone": "educational, refined, collectible, highly"}
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16468_0.jpg" width="600" alt="蚂蚁解剖结构与功能信息图 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16468_1.jpg" width="600" alt="蚂蚁解剖结构与功能信息图 - Image 2">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Sharon Riley](https://x.com/Just_sharon7)
-- **来源:** [Twitter Post](https://x.com/Just_sharon7/status/2077382495021220091)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16468&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 101: Q版女孩玩具包装真实感设计
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个提示：生成一款超写实的收藏级玩具包装，展示一个Q版风格的女孩小雕像。
-
-#### 📝 提示词
-
-```
-Ultra-realistic collectible toy packaging featuring an adorable chibi-style girl figurine with oversized sparkling blue eyes, long wavy light-brown hair with bangs, and a cheerful smile. She is wearing a soft pink knitted cardigan over
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16469_0.jpg" width="600" alt="Q版女孩玩具包装真实感设计 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
-- **来源:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2077377729830531577)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16469&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 102: 游吟音乐家的空灵奇幻肖像
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个提示：生成一幅空灵奇幻肖像，描绘一位拥有银白色头发和瓷白肌肤的中性气质年轻音乐家。
-
-#### 📝 提示词
-
-```
-A breathtaking ethereal fantasy portrait of an androgynous young wandering musician with voluminous tousled white-silver hair, delicate porcelain skin, soft youthful facial features
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16470_0.jpg" width="600" alt="游吟音乐家的空灵奇幻肖像 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [lovimg_com](https://x.com/lovimg_com)
-- **来源:** [Twitter Post](https://x.com/lovimg_com/status/2077376630310551802)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16470&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 103: 黄金时刻的东亚女性肖像
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个提示：生成一幅超写实的特写肖像，描绘一位东亚年轻女性在黄金时刻倚靠窗边的场景。
-
-#### 📝 提示词
-
-```
-Create an ultra-realistic close-up portrait of a beautiful young East Asian woman sitting indoors near a large floor-to-ceiling window during golden hour
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16471_0.jpg" width="600" alt="黄金时刻的东亚女性肖像 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [lovimg_com](https://x.com/lovimg_com)
-- **来源:** [Twitter Post](https://x.com/lovimg_com/status/2077376524907651384)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16471&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 104: 超写实智能手机对镜自拍
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个提示：生成一张东亚年轻女性的真实感智能手机自拍照片。
-
-#### 📝 提示词
-
-```
-Ultra-realistic smartphone mirror selfie, looks genuinely captured with a mobile phone, not a DSLR or AI render. A beautiful young East Asian woman with long silky jet-black hair
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16472_0.jpg" width="600" alt="超写实智能手机对镜自拍 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [lovimg_com](https://x.com/lovimg_com)
-- **来源:** [Twitter Post](https://x.com/lovimg_com/status/2077376364379099530)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16472&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 105: 超写实奢华海滨时尚肖像
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个提示：生成一张9:16比例的肖像，描绘一位东亚女性在热带海滩上的场景。
-
-#### 📝 提示词
-
-```
-Create an ultra-realistic 9:16 luxury seaside fashion portrait of an adult East Asian young woman standing on an elegant tropical
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16473_0.jpg" width="600" alt="超写实奢华海滨时尚肖像 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [lovimg_com](https://x.com/lovimg_com)
-- **来源:** [Twitter Post](https://x.com/lovimg_com/status/2077376272205042040)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16473&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 106: 克里斯蒂亚诺·罗纳尔多的奢华运动时尚大片
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个提示：生成一张超写实的奢华运动时尚大片，主角是克里斯蒂亚诺·罗纳尔多。
-
-#### 📝 提示词
-
-```
-Ultra-photorealistic luxury sports-fashion editorial featuring Cristiano Ronaldo, preserving his iconic facial features, athletic physique, sharp hairstyle, and confident
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16474_0.jpg" width="600" alt="克里斯蒂亚诺·罗纳尔多的奢华运动时尚大片 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [lovimg_com](https://x.com/lovimg_com)
-- **来源:** [Twitter Post](https://x.com/lovimg_com/status/2077376193305968730)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16474&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 107: 雨夜城市公交站水彩插画
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个提示：生成一幅超写实水彩插画，描绘雨夜中一位女性在城市公交站候车的场景。
-
-#### 📝 提示词
-
-```
-Ultra-realistic IMAX-level Netflix-style premium watercolor illustration, 9:16 vertical composition, a beautiful young woman standing alone at a modern city bus
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16475_0.jpg" width="600" alt="雨夜城市公交站水彩插画 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [lovimg_com](https://x.com/lovimg_com)
-- **来源:** [Twitter Post](https://x.com/lovimg_com/status/2077376109541507429)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16475&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 108: 克里斯蒂亚诺·罗纳尔多的电影感时尚大片
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个提示：生成一张超写实的电影感时尚大片，描绘克里斯蒂亚诺·罗纳尔多，并保留其可识别的面部特征和运动员体魄。
-
-#### 📝 提示词
-
-```
-Ultra-photorealistic cinematic fashion editorial featuring Cristiano Ronaldo, preserving his recognizable facial features, athletic muscular physique, sharp haircut
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16476_0.jpg" width="600" alt="克里斯蒂亚诺·罗纳尔多的电影感时尚大片 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [lovimg_com](https://x.com/lovimg_com)
-- **来源:** [Twitter Post](https://x.com/lovimg_com/status/2077376036279579053)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16476&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 109: 倚靠栏杆的东亚女性
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个提示：生成一张图像，描绘一位留着黑色短发波波头的年轻日本女性，倚靠在木楼梯金属栏杆上的场景。
-
-#### 📝 提示词
-
-```
-adult East Asian woman in her twenties, Japanese ethnicity, short black bob haircut with bangs, soft neutral expression, standing and leaning slightly against a black metal railing on wooden stairs.
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16477_0.jpg" width="600" alt="倚靠栏杆的东亚女性 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [lovimg_com](https://x.com/lovimg_com)
-- **来源:** [Twitter Post](https://x.com/lovimg_com/status/2077375670091653473)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16477&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 110: 带真实面孔的电影感时尚海报
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个提示：创作一张高端电影感时尚海报拼贴，主角是一位南亚年轻男性，要求面部高度准确且写实。
-
-#### 📝 提示词
-
-```
-Using uploaded face 100% realistic. Create a high-end cinematic fashion poster collage featuring the same young South Asian man from the reference photo, keeping his face highly accurate, natural, and consistent across all
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16478_0.jpg" width="600" alt="带真实面孔的电影感时尚海报 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Muhammad Jamil](https://x.com/JamilAI55)
-- **来源:** [Twitter Post](https://x.com/JamilAI55/status/2077372407204258206)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16478&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 111: 专业社交媒体个人资料展示
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个提示：基于社交媒体个人资料截图，生成一份专业的展示文稿。
-
-#### 📝 提示词
-
-```
-Create a professional presentation from this social media profile for Glenn Williams
-```
-
-#### 📌 详情
-
-- **作者:** [Glenn Williams](https://x.com/GlennHasABeard)
-- **来源:** [Twitter Post](https://x.com/GlennHasABeard/status/2077370556744106237)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16479&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 112: 《Vogue》时尚故事板网格
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个提示：创建一个3x3的故事板网格，包含一系列身份一致的高端时尚大片图像。
-
-#### 📝 提示词
-
-```
-Create a 3×3 storyboard grid (9 images total) in a Vogue high-fashion editorial style, using the provided image as the main subject. All images must preserve the same identity, facial
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16480_0.jpg" width="600" alt="《Vogue》时尚故事板网格 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16480_1.jpg" width="600" alt="《Vogue》时尚故事板网格 - Image 2">
-</div>
-
-#### 📌 详情
-
-- **作者:** [H A J R A](https://x.com/codewithhajra)
-- **来源:** [Twitter Post](https://x.com/codewithhajra/status/2077369061495722323)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16480&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 113: 克里斯蒂亚诺·罗纳尔多运动时尚大片
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一张以复古葡萄牙球衣造型呈现的克里斯蒂亚诺·罗纳尔多，照片级真实感的奢华运动时尚大片。
-
-#### 📝 提示词
-
-```
-Ultra-photorealistic luxury sports-fashion editorial featuring Cristiano Ronaldo, preserving his iconic facial features, athletic physique, sharp hairstyle, and confident presence. He wears a premium retro Portugal football jersey in deep burgundy
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16481_0.jpg" width="600" alt="克里斯蒂亚诺·罗纳尔多运动时尚大片 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16481_1.jpg" width="600" alt="克里斯蒂亚诺·罗纳尔多运动时尚大片 - Image 2">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Taaruk](https://x.com/Taaruk_)
-- **来源:** [Twitter Post](https://x.com/Taaruk_/status/2077362078328008992)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16481&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 114: 12格原始功夫故事板
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个用于创作黑白电影风格故事板的提示，描绘一场极致的功夫表演。
-
-#### 📝 提示词
-
-```
-Create a raw kung fu performance storyboard focused on extreme physical action. Use reference image for the character. 16:9 storyboard sheet, 12 cinematic panels. The actual storyboard drawings must be black and white only:
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16482_0.jpg" width="600" alt="12格原始功夫故事板 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Liam | AI Tools & News](https://x.com/ottleyai)
-- **来源:** [Twitter Post](https://x.com/ottleyai/status/2077361980118348215)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16482&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 115: 认识锦鲤教育信息图
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个用于创作教育海报的提示，海报以宁静水生环境中的写实3D锦鲤为特色。
-
-#### 📝 提示词
-
-```
-Educational infographic poster titled "MEET THE KOI FISH". A friendly ultra-realistic 3D koi fish with expressive eyes, shimmering colorful scales, and flowing fins swims at the center surrounded by floating lily pads, lotus flowers, and gentle water ripples.
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16483_0.jpg" width="600" alt="认识锦鲤教育信息图 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [AIrina (Virtual Media Net)](https://x.com/airina_xyz)
-- **来源:** [Twitter Post](https://x.com/airina_xyz/status/2077349218876850484)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16483&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 116: 商业故事板演示网格
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个用于生成专业故事板的提示，包含10个电影感画面，以2x5网格排列在白色背景板上。
-
-#### 📝 提示词
-
-```
-Create one professional commercial storyboard presentation showing 10 cinematic frames arranged in a clean 2×5 grid on a white presentation board. Thin black borders separate each frame. Each panel contains a bold scene number
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16484_0.jpg" width="600" alt="商业故事板演示网格 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Shore Lyn](https://x.com/Shorelyn_)
-- **来源:** [Twitter Post](https://x.com/Shorelyn_/status/2077345203049148886)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16484&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 117: 超高端喜力冰箱海报
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一张从冰箱内部戏剧性视角拍摄的喜力广告海报，中心是超写实的罐装或瓶装产品。
-
-#### 📝 提示词
-
-```
-Create an ultra-premium advertising poster for Heineken, designed from a dramatic inside-the-fridge point of view with strong wide-angle perspective and a hyper-real Heineken can or bottle placed as the absolute hero in the exact center foreground.
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16485_0.jpg" width="600" alt="超高端喜力冰箱海报 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
-- **来源:** [Twitter Post](https://x.com/ou_zhen599/status/2077343796300324915)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16485&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 118: 保留身份特征的超写实肖像
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个用于生成照片级真实感图像的提示，该图像需严格保持参考对象的面部特征和身份。
-
-#### 📝 提示词
-
-```
-Create an ultra-realistic using the reference image as the identity source. Preserve the exact facial features, bone structure, proportions, skin tone, and identity of the subject. Do not beautify, reshape, or alter the face in any way.
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16486_0.jpg" width="600" alt="保留身份特征的超写实肖像 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16486_1.jpg" width="600" alt="保留身份特征的超写实肖像 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16486_2.jpg" width="600" alt="保留身份特征的超写实肖像 - Image 3">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Sairah](https://x.com/Sairah_0)
-- **来源:** [Twitter Post](https://x.com/Sairah_0/status/2077340323991220543)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16486&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 119: 超高端面条广告海报
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一个用于创作超写实广告海报的提示，海报以超大碗面条和一位姿态迷人的女性动作为特色。
-
-#### 📝 提示词
-
-```
-Create an ultra-premium advertising poster for OLAO Big Bowl Pickled Cabbage Beef Noodles, combining a hyper-real oversized noodle bowl with a glamorous high-impact female action pose against a bold pure-color minimal background. The image must feel
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16487_0.jpg" width="600" alt="超高端面条广告海报 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
-- **来源:** [Twitter Post](https://x.com/ou_zhen599/status/2077339665045369330)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16487&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 120: 夏日草甸中的东亚女性肖像
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-一张照片级真实感的竖幅肖像，描绘一位年轻的东亚女性躺在夏日草甸中。
-
-#### 📝 提示词
-
-```
-Generate a 9:16 vertical photorealistic summer meadow portrait of a beautiful adult East Asian young woman lying naturally in the grass. She has a refined, attractive face, bright expressive eyes
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16488_0.jpg" width="600" alt="夏日草甸中的东亚女性肖像 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16488_1.jpg" width="600" alt="夏日草甸中的东亚女性肖像 - Image 2">
-</div>
-
-#### 📌 详情
-
-- **作者:** [lovimg_com](https://x.com/lovimg_com)
-- **来源:** [Twitter Post](https://x.com/lovimg_com/status/2077337438520041751)
-- **发布时间:** 2026年7月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=16488&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
 ## 📚 更多提示词
 
 <div align="center">
 
-### 🎯 2870 更多提示词未在此显示
+### 🎯 2933 更多提示词未在此显示
 
 由于 GitHub 内容长度限制，此 README 仅展示前 120 条常规提示词。
 
@@ -4809,6 +4825,6 @@ Generate a 9:16 vertical photorealistic summer meadow portrait of a beautiful ad
 **[📝 提交提示词](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ 给仓库点星](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 此 README 自动生成。最后更新： 2026-07-17T05:57:32.777Z</sub>
+<sub>🤖 此 README 自动生成。最后更新： 2026-07-18T05:16:58.403Z</sub>
 
 </div>

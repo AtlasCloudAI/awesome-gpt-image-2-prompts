@@ -5,7 +5,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-gpt-image-2-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](docs/CONTRIBUTING.md)
-[![Prompts](https://img.shields.io/badge/prompts-2900%2B-blue.svg)](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-3000%2B-blue.svg)](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
 
 > 🎨 OpenAI GPT Image 2 के लिए रचनात्मक प्रॉम्पट्स का संग्रह — with **real previews generated via Atlas Cloud**.
 
@@ -148,9 +148,9 @@ Raycast में उपयोग करते समय, आप त्वरि
 
 | मीट्रिक | गिनती |
 |--------|-------|
-| 📝 कुल प्रॉम्पट्स | **2996** |
+| 📝 कुल प्रॉम्पट्स | **3059** |
 | ⭐ विशेष | **6** |
-| 🔄 अंतिम अपडेट | **शुक्रवार, 17 जुलाई 2026 को 5:57:33 am UTC बजे** |
+| 🔄 अंतिम अपडेट | **शनिवार, 18 जुलाई 2026 को 5:16:58 am UTC बजे** |
 
 </div>
 
@@ -372,7 +372,2263 @@ A cinematic cyberpunk night raid on a rain-soaked rooftop balcony in a dense fut
 
 > 📝 प्रकाशन तिथि के अनुसार क्रमबद्ध (नवीनतम पहले)
 
-### No. 1: स्टाइलिश स्टीमपंक ऑटोमेटन चित्र
+### No. 1: PUBG टी-शर्ट पहने आत्मविश्वासी युवक का चित्र
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+चमकीले पीले PUBG टी-शर्ट पहने मुस्कुराते हुए 19 वर्षीय युवक का फोटोरियलिस्टिक चित्र।
+
+#### 📝 प्रॉम्पट
+
+```
+A high-quality, photorealistic portrait of a confident 19 years young smiling directly at the camera. He is wearing a bright yellow short-sleeved t-shirt with "PUBG" printed in bold black letters across the chest, and black
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16570_0.jpg" width="600" alt="PUBG टी-शर्ट पहने आत्मविश्वासी युवक का चित्र - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [FaKHaR ThInD](https://x.com/fakhar27695)
+- **स्रोत:** [Twitter Post](https://x.com/fakhar27695/status/2078312037940154796)
+- **प्रकाशित:** 18 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16570&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 2: एनीमेशन कैरेक्टर रेफरेंस शीट प्रॉम्प्ट
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+एक ओरिजिनल कैरेक्टर के लिए डायरेक्टर की बाइबल लेआउट में एक प्रोफेशनल कैरेक्टर रेफरेंस शीट बनाने का प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Create a professional animation-production character reference sheet (director's bible layout) for an original character named Ryuuga
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16571_0.jpg" width="600" alt="एनीमेशन कैरेक्टर रेफरेंस शीट प्रॉम्प्ट - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16571_1.jpg" width="600" alt="एनीमेशन कैरेक्टर रेफरेंस शीट प्रॉम्प्ट - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16571_2.jpg" width="600" alt="एनीमेशन कैरेक्टर रेफरेंस शीट प्रॉम्प्ट - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16571_3.jpg" width="600" alt="एनीमेशन कैरेक्टर रेफरेंस शीट प्रॉम्प्ट - Image 4">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [ARPRTMA](https://x.com/aripratama293)
+- **स्रोत:** [Twitter Post](https://x.com/aripratama293/status/2078306216133181896)
+- **प्रकाशित:** 18 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16571&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 3: विशाल चमकदार सरप्राइज एग का प्रोडक्ट फोटोग्राफी
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+आधुनिक लकड़ी की मेज पर रखे विशाल चमकदार सफेद-लाल सरप्राइज एग का अल्ट्रा-रियलिस्टिक प्रोडक्ट फोटो, सॉफ्ट बोकेह बैकग्राउंड के साथ।
+
+#### 📝 प्रॉम्पट
+
+```
+an ultra-realistic, premium-quality product photography scene on a modern wooden desk with a warm, softly blurred office background (bokeh effect). Feature a giant glossy white-and-red surprise egg standing beside a highly detailed
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16572_0.jpg" width="600" alt="विशाल चमकदार सरप्राइज एग का प्रोडक्ट फोटोग्राफी - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
+- **स्रोत:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2078303316497559723)
+- **प्रकाशित:** 18 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16572&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 4: गोल्डन आवर में चट्टानी समुद्र तट पर महिला
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+सूर्यास्त के समय एक शांत समुद्र तट पर खुद को गले लगाए हुए एक युवा महिला का सिनेमैटिक, फोटोरियलिस्टिक चित्र।
+
+#### 📝 प्रॉम्पट
+
+```
+A cinematic, ultra-photorealistic portrait of a beautiful young woman standing on a quiet rocky beach during golden hour, facing slightly sideways with her eyes gently closed, embracing herself with crossed arms as if enjoying the cool ocean
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16573_0.jpg" width="600" alt="गोल्डन आवर में चट्टानी समुद्र तट पर महिला - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16573_1.jpg" width="600" alt="गोल्डन आवर में चट्टानी समुद्र तट पर महिला - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16573_2.jpg" width="600" alt="गोल्डन आवर में चट्टानी समुद्र तट पर महिला - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16573_3.jpg" width="600" alt="गोल्डन आवर में चट्टानी समुद्र तट पर महिला - Image 4">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Sairah](https://x.com/Sairah_0)
+- **स्रोत:** [Twitter Post](https://x.com/Sairah_0/status/2078301855168479240)
+- **प्रकाशित:** 18 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16573&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 5: सिनेमैटिक लक्जरी फैशन कम्पोजिशन
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+क्रिस्टल हैंडबैग, हील्स, ब्यूटी एसेंशियल्स और ज्वैलरी सहित लक्जरी फैशन आइटम्स की एक सिनेमैटिक छवि का प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+A cinematic luxury fashion composition featuring a designer crystal handbag, matching heels, premium beauty essentials, elegant jewelry, and a single graceful hand creating the perfect
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16574_0.jpg" width="600" alt="सिनेमैटिक लक्जरी फैशन कम्पोजिशन - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16574_1.jpg" width="600" alt="सिनेमैटिक लक्जरी फैशन कम्पोजिशन - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Zarlish](https://x.com/Zarlish_Shahid)
+- **स्रोत:** [Twitter Post](https://x.com/Zarlish_Shahid/status/2078293272284266802)
+- **प्रकाशित:** 18 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16574&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 6: पिक्सर चिबी गुड मॉर्निंग सीन
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+सफेद बैकग्राउंड पर पेस्टल अक्षरों से GOOD MORNING लिखा हुआ एक 3D पिक्सर-स्टाइल चिबी सीन।
+
+#### 📝 प्रॉम्पट
+
+```
+A heartwarming 3D Pixar/Disney-inspired chibi scene on a clean white studio background featuring giant pastel 3D letters spelling "GOOD MORNING." Main Ingrid, with long wavy black hair, warm smile, brown sleeveless top, black athletic shorts
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16575_0.jpg" width="600" alt="पिक्सर चिबी गुड मॉर्निंग सीन - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Aiza](https://x.com/AizaAi12)
+- **स्रोत:** [Twitter Post](https://x.com/AizaAi12/status/2078286088179728652)
+- **प्रकाशित:** 18 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16575&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 7: गोधूलि में समुद्र तट पर मिनी पिग के साथ महिला
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+सूर्यास्त के समय समुद्र तट पर गुलाबी-सफेद मिनी पिग को पकड़े हुए एक महिला की छवि का वर्णनात्मक प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+A woman, with the salty sea breeze of a summer dusk, sits sideways on the edge of a white lounge chair on the beach, barefoot on the soft sand, cradling a pink-and-white mini pig in her arms. The piglet lies on its back with its round belly up, its four tiny
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16576_0.jpg" width="600" alt="गोधूलि में समुद्र तट पर मिनी पिग के साथ महिला - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [sada](https://x.com/sada_ai)
+- **स्रोत:** [Twitter Post](https://x.com/sada_ai/status/2078233763268714900)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16576&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 8: अल्ट्रा-प्रीमियम सिनेमैटिक स्प्लिट-ड्यूलिटी पोस्टर
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+एक ऊर्ध्वाधर चमकदार डिवाइडर पर केंद्रित सख्त स्प्लिट-ड्यूलिटी कम्पोजिशन के साथ एक सिनेमैटिक कैरेक्टर पोस्टर बनाने का प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Create an ultra-premium cinematic character poster built on a strict split-duality composition. The entire image is organized around one powerful vertical glowing divider running from the
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16577_0.jpg" width="600" alt="अल्ट्रा-प्रीमियम सिनेमैटिक स्प्लिट-ड्यूलिटी पोस्टर - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Loriel.AI](https://x.com/ou_zhen599)
+- **स्रोत:** [Twitter Post](https://x.com/ou_zhen599/status/2078198438043492678)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16577&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 9: अल्ट्रा-प्रीमियम मिथिक इंक फैंटेसी आर्टवर्क
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+एश फैंग सूत्र शैली में एक विशिष्ट कम्पोजिशन को संरक्षित करते हुए एक मिथिक इंक-फैंटेसी आर्टवर्क बनाने का प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Create an ultra-premium mythic ink-fantasy artwork in the “Ash Fang Sutra” direction, fully preserving the exact logic of the composition
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16578_0.jpg" width="600" alt="अल्ट्रा-प्रीमियम मिथिक इंक फैंटेसी आर्टवर्क - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Loriel.AI](https://x.com/ou_zhen599)
+- **स्रोत:** [Twitter Post](https://x.com/ou_zhen599/status/2078193131745665151)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16578&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 10: अल्ट्रा प्रीमियम डार्क फैंटेसी पोर्ट्रेट
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+एक स्मारकीय सिल्हूट को संरक्षित करते हुए एम्बर वील होलो शैली में एक डार्क फैंटेसी पोर्ट्रेट बनाने का प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Create an ultra-premium dark fantasy portrait in the “Ember Veil Hollow” direction, fully preserving the exact core silhouette logic of the image: one monumental
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16579_0.jpg" width="600" alt="अल्ट्रा प्रीमियम डार्क फैंटेसी पोर्ट्रेट - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16579_1.jpg" width="600" alt="अल्ट्रा प्रीमियम डार्क फैंटेसी पोर्ट्रेट - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Loriel.AI](https://x.com/ou_zhen599)
+- **स्रोत:** [Twitter Post](https://x.com/ou_zhen599/status/2078186136430854245)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16579&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 11: लुलुलेमॉन स्पोर्ट्स ब्रा कैंपेन पोस्टर
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+भारी टेक्स्चर और तेज डिटेल के साथ एक प्रीमियम स्पोर्ट्स ब्रा कैंपेन पोस्टर बनाने का प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Create the sixth poster in the same premium Lululemon sports bra campaign series, developed as the “Impact Type Riot” edition, with heavy printed-grain texture and extremely sharp subject detail. The image must use a strict 2x2
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16580_0.jpg" width="600" alt="लुलुलेमॉन स्पोर्ट्स ब्रा कैंपेन पोस्टर - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Loriel.AI](https://x.com/ou_zhen599)
+- **स्रोत:** [Twitter Post](https://x.com/ou_zhen599/status/2078164130603888733)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16580&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 12: गेहूं के खेत में सिनेमैटिक समर पोर्ट्रेट
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+साफ नीले आकाश के नीचे एक विशाल, हवादार गेहूं के खेत के भीतर सफेद टी-शर्ट पहने एक युवा महिला का सिनेमैटिक एनवायरनमेंटल पोर्ट्रेट बनाने का प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Cinematic summer environmental portrait, vertical composition. Clear blue sky with luminous layered white clouds over an endless green wheat field swaying in a warm breeze. A young woman, ~20, fresh and unguarded, wears a white tee and a simple
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16581_0.jpg" width="600" alt="गेहूं के खेत में सिनेमैटिक समर पोर्ट्रेट - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16581_1.jpg" width="600" alt="गेहूं के खेत में सिनेमैटिक समर पोर्ट्रेट - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16581_2.jpg" width="600" alt="गेहूं के खेत में सिनेमैटिक समर पोर्ट्रेट - Image 3">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [simeon-sanai](https://x.com/Naiknelofar788)
+- **स्रोत:** [Twitter Post](https://x.com/Naiknelofar788/status/2078163965906145642)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16581&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 13: लुलुलेमॉन स्पोर्ट्स ब्रा कैंपेन पोस्टर
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+एक प्रीमियम लुलुलेमॉन स्पोर्ट्स ब्रा कैंपेन सीरीज़ में पांचवां पोस्टर बनाने का प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Create the fifth poster in the same premium Lululemon sports bra campaign series, developed as
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16582_0.jpg" width="600" alt="लुलुलेमॉन स्पोर्ट्स ब्रा कैंपेन पोस्टर - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Loriel.AI](https://x.com/ou_zhen599)
+- **स्रोत:** [Twitter Post](https://x.com/ou_zhen599/status/2078160122925453782)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16582&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 14: लक्जरी फैशन मैगज़ीन एडिटोरियल लेआउट
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+एक एलिगेंट एडिटोरियल लेआउट के साथ एक संगमरमर की मेज पर खुली हुई लक्जरी फैशन मैगज़ीन की छवि जनरेट करने का प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+An open luxury fashion magazine rests on a premium marble table, featuring an elegant editorial layout rather than an ordinary photo. The left page showcases a stunning full-page hero portrait
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16583_0.jpg" width="600" alt="लक्जरी फैशन मैगज़ीन एडिटोरियल लेआउट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [H A J R A](https://x.com/codewithhajra)
+- **स्रोत:** [Twitter Post](https://x.com/codewithhajra/status/2078155247445279222)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16583&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 15: लुलुलेमॉन स्पोर्ट्स ब्रा कैंपेन पोस्टर
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+एक प्रीमियम लुलुलेमॉन स्पोर्ट्स ब्रा कैंपेन सीरीज़ में चौथा पोस्टर बनाने का प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Create the fourth poster in the same premium Lululemon sports bra campaign series, developed as the “After Motion Social Frame” version and strengthened with a much more
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16584_0.jpg" width="600" alt="लुलुलेमॉन स्पोर्ट्स ब्रा कैंपेन पोस्टर - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Loriel.AI](https://x.com/ou_zhen599)
+- **स्रोत:** [Twitter Post](https://x.com/ou_zhen599/status/2078152425345839307)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16584&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 16: प्राचीन चीनी सिनेमाई चित्र
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+एक प्राचीन चीनी आंतरिक स्थान में एक सुंदर पूर्वी एशियाई महिला का फोटोरियलिस्टिक सिनेमाई चित्र।
+
+#### 📝 प्रॉम्पट
+
+```
+Create a photorealistic 9:16 cinematic portrait of an exceptionally beautiful adult East Asian woman in an ancient Chinese interior, captured like an intimate frame from a high-budget historical fantasy film.
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16585_0.jpg" width="600" alt="प्राचीन चीनी सिनेमाई चित्र - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [John](https://x.com/johnAGI168)
+- **स्रोत:** [Twitter Post](https://x.com/johnAGI168/status/2078151491312025680)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16585&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 17: सुनहरे घंटे में बादलों के ऊपर तैरता पुस्तकालय
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+सुनहरे घंटे के दौरान अंतहीन सफेद बादलों के ऊपर तैरते एक भव्य बहु-स्तरीय पुस्तकालय की अल्ट्रा-रियलिस्टिक छवि, सिनेमाई प्रकाश व्यवस्था के साथ।
+
+#### 📝 प्रॉम्पट
+
+```
+ultra-realistic floating library suspended above endless white clouds during golden hour, with breathtaking cinematic lighting. A magnificent multi-level library built on floating
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16586_0.jpg" width="600" alt="सुनहरे घंटे में बादलों के ऊपर तैरता पुस्तकालय - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16586_1.jpg" width="600" alt="सुनहरे घंटे में बादलों के ऊपर तैरता पुस्तकालय - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Julia Clark](https://x.com/JuliaClarky)
+- **स्रोत:** [Twitter Post](https://x.com/JuliaClarky/status/2078149885413801993)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16586&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 18: एक युवा महिला का सिनेमाई स्टोरीबोर्ड कोलाज
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+एक सुसंगत युवा पूर्वी एशियाई महिला को दर्शाते नौ फ्रेम वाले 16:9 स्टोरीबोर्ड कोलाज बनाने के लिए एक प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Create a 16:9 cinematic storyboard collage with 9 frames, no text, no numbers, no captions, featuring the same young East Asian woman consistently in every frame. Maintain
+```
+
+#### 📌 विवरण
+
+- **लेखक:** [Smiling Khan](https://x.com/AIwithkhan)
+- **स्रोत:** [Twitter Post](https://x.com/AIwithkhan/status/2078149654001467732)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16587&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 19: सूर्यास्त पर उष्णकटिबंधीय लक्ज़री रिसॉर्ट
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+नाटकीय सूर्यास्त आकाश और फ़िरोज़ा पानी के साथ एक लक्ज़री रिसॉर्ट की फोटोरियलिस्टिक छवि।
+
+#### 📝 प्रॉम्पट
+
+```
+Photorealistic tropical luxury resort at sunset: dramatic orange-amber sky, deep silhouettes, vivid turquoise water. Infinity
+```
+
+#### 📌 विवरण
+
+- **लेखक:** [Viki](https://x.com/churvikv)
+- **स्रोत:** [Twitter Post](https://x.com/churvikv/status/2078149007793107146)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16588&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 20: बरसाती रात में एक विनटेज डाइनर में सिनेमाई चित्र
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+बरसाती रात में एक विनटेज डाइनर में एक महिला के अल्ट्रा-रियलिस्टिक चित्र के लिए एक विस्तृत प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Ultra-realistic cinematic portrait of a young woman sitting alone in the corner booth of a vintage diner on a rainy night, leaning against a rain-covered window as blurred city lights glow outside. Wet streets reflect red brake lights, white
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16589_0.jpg" width="600" alt="बरसाती रात में एक विनटेज डाइनर में सिनेमाई चित्र - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16589_1.jpg" width="600" alt="बरसाती रात में एक विनटेज डाइनर में सिनेमाई चित्र - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16589_2.jpg" width="600" alt="बरसाती रात में एक विनटेज डाइनर में सिनेमाई चित्र - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16589_3.jpg" width="600" alt="बरसाती रात में एक विनटेज डाइनर में सिनेमाई चित्र - Image 4">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Taaruk](https://x.com/Taaruk_)
+- **स्रोत:** [Twitter Post](https://x.com/Taaruk_/status/2078146654763700451)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16589&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 21: फ़ारसी कालीन पर स्टूडियो फ़ैशन चित्र
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+एक बनावटी पृष्ठभूमि के खिलाफ फ़ारसी कालीन पर बैठी मुस्कुराती युवा महिला का स्टूडियो फ़ैशन चित्र बनाने के लिए एक प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Elegant studio fashion portrait of a young woman with a warm, genuine smile, seated comfortably on a richly patterned Persian rug in deep blue and ivory tones against a textured wine-red backdrop. She wears a fitted olive-brown short-sleeve knit
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16590_0.jpg" width="600" alt="फ़ारसी कालीन पर स्टूडियो फ़ैशन चित्र - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16590_1.jpg" width="600" alt="फ़ारसी कालीन पर स्टूडियो फ़ैशन चित्र - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Johnn](https://x.com/john_my07)
+- **स्रोत:** [Twitter Post](https://x.com/john_my07/status/2078141054076027237)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16590&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 22: रोनाल्डो का पेपर-कट एडिटोरियल पोस्टर
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+रोनाल्डो को एक हस्तनिर्मित फुटबॉल स्टेडियम के सामने दर्शाते प्रीमियम लेयर्ड पेपर-कट पोस्टर को जनरेट करने के लिए एक प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Create a premium layered paper-cut editorial poster introduction [Ronaldo]. The same paper-cut character stands confidently in front of a handcrafted football stadium backdrop. Large paper typography displaying "[ronaldo]" appears
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16591_0.jpg" width="600" alt="रोनाल्डो का पेपर-कट एडिटोरियल पोस्टर - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Al-Shamus](https://x.com/im_shahid7)
+- **स्रोत:** [Twitter Post](https://x.com/im_shahid7/status/2078139175422001285)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16591&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 23: अल्ट्रा-रियलिस्टिक सिनेमाई लाइफ़स्टाइल वीडियो
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+विशिष्ट बाल और विशेषताओं वाली एक सुसंगत युवा पूर्वी एशियाई महिला को दर्शाते वीडियो के लिए एक प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Create an ultra-realistic cinematic lifestyle video featuring the same young East Asian woman throughout the entire sequence. Maintain identical facial features, long soft ash-brown wavy hair
+```
+
+#### 📌 विवरण
+
+- **लेखक:** [Synthia](https://x.com/AIwithSynthia)
+- **स्रोत:** [Twitter Post](https://x.com/AIwithSynthia/status/2078135097690308793)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16592&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 24: धूप के चश्मे वाली महिला का सिनेमाई चित्र
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+प्राकृतिक मेकअप, भूरे बाल और सिर पर धूप का चश्मा पहने एक युवा महिला का सिनेमाई चित्र।
+
+#### 📝 प्रॉम्पट
+
+```
+A high-quality, cinematic portrait of a beautiful young woman with soft, natural makeup and shoulder-length brown hair with bangs, wearing stylish sunglasses on top of her head.
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16593_0.jpg" width="600" alt="धूप के चश्मे वाली महिला का सिनेमाई चित्र - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Avelyrah](https://x.com/AvelyrahnAI)
+- **स्रोत:** [Twitter Post](https://x.com/AvelyrahnAI/status/2078123789670604906)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16593&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 25: बादाम क्रोइसैन कॉस्मिक बेकरी पोस्टर
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+एक बादाम क्रोइसैन के लिए एक स्वप्निल, गुलाबी कॉस्मिक बेकरी विज्ञापन पोस्टर बनाने के लिए एक प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Create an ultra-premium single-image advertising poster for Almond Croissant, designed as a dreamy pink cosmic bakery
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16594_0.jpg" width="600" alt="बादाम क्रोइसैन कॉस्मिक बेकरी पोस्टर - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Loriel.AI](https://x.com/ou_zhen599)
+- **स्रोत:** [Twitter Post](https://x.com/ou_zhen599/status/2078123698536784376)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16594&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 26: हरे ड्रेस में कोरियाई महिला का फोटोरियलिस्टिक फोटो
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+हल्के हरे मिनी-ड्रेस में मुस्कुराती हुई, लाल-भूरे बालों वाली एक युवा कोरियाई महिला की फोटोरियलिस्टिक छवि।
+
+#### 📝 प्रॉम्पट
+
+```
+A photorealistic photo of a stunning young Korean adult East Asian woman in her twenties, with long reddish-brown hair, gentle smile, wearing a fitted light pale green short-sleeved mini-dress, sitting with
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16595_0.jpg" width="600" alt="हरे ड्रेस में कोरियाई महिला का फोटोरियलिस्टिक फोटो - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16595_1.jpg" width="600" alt="हरे ड्रेस में कोरियाई महिला का फोटोरियलिस्टिक फोटो - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [David](https://x.com/tealdog2)
+- **स्रोत:** [Twitter Post](https://x.com/tealdog2/status/2078117876318277798)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16595&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 27: कस्टम चेहरे के साथ सागरदा फ़ैमिलिया चित्र
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+सागरदा फ़ैमिलिया और एक कस्टम चेहरे को दर्शाते, एक विशिष्ट कंपोज़िशन और पोज़ वाली छवि जनरेट करने के लिए एक प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Recreate the exact composition and pose of the reference image with the Sagrada Famíla centered in the background. Replace the subject with my exact face, hairstyle, beard, and facial features from the reference
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16596_0.jpg" width="600" alt="कस्टम चेहरे के साथ सागरदा फ़ैमिलिया चित्र - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16596_1.jpg" width="600" alt="कस्टम चेहरे के साथ सागरदा फ़ैमिलिया चित्र - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Zar⭕on](https://x.com/Xaroon_x)
+- **स्रोत:** [Twitter Post](https://x.com/Xaroon_x/status/2078105805627482588)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16596&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 28: सफ़ेद पोशाक में अल्ट्रा-रियलिस्टिक बच्चे का चित्र
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+सफ़ेद पोशाक में एक स्टाइलिश बच्चे का प्रीमियम स्टूडियो चित्र, आधुनिक लक्ज़री फोटोशूट में कई रचनात्मक पोज़ में कैप्चर किया गया।
+
+#### 📝 प्रॉम्पट
+
+```
+premium ultra-realistic studio portrait featuring a stylish young child in an elegant all-white outfit, captured in a modern luxury photoshoot. The composition combines multiple creative poses in one frame: one large cinematic
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16597_0.jpg" width="600" alt="सफ़ेद पोशाक में अल्ट्रा-रियलिस्टिक बच्चे का चित्र - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16597_1.jpg" width="600" alt="सफ़ेद पोशाक में अल्ट्रा-रियलिस्टिक बच्चे का चित्र - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
+- **स्रोत:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2078103448176955759)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16597&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 29: चंद्रमा की रोशनी में शिकारी देवता धनुर्धर का पीछे से दृश्य
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+एक पवित्र चट्टान पर पीछे से देखे जा रहे एक पुरुष धनुर्धर के लिए एक डार्क फ़ैंटेसी आर्ट प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Create an ultra-detailed dark fantasy fine-art image of a single male archer seen from the back, standing on a rugged sacred rock in the lower center of the frame
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16598_0.jpg" width="600" alt="चंद्रमा की रोशनी में शिकारी देवता धनुर्धर का पीछे से दृश्य - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16598_1.jpg" width="600" alt="चंद्रमा की रोशनी में शिकारी देवता धनुर्धर का पीछे से दृश्य - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Loriel.AI](https://x.com/ou_zhen599)
+- **स्रोत:** [Twitter Post](https://x.com/ou_zhen599/status/2078101470759846147)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16598&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 30: महाकाव्य प्रवेश सिनेमाई वीडियो प्रॉम्प्ट
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+कई कैमरा कोणों के साथ एक विषय के महाकाव्य प्रवेश को दर्शाते एक फोटोरियलिस्टिक, उच्च-ऊर्जा वीडियो के लिए एक प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Cinematic photorealistic viral "epic entrance" video, 15 seconds, single continuous story beat with 4 distinct camera angles, high-energy surreal-but-grounded style, shot for 9:16 vertical. Reference: SUBJECT (@img1), matching his
+```
+
+#### 📌 विवरण
+
+- **लेखक:** [Shara I Ai Video Creator](https://x.com/itsshara_ai)
+- **स्रोत:** [Twitter Post](https://x.com/itsshara_ai/status/2078098252071862756)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16599&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 31: मिनिमलिस्ट अर्बन कॉफ़ी लाइफ़स्टाइल फ़ैशन कोलाज
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+फ़ोटोग्राफ़ी और चित्रण को मिलाकर एक मिश्रित-मीडिया फ़ैशन कोलाज बनाने के लिए एक प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Design a mixed-media editorial fashion collage with the theme Minimalist Urban Coffee Lifestyle, blending ultra-realistic photography with hand-drawn digital illustrations, minimal artistic doodles, modern scrapbook elements, and touches of clean
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16600_0.jpg" width="600" alt="मिनिमलिस्ट अर्बन कॉफ़ी लाइफ़स्टाइल फ़ैशन कोलाज - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Laraib Fatima‎](https://x.com/AiwithLariab)
+- **स्रोत:** [Twitter Post](https://x.com/AiwithLariab/status/2078091096060727568)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16600&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 32: पोर्सिलेन पैटर्न वाला सरियल फ़ाइन आर्ट पोर्ट्रेट
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+पोर्सिलेन पैटर्न वाले शरीर और वनस्पति वृद्धि के साथ एक महिला का सरियल पोर्ट्रेट बनाने के लिए एक प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Create an ultra-refined surreal fine-art portrait of an extraordinarily beautiful woman, replacing the animal subject while preserving the same visual logic of porcelain-patterned body and botanical growth. The composition must center on one monumental
+```
+
+#### 📌 विवरण
+
+- **लेखक:** [Loriel.AI](https://x.com/ou_zhen599)
+- **स्रोत:** [Twitter Post](https://x.com/ou_zhen599/status/2078082707742150812)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16601&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 33: फ़ीफ़ा टीम ब्रांड किट बेंटो ग्रिड स्टिकर
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+एक राष्ट्रीय टीम के लिए एक वर्टिकल प्रीमियम ब्रांड किट स्टिकर, जिसमें एप्पल से प्रेरित बेंटो ग्रिड कम्पोज़िशन है।
+
+#### 📝 प्रॉम्पट
+
+```
+Vertical 9:16 premium brand kit sticker for [TEAM NAME] national team, FIFA World Cup 2026. Apple-inspired Bento grid composition with strong bilateral
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16602_0.jpg" width="600" alt="फ़ीफ़ा टीम ब्रांड किट बेंटो ग्रिड स्टिकर - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16602_1.jpg" width="600" alt="फ़ीफ़ा टीम ब्रांड किट बेंटो ग्रिड स्टिकर - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Shams](https://x.com/ShamsAmin56)
+- **स्रोत:** [Twitter Post](https://x.com/ShamsAmin56/status/2078076727650349538)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16602&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 34: गंभीर महिला का क्लोज़-अप पोर्ट्रेट
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+गंभीर अभिव्यक्ति, स्लीक बन और लेदर ग्लव वाली एक महिला के स्टाइलाइज़्ड क्लोज़-अप पोर्ट्रेट के लिए एक प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+A scene featuring the woman Face: serious focused expression, lips slightly open. Hair: pulled back into sleek tight bun. Pose: close-up portrait, hand with leather glove near lips, stylized gesture. Outfit: fitted shirt with chunky silver
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16603_0.jpg" width="600" alt="गंभीर महिला का क्लोज़-अप पोर्ट्रेट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [dreamy digital arts](https://x.com/dreamydigiarts)
+- **स्रोत:** [Twitter Post](https://x.com/dreamydigiarts/status/2078072226323345480)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16603&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 35: इंद्रधनुषी प्रकाश वाला क्रिस्टल ग्लास स्ट्रॉबेरी
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+फ़ेसिटेड क्रिस्टल ग्लास से बने एक स्ट्रॉबेरी की छवि जनरेट करने के लिए एक प्रॉम्प्ट, जो इंद्रधनुषी प्रकाश को अपवर्तित करता है।
+
+#### 📝 प्रॉम्पट
+
+```
+A breathtaking crystal strawberry sculpted entirely from flawless transparent crystal glass, with intricate faceted surfaces that refract rainbow light like a precious gemstone. Tiny crystal seeds sparkle
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16604_0.jpg" width="600" alt="इंद्रधनुषी प्रकाश वाला क्रिस्टल ग्लास स्ट्रॉबेरी - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [lovimg_com](https://x.com/lovimg_com)
+- **स्रोत:** [Twitter Post](https://x.com/lovimg_com/status/2078064149167501407)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16604&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 36: वर्टिकल एडिटोरियल कोलाज पोस्टर टेम्प्लेट
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+कस्टमाइज़ेबल थीम, शीर्षक, उपशीर्षक, विषय और सेटिंग के साथ 9:16 वर्टिकल एडिटोरियल कोलाज पोस्टर बनाने के लिए एक टेम्प्लेट।
+
+#### 📝 प्रॉम्पट
+
+```
+Create a 9:16 vertical editorial collage poster.
+
+Theme: [THEME]
+Series title: [TITLE]
+Subtitle: [SUBTITLE]
+Main subject: [PERSON / PRODUCT / SCENE]
+Setting: [CITY STREET / COAST / FLOWER SHOP / CAFÉ /
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16605_0.jpg" width="600" alt="वर्टिकल एडिटोरियल कोलाज पोस्टर टेम्प्लेट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [lovimg_com](https://x.com/lovimg_com)
+- **स्रोत:** [Twitter Post](https://x.com/lovimg_com/status/2078063999313436879)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16605&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 37: आगे चलती हुई महिला की मिश्रित मीडिया चित्रण
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+आत्मविश्वास से चलती हुई एक महिला का समकालीन मिश्रित-मीडिया एडिटोरियल चित्रण, जो स्वतंत्रता और परिवर्तन का प्रतीक है।
+
+#### 📝 प्रॉम्पट
+
+```
+A premium contemporary mixed-media editorial illustration of a woman as the attached image, walking confidently forward, symbolizing freedom, transformation, and inner awakening.
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16606_0.jpg" width="600" alt="आगे चलती हुई महिला की मिश्रित मीडिया चित्रण - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [lovimg_com](https://x.com/lovimg_com)
+- **स्रोत:** [Twitter Post](https://x.com/lovimg_com/status/2078063928672715091)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16606&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 38: लक्ज़री फ़ैशन एडिटोरियल टेनिस कॉन्टैक्ट शीट
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+ग्रिड में व्यवस्थित प्रीमियम टेनिस आउटफ़िट्स में एक कोरियाई महिला की कॉन्टैक्ट शीट जनरेट करने के लिए एक प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+A luxury fashion editorial contact sheet featuring SIX different full-body photos of the SAME beautiful young Korean woman in modern premium tennis outfits. Arrange in a clean 2×3 grid collage, each panel
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16607_0.jpg" width="600" alt="लक्ज़री फ़ैशन एडिटोरियल टेनिस कॉन्टैक्ट शीट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [lovimg_com](https://x.com/lovimg_com)
+- **स्रोत:** [Twitter Post](https://x.com/lovimg_com/status/2078063689811493064)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16607&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 39: प्रीमियम कोका-कोला कैन विज्ञापन पोस्टर
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+गहरे लाल बैकग्राउंड पर संघनन के साथ एक केंद्रित, बर्फ़ीले कोका-कोला कैन वाला एक प्रीमियम विज्ञापन पोस्टर बनाने के लिए एक प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+A premium Coca-Cola advertising poster featuring a single ice-cold Coca-Cola can standing perfectly centered on a seamless deep crimson red background. The aluminum can is covered with realistic condensation droplets and illuminated by dramatic
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16608_0.jpg" width="600" alt="प्रीमियम कोका-कोला कैन विज्ञापन पोस्टर - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Snow](https://x.com/iamrealsnow)
+- **स्रोत:** [Twitter Post](https://x.com/iamrealsnow/status/2078063154161238311)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16608&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 40: 1977 यूरोपीय मोटरसाइकिल कमर्शियल फ़्रेम
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+प्रामाणिक मोशन पिक्चर रियलिज़्म के साथ एक ग्राउंडेड, लाइव-एक्शन सिनेमा फ़्रेम जनरेट करने के लिए एक प्रॉम्प्ट, जिसे एक भूला हुआ 1977 यूरोपीय मोटरसाइकिल कमर्शियल की शैली में ढाला गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+Grounded live-action cinema frame, authentic motion picture realism, photographed as a forgotten European motorcycle commercial released in 1977. Inspired by: European motorcycle advertisements from the mid-to-late 1970s, Royal
+```
+
+#### 📌 विवरण
+
+- **लेखक:** [Bobby bangsawan](https://x.com/Bou_bee)
+- **स्रोत:** [Twitter Post](https://x.com/Bou_bee/status/2078059135149674542)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16609&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 41: ग्लास रिफ़्लेक्शन वाला ब्लू आवर फ़ैशन पोर्ट्रेट
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+ब्लू आवर में ग्लास स्टोरफ़्रंट के पास एक महिला का अल्ट्रा-रियलिस्टिक एडिटोरियल फ़ैशन पोर्ट्रेट, जिसमें रिफ़्लेक्शन और डबल-एक्सपोज़र इफ़ेक्ट्स हैं।
+
+#### 📝 प्रॉम्पट
+
+```
+Ultra-realistic editorial fashion portrait of a young woman standing beside a large glass storefront at blue hour in a modern city. The glass creates subtle reflections and layered double-exposure effects, while distant traffic produces soft red
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16610_0.jpg" width="600" alt="ग्लास रिफ़्लेक्शन वाला ब्लू आवर फ़ैशन पोर्ट्रेट - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16610_1.jpg" width="600" alt="ग्लास रिफ़्लेक्शन वाला ब्लू आवर फ़ैशन पोर्ट्रेट - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16610_2.jpg" width="600" alt="ग्लास रिफ़्लेक्शन वाला ब्लू आवर फ़ैशन पोर्ट्रेट - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16610_3.jpg" width="600" alt="ग्लास रिफ़्लेक्शन वाला ब्लू आवर फ़ैशन पोर्ट्रेट - Image 4">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Taaruk](https://x.com/Taaruk_)
+- **स्रोत:** [Twitter Post](https://x.com/Taaruk_/status/2078058334469660928)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16610&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 42: सिनेमैटिक वर्ल्ड कप फ़ैन पोर्ट्रेट
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+रात में स्टेडियम की सीढ़ियों पर अकेली बैठी एक युवा महिला प्रशंसक का हाइपर-रियलिस्टिक पोर्ट्रेट।
+
+#### 📝 प्रॉम्पट
+
+```
+8K hyper-realistic cinematic sports portrait photography, master-level World Cup glory moment imagery. A young, beautiful, and charismatic female fan stands alone on the circular stepped terrace outside the World Cup stadium late at night.
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16611_0.jpg" width="600" alt="सिनेमैटिक वर्ल्ड कप फ़ैन पोर्ट्रेट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [sada](https://x.com/sada_ai)
+- **स्रोत:** [Twitter Post](https://x.com/sada_ai/status/2078058172808565124)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16611&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 43: प्रीमियम 2x2 एडिटोरियल पोर्ट्रेट कोलाज
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+एलोन मस्क, सैम ऑल्टमैन, क्रिस्टियानो रोनाल्डो और डोनाल्ड ट्रम्प के पोर्ट्रेट वाला एक कोलाज जनरेट करने के लिए एक प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Create a premium 2×2 editorial portrait collage featuring four globally recognized personalities.
+
+Top Left: Elon Musk
+Top Right: Sam Altman
+Bottom Left: Cristiano Ronaldo
+Bottom Right: Donald Trump
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16612_0.jpg" width="600" alt="प्रीमियम 2x2 एडिटोरियल पोर्ट्रेट कोलाज - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Curious | Feeds •](https://x.com/curiousfeeds)
+- **स्रोत:** [Twitter Post](https://x.com/curiousfeeds/status/2078056815598932215)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16612&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 44: विस्तृत विशेषताओं वाली एक चीनी महिला का पोर्ट्रेट
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+विशिष्ट चेहरे और शारीरिक विशेषताओं वाली एक युवा चीनी महिला का पोर्ट्रेट जनरेट करने के लिए एक प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+subject: an adult Chinese woman in her mid-20s, smooth pale skin, delicate oval face, dark expressive eyes, soft matte rose-red lips, delicate lashes, elegant collarbones, and long silky black hair
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16613_0.jpg" width="600" alt="विस्तृत विशेषताओं वाली एक चीनी महिला का पोर्ट्रेट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [lovimg_com](https://x.com/lovimg_com)
+- **स्रोत:** [Twitter Post](https://x.com/lovimg_com/status/2078054109039730888)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16613&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 45: ईस्ट एशियन लड़की का इम्पास्टो पोर्ट्रेट
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+इम्पास्टो और स्प्लैशिंग पेंट टेक्सचर के साथ क्लोज़-अप ऑयल पेंटिंग पोर्ट्रेट जनरेट करने के लिए एक विस्तृत प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Masterpiece, best quality, 8K ultra detailed, thick impasto oil painting, splashing paint texture, close-up bust portrait of a beautiful young East Asian girl, soft fluffy pale blonde messy curly hair
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16614_0.jpg" width="600" alt="ईस्ट एशियन लड़की का इम्पास्टो पोर्ट्रेट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [lovimg_com](https://x.com/lovimg_com)
+- **स्रोत:** [Twitter Post](https://x.com/lovimg_com/status/2078053978789814561)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16614&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 46: गहरे अंतरिक्ष में तैरता पिज़्ज़ा ग्रह
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+अंतरिक्ष में तैरते एक पिज़्ज़ा ग्रह की छवि, जिसमें सुनहरे किनारे वाला क्रस्ट, मोत्ज़ारेला के समुद्र, टमाटर सॉस की नदियाँ और ताज़े जंगल हैं।
+
+#### 📝 प्रॉम्पट
+
+```
+pizza floating in deep space, featuring a perfectly baked golden crust forming the planetary edge, oceans of bubbling melted mozzarella cheese, rivers of rich tomato sauce, lush forests of fresh
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16615_0.jpg" width="600" alt="गहरे अंतरिक्ष में तैरता पिज़्ज़ा ग्रह - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [lovimg_com](https://x.com/lovimg_com)
+- **स्रोत:** [Twitter Post](https://x.com/lovimg_com/status/2078053751689195804)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16615&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 47: नारियल से प्रेरित जैवअनुकरणीय भवन डिज़ाइन
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+एक नारियल से प्रेरित जैवअनुकरणीय सिद्धांतों के साथ डिज़ाइन किए गए भवन की छवि बनाने के लिए एक प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Design a biomimetic building using a coconut as inspiration.
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16616_0.jpg" width="600" alt="नारियल से प्रेरित जैवअनुकरणीय भवन डिज़ाइन - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Loriel.AI](https://x.com/ou_zhen599)
+- **स्रोत:** [Twitter Post](https://x.com/ou_zhen599/status/2078044940186296410)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16616&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 48: रुआ ऑगस्टा का स्याही और धोने वाला यात्रा पोस्टर
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+एक समकालीन स्याही-और-धोने वाली जर्नल शैली में रुआ ऑगस्टा का एक ऊर्ध्वाधर यात्रा पोस्टर बनाने के लिए एक प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Create a sophisticated illustrated travel poster of [Rua Augusta] in a refined contemporary ink-and-wash travel journal style. Format: vertical 3:4 poster Design the image as an elegant hand-drawn travel scene that feels like a premium
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16617_0.jpg" width="600" alt="रुआ ऑगस्टा का स्याही और धोने वाला यात्रा पोस्टर - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16617_1.jpg" width="600" alt="रुआ ऑगस्टा का स्याही और धोने वाला यात्रा पोस्टर - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16617_2.jpg" width="600" alt="रुआ ऑगस्टा का स्याही और धोने वाला यात्रा पोस्टर - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16617_3.jpg" width="600" alt="रुआ ऑगस्टा का स्याही और धोने वाला यात्रा पोस्टर - Image 4">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Saul Goodman](https://x.com/Goodmanprotocol)
+- **स्रोत:** [Twitter Post](https://x.com/Goodmanprotocol/status/2078034009419047306)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16617&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 49: सुरुचिपूर्ण साड़ी में दक्षिण एशियाई महिला
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+हल्के पेस्टल रंगों वाली एक आधुनिक पारंपरिक साड़ी में एक महिला की यथार्थवादी फैशन फोटोशूट के लिए एक प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+A beautiful South Asian woman wearing an elegant saree, modern traditional style, soft pastel colors, detailed fabric texture, graceful pose, natural outdoor lighting, clean background, realistic skin tone, professional fashion photoshoot, ultra
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16618_0.jpg" width="600" alt="सुरुचिपूर्ण साड़ी में दक्षिण एशियाई महिला - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Hina](https://x.com/Ai_with_Hina)
+- **स्रोत:** [Twitter Post](https://x.com/Ai_with_Hina/status/2078032286742970680)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16618&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 50: नेस्कैफ़े डेज़र्ट पेयरिंग फेस्टिवल 9-पैनल पोस्टर
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+नेस्कैफ़े के डेज़र्ट पेयरिंग फेस्टिवल के लिए एक प्रीमियम 9-पैनल प्रचारात्मक ग्रिड पोस्टर बनाने के लिए एक प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Create a premium 9-panel promotional poster for Nescafé, “Nescafé Dessert Pairing Festival” edition, designed as a highly organized square campaign grid with one central brand tile and eight surrounding
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16619_0.jpg" width="600" alt="नेस्कैफ़े डेज़र्ट पेयरिंग फेस्टिवल 9-पैनल पोस्टर - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Loriel.AI](https://x.com/ou_zhen599)
+- **स्रोत:** [Twitter Post](https://x.com/ou_zhen599/status/2078027290601193517)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16619&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 51: सोती हुई महिला का क्लोज़-अप पोर्ट्रेट
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+एक सोफे पर सोई हुई एक युवा पूर्वी एशियाई महिला के क्लोज़-अप पोर्ट्रेट के लिए एक प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Close-up portrait, 85mm f/1.4, a young East Asian woman in her early 20s has fallen asleep sitting upright on the sofa, head tilted to one side against the
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16620_0.jpg" width="600" alt="सोती हुई महिला का क्लोज़-अप पोर्ट्रेट - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16620_1.jpg" width="600" alt="सोती हुई महिला का क्लोज़-अप पोर्ट्रेट - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16620_2.jpg" width="600" alt="सोती हुई महिला का क्लोज़-अप पोर्ट्रेट - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16620_3.jpg" width="600" alt="सोती हुई महिला का क्लोज़-अप पोर्ट्रेट - Image 4">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [ToroJushiAi](https://x.com/ToroJushiAi)
+- **स्रोत:** [Twitter Post](https://x.com/ToroJushiAi/status/2078026924085932342)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16620&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 52: नेस्कैफ़े मिनिमलिस्ट 4-पैनल अभियान पोस्टर
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+2x2 ग्रिड प्रारूप में नेस्कैफ़े के लिए एक मिनिमलिस्ट संकल्पनात्मक कॉफ़ी विज्ञापन अभियान पोस्टर बनाने के लिए एक प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Create a premium 4-panel campaign poster for Nescafé, built as a clean 2x2 grid of minimalist conceptual coffee ads. Each panel must feature a real Nescafé product or real coffee cup as the central hero, combined
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16621_0.jpg" width="600" alt="नेस्कैफ़े मिनिमलिस्ट 4-पैनल अभियान पोस्टर - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Loriel.AI](https://x.com/ou_zhen599)
+- **स्रोत:** [Twitter Post](https://x.com/ou_zhen599/status/2078023882619990227)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16621&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 53: सुरुचिपूर्ण रेखा वाला मिनिमलिस्ट कॉफ़ी कप
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+संतृप्त लाल पृष्ठभूमि पर एक एकल कॉफ़ी कप की अतियथार्थवादी छवि, जिसमें भाप एक सतत सफेद रेखा बना रही है।
+
+#### 📝 प्रॉम्पट
+
+```
+A single coffee cup as the visual origin, ultra‑minimal saturated Nescafé red background, hyper‑real premium cup and steam details, one continuous white line rising from the cup forming an elegant
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16622_0.jpg" width="600" alt="सुरुचिपूर्ण रेखा वाला मिनिमलिस्ट कॉफ़ी कप - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Loriel.AI](https://x.com/ou_zhen599)
+- **स्रोत:** [Twitter Post](https://x.com/ou_zhen599/status/2078021233397182822)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16622&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 54: लेज़ फ्लेवर फेस परेड अभियान पोस्टर
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+लेज़ आलू के चिप्स अभियान के लिए एक विशाल कार्टून चरित्र वाला एक मिनिमलिस्ट ऊर्ध्वाधर पोस्टर बनाने के लिए एक प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Create a premium vertical campaign poster for Lay’s potato chips series, “Lay’s Flavor Face Parade” edition, built around a bold minimalist composition with a giant original cartoon collaboration
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16623_0.jpg" width="600" alt="लेज़ फ्लेवर फेस परेड अभियान पोस्टर - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Loriel.AI](https://x.com/ou_zhen599)
+- **स्रोत:** [Twitter Post](https://x.com/ou_zhen599/status/2078016389776892288)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16623&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 55: नूडल बीम वाला हाइपर-रियल इंडोमी पैक
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+कार्टून चरित्रों के साथ इंस्टेंट नूडल्स की एक नाटकीय, ब्रांड-केंद्रित छवि बनाने के लिए एक प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Draw instant noodles alongside cartoon characters. A single dominant hero product, hyper‑real Indomie pack as the absolute focus, a dramatic flavor‑signal beam made of noodles and steam, saturated brand‑forward background with bold
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16624_0.jpg" width="600" alt="नूडल बीम वाला हाइपर-रियल इंडोमी पैक - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16624_1.jpg" width="600" alt="नूडल बीम वाला हाइपर-रियल इंडोमी पैक - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Loriel.AI](https://x.com/ou_zhen599)
+- **स्रोत:** [Twitter Post](https://x.com/ou_zhen599/status/2078014053562359924)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16624&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 56: कक्षा में फोटोरियलिस्टिक कॉसप्ले पोर्ट्रेट
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+एक जापानी कक्षा में एक युवा पूर्वी एशियाई महिला का फोटोरियलिस्टिक कॉसप्ले पोर्ट्रेट बनाने के लिए एक प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Create a photorealistic live-action cosplay portrait in a 9:16 vertical aspect ratio. A very beautiful adult East Asian woman in her mid-20s poses inside a bright Japanese-style classroom, wearing an elaborate white-and-pastel-blue
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16625_0.jpg" width="600" alt="कक्षा में फोटोरियलिस्टिक कॉसप्ले पोर्ट्रेट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [John](https://x.com/johnAGI168)
+- **स्रोत:** [Twitter Post](https://x.com/johnAGI168/status/2078014014433456349)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16625&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 57: वनेलोप वॉन श्वीट्ज़ स्टूडियो पोर्ट्रेट
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+उनके हस्ताक्षर कैंडी-थीम वाले परिधान में वनेलोप वॉन श्वीट्ज़ का यथार्थवादी स्टूडियो पोर्ट्रेट।
+
+#### 📝 प्रॉम्पट
+
+```
+Mid-closeup true-to-life studio portrait of Vanellope von Schweetz, plain mint green seamless backdrop, signature mint hoodie with candy-themed details over a chocolate brown skirt, striped leggings
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16626_0.jpg" width="600" alt="वनेलोप वॉन श्वीट्ज़ स्टूडियो पोर्ट्रेट - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16626_1.jpg" width="600" alt="वनेलोप वॉन श्वीट्ज़ स्टूडियो पोर्ट्रेट - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16626_2.jpg" width="600" alt="वनेलोप वॉन श्वीट्ज़ स्टूडियो पोर्ट्रेट - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16626_3.jpg" width="600" alt="वनेलोप वॉन श्वीट्ज़ स्टूडियो पोर्ट्रेट - Image 4">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Anissa](https://x.com/SimplyAnnisa)
+- **स्रोत:** [Twitter Post](https://x.com/SimplyAnnisa/status/2078012248618889362)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16626&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 58: लक्ज़री समुद्र तटीय कैफ़े में महिला
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+गहरे बालों और हेज़ल-हरी आँखों वाली एक सुरुचिपूर्ण युवा महिला की एक समुद्र तटीय कैफ़े में छवि बनाने के लिए एक प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+A stunning young woman with long silky dark brown hair and soft curtain bangs, fair porcelain skin, hazel-green eyes, natural glam makeup with rosy blush and matte nude lips, sitting elegantly at a luxury seaside café overlooking crystal-clear water
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16627_0.jpg" width="600" alt="लक्ज़री समुद्र तटीय कैफ़े में महिला - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16627_1.jpg" width="600" alt="लक्ज़री समुद्र तटीय कैफ़े में महिला - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [DaniaSafvi](https://x.com/DaniaSafvi)
+- **स्रोत:** [Twitter Post](https://x.com/DaniaSafvi/status/2078009719810105677)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16627&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 59: भोर में एक महिला का पोर्ट्रेट
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+एक अपार्टमेंट की खिड़की पर पूर्व-भोर की रोशनी में खड़ी एक युवा पूर्वी एशियाई महिला का मध्यम क्लोज़-अप पोर्ट्रेट।
+
+#### 📝 प्रॉम्पट
+
+```
+Medium close-up portrait, 85mm f/1.8, a young East Asian woman in her early 20s stands at the apartment window in pre-dawn light
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16628_0.jpg" width="600" alt="भोर में एक महिला का पोर्ट्रेट - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16628_1.jpg" width="600" alt="भोर में एक महिला का पोर्ट्रेट - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16628_2.jpg" width="600" alt="भोर में एक महिला का पोर्ट्रेट - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16628_3.jpg" width="600" alt="भोर में एक महिला का पोर्ट्रेट - Image 4">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [ToroJushiAi](https://x.com/ToroJushiAi)
+- **स्रोत:** [Twitter Post](https://x.com/ToroJushiAi/status/2077996723893334477)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16628&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 60: मॉड फैशन के साथ रेट्रो जापानी एनीमे पोर्ट्रेट
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+1960 के दशक के मॉड फैशन के साथ देर-80/90 के दशक की शोजो एनीमेशन को मिलाते हुए एक विस्तृत एनीमे पोर्ट्रेट बनाने के लिए एक प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Create an ultra-detailed retro Japanese anime portrait inspired by authentic late-1980s and early-1990s shoujo cel animation blended with iconic 1960s mod fashion editorials. Illustrate a graceful young woman with luminous porcelain skin, large
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16629_0.jpg" width="600" alt="मॉड फैशन के साथ रेट्रो जापानी एनीमे पोर्ट्रेट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Virena](https://x.com/vireonixx)
+- **स्रोत:** [Twitter Post](https://x.com/vireonixx/status/2077990674935501176)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16629&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 61: प्राचीन पैगोडा के ऊपर रहस्यमयी महिला
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+एक दृश्य के लिए प्रॉम्प्ट जहाँ एक रहस्यमयी महिला प्राचीन पैगोडा के ऊपर तैरती है, एक पंक्ति बोलती है और उंगलियाँ चटकाती है।
+
+#### 📝 प्रॉम्पट
+
+```
+SHOT 1 (00.00–00.05) : A mystical woman floats above ancient pagodas. She declares, "魔障降临......启动诛邪令" After finishing the line, she snaps her fingers.
+```
+
+#### 📌 विवरण
+
+- **लेखक:** [AqibAi](https://x.com/Aqib__786Ai)
+- **स्रोत:** [Twitter Post](https://x.com/Aqib__786Ai/status/2077989093586465071)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16630&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 62: अति-लक्जरी फैशन एडिटोरियल वार्डरोब पोर्टफोलियो
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+एक सुसंगत मॉडल के साथ छह-पैनल फैशन एडिटोरियल बनाने के लिए प्रॉम्प्ट, जिसकी पहचान और विशेषताएँ संरक्षित हैं।
+
+#### 📝 प्रॉम्पट
+
+```
+Ultra-luxury fashion editorial wardrobe portfolio featuring the same woman from the reference image in all 6 panels, preserving her exact facial features, identity, face shape, hairstyle, hair color, skin tone, body proportions, height, and
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16631_0.jpg" width="600" alt="अति-लक्जरी फैशन एडिटोरियल वार्डरोब पोर्टफोलियो - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Meem](https://x.com/mehvishs25)
+- **स्रोत:** [Twitter Post](https://x.com/mehvishs25/status/2077987302211809337)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16631&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 63: अति यथार्थवादी सौंदर्य चित्र प्रॉम्प्ट
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+एक महिला का प्रकृतिवादी विवरणों के साथ फोटोरियलिस्टिक ऊर्ध्वाधर चित्र बनाने के लिए प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+Create an ultra realistic, photoreal real-life vertical 9:16 beauty portrait of me as a 100% real human woman (keep my face, exact identity, natural proportions). Real camera photo with visible pores, fine hairs, natural micro-texture, and true-to-life
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16632_0.jpg" width="600" alt="अति यथार्थवादी सौंदर्य चित्र प्रॉम्प्ट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Nadia Ai](https://x.com/Nadia_with_Ai)
+- **स्रोत:** [Twitter Post](https://x.com/Nadia_with_Ai/status/2077982282607124710)
+- **प्रकाशित:** 17 जुलाई 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16632&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 64: स्टाइलिश स्टीमपंक ऑटोमेटन चित्र
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -405,7 +2661,7 @@ An elegant female steampunk automaton with porcelain skin, piercing blue eyes, a
 
 ---
 
-### No. 2: अल्ट्रा फोटोरियलिस्टिक सिनेमाई पोर्ट्रेट
+### No. 65: अल्ट्रा फोटोरियलिस्टिक सिनेमाई पोर्ट्रेट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -444,7 +2700,7 @@ Create an ultra-photorealistic cinematic portrait in a 3:4 vertical aspect ratio
 
 ---
 
-### No. 3: अल्ट्रा-यथार्थवादी चिबी बॉबलहेड मैक्रो फोटो
+### No. 66: अल्ट्रा-यथार्थवादी चिबी बॉबलहेड मैक्रो फोटो
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -483,7 +2739,7 @@ Create an ultra-realistic, cinematic macro photo using the uploaded person's fac
 
 ---
 
-### No. 4: आर्ट नूवो शैलीबद्ध संपादकीय पोर्ट्रेट पोस्टर
+### No. 67: आर्ट नूवो शैलीबद्ध संपादकीय पोर्ट्रेट पोस्टर
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -537,7 +2793,7 @@ Create an ultra-realistic, cinematic macro photo using the uploaded person's fac
 
 ---
 
-### No. 5: टूटते शीशे से होकर नाटकीय चित्र
+### No. 68: टूटते शीशे से होकर नाटकीय चित्र
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -570,7 +2826,7 @@ A dramatic portrait of a young woman with dark, intricately braided updo hair an
 
 ---
 
-### No. 6: आंगन के बरामदे पर शिबा इनु के साथ महिला
+### No. 69: आंगन के बरामदे पर शिबा इनु के साथ महिला
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -603,7 +2859,7 @@ A woman with a hint of smile in her eyes and slightly upturned lips, wearing a g
 
 ---
 
-### No. 7: क्लोजअप के साथ फोटोरियलिस्टिक कैरेक्टर शीट
+### No. 70: क्लोजअप के साथ फोटोरियलिस्टिक कैरेक्टर शीट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -628,7 +2884,7 @@ Create a photorealistic character sheet. Include a closeup
 
 ---
 
-### No. 8: पत्थर की दीवार पर झुकी हुई जैतूनी रंग की पोशाक वाली महिला
+### No. 71: पत्थर की दीवार पर झुकी हुई जैतूनी रंग की पोशाक वाली महिला
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -661,7 +2917,7 @@ A woman with glistening eyes and a faint, enigmatic smile, leaning sideways agai
 
 ---
 
-### No. 9: निसिन डूडल जर्नी ग्रिड कैंपेन पोस्टर
+### No. 72: निसिन डूडल जर्नी ग्रिड कैंपेन पोस्टर
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -694,7 +2950,7 @@ Create a premium 4-panel campaign poster for Nissin, “Nissin Doodle Journey Gr
 
 ---
 
-### No. 10: ओएलओवाई हॉट वोक के लिए प्रीमियम वर्टिकल लॉन्च पोस्टर
+### No. 73: ओएलओवाई हॉट वोक के लिए प्रीमियम वर्टिकल लॉन्च पोस्टर
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -727,7 +2983,7 @@ Create a premium vertical launch poster for “OLOY湘水菜馆 新菜上新”,
 
 ---
 
-### No. 11: पगोडाओं के ऊपर रहस्यमयी महिला की घोषणा
+### No. 74: पगोडाओं के ऊपर रहस्यमयी महिला की घोषणा
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -752,7 +3008,7 @@ SHOT 1 (00.00–00.05) : A mystical woman floats above ancient pagodas. She decl
 
 ---
 
-### No. 12: वृत्ताकार कला के साथ ओवरहेड ट्रैवल जर्नल
+### No. 75: वृत्ताकार कला के साथ ओवरहेड ट्रैवल जर्नल
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -805,7 +3061,7 @@ Central artwork: Large circular composition, centered
 
 ---
 
-### No. 13: प्रीमियम ओएलओवाई कैफे इंटीरियर कॉन्सेप्ट बोर्ड
+### No. 76: प्रीमियम ओएलओवाई कैफे इंटीरियर कॉन्सेप्ट बोर्ड
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -838,7 +3094,7 @@ Create a premium branded interior concept presentation board for “OLOY Cafe”
 
 ---
 
-### No. 14: क्रमांकित फ्रेमों के साथ सिनेमाई स्टोरीबोर्ड ग्रिड
+### No. 77: क्रमांकित फ्रेमों के साथ सिनेमाई स्टोरीबोर्ड ग्रिड
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -863,7 +3119,7 @@ Create a 4x4 storyboard grid (16 frames total) with thin black borders separatin
 
 ---
 
-### No. 15: मिनिमलिस्ट आंगन विला आर्किटेक्चरल प्रेजेंटेशन
+### No. 78: मिनिमलिस्ट आंगन विला आर्किटेक्चरल प्रेजेंटेशन
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -888,7 +3144,7 @@ Create a premium architectural concept presentation board for a minimalist court
 
 ---
 
-### No. 16: डायर जे'डोर फ्रेगरेंस कैंपेन पोस्टर
+### No. 79: डायर जे'डोर फ्रेगरेंस कैंपेन पोस्टर
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -927,7 +3183,7 @@ Create a single vertical luxury fragrance campaign poster for Dior J'adore, base
 
 ---
 
-### No. 17: चेहरे की विशेषताओं और समानता के लिए संदर्भ छवि
+### No. 80: चेहरे की विशेषताओं और समानता के लिए संदर्भ छवि
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -960,7 +3216,7 @@ Use the uploaded reference image for the subject's facial features, hairstyle, b
 
 ---
 
-### No. 18: महिला मॉडल के साथ अल्ट्रा-यथार्थवादी स्किनकेयर विज्ञापन
+### No. 81: महिला मॉडल के साथ अल्ट्रा-यथार्थवादी स्किनकेयर विज्ञापन
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -999,7 +3255,7 @@ Use the uploaded reference image for the subject's facial features, hairstyle, b
 
 ---
 
-### No. 19: लक्जरी डायर जेडोर फ्रेगरेंस पोस्टर
+### No. 82: लक्जरी डायर जेडोर फ्रेगरेंस पोस्टर
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1024,7 +3280,7 @@ Create a single vertical luxury fragrance campaign poster for Dior J'adore, “J
 
 ---
 
-### No. 20: शहर की सड़क पर हॉलीवुड बुलेट-टाइम एक्शन दृश्य
+### No. 83: शहर की सड़क पर हॉलीवुड बुलेट-टाइम एक्शन दृश्य
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1057,7 +3313,7 @@ Create an ultra-realistic Hollywood blockbuster bullet-time action scene on a bu
 
 ---
 
-### No. 21: कॉफी स्ट्रॉ पर चढ़ती लघु महिला
+### No. 84: कॉफी स्ट्रॉ पर चढ़ती लघु महिला
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1090,7 +3346,7 @@ Ultra-realistic miniature fantasy photography of a tiny young woman climbing a t
 
 ---
 
-### No. 22: शैनेल ब्लू लक्जरी फ्रेगरेंस कैंपेन पोस्टर
+### No. 85: शैनेल ब्लू लक्जरी फ्रेगरेंस कैंपेन पोस्टर
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1123,7 +3379,7 @@ Create a high-end vertical luxury fragrance campaign poster for Chanel Bleu de
 
 ---
 
-### No. 23: एनसाइक्लोपीडिया स्टाइल शैक्षिक इन्फोग्राफिक
+### No. 86: एनसाइक्लोपीडिया स्टाइल शैक्षिक इन्फोग्राफिक
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1156,7 +3412,7 @@ Based on { TOPIC }, create a high-quality vertical “encyclopedia-style educati
 
 ---
 
-### No. 24: कोरियाई महिला के साथ प्रीमियम स्पिरिट्स मैगज़ीन कवर
+### No. 87: कोरियाई महिला के साथ प्रीमियम स्पिरिट्स मैगज़ीन कवर
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1189,7 +3445,7 @@ Use the reference photo while keeping the face completely unchanged and identica
 
 ---
 
-### No. 25: लक्जरी वॉच मीटीयर इरप्शन कैंपेन पोस्टर
+### No. 88: लक्जरी वॉच मीटीयर इरप्शन कैंपेन पोस्टर
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1228,7 +3484,7 @@ Create a single-image luxury campaign poster for Vacheron Constantin Overseas 45
 
 ---
 
-### No. 26: हाइपर-यथार्थवादी इंडोनेशियाई महिला का चित्र
+### No. 89: हाइपर-यथार्थवादी इंडोनेशियाई महिला का चित्र
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1279,7 +3535,7 @@ Create image: A hyper-photorealistic portrait of a stunningly beautiful 20-year-
 
 ---
 
-### No. 27: अल्ट्रा-यथार्थवादी इंडोनेशियाई महिला का स्मार्टफोन सेल्फी
+### No. 90: अल्ट्रा-यथार्थवादी इंडोनेशियाई महिला का स्मार्टफोन सेल्फी
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1330,7 +3586,7 @@ Ultra-realistic smartphone selfie, looks genuinely captured with a mobile phone,
 
 ---
 
-### No. 28: वाशेरॉन कॉन्स्टेंटिन ओवरसीज वॉच एड पोस्टर
+### No. 91: वाशेरॉन कॉन्स्टेंटिन ओवरसीज वॉच एड पोस्टर
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1363,7 +3619,7 @@ Create an ultra-premium advertising poster for Vacheron Constantin Overseas 4500
 
 ---
 
-### No. 29: बरगंडी लेस के साथ स्टाइलिश ऑफिस अटायर
+### No. 92: बरगंडी लेस के साथ स्टाइलिश ऑफिस अटायर
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1396,7 +3652,7 @@ She wears a crisp white long-sleeve button shirt with a structured collar, styli
 
 ---
 
-### No. 30: गोल्डन आवर में आधुनिक लॉफ्ट लिविंग रूम
+### No. 93: गोल्डन आवर में आधुनिक लॉफ्ट लिविंग रूम
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1421,7 +3677,7 @@ A modern loft living room at golden hour, concrete floors, tall windows, neutral
 
 ---
 
-### No. 31: एक महिला का फोटोरियलिस्टिक एडिटोरियल चित्र
+### No. 94: एक महिला का फोटोरियलिस्टिक एडिटोरियल चित्र
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1472,7 +3728,7 @@ Create a photorealistic editorial portrait. Waist-up portrait, eye-level view, f
 
 ---
 
-### No. 32: एक पुरुष की विन्टेज स्ट्रीट स्टाइल फोटो
+### No. 95: एक पुरुष की विन्टेज स्ट्रीट स्टाइल फोटो
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1511,7 +3767,7 @@ A full-length street style photograph of a stylish Black(use refrence of uploade
 
 ---
 
-### No. 33: पिक्सर-शैली का 3D अवतार भावना ग्रिड
+### No. 96: पिक्सर-शैली का 3D अवतार भावना ग्रिड
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1550,7 +3806,7 @@ A full-length street style photograph of a stylish Black(use refrence of uploade
 
 ---
 
-### No. 34: एक दक्षिण एशियाई लड़की का यथार्थवादी स्टूडियो पोर्ट्रेट
+### No. 97: एक दक्षिण एशियाई लड़की का यथार्थवादी स्टूडियो पोर्ट्रेट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1583,7 +3839,7 @@ realistic studio portrait of a cute little South Asian girl (around 5–7 years 
 
 ---
 
-### No. 35: सरियल मिनिमलिस्ट कोलाज पोस्टर प्रॉम्प्ट
+### No. 98: सरियल मिनिमलिस्ट कोलाज पोस्टर प्रॉम्प्ट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1634,7 +3890,7 @@ Surreal minimalist collage poster on a solid dark [COLOR] background, featuring 
 
 ---
 
-### No. 36: नारंगी शर्ट वाले व्यक्ति का अति-यथार्थवादी चित्र
+### No. 99: नारंगी शर्ट वाले व्यक्ति का अति-यथार्थवादी चित्र
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1667,7 +3923,7 @@ Ultra-realistic 8K full-body portrait of the same man from the reference photo, 
 
 ---
 
-### No. 37: एसिक्स हाराजुकु वाई2के स्टिकर बैज रीमिक्स
+### No. 100: एसिक्स हाराजुकु वाई2के स्टिकर बैज रीमिक्स
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1718,7 +3974,7 @@ Create a premium flat vector badge inspired by ASICS, designed like a collectibl
 
 ---
 
-### No. 38: वीडियो जनरेशन के लिए कैरेक्टर शीट रेफरेंस
+### No. 101: वीडियो जनरेशन के लिए कैरेक्टर शीट रेफरेंस
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1743,7 +3999,7 @@ Use Image as the fixed character sheet reference for strict character design, pr
 
 ---
 
-### No. 39: डायर स्टाइल फैशन एडिटोरियल पोर्ट्रेट
+### No. 102: डायर स्टाइल फैशन एडिटोरियल पोर्ट्रेट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1776,7 +4032,7 @@ Create a high-end fashion editorial photograph in Dior style of a young woman ba
 
 ---
 
-### No. 40: हालैंड का पेपर-कट एडिटोरियल पोर्ट्रेट
+### No. 103: हालैंड का पेपर-कट एडिटोरियल पोर्ट्रेट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1827,7 +4083,7 @@ Create a premium layered paper-cut editorial poster introducing [Haaland]. The s
 
 ---
 
-### No. 41: गोल्डन आवर में सिनेमाई फैंटेसी फॉरेस्ट
+### No. 104: गोल्डन आवर में सिनेमाई फैंटेसी फॉरेस्ट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1860,7 +4116,7 @@ A breathtaking cinematic fantasy forest at golden hour, featuring an enormous an
 
 ---
 
-### No. 42: दक्षिण एशियाई पुरुष के साथ सिनेमाई फैशन पोस्टर
+### No. 105: दक्षिण एशियाई पुरुष के साथ सिनेमाई फैशन पोस्टर
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1893,7 +4149,7 @@ Using uploaded face 100% realistic. Create a high-end cinematic fashion poster c
 
 ---
 
-### No. 43: वाई2के जापानी स्ट्रीटवियर बैज डिज़ाइन
+### No. 106: वाई2के जापानी स्ट्रीटवियर बैज डिज़ाइन
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1944,7 +4200,7 @@ Using uploaded face 100% realistic. Create a high-end cinematic fashion poster c
 
 ---
 
-### No. 44: लक्ज़री टूथपेस्ट विज्ञापन स्टोरीबोर्ड शीट
+### No. 107: लक्ज़री टूथपेस्ट विज्ञापन स्टोरीबोर्ड शीट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1977,7 +4233,7 @@ Create a premium commercial storyboard sheet for a luxury toothpaste advertiseme
 
 ---
 
-### No. 45: पीनट्स-स्टाइल चिबी फुटबॉल सुपरस्टार कॉमिक
+### No. 108: पीनट्स-स्टाइल चिबी फुटबॉल सुपरस्टार कॉमिक
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -2022,7 +4278,7 @@ A charming classic newspaper comic strip illustration in a nostalgic Peanuts-ins
 
 ---
 
-### No. 46: रेफरेंस छवि से फोटोरियलिस्टिक पोर्ट्रेट
+### No. 109: रेफरेंस छवि से फोटोरियलिस्टिक पोर्ट्रेट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -2061,7 +4317,7 @@ Ultra-realistic photorealistic portrait of the same woman from the reference ima
 
 ---
 
-### No. 47: सुसंगत मॉडल के साथ कोरियाई फैशन एडिटोरियल लुकबुक
+### No. 110: सुसंगत मॉडल के साथ कोरियाई फैशन एडिटोरियल लुकबुक
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -2094,7 +4350,7 @@ Ultra-luxury Korean fashion editorial lookbook featuring the same fictional adul
 
 ---
 
-### No. 48: चोटियों और गुलाबी फीतों वाली एशियाई महिला
+### No. 111: चोटियों और गुलाबी फीतों वाली एशियाई महिला
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -2127,7 +4383,7 @@ A stunning young Asian woman with long, wavy chestnut-brown hair styled in loose
 
 ---
 
-### No. 49: कैडबरी चॉकलेट बार विज्ञापन अवधारणा
+### No. 112: कैडबरी चॉकलेट बार विज्ञापन अवधारणा
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -2172,7 +4428,7 @@ Premium Cadbury Dairy Milk chocolate bar floating with rich molten chocolate spl
 
 ---
 
-### No. 50: प्रामाणिक फैक्ट्री-सटीक वाहन डिज़ाइन
+### No. 113: प्रामाणिक फैक्ट्री-सटीक वाहन डिज़ाइन
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -2223,7 +4479,7 @@ Premium Cadbury Dairy Milk chocolate bar floating with rich molten chocolate spl
 
 ---
 
-### No. 51: प्रीमियम लेविटेटिंग फूड कैम्पेन प्रॉम्प्ट
+### No. 114: प्रीमियम लेविटेटिंग फूड कैम्पेन प्रॉम्प्ट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -2274,7 +4530,7 @@ Use the uploaded image as the primary reference and preserve the exact food or b
 
 ---
 
-### No. 52: धूप से भरपूर लक्ज़री शॉपिंग आर्केड
+### No. 115: धूप से भरपूर लक्ज़री शॉपिंग आर्केड
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -2313,7 +4569,7 @@ Walking inside a luxury shopping arcade where sunlight streams through the huge 
 
 ---
 
-### No. 53: यूरोपीय महल के साथ झील के किनारे सेल्फी
+### No. 116: यूरोपीय महल के साथ झील के किनारे सेल्फी
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -2358,7 +4614,7 @@ Selfie-style photo, young woman with wavy brown bob, warm golden hour light, cre
 
 ---
 
-### No. 54: रेट्रो मॉडल के साथ विंटेज मैगज़ीन कोलाज
+### No. 117: रेट्रो मॉडल के साथ विंटेज मैगज़ीन कोलाज
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -2391,7 +4647,7 @@ vintage magazine collage, retro fashion model, sepia tones mixed with muted colo
 
 ---
 
-### No. 55: फ्लैश इफेक्ट के साथ नाइट पार्टी में युवा महिला
+### No. 118: फ्लैश इफेक्ट के साथ नाइट पार्टी में युवा महिला
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -2424,7 +4680,7 @@ young woman at night party, direct camera flash, overexposed highlights, shiny s
 
 ---
 
-### No. 56: कई लुक्स वाला मेकअप विश्लेषण ग्राफिक
+### No. 119: कई लुक्स वाला मेकअप विश्लेषण ग्राफिक
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -2457,7 +4713,7 @@ Create a makeup analysis graphic using this portrait, show multiple makeup looks
 
 ---
 
-### No. 57: विज़ुअल मेकअप विश्लेषण ग्राफिक
+### No. 120: विज़ुअल मेकअप विश्लेषण ग्राफिक
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -2490,2251 +4746,11 @@ Create a visual makeup analysis graphic using this portrait, identify undertone 
 
 ---
 
-### No. 58: मेकअप विश्लेषण ग्राफिक इन्फोग्राफिक प्रॉम्प्ट
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक इन्फोग्राफिक बनाने के लिए एक प्रॉम्प्ट जो एक पोर्ट्रेट पर विभिन्न आईलाइनर और आईशैडो स्टाइल्स का विश्लेषण और तुलना करता है।
-
-#### 📝 प्रॉम्पट
-
-```
-Create a makeup analysis graphic using this portrait, compare eyeliner and eyeshadow styles (soft, smoky, bold), highlight best option, infographic layout, no paragraphs
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16558_0.jpg" width="600" alt="मेकअप विश्लेषण ग्राफिक इन्फोग्राफिक प्रॉम्प्ट - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Jannatul Ferdaus](https://x.com/jannatjes28)
-- **स्रोत:** [Twitter Post](https://x.com/jannatjes28/status/2077666764872376769)
-- **प्रकाशित:** 16 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16558&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 59: लिपस्टिक शेड्स वाला मेकअप विश्लेषण ग्राफिक
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक पोर्ट्रेट पर लिपस्टिक शेड्स की तुलना करने वाला एक मेकअप विश्लेषण ग्राफिक उत्पन्न करने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-Create a makeup analysis graphic using this portrait, show different lipstick shades applied side by side, highlight best matching color, clean visual grid, minimal labels
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16559_0.jpg" width="600" alt="लिपस्टिक शेड्स वाला मेकअप विश्लेषण ग्राफिक - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Jannatul Ferdaus](https://x.com/jannatjes28)
-- **स्रोत:** [Twitter Post](https://x.com/jannatjes28/status/2077666550379905282)
-- **प्रकाशित:** 16 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16559&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 60: कॉफी के साथ महिला का क्लोज़-अप पोर्ट्रेट
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक कन्वीनिएंस स्टोर काउंटर पर एक कप गर्म कॉफी के साथ बैठी एक युवा पूर्वी एशियाई महिला का क्लोज़-अप पोर्ट्रेट।
-
-#### 📝 प्रॉम्पट
-
-```
-Close-up portrait, 85mm f/1.8, a young East Asian woman in her early 20s sits at a 24-hour convenience store counter seat, paper cup of hot coffee
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16560_0.jpg" width="600" alt="कॉफी के साथ महिला का क्लोज़-अप पोर्ट्रेट - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16560_1.jpg" width="600" alt="कॉफी के साथ महिला का क्लोज़-अप पोर्ट्रेट - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16560_2.jpg" width="600" alt="कॉफी के साथ महिला का क्लोज़-अप पोर्ट्रेट - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16560_3.jpg" width="600" alt="कॉफी के साथ महिला का क्लोज़-अप पोर्ट्रेट - Image 4">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [ToroJushiAi](https://x.com/ToroJushiAi)
-- **स्रोत:** [Twitter Post](https://x.com/ToroJushiAi/status/2077664540637200537)
-- **प्रकाशित:** 16 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16560&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 61: सख्त चेहरा संरक्षण प्रॉम्प्ट
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक AI को निर्देश देने वाला एक प्रॉम्प्ट कि वह विशिष्ट विशेषताओं को बदले बिना एक संदर्भ चेहरे की उपस्थिति को सख्ती से संरक्षित करे।
-
-#### 📝 प्रॉम्पट
-
-```
-Strictly preserve the appearance 1:1. Use the face from my reference photo (face reference) and maintain 100% recognizability: do not change the face shape, nose shape, eyebrow shape, lips, eye shape and color, hair length, or hair color.
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16561_0.jpg" width="600" alt="सख्त चेहरा संरक्षण प्रॉम्प्ट - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16561_1.jpg" width="600" alt="सख्त चेहरा संरक्षण प्रॉम्प्ट - Image 2">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Sairah](https://x.com/Sairah_0)
-- **स्रोत:** [Twitter Post](https://x.com/Sairah_0/status/2077664383841530180)
-- **प्रकाशित:** 16 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16561&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 62: धूप में जमी हुई कॉफी की छींट
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक महिला के चलते समय धूप में जमी हुई एक छोटी सी आकस्मिक कॉफी की छींट का एक गतिशील और विश्वसनीय दृश्य।
-
-#### 📝 प्रॉम्पट
-
-```
-A tiny accidental splash from her takeaway coffee as she walks, freezing the droplets in sunlight. Very dynamic and believable.
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16562_0.jpg" width="600" alt="धूप में जमी हुई कॉफी की छींट - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16562_1.jpg" width="600" alt="धूप में जमी हुई कॉफी की छींट - Image 2">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Cherry 2.O](https://x.com/Mind_Boticni)
-- **स्रोत:** [Twitter Post](https://x.com/Mind_Boticni/status/2077653416206295379)
-- **प्रकाशित:** 16 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16562&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 63: महिला का मिश्रित मीडिया संपादकीय चित्रण
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक समकालीन मिश्रित-मीडिया चित्रण के लिए एक प्रॉम्प्ट, जिसमें एक महिला आत्मविश्वास से चलती हुई दिखाई दे, जो स्वतंत्रता और परिवर्तन का प्रतीक है।
-
-#### 📝 प्रॉम्पट
-
-```
-A premium contemporary mixed-media editorial illustration of a woman as the attached image, walking confidently forward, symbolizing freedom, transformation, and inner awakening. The subject is captured in a dynamic fashion-editorial stride with one leg
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16567_0.jpg" width="600" alt="महिला का मिश्रित मीडिया संपादकीय चित्रण - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16567_1.jpg" width="600" alt="महिला का मिश्रित मीडिया संपादकीय चित्रण - Image 2">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Anissa](https://x.com/SimplyAnnisa)
-- **स्रोत:** [Twitter Post](https://x.com/SimplyAnnisa/status/2077647782887018568)
-- **प्रकाशित:** 16 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16567&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 64: एक महिला का पूर्ण-शरीर फैशन चित्रण
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक युवा महिला का पूर्ण-शरीर फैशन चित्रण बनाने के लिए एक प्रॉम्प्ट, जिसमें विशिष्ट बाल, विशेषताएं और वस्त्र हों।
-
-#### 📝 प्रॉम्पट
-
-```
-Full-body fashion illustration of a beautiful young woman with long straight black hair and soft elegant facial features, wearing a cropped brown leather jacket over a plain white fitted T-shirt, high-waisted cream wide-leg trousers with a brown
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16563_0.jpg" width="600" alt="एक महिला का पूर्ण-शरीर फैशन चित्रण - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16563_1.jpg" width="600" alt="एक महिला का पूर्ण-शरीर फैशन चित्रण - Image 2">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Eesha](https://x.com/MissDelulu9)
-- **स्रोत:** [Twitter Post](https://x.com/MissDelulu9/status/2077645948290044339)
-- **प्रकाशित:** 16 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16563&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 65: प्राचीन पैगोडा के ऊपर रहस्यमयी महिला
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक रहस्यमयी महिला प्राचीन पैगोडा के ऊपर तैरती है, एक वाक्यांश कहती है, और अपनी उंगलियाँ चटकाती है।
-
-#### 📝 प्रॉम्पट
-
-```
-A mystical woman floats above ancient pagodas. She declares, "魔障降临......启动诛邪令" After finishing the line, she snaps her fingers. Crystal
-```
-
-#### 📌 विवरण
-
-- **लेखक:** [Sharon Riley](https://x.com/Just_sharon7)
-- **स्रोत:** [Twitter Post](https://x.com/Just_sharon7/status/2077641745123451269)
-- **प्रकाशित:** 16 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16564&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 66: विश्व कप की गेंद पर रूपांतरण करता फुटबॉल खिलाड़ी
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक फुटबॉल खिलाड़ी की छवि बनाने के लिए एक प्रॉम्प्ट, जो एक गेंद पर है जो एक स्तरित वस्तु में रूपांतरित हो रही है।
-
-#### 📝 प्रॉम्पट
-
-```
-Use the uploaded photo of football player on a World Cup 2026 official football, wearing the Spain national team kit, white shirt with maroon shorts with bronze detailing, and football boots. The ball transforms into a handcrafted layered
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16568_0.jpg" width="600" alt="विश्व कप की गेंद पर रूपांतरण करता फुटबॉल खिलाड़ी - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Litiana Paeniu](https://x.com/LitianaPaeniu)
-- **स्रोत:** [Twitter Post](https://x.com/LitianaPaeniu/status/2077630993607901583)
-- **प्रकाशित:** 16 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16568&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 67: संपादकीय कार्टून चित्रण प्रॉम्प्ट
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक साफ वेक्टर कॉमिक शैली में एक बोल्ड संपादकीय कार्टून चरित्र बनाने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-Create a bold editorial cartoon illustration of [MAIN CHARACTER] with an oversized [CARTOON HEAD], showing [FACIAL EXPRESSION]. The character wears [OUTFIT], performing [POSE], with [HAND GESTURE]. Draw in a clean vector comic style using thick
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16569_0.jpg" width="600" alt="संपादकीय कार्टून चित्रण प्रॉम्प्ट - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16569_1.jpg" width="600" alt="संपादकीय कार्टून चित्रण प्रॉम्प्ट - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16569_2.jpg" width="600" alt="संपादकीय कार्टून चित्रण प्रॉम्प्ट - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16569_3.jpg" width="600" alt="संपादकीय कार्टून चित्रण प्रॉम्प्ट - Image 4">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Duet | AI](https://x.com/Sheldon056)
-- **स्रोत:** [Twitter Post](https://x.com/Sheldon056/status/2077612779855548721)
-- **प्रकाशित:** 16 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16569&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 68: पुर्तगाल किट में फोटोरियलिस्टिक फुटबॉल आइकन
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-पुदीने-हरे रंग की पुर्तगाल किट में एक पौराणिक फुटबॉल आइकन की अत्यधिक फोटोरियलिस्टिक लग्जरी स्पोर्ट्स एडिटोरियल छवि जनरेट करने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-Ultra-photorealistic luxury sports editorial, legendary football icon wearing a mint-green Portugal national team long-sleeve kit with number 7, premium textured fabric, clean modern styling, athletic physique, sharp facial features, perfectly
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16436_0.jpg" width="600" alt="पुर्तगाल किट में फोटोरियलिस्टिक फुटबॉल आइकन - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16436_1.jpg" width="600" alt="पुर्तगाल किट में फोटोरियलिस्टिक फुटबॉल आइकन - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16436_2.jpg" width="600" alt="पुर्तगाल किट में फोटोरियलिस्टिक फुटबॉल आइकन - Image 3">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Taaruk](https://x.com/Taaruk_)
-- **स्रोत:** [Twitter Post](https://x.com/Taaruk_/status/2077587250733518887)
-- **प्रकाशित:** 16 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16436&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 69: खिड़की के पास हाथीदांत रंग की पोशाक वाली महिला
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-खिड़की के सहारे झुकी हुई, फिटेड निट ड्रेस पहने एक महिला की छवि जनरेट करने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-A woman standing slightly sideways, with a languid smile, leaning against a floor-to-ceiling window. She wears an ivory knit fitted long dress with a deep V-neck that extends below the collarbone, the fine ribbed fabric hugging her silhouette and tracing
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16437_0.jpg" width="600" alt="खिड़की के पास हाथीदांत रंग की पोशाक वाली महिला - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [sada](https://x.com/sada_ai)
-- **स्रोत:** [Twitter Post](https://x.com/sada_ai/status/2077585290953478517)
-- **प्रकाशित:** 16 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16437&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 70: प्रीमियम कलात्मक दोहरी पोर्ट्रेट रचना
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक ही विषय के दो संस्करणों को एक फ्रेम में दर्शाता एक पोर्ट्रेट बनाने के लिए एक प्रॉम्प्ट, जिसमें बाईं ओर एक बड़ा ब्लैक-एंड-व्हाइट क्लोज-अप शामिल है।
-
-#### 📝 प्रॉम्पट
-
-```
-a premium artistic portrait composition of the same person from the reference photo. The artwork features two versions of the subject in one frame: on the left, a large black-and-white close-up portrait with a soft, natural smile; on
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16438_0.jpg" width="600" alt="प्रीमियम कलात्मक दोहरी पोर्ट्रेट रचना - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
-- **स्रोत:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2077584513249473009)
-- **प्रकाशित:** 16 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16438&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 71: केबिन डेक रेलिंग के सहारे झुकी महिला
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक स्वप्निल नज़र और चुलबुली मुस्कान वाली, गुलाबी पोशाक पहने और लकड़ी की रेलिंग के सहारे झुकी हुई एक महिला का पोर्ट्रेट।
-
-#### 📝 प्रॉम्पट
-
-```
-A woman with her chin slightly lifted, a dreamy and languid gaze, and a teasing smile curving at her lips, leaning sideways against the rough wooden railing of a cabin deck. She wears a dusty pink mercerized cotton fitted mini dress with a deep V-neck
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16439_0.jpg" width="600" alt="केबिन डेक रेलिंग के सहारे झुकी महिला - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [sada](https://x.com/sada_ai)
-- **स्रोत:** [Twitter Post](https://x.com/sada_ai/status/2077584382253265324)
-- **प्रकाशित:** 16 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16439&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 72: विंटेज प्रोपेगैंडा शैली में विषय को पकड़ता हाथ
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक प्रतीकात्मक वस्तु को पकड़े हुए हाथ का विंटेज प्रोपेगैंडा-शैली वुडकट चित्रण बनाने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-A bold vintage propaganda-style illustration featuring a strong human hand firmly gripping a [SUBJECT] held upright as a symbol of power, victory, passion, and achievement. Highly detailed woodcut engraving and linocut illustration with intricate
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16440_0.jpg" width="600" alt="विंटेज प्रोपेगैंडा शैली में विषय को पकड़ता हाथ - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16440_1.jpg" width="600" alt="विंटेज प्रोपेगैंडा शैली में विषय को पकड़ता हाथ - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16440_2.jpg" width="600" alt="विंटेज प्रोपेगैंडा शैली में विषय को पकड़ता हाथ - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16440_3.jpg" width="600" alt="विंटेज प्रोपेगैंडा शैली में विषय को पकड़ता हाथ - Image 4">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [simeon-sanai](https://x.com/Naiknelofar788)
-- **स्रोत:** [Twitter Post](https://x.com/Naiknelofar788/status/2077568999731462451)
-- **प्रकाशित:** 16 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16440&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 73: आधुनिक सेटिंग में यथार्थवादी पूर्वी एशियाई महिला
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक उज्ज्वल, आधुनिक वातावरण में लंबे काले बालों वाली युवा पूर्वी एशियाई महिला का यथार्थवादी मीडियम शॉट।
-
-#### 📝 प्रॉम्पट
-
-```
-A high-quality, realistic medium shot of a young East Asian woman with long, straight dark hair and bangs, standing in a bright, modern
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16441_0.jpg" width="600" alt="आधुनिक सेटिंग में यथार्थवादी पूर्वी एशियाई महिला - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Avelyrah](https://x.com/AvelyrahnAI)
-- **स्रोत:** [Twitter Post](https://x.com/AvelyrahnAI/status/2077567286278586405)
-- **प्रकाशित:** 16 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16441&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 74: मुस्कुराते युवक का फोटोरियलिस्टिक पोर्ट्रेट
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-PUBG टी-शर्ट पहने एक आत्मविश्वासी 19 वर्षीय युवक का यथार्थवादी पोर्ट्रेट जनरेट करने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-Using uploaded face 100% realistic. A high-quality, photorealistic portrait of a confident 19 years young smiling directly at the camera. He is wearing a bright yellow short-sleeved t-shirt with "PUBG" printed in bold black
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16442_0.jpg" width="600" alt="मुस्कुराते युवक का फोटोरियलिस्टिक पोर्ट्रेट - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Dilshad Hussain](https://x.com/DilshadAI1)
-- **स्रोत:** [Twitter Post](https://x.com/DilshadAI1/status/2077565056599077010)
-- **प्रकाशित:** 16 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16442&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 75: नीलम तूफान सिनेमाई शॉर्ट
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-काले बैकग्राउंड पर सफेद स्याही के साथ इनवर्टेड सुमी-ए शैली में एक सिनेमाई शॉर्ट बनाने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-Professional cinematic short — Sapphire Storm. Inverted sumi-e style, white ink on pure black
-```
-
-#### 📌 विवरण
-
-- **लेखक:** [Shami](https://x.com/ShamiWeb3)
-- **स्रोत:** [Twitter Post](https://x.com/ShamiWeb3/status/2077560702450143459)
-- **प्रकाशित:** 16 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16443&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 76: प्रीमियम हाई-फैशन कैरेक्टर कॉन्सेप्ट आर्ट शीट
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-सफेद बैकग्राउंड पर पॉलिश्ड 2D एनीमे शैली में एक आधुनिक, हाई-फैशन कैरेक्टर कॉन्सेप्ट शीट जनरेट करने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-Create a premium, modern high-fashion CHARACTER CONCEPT ART SHEET in a 16:9 widescreen layout on a pure white background, following this exact structured composition and visual aesthetic:
-
-[STYLE]: highly polished 2D digital anime
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16444_0.jpg" width="600" alt="प्रीमियम हाई-फैशन कैरेक्टर कॉन्सेप्ट आर्ट शीट - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [PixieVerse](https://x.com/itsPixieVerse)
-- **स्रोत:** [Twitter Post](https://x.com/itsPixieVerse/status/2077526636162109842)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16444&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 77: सूर्यास्त के समय झील पर आंधी-तूफान
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-बिजली और नाटकीय बादलों के साथ, सूर्यास्त के समय एक झील पर आंधी-तूफान की नाटकीय छवि जनरेट करने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-thunderstorm over lake at sunset, lightning, dramatic clouds
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16445_0.jpg" width="600" alt="सूर्यास्त के समय झील पर आंधी-तूफान - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Alexandre Koo](https://x.com/kooalexandre)
-- **स्रोत:** [Twitter Post](https://x.com/kooalexandre/status/2077505398353895797)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16445&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 78: सूर्यास्त के समय जिनेवा झील पर आंधी-तूफान
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-बिजली और नाटकीय बादलों के साथ, सूर्यास्त के समय जिनेवा झील पर आंधी-तूफान की नाटकीय छवि जनरेट करने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-thunderstorm over Lake Geneva at sunset, lightning, dramatic clouds
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16446_0.jpg" width="600" alt="सूर्यास्त के समय जिनेवा झील पर आंधी-तूफान - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Alexandre Koo](https://x.com/kooalexandre)
-- **स्रोत:** [Twitter Post](https://x.com/kooalexandre/status/2077502444326564035)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16446&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 79: अल्ट्रा-प्रीमियम जर्लिक स्किनकेयर विज्ञापन पोस्टर
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-सुनहरे पंखुड़ी हेलो के साथ एक जर्लिक उत्पाद को दर्शाता एक हाइपर-रियलिस्टिक विज्ञापन पोस्टर बनाने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-Create an ultra-premium advertising poster for Jurlique, centered on one hyper-real Jurlique skincare or botanical treatment product as the absolute hero, with a radiant halo of golden petals and luminous essential-oil essence unfolding behind it.
-```
-
-#### 📌 विवरण
-
-- **लेखक:** [Loriel.AI](https://x.com/ou_zhen599)
-- **स्रोत:** [Twitter Post](https://x.com/ou_zhen599/status/2077496257988419885)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16447&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 80: स्ट्रीट डॉक्यूमेंट्री फोटो के लिए मॉड्यूलर प्रॉम्प्ट
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-विषयों और वातावरणों के लिए विशिष्ट चर के साथ अनपोज्ड स्ट्रीट फोटोग्राफी जनरेट करने के लिए एक मॉड्यूलर प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-input = [ stranger(s) / urban_context / unaware_action / capture_medium / juxtaposition ] run street_documentary_decisive_moment: subject_dna := unposed
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16448_0.jpg" width="600" alt="स्ट्रीट डॉक्यूमेंट्री फोटो के लिए मॉड्यूलर प्रॉम्प्ट - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16448_1.jpg" width="600" alt="स्ट्रीट डॉक्यूमेंट्री फोटो के लिए मॉड्यूलर प्रॉम्प्ट - Image 2">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Gadgetify](https://x.com/Gdgtify)
-- **स्रोत:** [Twitter Post](https://x.com/Gdgtify/status/2077487113637945777)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16448&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 81: अल्ट्रा प्रीमियम बुडवाइजर बीच क्लब विज्ञापन
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-लग्जरी बीच क्लब सेटिंग में बर्फीले ठंडे बुडवाइजर के डिब्बे को दर्शाता एक हाइपर-रियलिस्टिक, कामुक विज्ञापन पोस्टर बनाने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-Create an ultra-premium advertising poster for Budweiser 330ml, combining hyper-real product photography with a sensual luxury beach-club moment. The image must center on multiple ice-cold Budweiser 330ml cans and a
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16449_0.jpg" width="600" alt="अल्ट्रा प्रीमियम बुडवाइजर बीच क्लब विज्ञापन - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Loriel.AI](https://x.com/ou_zhen599)
-- **स्रोत:** [Twitter Post](https://x.com/ou_zhen599/status/2077471026842358001)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16449&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 82: एआई छवि के लिए आईफोन रियलिज्म कीवर्ड
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-रोमछिद्र, पसीना और लेंस फ्लेयर जैसे विशिष्ट विवरणों के साथ यथार्थवादी आईफोन-शैली की छवियां जनरेट करने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-iPhone realism keywords: pores, sweat, lens flare, awkward eye contact
-```
-
-#### 📌 विवरण
-
-- **लेखक:** [Issa](https://x.com/issatheblows)
-- **स्रोत:** [Twitter Post](https://x.com/issatheblows/status/2077455999468708075)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16450&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 83: संदर्भ छवि के साथ छवि निर्माण
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक एआई को चेहरे की विशेषताओं, शैली और समानता के लिए एक संदर्भ का उपयोग करके छवि उत्पन्न करने का निर्देश देने वाला प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-Use the uploaded reference image as the primary visual reference for the subject's facial features, hairstyle, expression, skin tone, clothing style, and overall likeness. Preserve the identity, pose inspiration, lighting mood, and cinematic
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16451_0.jpg" width="600" alt="संदर्भ छवि के साथ छवि निर्माण - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [AI leverage](https://x.com/aileveraage)
-- **स्रोत:** [Twitter Post](https://x.com/aileveraage/status/2077444122357665926)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16451&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 84: पूर्वी एशियाई महिला चित्र विवरण
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक युवा पूर्वी एशियाई महिला की चेहरे की विशेषताओं और हेयरस्टाइल का विस्तृत JSON प्रॉम्प्ट विवरण।
-
-#### 📝 प्रॉम्पट
-
-```
-{
-  "subject": "A beautiful East Asian woman in her mid-20s with fair skin, sharp jawline, high cheekbones, and almond-shaped dark brown eyes with long lashes. She has shoulder-length straight black hair with subtle layers and curtain bangs,
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16452_0.jpg" width="600" alt="पूर्वी एशियाई महिला चित्र विवरण - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Aaliya](https://x.com/AIwithAliya)
-- **स्रोत:** [Twitter Post](https://x.com/AIwithAliya/status/2077443971698368971)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16452&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 85: काल्पनिक चित्रकारी गायक पक्षी चित्र
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-हल्के नीले रंगों में एक गायक पक्षी की नाजुक संपादकीय-शैली वन्यजीव चित्रण के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-A whimsical, painterly wildlife portrait in a soft neutral-and-powder-blue color world, styled like a delicate editorial illustration with photorealistic feather detail and dreamy fine-art atmosphere. A small songbird stands at the edge of shallow
-```
-
-#### 📌 विवरण
-
-- **लेखक:** [Viki](https://x.com/churvikv)
-- **स्रोत:** [Twitter Post](https://x.com/churvikv/status/2077439898814935407)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16453&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 86: गिनीज पिंट ग्लास महासागर लहर पोस्टर
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक विज्ञापन पोस्टर अवधारणा जहां एक अतियथार्थवादी गिनीज पिंट ग्लास आधी रात की महासागर लहर में बदल जाता है।
-
-#### 📝 प्रॉम्पट
-
-```
-Create an ultra-premium advertising poster for Guinness, centered on a monumental hyper-real Guinness pint glass seamlessly transformed into a midnight ocean wave. The image must feel bold, cinematic, smooth, and unforgettable, with the dark stout body of
-```
-
-#### 📌 विवरण
-
-- **लेखक:** [Loriel.AI](https://x.com/ou_zhen599)
-- **स्रोत:** [Twitter Post](https://x.com/ou_zhen599/status/2077439201474404436)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16454&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 87: रेट्रो मोटरस्पोर्ट पोस्टर डिज़ाइन प्रॉम्प्ट
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक न्यूनतम दृश्य पृष्ठभूमि के विरुद्ध कार के निचले कोण के दृश्य वाले रेट्रो-शैली मोटरस्पोर्ट पोस्टर उत्पन्न करने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-Retro motorsport poster for [CAR], 4:5 vertical. Show a front-facing low-angle hero view of the [COLOR] [CAR], centered in the composition on [SCENERY]. Build the background with minimalist scenic depth and layered graphic design
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16455_0.jpg" width="600" alt="रेट्रो मोटरस्पोर्ट पोस्टर डिज़ाइन प्रॉम्प्ट - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16455_1.jpg" width="600" alt="रेट्रो मोटरस्पोर्ट पोस्टर डिज़ाइन प्रॉम्प्ट - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16455_2.jpg" width="600" alt="रेट्रो मोटरस्पोर्ट पोस्टर डिज़ाइन प्रॉम्प्ट - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16455_3.jpg" width="600" alt="रेट्रो मोटरस्पोर्ट पोस्टर डिज़ाइन प्रॉम्प्ट - Image 4">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Saul Goodman](https://x.com/Goodmanprotocol)
-- **स्रोत:** [Twitter Post](https://x.com/Goodmanprotocol/status/2077436110607925535)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16455&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 88: एक महिला का स्वप्निल ब्लू आवर चित्र
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-गोधूलि में हवा से उड़ते बालों वाली एक युवा महिला की सिनेमाई एनालॉग-शैली तस्वीर।
-
-#### 📝 प्रॉम्पट
-
-```
-Ultra-cinematic dreamy analog portrait photography of a young woman standing outdoors at blue hour just after sunset, long dark brown hair softly tousled by a gentle breeze, loose strands naturally crossing her face, wearing an oversized faded
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16456_0.jpg" width="600" alt="एक महिला का स्वप्निल ब्लू आवर चित्र - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16456_1.jpg" width="600" alt="एक महिला का स्वप्निल ब्लू आवर चित्र - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16456_2.jpg" width="600" alt="एक महिला का स्वप्निल ब्लू आवर चित्र - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16456_3.jpg" width="600" alt="एक महिला का स्वप्निल ब्लू आवर चित्र - Image 4">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Taaruk](https://x.com/Taaruk_)
-- **स्रोत:** [Twitter Post](https://x.com/Taaruk_/status/2077430885876732237)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16456&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 89: अति-यथार्थवादी लक्जरी फैशन चित्र
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक सुंदर बैठी हुई महिला का अति-यथार्थवादी फैशन संपादकीय चित्र उत्पन्न करने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-Ultra-realistic luxury fashion editorial portrait of a strikingly beautiful woman in her late 20s with naturally balanced facial features, expressive almond-shaped eyes, defined cheekbones, full lips, and healthy radiant skin. She is seated
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16457_0.jpg" width="600" alt="अति-यथार्थवादी लक्जरी फैशन चित्र - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16457_1.jpg" width="600" alt="अति-यथार्थवादी लक्जरी फैशन चित्र - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16457_2.jpg" width="600" alt="अति-यथार्थवादी लक्जरी फैशन चित्र - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16457_3.jpg" width="600" alt="अति-यथार्थवादी लक्जरी फैशन चित्र - Image 4">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Johnn](https://x.com/john_my07)
-- **स्रोत:** [Twitter Post](https://x.com/john_my07/status/2077427521684222276)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16457&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 90: आधुनिक ट्रेन पर कोरियाई महिला चित्र
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-चिकनी त्वचा, काले बाल और सौम्य मुस्कान वाली एक युवा कोरियाई महिला का अतियथार्थवादी फोटोरियलिस्टिक चित्र, जो ट्रेन की दीवार के सहारे झुकी हुई है।
-
-#### 📝 प्रॉम्पट
-
-```
-A hyper-realistic photorealistic portrait of a beautiful young Korean woman with smooth skin, shoulder-length black hair with soft bangs, and a gentle smile. She is leaning casually against the interior wall of a modern train, looking
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16458_0.jpg" width="600" alt="आधुनिक ट्रेन पर कोरियाई महिला चित्र - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16458_1.jpg" width="600" alt="आधुनिक ट्रेन पर कोरियाई महिला चित्र - Image 2">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [K](https://x.com/ChillaiKalan__)
-- **स्रोत:** [Twitter Post](https://x.com/ChillaiKalan__/status/2077424077539783074)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16458&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 91: पेस्टल गुलाबी सार्वजनिक शौचालय में पूर्वी एशियाई महिला
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक स्टाइलिश पेस्टल-गुलाबी सार्वजनिक शौचालय में पोज़ देती हुई एक सुंदर पूर्वी एशियाई महिला का फोटोरियलिस्टिक चित्र।
-
-#### 📝 प्रॉम्पट
-
-```
-Create a photorealistic live-action portrait in a 3:4 vertical aspect ratio. A very beautiful adult East Asian woman in her mid-20s poses inside a stylish pastel-pink public restroom, photographed from a slightly elevated
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16459_0.jpg" width="600" alt="पेस्टल गुलाबी सार्वजनिक शौचालय में पूर्वी एशियाई महिला - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [John](https://x.com/johnAGI168)
-- **स्रोत:** [Twitter Post](https://x.com/johnAGI168/status/2077422689459855469)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16459&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 92: एक महिला का अति-यथार्थवादी स्मार्टफोन सेल्फी
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-लहराते बालों वाली एक युवा पूर्वी एशियाई महिला का यथार्थवादी स्मार्टफोन सेल्फी उत्पन्न करने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-Ultra-realistic smartphone selfie, looks genuinely captured with a mobile phone, not a DSLR or AI render. A beautiful young East Asian woman with fair porcelain skin, long silky dark brown hair flowing naturally in a light breeze, soft wispy
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16460_0.jpg" width="600" alt="एक महिला का अति-यथार्थवादी स्मार्टफोन सेल्फी - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16460_1.jpg" width="600" alt="एक महिला का अति-यथार्थवादी स्मार्टफोन सेल्फी - Image 2">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [𝗦𝗮𝗻𝗶𝗮](https://x.com/saniaspeaks_)
-- **स्रोत:** [Twitter Post](https://x.com/saniaspeaks_/status/2077421786665480272)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16460&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 93: फुटबॉल टीम चैंपियनशिप पेपर कट आर्ट
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-भरे स्टेडियम में जीत का जश्न मनाती एक फुटबॉल टीम की परतदार पेपर-कट चित्रण।
-
-#### 📝 प्रॉम्पट
-
-```
-A premium handcrafted layered paper-cut illustration of a football team celebrating a championship victory inside a packed stadium. The central football player wearing a vibrant royal blue jersey with the number 19 is lifted high on
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16461_0.jpg" width="600" alt="फुटबॉल टीम चैंपियनशिप पेपर कट आर्ट - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Al-Shamus](https://x.com/im_shahid7)
-- **स्रोत:** [Twitter Post](https://x.com/im_shahid7/status/2077418399022645603)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16461&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 94: हरे आउटफिट वाली महिला की सिनेमाई शॉट
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-लंबे काले बालों वाली एक पूर्वी एशियाई महिला का पूर्ण-शरीर सिनेमाई शॉट, जिसने हल्के हरे रंग की क्रॉप टॉप और प्लीटेड स्कर्ट पहनी है।
-
-#### 📝 प्रॉम्पट
-
-```
-Full-body cinematic shot of a beautiful adult East Asian woman with long straight black hair, wearing a stylish light green crop top and a matching light green short pleated skirt. She appears small in comparison as she is in
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16462_0.jpg" width="600" alt="हरे आउटफिट वाली महिला की सिनेमाई शॉट - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Arina Ai](https://x.com/Arina_hoqe)
-- **स्रोत:** [Twitter Post](https://x.com/Arina_hoqe/status/2077415425735032865)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16462&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 95: अल्ट्रा-प्रीमियम गिनीज विज्ञापन पोस्टर
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक विशाल पौराणिक टैवर्न टोटम के भीतर एक हीरो गिनीज बोतल या ग्लास को दर्शाते हुए एक प्रीमियम विज्ञापन पोस्टर बनाने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-Create an ultra-premium advertising poster for Guinness, centered on one oversized Guinness bottle or pint glass as the absolute hero product, surrounded by a monumental mythic tavern totem built from flat-color printmaking, carved ornamental motifs, and
-```
-
-#### 📌 विवरण
-
-- **लेखक:** [Loriel.AI](https://x.com/ou_zhen599)
-- **स्रोत:** [Twitter Post](https://x.com/ou_zhen599/status/2077410754287083529)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16463&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 96: इंडोनेशियाई महिला का अति-यथार्थवादी क्लोज-अप चित्र
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-गोरी, गर्म-टोन वाली त्वचा और चमकदार रंगत वाली एक युवा इंडोनेशियाई महिला का अति-यथार्थवादी अत्यंत क्लोज-अप सौंदर्य चित्र उत्पन्न करने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-Ultra-realistic extreme close-up beauty portrait of an exceptionally beautiful 20-year-old Indonesian woman, with fair warm-toned skin, smooth luminous complexion, realistic skin pores, subtle natural glow, and flawless healthy skin. She has long, deep
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16464_0.jpg" width="600" alt="इंडोनेशियाई महिला का अति-यथार्थवादी क्लोज-अप चित्र - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16464_1.jpg" width="600" alt="इंडोनेशियाई महिला का अति-यथार्थवादी क्लोज-अप चित्र - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16464_2.jpg" width="600" alt="इंडोनेशियाई महिला का अति-यथार्थवादी क्लोज-अप चित्र - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16464_3.jpg" width="600" alt="इंडोनेशियाई महिला का अति-यथार्थवादी क्लोज-अप चित्र - Image 4">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [By](https://x.com/rhodezio_ai)
-- **स्रोत:** [Twitter Post](https://x.com/rhodezio_ai/status/2077400997518057611)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16464&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 97: एक युवा भूमध्यसागरीय पुरुष की पूर्ण-शरीर तस्वीर
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-भूमध्यसागरीय विशेषताओं और मॉडल जैसी उपस्थिति वाले एक युवा पुरुष की सीधी, पूर्ण-शरीर तस्वीर उत्पन्न करने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-A straight-on full-body photograph features a young adult man of Mediterranean descent, mid to late 20s, tan skin, model-like features
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16465_0.jpg" width="600" alt="एक युवा भूमध्यसागरीय पुरुष की पूर्ण-शरीर तस्वीर - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16465_1.jpg" width="600" alt="एक युवा भूमध्यसागरीय पुरुष की पूर्ण-शरीर तस्वीर - Image 2">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Zar⭕on](https://x.com/Xaroon_x)
-- **स्रोत:** [Twitter Post](https://x.com/Xaroon_x/status/2077396372097999198)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16465&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 98: घास के ढेर पर मेमने के साथ महिला
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक बाड़ के पास बुनाई वाली पोशाक पहने हुए, एक मुस्कुराती हुई महिला द्वारा एक बच्चे के मेमने को पकड़े हुए छवि के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-A woman with crescent-shaped eyes and a warm, sweet smile, crouching on a haystack beside a wooden pasture fence, holding a fluffy baby lamb in her arms. She wears a cream white chunky-knit fitted mini dress with a deep V-neck that extends to the upper
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16466_0.jpg" width="600" alt="घास के ढेर पर मेमने के साथ महिला - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [sada](https://x.com/sada_ai)
-- **स्रोत:** [Twitter Post](https://x.com/sada_ai/status/2077386840563175833)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16466&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 99: संदर्भ चेहरे के साथ सिनेमाई फैशन पोस्टर
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक विशिष्ट युवा दक्षिण एशियाई पुरुष की विशेषता वाला, एक संदर्भ फोटो से चेहरे की सटीकता सुनिश्चित करते हुए, एक उच्च-स्तरीय सिनेमाई फैशन पोस्टर कोलाज बनाने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-Using uploaded face 100% realistic. Create a high-end cinematic fashion poster collage featuring the same young South Asian man from the reference photo, keeping his face highly accurate, natural, and consistent
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16467_0.jpg" width="600" alt="संदर्भ चेहरे के साथ सिनेमाई फैशन पोस्टर - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Tajammal Hussain](https://x.com/TajammalHu68715)
-- **स्रोत:** [Twitter Post](https://x.com/TajammalHu68715/status/2077386669876273294)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16467&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 100: चींटी की शारीरिक रचना क्षेत्र और कार्य इन्फोग्राफिक
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-प्राकृतिक-इतिहास गाइडबुक शैली में चींटी की शारीरिक रचना को दर्शाते हुए एक प्रीमियम शैक्षिक इन्फोग्राफिक उत्पन्न करने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-{"type": "image_prompt", "title": "Ant Anatomy Regions & Function", "style": {"overall": "premium natural-history guidebook meets modern editorial infographic", "tone": "educational, refined, collectible, highly"}
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16468_0.jpg" width="600" alt="चींटी की शारीरिक रचना क्षेत्र और कार्य इन्फोग्राफिक - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16468_1.jpg" width="600" alt="चींटी की शारीरिक रचना क्षेत्र और कार्य इन्फोग्राफिक - Image 2">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Sharon Riley](https://x.com/Just_sharon7)
-- **स्रोत:** [Twitter Post](https://x.com/Just_sharon7/status/2077382495021220091)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16468&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 101: चिबी लड़की खिलौना पैकेजिंग यथार्थवादी डिज़ाइन
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-चिबी-शैली की लड़की की मूर्ति वाली अति-यथार्थवादी संग्रहणीय खिलौना पैकेजिंग उत्पन्न करने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-Ultra-realistic collectible toy packaging featuring an adorable chibi-style girl figurine with oversized sparkling blue eyes, long wavy light-brown hair with bangs, and a cheerful smile. She is wearing a soft pink knitted cardigan over
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16469_0.jpg" width="600" alt="चिबी लड़की खिलौना पैकेजिंग यथार्थवादी डिज़ाइन - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
-- **स्रोत:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2077377729830531577)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16469&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 102: एक भ्रमणशील संगीतकार का अलौकिक फंतासी चित्र
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-सफेद-चांदी बालों और चीनी मिट्टी जैसी त्वचा वाले एक उभयलिंगी युवा संगीतकार का अलौकिक फंतासी चित्र उत्पन्न करने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-A breathtaking ethereal fantasy portrait of an androgynous young wandering musician with voluminous tousled white-silver hair, delicate porcelain skin, soft youthful facial features
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16470_0.jpg" width="600" alt="एक भ्रमणशील संगीतकार का अलौकिक फंतासी चित्र - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [lovimg_com](https://x.com/lovimg_com)
-- **स्रोत:** [Twitter Post](https://x.com/lovimg_com/status/2077376630310551802)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16470&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 103: पूर्वी एशियाई महिला का गोल्डन आवर चित्र
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-गोल्डन आवर के दौरान खिड़की के पास एक युवा पूर्वी एशियाई महिला का अति-यथार्थवादी क्लोज-अप चित्र।
-
-#### 📝 प्रॉम्पट
-
-```
-Create an ultra-realistic close-up portrait of a beautiful young East Asian woman sitting indoors near a large floor-to-ceiling window during golden hour
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16471_0.jpg" width="600" alt="पूर्वी एशियाई महिला का गोल्डन आवर चित्र - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [lovimg_com](https://x.com/lovimg_com)
-- **स्रोत:** [Twitter Post](https://x.com/lovimg_com/status/2077376524907651384)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16471&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 104: अति-यथार्थवादी स्मार्टफोन मिरर सेल्फी
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक युवा पूर्वी एशियाई महिला की यथार्थवादी स्मार्टफोन सेल्फी उत्पन्न करने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-Ultra-realistic smartphone mirror selfie, looks genuinely captured with a mobile phone, not a DSLR or AI render. A beautiful young East Asian woman with long silky jet-black hair
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16472_0.jpg" width="600" alt="अति-यथार्थवादी स्मार्टफोन मिरर सेल्फी - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [lovimg_com](https://x.com/lovimg_com)
-- **स्रोत:** [Twitter Post](https://x.com/lovimg_com/status/2077376364379099530)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16472&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 105: अति-यथार्थवादी लक्जरी समुद्र तट फैशन चित्र
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक उष्णकटिबंधीय समुद्र तट पर एक पूर्वी एशियाई महिला का 9:16 चित्र उत्पन्न करने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-Create an ultra-realistic 9:16 luxury seaside fashion portrait of an adult East Asian young woman standing on an elegant tropical
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16473_0.jpg" width="600" alt="अति-यथार्थवादी लक्जरी समुद्र तट फैशन चित्र - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [lovimg_com](https://x.com/lovimg_com)
-- **स्रोत:** [Twitter Post](https://x.com/lovimg_com/status/2077376272205042040)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16473&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 106: क्रिस्टियानो रोनाल्डो का लक्जरी स्पोर्ट्स फैशन एडिटोरियल
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-क्रिस्टियानो रोनाल्डो को दर्शाती एक अति-फोटोरियलिस्टिक लक्जरी स्पोर्ट्स-फैशन एडिटोरियल छवि।
-
-#### 📝 प्रॉम्पट
-
-```
-Ultra-photorealistic luxury sports-fashion editorial featuring Cristiano Ronaldo, preserving his iconic facial features, athletic physique, sharp hairstyle, and confident
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16474_0.jpg" width="600" alt="क्रिस्टियानो रोनाल्डो का लक्जरी स्पोर्ट्स फैशन एडिटोरियल - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [lovimg_com](https://x.com/lovimg_com)
-- **स्रोत:** [Twitter Post](https://x.com/lovimg_com/status/2077376193305968730)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16474&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 107: बरसाती शहर बस स्टॉप वॉटरकलर चित्रण
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-बरसाती शाम को एक शहरी बस स्टॉप पर एक महिला का अति-यथार्थवादी वॉटरकलर चित्रण।
-
-#### 📝 प्रॉम्पट
-
-```
-Ultra-realistic IMAX-level Netflix-style premium watercolor illustration, 9:16 vertical composition, a beautiful young woman standing alone at a modern city bus
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16475_0.jpg" width="600" alt="बरसाती शहर बस स्टॉप वॉटरकलर चित्रण - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [lovimg_com](https://x.com/lovimg_com)
-- **स्रोत:** [Twitter Post](https://x.com/lovimg_com/status/2077376109541507429)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16475&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 108: क्रिस्टियानो रोनाल्डो का सिनेमाई फैशन एडिटोरियल
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-क्रिस्टियानो रोनाल्डो की एक अति-फोटोरियलिस्टिक सिनेमाई फैशन एडिटोरियल छवि, उनकी पहचानने योग्य विशेषताओं और एथलेटिक काया को संरक्षित करते हुए।
-
-#### 📝 प्रॉम्पट
-
-```
-Ultra-photorealistic cinematic fashion editorial featuring Cristiano Ronaldo, preserving his recognizable facial features, athletic muscular physique, sharp haircut
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16476_0.jpg" width="600" alt="क्रिस्टियानो रोनाल्डो का सिनेमाई फैशन एडिटोरियल - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [lovimg_com](https://x.com/lovimg_com)
-- **स्रोत:** [Twitter Post](https://x.com/lovimg_com/status/2077376036279579053)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16476&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 109: रेलिंग पर झुकी पूर्वी एशियाई महिला
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-लकड़ी की सीढ़ियों पर धातु की रेलिंग के सहारे झुकी हुई, छोटे काले बॉब हेयरकट वाली एक युवा जापानी महिला की छवि उत्पन्न करने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-adult East Asian woman in her twenties, Japanese ethnicity, short black bob haircut with bangs, soft neutral expression, standing and leaning slightly against a black metal railing on wooden stairs.
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16477_0.jpg" width="600" alt="रेलिंग पर झुकी पूर्वी एशियाई महिला - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [lovimg_com](https://x.com/lovimg_com)
-- **स्रोत:** [Twitter Post](https://x.com/lovimg_com/status/2077375670091653473)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16477&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 110: यथार्थवादी चेहरे के साथ सिनेमाई फैशन पोस्टर
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-अत्यधिक सटीक और यथार्थवादी चेहरे वाले एक युवा दक्षिण एशियाई पुरुष की विशेषता वाला, एक उच्च-स्तरीय सिनेमाई फैशन पोस्टर कोलाज बनाने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-Using uploaded face 100% realistic. Create a high-end cinematic fashion poster collage featuring the same young South Asian man from the reference photo, keeping his face highly accurate, natural, and consistent across all
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16478_0.jpg" width="600" alt="यथार्थवादी चेहरे के साथ सिनेमाई फैशन पोस्टर - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Muhammad Jamil](https://x.com/JamilAI55)
-- **स्रोत:** [Twitter Post](https://x.com/JamilAI55/status/2077372407204258206)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16478&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 111: पेशेवर सोशल मीडिया प्रोफाइल प्रस्तुति
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-सोशल मीडिया प्रोफाइल स्क्रीनशॉट के आधार पर एक पेशेवर प्रस्तुति उत्पन्न करने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-Create a professional presentation from this social media profile for Glenn Williams
-```
-
-#### 📌 विवरण
-
-- **लेखक:** [Glenn Williams](https://x.com/GlennHasABeard)
-- **स्रोत:** [Twitter Post](https://x.com/GlennHasABeard/status/2077370556744106237)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16479&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 112: वोग फैशन स्टोरीबोर्ड ग्रिड
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-सुसंगत पहचान के साथ उच्च-फैशन एडिटोरियल छवियों का 3x3 स्टोरीबोर्ड ग्रिड बनाने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-Create a 3×3 storyboard grid (9 images total) in a Vogue high-fashion editorial style, using the provided image as the main subject. All images must preserve the same identity, facial
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16480_0.jpg" width="600" alt="वोग फैशन स्टोरीबोर्ड ग्रिड - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16480_1.jpg" width="600" alt="वोग फैशन स्टोरीबोर्ड ग्रिड - Image 2">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [H A J R A](https://x.com/codewithhajra)
-- **स्रोत:** [Twitter Post](https://x.com/codewithhajra/status/2077369061495722323)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16480&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 113: क्रिस्टियानो रोनाल्डो स्पोर्ट्स फैशन एडिटोरियल
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-रेट्रो पुर्तगाल जर्सी में क्रिस्टियानो रोनाल्डो की एक फोटोरियलिस्टिक लग्जरी स्पोर्ट्स-फैशन एडिटोरियल छवि।
-
-#### 📝 प्रॉम्पट
-
-```
-Ultra-photorealistic luxury sports-fashion editorial featuring Cristiano Ronaldo, preserving his iconic facial features, athletic physique, sharp hairstyle, and confident presence. He wears a premium retro Portugal football jersey in deep burgundy
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16481_0.jpg" width="600" alt="क्रिस्टियानो रोनाल्डो स्पोर्ट्स फैशन एडिटोरियल - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16481_1.jpg" width="600" alt="क्रिस्टियानो रोनाल्डो स्पोर्ट्स फैशन एडिटोरियल - Image 2">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Taaruk](https://x.com/Taaruk_)
-- **स्रोत:** [Twitter Post](https://x.com/Taaruk_/status/2077362078328008992)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16481&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 114: 12 पैनलों वाली रॉ कुंग फू स्टोरीबोर्ड
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक अत्यधिक कुंग फू प्रदर्शन के काले और सफेद सिनेमाई स्टोरीबोर्ड बनाने के लिए एक प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-Create a raw kung fu performance storyboard focused on extreme physical action. Use reference image for the character. 16:9 storyboard sheet, 12 cinematic panels. The actual storyboard drawings must be black and white only:
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16482_0.jpg" width="600" alt="12 पैनलों वाली रॉ कुंग फू स्टोरीबोर्ड - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Liam | AI Tools & News](https://x.com/ottleyai)
-- **स्रोत:** [Twitter Post](https://x.com/ottleyai/status/2077361980118348215)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16482&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 115: कोई मछली से मिलिए शैक्षिक इन्फोग्राफिक
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक शांत जलीय वातावरण में यथार्थवादी 3डी कोई मछली वाला एक शैक्षिक पोस्टर बनाने का प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-Educational infographic poster titled "MEET THE KOI FISH". A friendly ultra-realistic 3D koi fish with expressive eyes, shimmering colorful scales, and flowing fins swims at the center surrounded by floating lily pads, lotus flowers, and gentle water ripples.
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16483_0.jpg" width="600" alt="कोई मछली से मिलिए शैक्षिक इन्फोग्राफिक - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [AIrina (Virtual Media Net)](https://x.com/airina_xyz)
-- **स्रोत:** [Twitter Post](https://x.com/airina_xyz/status/2077349218876850484)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16483&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 116: कमर्शियल स्टोरीबोर्ड प्रेजेंटेशन ग्रिड
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-सफेद बोर्ड पर 2x5 ग्रिड में 10 सिनेमाई फ्रेम वाला एक पेशेवर स्टोरीबोर्ड जनरेट करने का प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-Create one professional commercial storyboard presentation showing 10 cinematic frames arranged in a clean 2×5 grid on a white presentation board. Thin black borders separate each frame. Each panel contains a bold scene number
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16484_0.jpg" width="600" alt="कमर्शियल स्टोरीबोर्ड प्रेजेंटेशन ग्रिड - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Shore Lyn](https://x.com/Shorelyn_)
-- **स्रोत:** [Twitter Post](https://x.com/Shorelyn_/status/2077345203049148886)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16484&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 117: अल्ट्रा-प्रीमियम हाइनेकन फ्रिज पोस्टर
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-नाटकीय फ्रिज-के-अंदर के परिप्रेक्ष्य से केंद्र में हाइपर-रियल कैन या बोतल वाला हाइनेकन का एक विज्ञापन पोस्टर।
-
-#### 📝 प्रॉम्पट
-
-```
-Create an ultra-premium advertising poster for Heineken, designed from a dramatic inside-the-fridge point of view with strong wide-angle perspective and a hyper-real Heineken can or bottle placed as the absolute hero in the exact center foreground.
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16485_0.jpg" width="600" alt="अल्ट्रा-प्रीमियम हाइनेकन फ्रिज पोस्टर - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Loriel.AI](https://x.com/ou_zhen599)
-- **स्रोत:** [Twitter Post](https://x.com/ou_zhen599/status/2077343796300324915)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16485&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 118: पहचान बनाए रखते हुए अल्ट्रा-यथार्थवादी चित्र
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक संदर्भ से विषय की चेहरे की विशेषताओं और पहचान को सख्ती से बनाए रखते हुए एक फोटोरियलिस्टिक छवि जनरेट करने का प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-Create an ultra-realistic using the reference image as the identity source. Preserve the exact facial features, bone structure, proportions, skin tone, and identity of the subject. Do not beautify, reshape, or alter the face in any way.
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16486_0.jpg" width="600" alt="पहचान बनाए रखते हुए अल्ट्रा-यथार्थवादी चित्र - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16486_1.jpg" width="600" alt="पहचान बनाए रखते हुए अल्ट्रा-यथार्थवादी चित्र - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16486_2.jpg" width="600" alt="पहचान बनाए रखते हुए अल्ट्रा-यथार्थवादी चित्र - Image 3">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Sairah](https://x.com/Sairah_0)
-- **स्रोत:** [Twitter Post](https://x.com/Sairah_0/status/2077340323991220543)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16486&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 119: अल्ट्रा-प्रीमियम नूडल विज्ञापन पोस्टर
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक ओवरसाइज्ड नूडल बाउल और एक ग्लैमरस महिला एक्शन पोज़ वाला हाइपर-रियलिस्टिक विज्ञापन पोस्टर बनाने का प्रॉम्प्ट।
-
-#### 📝 प्रॉम्पट
-
-```
-Create an ultra-premium advertising poster for OLAO Big Bowl Pickled Cabbage Beef Noodles, combining a hyper-real oversized noodle bowl with a glamorous high-impact female action pose against a bold pure-color minimal background. The image must feel
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16487_0.jpg" width="600" alt="अल्ट्रा-प्रीमियम नूडल विज्ञापन पोस्टर - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Loriel.AI](https://x.com/ou_zhen599)
-- **स्रोत:** [Twitter Post](https://x.com/ou_zhen599/status/2077339665045369330)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16487&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 120: पूर्वी एशियाई महिला का समर मीडो पोर्ट्रेट
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-गर्मियों के मैदान में लेटी हुई एक युवा पूर्वी एशियाई महिला का एक फोटोरियलिस्टिक वर्टिकल पोर्ट्रेट।
-
-#### 📝 प्रॉम्पट
-
-```
-Generate a 9:16 vertical photorealistic summer meadow portrait of a beautiful adult East Asian young woman lying naturally in the grass. She has a refined, attractive face, bright expressive eyes
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16488_0.jpg" width="600" alt="पूर्वी एशियाई महिला का समर मीडो पोर्ट्रेट - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16488_1.jpg" width="600" alt="पूर्वी एशियाई महिला का समर मीडो पोर्ट्रेट - Image 2">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [lovimg_com](https://x.com/lovimg_com)
-- **स्रोत:** [Twitter Post](https://x.com/lovimg_com/status/2077337438520041751)
-- **प्रकाशित:** 15 जुलाई 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=16488&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
 ## 📚 अधिक प्रॉम्पट्स उपलब्ध
 
 <div align="center">
 
-### 🎯 2870 और प्रॉम्पट्स यहां नहीं दिखाए गए हैं
+### 🎯 2933 और प्रॉम्पट्स यहां नहीं दिखाए गए हैं
 
 GitHub ki samagri lambai seema ke karan, is README me keval pahale 120 regular prompts dikhaye gaye hain.
 
@@ -4809,6 +4825,6 @@ Gallery me ye features bhi hain:
 **[📝 एक प्रॉम्पट जमा करें](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ इस रिपॉजिटरी को स्टार करें](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 यह README स्वचालित रूप से जेनरेट किया गया है। अंतिम अपडेट: 2026-07-17T05:57:33.364Z</sub>
+<sub>🤖 यह README स्वचालित रूप से जेनरेट किया गया है। अंतिम अपडेट: 2026-07-18T05:16:59.000Z</sub>
 
 </div>
