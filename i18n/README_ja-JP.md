@@ -5,7 +5,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-gpt-image-2-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](docs/CONTRIBUTING.md)
-[![Prompts](https://img.shields.io/badge/prompts-3200%2B-blue.svg)](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-3300%2B-blue.svg)](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
 
 > 🎨 OpenAI GPT Image 2 のクリエイティブなプロンプトコレクション — with **real previews generated via Atlas Cloud**.
 
@@ -148,9 +148,9 @@ Raycast で使用すると、引数を動的に置き換えて迅速に反復で
 
 | 指標 | 数 |
 |--------|-------|
-| 📝 プロンプト総数 | **3271** |
+| 📝 プロンプト総数 | **3330** |
 | ⭐ おすすめ | **6** |
-| 🔄 最終更新 | **2026年7月21日火曜日 6:15:27 UTC** |
+| 🔄 最終更新 | **2026年7月22日水曜日 4:17:05 UTC** |
 
 </div>
 
@@ -372,7 +372,2276 @@ GPT Image 2 で使用するために設計された、都市のグルメラン�
 
 > 📝 公開日でソート（新しい順）
 
-### No. 1: 超ワイドストリートウェアポスター構成
+### No. 1: 顔を保存した唐代宮廷女性
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+参考写真から元の顔のみを保存し、唐代の宮廷女性絵画の様式で優雅な女性の画像を生成するためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+Preserve only 100% the original face from the reference photo. The hair, clothing, accessories, pose, and background should be created based on the prompt. Rendered in the style of a Tang Dynasty court lady painting, the subject is a graceful woman
+```
+
+#### 📌 詳細
+
+- **作者:** [Wandering Corner](https://x.com/WanderingC76)
+- **ソース:** [Twitter Post](https://x.com/WanderingC76/status/2079762523163955654)
+- **公開日:** 2026年7月22日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16845&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 2: ラグジュアリー商業用ストーリーボードプレゼンテーション
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+2x5グリッドで10のシネマティックなフレームを持つプロフェッショナルなストーリーボードを作成するためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+Create one professional luxury commercial storyboard presentation showing 10 cinematic frames arranged in a clean 2×5 grid on a white presentation board. Thin black borders separate each frame. Each panel contains: scene
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNzL8nsbcAAgTgQ.jpg" width="600" alt="ラグジュアリー商業用ストーリーボードプレゼンテーション - Image 1">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [GPTProto Official](https://x.com/gptproto)
+- **ソース:** [Twitter Post](https://x.com/gptproto/status/2079761396519325727)
+- **公開日:** 2026年7月22日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16846&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 3: アスリートをフィーチャーしたランニングキャンペーン雑誌表紙
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+霧のかかった山道を走る、特定のランニングシューズを履いたアスリート系韓国人女性をフィーチャーした超リアルな雑誌表紙。
+
+#### 📝 プロンプト
+
+```
+Ultra-realistic running campaign magazine cover featuring an athletic Korean woman mid-stride on a misty mountain trail, wearing On Running Cloudmonster shoes in glacier-white colorway, CloudTec sole pods visible mid-impact, full athletic
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNy8geaXUAATFob.jpg" width="600" alt="アスリートをフィーチャーしたランニングキャンペーン雑誌表紙 - Image 1">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Zephyra Leigh](https://x.com/ZephyraLeigh)
+- **ソース:** [Twitter Post](https://x.com/ZephyraLeigh/status/2079744452172660763)
+- **公開日:** 2026年7月22日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16847&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 4: 超リアルなラグジュアリーシネマティックファッションポスター
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+参考画像から特定の男性の顔を保存したラグジュアリーファッションポスターを生成するプロンプト。
+
+#### 📝 プロンプト
+
+```
+Using uploaded face as reference. Create an ultra-realistic luxury cinematic fashion poster featuring the exact same man from the reference image. Preserve the face 100% identical with the original facial
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNyzRUraoAAkrPR.jpg" width="600" alt="超リアルなラグジュアリーシネマティックファッションポスター - Image 1">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Dilshad Hussain](https://x.com/DilshadAI1)
+- **ソース:** [Twitter Post](https://x.com/DilshadAI1/status/2079734253072609761)
+- **公開日:** 2026年7月22日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16848&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 5: 山間部で夕方の家事をする年老いた中国人女性
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+風雪に耐えた外見の年老いた中国人女性が山間部で夕方の家事を行う画像を生成するためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+[SUBJECT]
+Elderly Chinese woman, late 70s. Natural weathered appearance, deep wrinkles, sun-spotted skin, kind tired eyes. Grey hair in a low bun under a faded dark headscarf. Simple navy-blue cotton work
+```
+
+#### 📌 詳細
+
+- **作者:** [dmitriy](https://x.com/qzxcle)
+- **ソース:** [Twitter Post](https://x.com/qzxcle/status/2079727878996983995)
+- **公開日:** 2026年7月22日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16849&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 6: モダンな服装の女性を描いたリアルなコラージュポスター
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+モダンな服装の女性をフィーチャーし、複数のショットをブレンドした超リアルな4Kコラージュスタイルのフォトポスターを生成するためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+Ultra-realistic 4K collage-style photo poster a woman wearing dressed in a modern brown leather pink open jacket, white tee, and jeans. White boots volumnes hairs cute cute smile Multiple creative shots blended together one close-up portrait, one full-body
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNynP61aAAEFA9T.jpg" width="600" alt="モダンな服装の女性を描いたリアルなコラージュポスター - Image 1">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Aiza](https://x.com/AizaAi12)
+- **ソース:** [Twitter Post](https://x.com/AizaAi12/status/2079721040016736733)
+- **公開日:** 2026年7月22日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16850&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 7: ディズニースタイルの少年キャラクターシート
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+ディズニー風のアートスタイルで少年のキャラクターシートを生成するためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+Create a character sheet of a young boy in Disney-like artstyle.
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNx7896a8AAYLvb.jpg" width="600" alt="ディズニースタイルの少年キャラクターシート - Image 1">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Kinovi.AI](https://x.com/kinovi_ai)
+- **ソース:** [Twitter Post](https://x.com/kinovi_ai/status/2079673590262485212)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16851&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 8: 未来派iOS 26キャンペーンキービジュアル
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+有機的で光沢のある黒と灰色の質感を持つ神秘的な人間の頭部をフィーチャーした、シネマティックで未来的なキービジュアルを作成するためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+Create an ultra premium futuristic iOS 26 campaign key visual in 16:9 cinematic widescreen format. A mysterious human head is shown in dramatic side profile, facing right. The face and neck are formed from intricate glossy black and charcoal gray organic
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNxfXGUbQAA5RVU.jpg" width="600" alt="未来派iOS 26キャンペーンキービジュアル - Image 1">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [BMX](https://x.com/bmx_ai13)
+- **ソース:** [Twitter Post](https://x.com/bmx_ai13/status/2079641985208680914)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16852&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 9: 顔参照を用いたダイナミックなアーバンイラスト
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+特定の参照顔とオーバーサイズの服装を使用して、全身のアーバンイラストを生成するためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+A dynamic full-body urban illustration of the subject (use the exact face from the provided reference image, ensuring high facial accuracy and identity preservation). The subject wears an oversized outfit with subtle accent details, paired with
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNxXbZka8AA81Qy.jpg" width="600" alt="顔参照を用いたダイナミックなアーバンイラスト - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNxXcA1boAAWj1f.jpg" width="600" alt="顔参照を用いたダイナミックなアーバンイラスト - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNxXcoNaoAAjzuo.jpg" width="600" alt="顔参照を用いたダイナミックなアーバンイラスト - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNxXdRpbwAAdoBY.jpg" width="600" alt="顔参照を用いたダイナミックなアーバンイラスト - Image 4">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Saul Goodman](https://x.com/Goodmanprotocol)
+- **ソース:** [Twitter Post](https://x.com/Goodmanprotocol/status/2079633297895043438)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16853&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 10: 顔面参照からのスタイライズドエディトリアルポートレート
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+人物の顔の特徴をインスピレーションとして使用し（正確な再現ではなく）、スタイライズされたエディトリアルポートレートを作成するためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+[CAR NAME]
+
+Use the uploaded portrait only as a facial reference, not as an exact photo recreation. Create a stylized, editorial portrait inspired by the person's facial features, hairstyle, beard, and overall appearance while maintaining a
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNxSJTAakAACg-k.jpg" width="600" alt="顔面参照からのスタイライズドエディトリアルポートレート - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNxSJTOacAAeJyb.jpg" width="600" alt="顔面参照からのスタイライズドエディトリアルポートレート - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNxSJTGa4AAyMcb.jpg" width="600" alt="顔面参照からのスタイライズドエディトリアルポートレート - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNxSLwGbsAA5o4_.jpg" width="600" alt="顔面参照からのスタイライズドエディトリアルポートレート - Image 4">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Saurabh Sharma | AI Resources & Tech Tips](https://x.com/saurabh_uix)
+- **ソース:** [Twitter Post](https://x.com/saurabh_uix/status/2079630359961170149)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16854&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 11: 氷山コーヒーカップ彫刻的シーン
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+カップの底を、氷のひび割れとコールドブリューを持つ彫刻的な氷山コーヒーの断面図に変形させるプロンプト。
+
+#### 📝 プロンプト
+
+```
+While retaining the same minimalist poster structure, further transform the area at the bottom of the cup containing the ice cubes into a sculptural scene that more closely resembles a “cross-section of an iceberg coffee,” allowing the ice cracks, melting water, and cold brew
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNxTsqxbAAAcPIp.jpg" width="600" alt="氷山コーヒーカップ彫刻的シーン - Image 1">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
+- **ソース:** [Twitter Post](https://x.com/ou_zhen599/status/2079629176542495045)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16855&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 12: スターバックスの超高級縦型広告ポスター
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+スターバックスのためのハイエンドな縦型広告ポスターを作成するためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+Create an ultra-premium vertical advertising poster for Starbucks
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNxNer9aMAAL_Ic.jpg" width="600" alt="スターバックスの超高級縦型広告ポスター - Image 1">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
+- **ソース:** [Twitter Post](https://x.com/ou_zhen599/status/2079622341110497684)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16899&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 13: シガーキャットキャラクターシートプロンプト
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+ダークなユーモアとストリート感のある態度を持つメインアンチヒーロー、シガーキャットのキャラクターシートを生成するためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+GPT Image 2 Character Sheet Prompt Main Cat
+
+1. Character Identity Summary: 
+Name: Cigar Cat
+Role: Main anti hero
+Age: Adult cat
+Emotional function: Darkly comic confidence, curiosity, streetwise attitude
+Visual signature: Lean short haired cat, oversized expressive eyes, narrow
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNxL0beaUAAF1xB.jpg" width="600" alt="シガーキャットキャラクターシートプロンプト - Image 1">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [BMX](https://x.com/bmx_ai13)
+- **ソース:** [Twitter Post](https://x.com/bmx_ai13/status/2079621128872693864)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16856&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 14: 顔写真アイデンティティ参照プロンプト
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+AIに、単一アップロード顔写真を唯一のアイデンティティ参照として使用し、すべての顔の詳細を保存し、変更を禁止するよう指示するプロンプト。
+
+#### 📝 プロンプト
+
+```
+Use the uploaded face photo as the ONLY identity reference. Preserve exact likeness, age, facial proportions, eyes, nose, lips, skin tone, hair texture, natural skin texture and overall appearance. No face drift, no face mixing, no beautifying
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNxFBxwasAApCMB.jpg" width="600" alt="顔写真アイデンティティ参照プロンプト - Image 1">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Oogie](https://x.com/oggii_0)
+- **ソース:** [Twitter Post](https://x.com/oggii_0/status/2079613105571828043)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16857&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 15: シネマティックシーケンスのためのストーリーボード参照
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+画像からの6つの刺繍シーンをスタンドアロンショットとして使用して、15秒の動画を作成するプロンプト。
+
+#### 📝 プロンプト
+
+```
+Use @[Image] as storyboard reference for cinematic sequence. use as first shot 01
+
+GLOBAL (whole 15s video): Use the six embroidered scenes from @[Image] as six clean standalone shots in the order of their white labels 1 to 6. Remove
+```
+
+#### 📌 詳細
+
+- **作者:** [Viki](https://x.com/churvikv)
+- **ソース:** [Twitter Post](https://x.com/churvikv/status/2079612848825663835)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16858&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 16: 海岸線の列車でのムーディーなゴールデンアワーポートレート
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+ゴールデンアワーに列車の窓際で物思いにふける若い女性のポートレートのためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+A moody golden-hour portrait of a young brunette woman sitting beside the window inside a dimly lit coastal train. She has turned away from the passing scenery and is glancing quietly toward the camera with a relaxed, thoughtful expression.
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNxAJxTbsAUoJ5L.jpg" width="600" alt="海岸線の列車でのムーディーなゴールデンアワーポートレート - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNxAJxAbsAMPa-p.jpg" width="600" alt="海岸線の列車でのムーディーなゴールデンアワーポートレート - Image 2">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Ciri](https://x.com/Ciri_ai)
+- **ソース:** [Twitter Post](https://x.com/Ciri_ai/status/2079611662693507130)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16859&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 17: 写真から作るシュールでハイパーリアルな3D彫刻
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+アップロードされた写真を参考に、被写体のアイデンティティと特徴を保ちつつ、シュールでハイパーリアルな3D彫刻を作成するためのプロンプトです。
+
+#### 📝 プロンプト
+
+```
+Create a surreal hyper-realistic 3D sculpture using the uploaded photo as the exact facial reference. Preserve the person’s identity, facial features, hairstyle, skin tone, and proportions. Show only the head and upper shoulders emerging
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNxCjLvXAAEYMMT.jpg" width="600" alt="写真から作るシュールでハイパーリアルな3D彫刻 - Image 1">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Amy G](https://x.com/amynys)
+- **ソース:** [Twitter Post](https://x.com/amynys/status/2079610305097699662)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16860&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 18: 海岸沿いの列車でのゴールデンアワーの物憂げなポートレート
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+ゴールデンアワーに列車の窓際で物思いにふける若い女性のポートレートを作成するためのプロンプトです。
+
+#### 📝 プロンプト
+
+```
+moody golden hour portrait of a young brunette woman sitting beside the window inside a dim coastal train, turning away from the passing landscape to glance toward the camera, relaxed thoughtful expression, soft sunlight catching one side of her
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNxAJxTbsAUoJ5L.jpg" width="600" alt="海岸沿いの列車でのゴールデンアワーの物憂げなポートレート - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNxAJxAbsAMPa-p.jpg" width="600" alt="海岸沿いの列車でのゴールデンアワーの物憂げなポートレート - Image 2">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Ciri](https://x.com/Ciri_ai)
+- **ソース:** [Twitter Post](https://x.com/Ciri_ai/status/2079607676385079598)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16861&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 19: プロフェッショナルな高解像度プロフィール写真
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+被写体のアイデンティティを維持し、胸から上をフレーミングしたプロフェッショナルなプロフィール写真を生成するためのプロンプトです。
+
+#### 📝 プロンプト
+
+```
+A professional, high-resolution profile photo, maintaining the exact facial structure, identity, and key features of the person in the input image. The subject is framed from the chest up, with ample headroom. The person looks directly at the camera.
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNw-WDybIAAYSnI.jpg" width="600" alt="プロフェッショナルな高解像度プロフィール写真 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNw-WD3bkAAc2Xz.jpg" width="600" alt="プロフェッショナルな高解像度プロフィール写真 - Image 2">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Sairah](https://x.com/Sairah_0)
+- **ソース:** [Twitter Post](https://x.com/Sairah_0/status/2079605685965533679)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16862&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 20: ビンテージカーをソファデザインに再解釈
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+ビンテージカーの特徴的なディテールをソファの張地や家具のフォームに変換するプロダクトデザインコンセプトです。
+
+#### 📝 プロンプト
+
+```
+Product design concept: a [year, make, model] reimagined as a sofa, with its signature design details (grille, tailfins, headlights, and trim) translated into upholstery and furniture forms
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNw-QSBXoAALBz1.jpg" width="600" alt="ビンテージカーをソファデザインに再解釈 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNw-Q6HWAAAn_Rf.jpg" width="600" alt="ビンテージカーをソファデザインに再解釈 - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNw-RrQWYAExM-I.jpg" width="600" alt="ビンテージカーをソファデザインに再解釈 - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNw-SlVXoAAFCFn.jpg" width="600" alt="ビンテージカーをソファデザインに再解釈 - Image 4">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Shams](https://x.com/ShamsAmin56)
+- **ソース:** [Twitter Post](https://x.com/ShamsAmin56/status/2079605629077815670)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16863&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 21: 台座に配置された商品のプロモーションポスター
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+白い台座の上に商品を配置したミニマルなプロモーションポスターを作成するための指示。
+
+#### 📝 プロンプト
+
+```
+Brand Name :
+Product Name :
+Price :
+
+Create a promotional poster using the uploaded photo. Do not alter the product, logo, packaging, shape, texture, or colors in any way. Arrange the products on minimalist white pedestals with a layered composition to
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNw56MWbMAARKPe.jpg" width="600" alt="台座に配置された商品のプロモーションポスター - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNw5667bgAA0KqA.jpg" width="600" alt="台座に配置された商品のプロモーションポスター - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNw57pGaIAAdATt.jpg" width="600" alt="台座に配置された商品のプロモーションポスター - Image 3">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Anissa](https://x.com/SimplyAnnisa)
+- **ソース:** [Twitter Post](https://x.com/SimplyAnnisa/status/2079600835894661388)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16900&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 22: ハインツケチャップの超高級広告画像
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+ハインツトマトケチャップのためのハイエンドな縦型広告画像を生成するためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+Create an ultra-premium vertical flagship advertising image for Heinz Tomato Ketchup
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNw093GaAAAmMwB.jpg" width="600" alt="ハインツケチャップの超高級広告画像 - Image 1">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
+- **ソース:** [Twitter Post](https://x.com/ou_zhen599/status/2079595387242066415)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16901&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 23: 鈴音がクリーチャーを斬るモノクローム・ストーリーボード
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+特定の構図の詳細を含むアクションシーンを描いた、クリーンな2Dストーリーボードスケッチシートを作成するためのプロンプトです。
+
+#### 📝 プロンプト
+
+```
+Create a 16:9 clean monochrome 2D storyboard line-sketch sheet of Suzune cutting creatures across falling rocks; show four foot contacts and feminine silhouettes, and do not render bracketed labels. Minimal header with one thin rule;
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNw0KW3WwAApiAL.jpg" width="600" alt="鈴音がクリーチャーを斬るモノクローム・ストーリーボード - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNw0MHOWwAAVqwx.jpg" width="600" alt="鈴音がクリーチャーを斬るモノクローム・ストーリーボード - Image 2">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Kōda](https://x.com/aimikoda)
+- **ソース:** [Twitter Post](https://x.com/aimikoda/status/2079594607470399876)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16864&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 24: 3Dミニチュア・ジオラマ風旅行ポスター
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+アイボリーの背景にカスタムタイポグラフィを配した、詳細な3Dミニチュア・ジオラマ風旅行ポスターを作成するためのプロンプトです。
+
+#### 📝 プロンプト
+
+```
+Ultra-detailed 3D miniature diorama travel poster on a clean ivory paper background, featuring [COUNTRY NAME] in bold expressive brush typography at the top with a small national flag icon and an elegant travel tagline beneath. A hyper-realistic
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNwytGubsAARbZ1.jpg" width="600" alt="3Dミニチュア・ジオラマ風旅行ポスター - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNwyuVUagAEO7y5.jpg" width="600" alt="3Dミニチュア・ジオラマ風旅行ポスター - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNwyvJDaQAAik0_.jpg" width="600" alt="3Dミニチュア・ジオラマ風旅行ポスター - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNwyv6Aa0AAaZit.jpg" width="600" alt="3Dミニチュア・ジオラマ風旅行ポスター - Image 4">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Taaruk](https://x.com/Taaruk_)
+- **ソース:** [Twitter Post](https://x.com/Taaruk_/status/2079592938074755414)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16865&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 25: シネマティックなサングラスCM用ストーリーボード
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+サングラスの広告用に、プレミアムでシネマティックなストーリーボードを作成するためのプロンプトです。
+
+#### 📝 プロンプト
+
+```
+Create a professional cinematic commercial storyboard in 16:9 landscape format, designed like a premium shot list presentation for a LUMIS ECLIPSE ONE premium sunglasses product ad.
+
+Overall design:
+Ultra-premium eyewear art direction, deep cosmic
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNwsipHawAAOkaq.jpg" width="600" alt="シネマティックなサングラスCM用ストーリーボード - Image 1">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [𝐌](https://x.com/Strength04_X)
+- **ソース:** [Twitter Post](https://x.com/Strength04_X/status/2079586138130657751)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16866&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 26: 四つのムードで描く夢見心地の寝室の情景
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+柔らかい寝室の光と繊細なラウンジウェアに包まれた、半分目覚めた人物の優しく親密な情景を、四つのカラームードで表現するためのプロンプトです。
+
+#### 📝 プロンプト
+
+```
+Half awake, half dreaming — soft bedroom light, relaxed poses, and delicate loungewear create a gentle, intimate atmosphere. 4 sleepy moods: 1. Blush sunset 2. Ivory morning 3. Misty lilac afternoon 4. Warm
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNwryFka4AAp6G6.jpg" width="600" alt="四つのムードで描く夢見心地の寝室の情景 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNwry-DboAAB54I.jpg" width="600" alt="四つのムードで描く夢見心地の寝室の情景 - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNwrzUIbkAAviLO.jpg" width="600" alt="四つのムードで描く夢見心地の寝室の情景 - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNwsbluacAAtn_u.jpg" width="600" alt="四つのムードで描く夢見心地の寝室の情景 - Image 4">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Larus Canus](https://x.com/MrLarus)
+- **ソース:** [Twitter Post](https://x.com/MrLarus/status/2079586130903851472)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16867&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 27: シネマティックな韓国の夕方の散歩動画
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+夕方の散歩をする若い韓国人女性の超リアルなシネマティック動画を作成するためのプロンプトです。
+
+#### 📝 プロンプト
+
+```
+Create an ultra-realistic cinematic lifestyle video featuring the same young Korean East Asian woman throughout the entire sequence. Maintain identical facial features, long soft ash-brown wavy hair, glowing skin, body
+```
+
+#### 📌 詳細
+
+- **作者:** [Smiling Khan](https://x.com/AIwithkhan)
+- **ソース:** [Twitter Post](https://x.com/AIwithkhan/status/2079583235403862319)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16868&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 28: スキビディ・トイレ風男性キャラクターシート
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+スキビディ・トイレのアートスタイルで男性キャラクターのキャラクターシートを生成するためのプロンプトです。
+
+#### 📝 プロンプト
+
+```
+Make a character sheet of male character inspired by the same artstyle and designs as the uploaded images. He is male.
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNwpPKWa0AA8008.jpg" width="600" alt="スキビディ・トイレ風男性キャラクターシート - Image 1">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Kinovi.AI](https://x.com/kinovi_ai)
+- **ソース:** [Twitter Post](https://x.com/kinovi_ai/status/2079582833954398244)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16869&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 29: 美しい若い東アジア人女性のポートレート
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+白い肌、繊細な顔立ち、大きく表情豊かな目を持つ若い東アジア人女性のポートレートを生成するためのプロンプトです。
+
+#### 📝 プロンプト
+
+```
+A beautiful young East Asian woman in her early 20s, fair smooth skin, delicate facial features, large expressive eyes, subtle
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNwmwxaaAAEbIyr.jpg" width="600" alt="美しい若い東アジア人女性のポートレート - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNwmwxYakAEgPLG.jpg" width="600" alt="美しい若い東アジア人女性のポートレート - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNwmwxYaUAES6Lw.jpg" width="600" alt="美しい若い東アジア人女性のポートレート - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNwmwxdaUAA2PMD.jpg" width="600" alt="美しい若い東アジア人女性のポートレート - Image 4">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [David](https://x.com/tealdog2)
+- **ソース:** [Twitter Post](https://x.com/tealdog2/status/2079579753183629561)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16870&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 30: 旅行写真のための厳密な顔認証ロック
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+超リアルな一眼レフ風旅行写真のために、参考画像から女性の正確なアイデンティティを保持するようAIに指示するプロンプトです。
+
+#### 📝 プロンプト
+
+```
+Use the provided reference image. STRICT FACE & IDENTITY LOCK: Preserve the woman's face, facial proportions, skin tone, hairstyle, and overall identity exactly as in the reference image. Do not alter her appearance. Ultra-realistic DSLR travel
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNwmkWra8AAzEAe.jpg" width="600" alt="旅行写真のための厳密な顔認証ロック - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNwmlIdbAAA9IdJ.jpg" width="600" alt="旅行写真のための厳密な顔認証ロック - Image 2">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Meem](https://x.com/mehvishs25)
+- **ソース:** [Twitter Post](https://x.com/mehvishs25/status/2079579559666790712)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16871&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 31: アフターアワーズ・スパイダーヒーローアニメーションプロンプト
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+任務中のスーパーヒーローをフィーチャーした、スタイライズされた3Dアニメーションセグメントのためのプロンプトです。
+
+#### 📝 プロンプト
+
+```
+Part 1 – Hero on Duty (0–15s)
+
+Style: Stylized 3D
+```
+
+#### 📌 詳細
+
+- **作者:** [Zyra AI](https://x.com/Zyra_AI1)
+- **ソース:** [Twitter Post](https://x.com/Zyra_AI1/status/2079577081902674160)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16872&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 32: 燃える新聞を持つ人物
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+黒い背景を背に、『LATEST NEWS』と書かれた新聞を持ち、その新聞が部分的にスタイライズされた青い炎と煙を上げて燃えている人物。
+
+#### 📝 プロンプト
+
+```
+A person standing against a black background. The person is holding a newspaper labeled 'LATEST NEWS', which is partially on fire at one corner, with blue flames and a faint smoke trail. The fire should be stylized and visually striking.
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNweMSibgAAfnyA.jpg" width="600" alt="燃える新聞を持つ人物 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNweMVQa8AA8nyd.jpg" width="600" alt="燃える新聞を持つ人物 - Image 2">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Mr Das](https://x.com/MrDasOnX)
+- **ソース:** [Twitter Post](https://x.com/MrDasOnX/status/2079570345833758828)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16873&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 33: 黒髪の女性のシネマティックなポートレート
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+長い黒髪と落ち着いた表情の若い女性の、超リアルなシネマティックな縦長コラージュを作成するためのプロンプトです。
+
+#### 📝 プロンプト
+
+```
+Ultra-realistic cinematic vertical collage featuring the same beautiful young woman with long wavy dark brown hair, soft natural makeup, expressive brown eyes, and a calm, elegant expression. She is wearing a crisp white oversized
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNwQ8GmbUAEWcco.jpg" width="600" alt="黒髪の女性のシネマティックなポートレート - Image 1">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
+- **ソース:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2079555764914675824)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16874&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 34: 白黒ファッションキャスティングコンタクトシート
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+ポートレートフレームが2x2グリッドで配置された、白黒のファッションコンタクトシートを生成するためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+Black-and-white fashion casting contact sheet of [HUMAN] with [HAIR], arranged in a clean 2x2 grid of four close portrait frames against [BACKGROUND], wearing [CLOTHING] and [ACCESSORY]. Each frame
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNwObyfXMAAEjgk.jpg" width="600" alt="白黒ファッションキャスティングコンタクトシート - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNwObydXwAAk-Sm.jpg" width="600" alt="白黒ファッションキャスティングコンタクトシート - Image 2">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [H A J R A](https://x.com/codewithhajra)
+- **ソース:** [Twitter Post](https://x.com/codewithhajra/status/2079553002629677478)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16875&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 35: クリエイティブなパッケージのプロフェッショナルな商品写真
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+高級段ボールで作られたクリエイティブな構造パッケージデザインの高品質画像を生成するためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+A high-quality professional product photography of a creative structural packaging design for [Item Name]. The packaging is made of premium corrugated cardboard, intricately
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNwDd56W4AActx3.jpg" width="600" alt="クリエイティブなパッケージのプロフェッショナルな商品写真 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNwDe-3X0AABtc0.jpg" width="600" alt="クリエイティブなパッケージのプロフェッショナルな商品写真 - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNwDfv8XoAASHTy.jpg" width="600" alt="クリエイティブなパッケージのプロフェッショナルな商品写真 - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNwDgejXQAAyVS8.jpg" width="600" alt="クリエイティブなパッケージのプロフェッショナルな商品写真 - Image 4">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [ΛRMIN](https://x.com/Arminn_Ai)
+- **ソース:** [Twitter Post](https://x.com/Arminn_Ai/status/2079540998720409895)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16876&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 36: 製品デザインアイデア創出プロンプト
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+インスピレーション源からデザインDNAを推測することで、製品デザインコンセプトを生成するためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+Generate a [PRODUCT] inspired by [THING].  Rules: - do not merely decorate the product with the subject - infer DESIGN_DNA
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNogJqQW4AAJHle.jpg" width="600" alt="製品デザインアイデア創出プロンプト - Image 1">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Gadgetify](https://x.com/Gdgtify)
+- **ソース:** [Twitter Post](https://x.com/Gdgtify/status/2079537876837245221)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16877&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 37: NARUTO 一楽ラーメンレシピポスター
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+NARUTOのスタイルで、一楽ラーメンのビジュアルレシピポスターを生成するためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+Create a visual recipe poster for Ichiraku ramen inspired by Naruto. Show the ingredients, cooking steps, and the final
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNv45oAWEAAXJne.jpg" width="600" alt="NARUTO 一楽ラーメンレシピポスター - Image 1">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Pierrick Chevallier | IA](https://x.com/CharaspowerAI)
+- **ソース:** [Twitter Post](https://x.com/CharaspowerAI/status/2079529325322211732)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16878&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 38: ウルトラプレミアム編集雑誌の表紙
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+メインの被写体とそれを囲むコラージュパネルを備えた、シネマティックな雑誌表紙を作成するためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+Ultra-premium editorial magazine cover featuring [SUBJECT] as the main focus (60–70% of the frame) in a cinematic three-quarter pose with detailed styling. 
+
+Surround with 5–8 asymmetrical collage panels of theme-related visuals (landmarks,
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNvs1HxaUAECnLv.jpg" width="600" alt="ウルトラプレミアム編集雑誌の表紙 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNvs2mkbMAAhHPp.jpg" width="600" alt="ウルトラプレミアム編集雑誌の表紙 - Image 2">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Eesha](https://x.com/MissDelulu9)
+- **ソース:** [Twitter Post](https://x.com/MissDelulu9/status/2079516100568682772)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16879&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 39: 小さなボートが描かれた海洋ホラーポスター
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+真上からの視点で描かれた小さなボートを特徴とする、シネマティックな海洋ホラーポスターを作成するためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+Create an ultra-premium vertical cinematic ocean-horror poster image, preserving the same top-down or near top-down composition: a seemingly calm tiny boat floats exactly in the
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNvruw0a4AALPzS.jpg" width="600" alt="小さなボートが描かれた海洋ホラーポスター - Image 1">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
+- **ソース:** [Twitter Post](https://x.com/ou_zhen599/status/2079515041058160861)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16880&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 40: 若い女性のフォトリアリスティックな編集ポートレート
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+魅惑的な若い日本人または韓国人女性の、顔半分のクローズアップによるフォトリアリスティックな編集ポートレートを作成するためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+Create a photorealistic editorial portrait. Half-face close-up, tilted crop, shoulder-level view A 20s seductive stunning Japanese or Korean
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNvqRvDaIAAnHBA.jpg" width="600" alt="若い女性のフォトリアリスティックな編集ポートレート - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNvqRvEbIAAd6it.jpg" width="600" alt="若い女性のフォトリアリスティックな編集ポートレート - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNvqndRbIAAp-ZR.jpg" width="600" alt="若い女性のフォトリアリスティックな編集ポートレート - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNvqnejbkAAaGAb.jpg" width="600" alt="若い女性のフォトリアリスティックな編集ポートレート - Image 4">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Nailai7981](https://x.com/VIBEQUIRKLABS)
+- **ソース:** [Twitter Post](https://x.com/VIBEQUIRKLABS/status/2079514878302367896)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16881&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 41: ブランド一貫性を保った製品広告ポスター
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+アップロードされた画像を参考に、製品のビジュアルアイデンティティを厳密に維持した広告ポスターを作成する指示。
+
+#### 📝 プロンプト
+
+```
+Advertising poster
+
+Use the uploaded product image as your main reference point.
+
+Keep the cup shape, logo placement, typography, proportions, corporate identity elements, lid design, textures, colors, materials, and overall brand style exactly as
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNvq6upbcAAsn0c.jpg" width="600" alt="ブランド一貫性を保った製品広告ポスター - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNvq6uhaAAABhXn.jpg" width="600" alt="ブランド一貫性を保った製品広告ポスター - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNvq6ulbUAILQDP.jpg" width="600" alt="ブランド一貫性を保った製品広告ポスター - Image 3">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Al-Shamus](https://x.com/im_shahid7)
+- **ソース:** [Twitter Post](https://x.com/im_shahid7/status/2079513962685866076)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16882&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 42: 自信に満ちた女性のシネマティックポートレート
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+流れるような黒髪を持つ若い女性の、胸から上の超リアリスティックなポートレートを作成するためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+A cinematic ultra-realistic chest-up portrait of a confident young woman with long, voluminous wavy black hair flowing
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNvkgNdW4AACAJw.jpg" width="600" alt="自信に満ちた女性のシネマティックポートレート - Image 1">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Zyrella](https://x.com/Zyrellix)
+- **ソース:** [Twitter Post](https://x.com/Zyrellix/status/2079507123155988873)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16883&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 43: 若きクリスティアーノ・ロナウドのベクターイラスト
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+マンチェスター・ユナイテッドのユニフォームを着てサッカーボールをリフティングする、若きクリスティアーノ・ロナウドの詳細なベクタースタイルイラスト。
+
+#### 📝 プロンプト
+
+```
+Premium sports vector illustration of a young Cristiano Ronaldo in Manchester United's iconic red Vodafone home kit, calmly juggling a football, clean athletic stance, hyper-detailed digital painting with crisp vector edges, vivid red jersey
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNveSYbbMAAOVO1.jpg" width="600" alt="若きクリスティアーノ・ロナウドのベクターイラスト - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNveTmvaQAA5mVg.jpg" width="600" alt="若きクリスティアーノ・ロナウドのベクターイラスト - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNveVqlaMAAOxmx.jpg" width="600" alt="若きクリスティアーノ・ロナウドのベクターイラスト - Image 3">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Taaruk](https://x.com/Taaruk_)
+- **ソース:** [Twitter Post](https://x.com/Taaruk_/status/2079500151547449706)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16884&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 44: 超高級縦型ハイジュエリー広告キャンペーン
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+ハイエンドな縦型ジュエリー広告キャンペーン画像を作成するためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+Create an ultra-premium vertical flagship high-jewelry campaign
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNvaX2uaoAAOUzd.jpg" width="600" alt="超高級縦型ハイジュエリー広告キャンペーン - Image 1">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
+- **ソース:** [Twitter Post](https://x.com/ou_zhen599/status/2079495797436256473)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16902&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 45: 女性のフォトリアリスティックな編集ポートレート
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+ショートで外側に跳ねた髪型の若い日本人または韓国人女性の、顔半分のクローズアップによるフォトリアリスティックなポートレートを作成するためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+Create a photorealistic editorial portrait. Half-face close-up, tilted crop, eye-level view, front view A 20s seductive stunning Japanese or Korean woman, short flipped-out hair, retro outward ends, polished playful movement around the jawline.
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNvZ-WjbkAALayy.jpg" width="600" alt="女性のフォトリアリスティックな編集ポートレート - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNvaAhlaEAAhv8Q.jpg" width="600" alt="女性のフォトリアリスティックな編集ポートレート - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNvaAe2bEAA1T6j.jpg" width="600" alt="女性のフォトリアリスティックな編集ポートレート - Image 3">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Nailai7981](https://x.com/VIBEQUIRKLABS)
+- **ソース:** [Twitter Post](https://x.com/VIBEQUIRKLABS/status/2079495562437783912)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16885&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 46: かわいいスタイライズ3Dフェルトキャラクター
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+写真から、フェルトやニットの布地のような質感を持ち、元の写真と顔が一致する3Dキャラクターを作成するためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+Create a cute stylized 3D character based on the attached photo, with the face recreated as an exact 100% match to the original. The entire character should be made of soft, fluffy felt and knitted fabric. The clothing, accessories, details, and
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNvYzYYb0AA0wo4.jpg" width="600" alt="かわいいスタイライズ3Dフェルトキャラクター - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNvYzYraQAA_Idy.jpg" width="600" alt="かわいいスタイライズ3Dフェルトキャラクター - Image 2">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [K](https://x.com/ChillaiKalan__)
+- **ソース:** [Twitter Post](https://x.com/ChillaiKalan__/status/2079494156901310544)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16886&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 47: ユニバーサルプレミアムラグジュアリーコマーシャルポスタープロンプト
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+対象者が製品を持っている、左右対称で中央配置のラグジュアリー広告ポスターを作成するためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+Create a premium luxury commercial advertising poster featuring [SUBJECT] centered in the frame, facing directly toward the camera with perfect symmetry. The subject gently holds [PRODUCT]
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNvV2Mla4AA2APN.jpg" width="600" alt="ユニバーサルプレミアムラグジュアリーコマーシャルポスタープロンプト - Image 1">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Saul Goodman](https://x.com/Goodmanprotocol)
+- **ソース:** [Twitter Post](https://x.com/Goodmanprotocol/status/2079490788795531724)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16887&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 48: 東アジア人女性のモダンポップアートポートレート
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+清潔な左横顔の、自信に満ちた東アジア人女性の超詳細なモダンポップアートポートレート。
+
+#### 📝 プロンプト
+
+```
+Create an ultra-detailed modern pop-art portrait of a confident East Asian woman in a clean left-side profile, looking slightly upward with a calm, determined expression. She has a sleek chin-length bob haircut with soft wispy bangs, silky
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNvRAwTa8AABd1r.jpg" width="600" alt="東アジア人女性のモダンポップアートポートレート - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNvRAv_bsAAHbMW.jpg" width="600" alt="東アジア人女性のモダンポップアートポートレート - Image 2">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Sairah](https://x.com/Sairah_0)
+- **ソース:** [Twitter Post](https://x.com/Sairah_0/status/2079485485102272558)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16888&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 49: ウェールズの暴風雨の中の祝祭
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+ウェールズの丘の上で、雷を伴う暴風雨の中を喜びに満ちて祝う人物を描写するプロンプト。
+
+#### 📝 プロンプト
+
+```
+In a wild thunderous rainstorm on a Welsh hillside, a soaked figure joyously celebrates. The dark sky, overwhelmed with
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNvL6rUXoAA_cta.jpg" width="600" alt="ウェールズの暴風雨の中の祝祭 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNvMLTHW8AAbUj4.jpg" width="600" alt="ウェールズの暴風雨の中の祝祭 - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNvMdv6XkAAcSZF.jpg" width="600" alt="ウェールズの暴風雨の中の祝祭 - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNvMjyyXsAAJMns.jpg" width="600" alt="ウェールズの暴風雨の中の祝祭 - Image 4">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [The Emperor Poofius Maximus](https://x.com/IlPoofto)
+- **ソース:** [Twitter Post](https://x.com/IlPoofto/status/2079481063009595836)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16889&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 50: コンビニで撮影された東アジア系女性の写真
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+明るいアジアのコンビニエンスストアで、スナック棚のそばにしゃがむ若い東アジア系女性の、スマートフォンで撮影されたような写真写実的な画像のためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+Create a photorealistic 9:16 smartphone photo of an exceptionally beautiful adult East Asian woman in her mid-20s, crouching beside the snack shelves of a brightly lit Asian convenience store
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNvGXM3XcAALHyr.jpg" width="600" alt="コンビニで撮影された東アジア系女性の写真 - Image 1">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [John](https://x.com/johnAGI168)
+- **ソース:** [Twitter Post](https://x.com/johnAGI168/status/2079473781580468552)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16890&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 51: ゴールデンアワーの若い女性のポートレート
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+ゴールデンアワーの屋外で撮影された、若い女性の超リアルなシネマティックなポートレートのためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+Ultra-realistic cinematic portrait of a beautiful woman (FACE GIVEN IN REFRANCE IMAGE) in her early 20s standing outdoors during golden hour, facing the camera directly. She has a soft oval face, flawless fair skin, natural makeup, warm brown
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNu7t1DaYAAxBQD.jpg" width="600" alt="ゴールデンアワーの若い女性のポートレート - Image 1">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [auqib](https://x.com/auqibhabib)
+- **ソース:** [Twitter Post](https://x.com/auqibhabib/status/2079462059180495187)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16891&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 52: 遊び心のある落書きスタイルのフラットイラスト
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+画像を、手作りで子供っぽい落書きの美学を持つ、平面的で鮮やかなイラストに変換するためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+Reconstruct this image as a single flat illustration infused with playful, childlike doodle elements. Use a bold, vibrant, and whimsical color palette, simplifying every detail into clean, flat shapes. Incorporate a handcrafted feel with slightly
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNu1eZxbsAAjv2s.jpg" width="600" alt="遊び心のある落書きスタイルのフラットイラスト - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNu1ey9bwAA4Txh.jpg" width="600" alt="遊び心のある落書きスタイルのフラットイラスト - Image 2">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Oogie](https://x.com/oggii_0)
+- **ソース:** [Twitter Post](https://x.com/oggii_0/status/2079455201896075492)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16892&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 53: Pinterest風のナチュラルなスマートフォン写真
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+自然な肌の質感とPinterestにインスパイアされたルックを持つ、ゴールデンアワーに撮影されたスマートフォン写真のためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+A raw, authentic smartphone photo with a Pinterest-inspired aesthetic, captured during golden hour. No CGI, no AI-generated look, and no excessive retouching. Beautiful, healthy, smooth skin with realistic pores and natural skin texture.
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNu1F8ibYAABu-M.jpg" width="600" alt="Pinterest風のナチュラルなスマートフォン写真 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNu1F8jbgAEx-l9.jpg" width="600" alt="Pinterest風のナチュラルなスマートフォン写真 - Image 2">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Ciri](https://x.com/Ciri_ai)
+- **ソース:** [Twitter Post](https://x.com/Ciri_ai/status/2079454780204920900)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16893&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 54: 韓国人女性のシネマティックなライフスタイル動画
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+同一の顔立ちを持つ若い韓国人女性を一貫してフィーチャーした、超リアルなシネマティックな動画のためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+Create an ultra-realistic cinematic lifestyle video featuring the same young Korean woman consistently throughout the entire film. Preserve identical facial features, soft
+```
+
+#### 📌 詳細
+
+- **作者:** [Cherry 2.O](https://x.com/Mind_Boticni)
+- **ソース:** [Twitter Post](https://x.com/Mind_Boticni/status/2079452386876154277)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16894&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 55: アイデンティティ参照を用いた超高精細写真画像
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+参照人物の顔の特徴や肌のトーンに密接に一致する、写真のようにリアルな画像を作成するためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+Create an ultra-photorealistic image using the attached reference image as the identity reference. Ensure the subject closely resembles the person in the reference image, preserving the same facial features, facial proportions, skin tone, and
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNuyi42acAAlJ2I.jpg" width="600" alt="アイデンティティ参照を用いた超高精細写真画像 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNuyjd9bMAAn03p.jpg" width="600" alt="アイデンティティ参照を用いた超高精細写真画像 - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNuykLhbkAApFrh.jpg" width="600" alt="アイデンティティ参照を用いた超高精細写真画像 - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNuyk8BaAAEoc8H.jpg" width="600" alt="アイデンティティ参照を用いた超高精細写真画像 - Image 4">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Meem](https://x.com/mehvishs25)
+- **ソース:** [Twitter Post](https://x.com/mehvishs25/status/2079452011947610398)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16895&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 56: 岩飛びのモノクローム・ストーリーボード・スケッチ
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+4つの足の接地ポイントで岩飛びの追跡を描いた、清潔でバランスの取れた2Dストーリーボードシートを作成するためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+Create a balanced 16:9 landscape clean monochrome 2D storyboard line-sketch sheet for a rock-jumping pursuit; show four foot contacts, and do not render bracketed labels.
+
+[HEADER]
+Minimal header with crisp typography and one thin rule; show
+```
+
+#### 📌 詳細
+
+- **作者:** [Kōda](https://x.com/aimikoda)
+- **ソース:** [Twitter Post](https://x.com/aimikoda/status/2079449815604236644)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16896&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 57: 縦型旅行ポスターの分割デザイン
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+詳細なタイポグラフィと背景の指示付きで、二分割された縦型の旅行ポスターを作成するためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+A vertical travel poster (4:5 ratio) for [COUNTRY NAME], split into two visual halves.
+
+TOP HALF (on a soft off-white/cream background, with a faint repeating watermark pattern):
+- Bold, hand-brushed/marker-style typography
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNuwCEHbkAAsdBP.jpg" width="600" alt="縦型旅行ポスターの分割デザイン - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNuwCEIbIAA4LcI.jpg" width="600" alt="縦型旅行ポスターの分割デザイン - Image 2">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [simeon-sanai](https://x.com/Naiknelofar788)
+- **ソース:** [Twitter Post](https://x.com/Naiknelofar788/status/2079449214363320534)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16897&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 58: ゴールデンアワーの砂漠に佇む日本人女性
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+ゴールデンアワーの砂漠の尾根に水着姿で座る若い日本人女性の、暖かいサイドライティングによるミディアムショットのためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+A young Japanese woman wears a honey-toned swimsuit with a sheer apricot wrap tied around her hips, seated on a sun-warmed desert ridge at golden hour. Warm side light sculpts her face and shoulders, medium shot
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNgrwbVW0AAUNe4.jpg" width="600" alt="ゴールデンアワーの砂漠に佇む日本人女性 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNgrwbUWEAEjVmY.jpg" width="600" alt="ゴールデンアワーの砂漠に佇む日本人女性 - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNgrwbNXYAAdKOu.jpg" width="600" alt="ゴールデンアワーの砂漠に佇む日本人女性 - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNgrwcQW8AAoCSD.jpg" width="600" alt="ゴールデンアワーの砂漠に佇む日本人女性 - Image 4">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [ToroJushiAi](https://x.com/ToroJushiAi)
+- **ソース:** [Twitter Post](https://x.com/ToroJushiAi/status/2079446273665679385)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16898&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 59: ある国のための縦型旅行ポスター
+
+![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
+
+#### 📖 説明
+
+上部セクションの詳細な指示付きで、二分割された縦型の旅行ポスターを生成するためのプロンプト。
+
+#### 📝 プロンプト
+
+```
+Vertical travel poster (4:5 ratio) for [COUNTRY NAME], split into two visual halves.
+
+TOP HALF (on a soft off-white/cream background, with a faint repeating watermark pattern):
+- Bold,
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNugMIybwAAjgID.jpg" width="600" alt="ある国のための縦型旅行ポスター - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNugM2wbkAAlRqs.jpg" width="600" alt="ある国のための縦型旅行ポスター - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNugNd_bQAA_YUr.jpg" width="600" alt="ある国のための縦型旅行ポスター - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HNugOSVbIAA9epe.jpg" width="600" alt="ある国のための縦型旅行ポスター - Image 4">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Saul Goodman](https://x.com/Goodmanprotocol)
+- **ソース:** [Twitter Post](https://x.com/Goodmanprotocol/status/2079431830592532909)
+- **公開日:** 2026年7月21日
+- **言語:** JA-JP
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16903&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 60: 超ワイドストリートウェアポスター構成
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -405,7 +2674,7 @@ GPT Image 2 で使用するために設計された、都市のグルメラン�
 
 ---
 
-### No. 2: モダンエディトリアルコラージュポスタープロンプト
+### No. 61: モダンエディトリアルコラージュポスタープロンプト
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -438,7 +2707,7 @@ Create a modern editorial collage poster featuring four vertically stacked round
 
 ---
 
-### No. 3: 写真からの手描きラクガキイラスト
+### No. 62: 写真からの手描きラクガキイラスト
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -477,7 +2746,7 @@ Create a simple hand-drawn doodle illustration of the uploaded photo, as if it w
 
 ---
 
-### No. 4: 超リアルなボリウッドポスター風セルフポートレート
+### No. 63: 超リアルなボリウッドポスター風セルフポートレート
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -510,7 +2779,7 @@ Using uploaded face as reference. Create a Ultra hyper-realistic cinematic Bolly
 
 ---
 
-### No. 5: 顔参照アイデンティティ固定プロンプト
+### No. 64: 顔参照アイデンティティ固定プロンプト
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -543,7 +2812,7 @@ Use the uploaded face reference as the ONLY identity reference. Identity Lock ON
 
 ---
 
-### No. 6: シベレス広場の噴水で微笑む女性
+### No. 65: シベレス広場の噴水で微笑む女性
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -576,7 +2845,7 @@ A woman with a bright, confident smile at her lips, her eyes sparkling under the
 
 ---
 
-### No. 7: 多様なアスリートたちの映画的な集合肖像
+### No. 66: 多様なアスリートたちの映画的な集合肖像
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -609,7 +2878,7 @@ Premium cinematic group portrait of five diverse young adult athletes standing i
 
 ---
 
-### No. 8: 高級商品エディトリアルキャンペーンポスター
+### No. 67: 高級商品エディトリアルキャンペーンポスター
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -661,7 +2930,7 @@ High-end luxury fashion advertising, premium editorial design, luxury boutique c
 
 ---
 
-### No. 9: ストーリーボード参照からの映画的なシーケンス
+### No. 68: ストーリーボード参照からの映画的なシーケンス
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -686,7 +2955,7 @@ Use Image1 as storyboard reference for cinematic sequence. use as first shot 01 
 
 ---
 
-### No. 10: 超高級西洋料理キャンペーンポスター
+### No. 69: 超高級西洋料理キャンペーンポスター
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -711,7 +2980,7 @@ Create an ultra-premium vertical western dining campaign poster for OLV, preserv
 
 ---
 
-### No. 11: 『The Last Biscuit』のアニメーションプリプロダクションボード
+### No. 70: 『The Last Biscuit』のアニメーションプリプロダクションボード
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -736,7 +3005,7 @@ Create a single vertical animation pre-production board for an original emotiona
 
 ---
 
-### No. 12: 写真のようにリアルな東アジア人女性の肖像
+### No. 71: 写真のようにリアルな東アジア人女性の肖像
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -769,7 +3038,7 @@ Create a photorealistic 9:16 full-body smartphone portrait of an exceptionally b
 
 ---
 
-### No. 13: 韓国人女性をフィーチャーしたフィットネス雑誌の表紙
+### No. 72: 韓国人女性をフィーチャーしたフィットネス雑誌の表紙
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -802,7 +3071,7 @@ Ultra-realistic fitness lifestyle magazine cover featuring a strong Korean woman
 
 ---
 
-### No. 14: 若きクリスティアーノ・ロナウドのボレーイラスト
+### No. 73: 若きクリスティアーノ・ロナウドのボレーイラスト
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -853,7 +3122,7 @@ Ultra-detailed sports illustration of a young Cristiano Ronaldo in Manchester Un
 
 ---
 
-### No. 15: 目的地のための水彩旅行ポスター
+### No. 74: 目的地のための水彩旅行ポスター
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -895,7 +3164,7 @@ Create a premium tourism poster for [DESTINATION] using a unique dual-world stor
 
 ---
 
-### No. 16: 超リアルな映画的な男性ポートレート
+### No. 75: 超リアルな映画的な男性ポートレート
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -928,7 +3197,7 @@ Using uploaded face 100 percent same & realistic. A hyper-realistic, cinematic p
 
 ---
 
-### No. 17: 韓国人女性の映画的なライフスタイル動画
+### No. 76: 韓国人女性の映画的なライフスタイル動画
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -953,7 +3222,7 @@ Create an ultra-realistic cinematic lifestyle video featuring the same young Kor
 
 ---
 
-### No. 18: ウルトラプレミアム ウェルチ フルーツスナック ポスター
+### No. 77: ウルトラプレミアム ウェルチ フルーツスナック ポスター
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -986,7 +3255,7 @@ Create an ultra-premium vertical advertising poster for Welch’s, specifically 
 
 ---
 
-### No. 19: 黄昏の牧草地での自然なポートレート
+### No. 78: 黄昏の牧草地での自然なポートレート
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1021,7 +3290,7 @@ A woman is captured in a fleeting, unposed moment while walking through a summer
 
 ---
 
-### No. 20: ランコム イプノーズ ドールアイズ キャンペーンボード
+### No. 79: ランコム イプノーズ ドールアイズ キャンペーンボード
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1054,7 +3323,7 @@ Create an ultra-premium nine-panel beauty campaign board for Lancôme, specifica
 
 ---
 
-### No. 21: 雨降るカフェでのゴールデンアワーのポートレート
+### No. 80: 雨降るカフェでのゴールデンアワーのポートレート
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1093,7 +3362,7 @@ Cinematic golden hour portrait photographed through the rain-speckled window of 
 
 ---
 
-### No. 22: 薄暗い日本のバーにいる若い女性
+### No. 81: 薄暗い日本のバーにいる若い女性
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1144,7 +3413,7 @@ A medium close-up of a single young woman inside a dimly lit Japanese-style bar,
 
 ---
 
-### No. 23: ジブリ風クロワッサンのビジュアルリファレンスシート
+### No. 82: ジブリ風クロワッサンのビジュアルリファレンスシート
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1177,7 +3446,7 @@ Anime visual reference sheet, Studio Ghibli art style, clean cream white backgro
 
 ---
 
-### No. 24: スーパーモデルのラグジュアリーエディトリアルファッションポートレート
+### No. 83: スーパーモデルのラグジュアリーエディトリアルファッションポートレート
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1228,7 +3497,7 @@ Create an ultra-premium luxury editorial fashion portrait of a stunning East Asi
 
 ---
 
-### No. 25: モダンなエディトリアルコラージュポスター
+### No. 84: モダンなエディトリアルコラージュポスター
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1261,7 +3530,7 @@ Create a modern editorial collage poster featuring four vertically stacked round
 
 ---
 
-### No. 26: 超リアルなミニチュアファンタジーシーン
+### No. 85: 超リアルなミニチュアファンタジーシーン
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1300,7 +3569,7 @@ Create an ultra-realistic whimsical miniature fantasy scene featuring the exact 
 
 ---
 
-### No. 27: 銀色のホイル風船を持つおしゃれな女性
+### No. 86: 銀色のホイル風船を持つおしゃれな女性
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1339,7 +3608,7 @@ A stylish young woman standing against a clean studio wall, holding oversized si
 
 ---
 
-### No. 28: IMAX Netflixスタイルのファンタジーポートレート
+### No. 87: IMAX Netflixスタイルのファンタジーポートレート
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1372,7 +3641,7 @@ Ultra-realistic IMAX-level Netflix-style cinematic fantasy portrait, 9:16 vertic
 
 ---
 
-### No. 29: ストリートアート 映画的なグレースケールポートレート
+### No. 88: ストリートアート 映画的なグレースケールポートレート
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1405,7 +3674,7 @@ The composition, inspired by street art and imbued with a cinematic and surreal 
 
 ---
 
-### No. 30: 牧草地にいる夏のドレスの若い女性
+### No. 89: 牧草地にいる夏のドレスの若い女性
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1441,7 +3710,7 @@ Action: [running / turning back / spinning / walking through
 
 ---
 
-### No. 31: 青いバルーンガウンを着た女性のシネマティックポートレート
+### No. 90: 青いバルーンガウンを着た女性のシネマティックポートレート
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1474,7 +3743,7 @@ A high-quality, cinematic portrait of a beautiful young woman captured in a seri
 
 ---
 
-### No. 32: 赤いバラに彩られたオートクチュール・ファッションポートレート
+### No. 91: 赤いバラに彩られたオートクチュール・ファッションポートレート
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1509,7 +3778,7 @@ The model stands in the center of a grand palace hall with white marble archways
 
 ---
 
-### No. 33: シネマティック・ダークファンタジーポートレート プロンプト
+### No. 92: シネマティック・ダークファンタジーポートレート プロンプト
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1542,7 +3811,7 @@ Ultra-realistic IMAX-level Netflix-style cinematic dark-fantasy portrait, 9:16 v
 
 ---
 
-### No. 34: 若い女性のヴィクトリア朝風エディトリアルポートレート
+### No. 93: 若い女性のヴィクトリア朝風エディトリアルポートレート
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1575,7 +3844,7 @@ A refined, ultra-realistic Victorian/Edwardian-inspired editorial portrait of a 
 
 ---
 
-### No. 35: 厳格な顔とアイデンティティ固定プロンプト
+### No. 94: 厳格な顔とアイデンティティ固定プロンプト
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1608,7 +3877,7 @@ Use the provided reference image. STRICT FACE & IDENTITY LOCK: Preserve the woma
 
 ---
 
-### No. 36: クリーム色のカシミアを着た韓国人女性のエディトリアル表紙
+### No. 95: クリーム色のカシミアを着た韓国人女性のエディトリアル表紙
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1641,7 +3910,7 @@ Ultra-realistic editorial lifestyle magazine cover featuring a thoughtful Korean
 
 ---
 
-### No. 37: ブレザードレスを着た韓国人女性の雑誌表紙
+### No. 96: ブレザードレスを着た韓国人女性の雑誌表紙
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1674,7 +3943,7 @@ Ultra-realistic design magazine cover featuring a poised Korean woman in a tailo
 
 ---
 
-### No. 38: ゴールデンシルクのラップをまとった砂漠の日本人女性
+### No. 97: ゴールデンシルクのラップをまとった砂漠の日本人女性
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1707,7 +3976,7 @@ A young Japanese woman wears an amber swimsuit, a gold silk wrap flowing behind 
 
 ---
 
-### No. 39: プレミアムエディトリアルポートレートポスター
+### No. 98: プレミアムエディトリアルポートレートポスター
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1740,7 +4009,7 @@ Create a premium editorial portrait poster featuring a single subject from the c
 
 ---
 
-### No. 40: 超写実的エディトリアル・ファッションポートレート
+### No. 99: 超写実的エディトリアル・ファッションポートレート
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1773,7 +4042,7 @@ Ultra-photorealistic editorial fashion portrait in a minimalist photography stud
 
 ---
 
-### No. 41: カジュアルウェアで歩くシネマティックなアジア人女性
+### No. 100: カジュアルウェアで歩くシネマティックなアジア人女性
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1806,7 +4075,7 @@ Ultra-realistic cinematic illustration, full-body of a beautiful young Asian wom
 
 ---
 
-### No. 42: 薄茶サービスを描くモノクロームストーリーボード
+### No. 101: 薄茶サービスを描くモノクロームストーリーボード
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1839,7 +4108,7 @@ Create a 16:9 landscape monochrome storyboard line-sketch sheet for one usucha s
 
 ---
 
-### No. 43: プレミアムスキンケアコマーシャル用ストーリーボード プロンプト
+### No. 102: プレミアムスキンケアコマーシャル用ストーリーボード プロンプト
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1872,7 +4141,7 @@ Create a professional Hollywood advertising storyboard sheet for a premium moist
 
 ---
 
-### No. 44: プレミアムアイスクリームコマーシャル用ストーリーボード
+### No. 103: プレミアムアイスクリームコマーシャル用ストーリーボード
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1912,7 +4181,7 @@ FORMAT:
 
 ---
 
-### No. 45: 東アジア人女性の上半身ショット
+### No. 104: 東アジア人女性の上半身ショット
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1945,7 +4214,7 @@ An upper-body frontal shot on a 70mm lens, slight elevation angle looking down a
 
 ---
 
-### No. 46: ハイパーリアリスティックな映画的な男性ポートレート
+### No. 105: ハイパーリアリスティックな映画的な男性ポートレート
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1978,7 +4247,7 @@ Using uploaded face 100 percent same & realistic. A hyper-realistic, cinematic p
 
 ---
 
-### No. 47: プレミアムアイスクリームCM用ストーリーボード
+### No. 106: プレミアムアイスクリームCM用ストーリーボード
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -2020,7 +4289,7 @@ FORMAT:
 
 ---
 
-### No. 48: アーバンストリートファッション・コラージュ編集
+### No. 107: アーバンストリートファッション・コラージュ編集
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -2053,7 +4322,7 @@ urban street fashion collage, young model, graffiti textures, ripped posters, bo
 
 ---
 
-### No. 49: 敦煌壁画の宮殿に立つ現代の旅人
+### No. 108: 敦煌壁画の宮殿に立つ現代の旅人
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -2092,7 +4361,7 @@ A modern traveler standing at the gates of a palace — but the palace looks lik
 
 ---
 
-### No. 50: 写真のようにリアルな女性の編集ポートレート
+### No. 109: 写真のようにリアルな女性の編集ポートレート
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -2143,7 +4412,7 @@ Create a 16:9 photorealistic editorial portrait. Tight face close-up, tilted fra
 
 ---
 
-### No. 51: バイクに乗る日本人女性のセルフィー
+### No. 110: バイクに乗る日本人女性のセルフィー
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -2176,7 +4445,7 @@ Ultra-realistic smartphone selfie of a beautiful young Japanese woman sitting on
 
 ---
 
-### No. 52: 女性のミニマリストスタジオポートレート
+### No. 111: 女性のミニマリストスタジオポートレート
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -2209,7 +4478,7 @@ A minimalist studio portrait with a contemplative atmosphere and rich texture of
 
 ---
 
-### No. 53: 3Dスタイルの漫画パンダとウサギ
+### No. 112: 3Dスタイルの漫画パンダとウサギ
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -2249,7 +4518,7 @@ A cute cartoon panda riding a bicycle with a basket of flowers, 3D style, playfu
 
 ---
 
-### No. 54: ヨガの戦士のポーズをとるアスリート系ウェルネス雑誌の表紙
+### No. 113: ヨガの戦士のポーズをとるアスリート系ウェルネス雑誌の表紙
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -2282,7 +4551,7 @@ Ultra-realistic athletic wellness magazine cover featuring a radiant Korean woma
 
 ---
 
-### No. 55: 厳格な顔とアイデンティティ固定プロンプト
+### No. 114: 厳格な顔とアイデンティティ固定プロンプト
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -2321,7 +4590,7 @@ Use the provided reference image. STRICT FACE & IDENTITY LOCK: Preserve the subj
 
 ---
 
-### No. 56: ラグジュアリー韓国ビューティキャンペーン編集
+### No. 115: ラグジュアリー韓国ビューティキャンペーン編集
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -2354,7 +4623,7 @@ Use the provided reference image. STRICT FACE & IDENTITY LOCK: Preserve the subj
 
 ---
 
-### No. 57: 映画的なアーバンファッション・コラージュポスター
+### No. 116: 映画的なアーバンファッション・コラージュポスター
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -2387,7 +4656,7 @@ Ultra-realistic IMAX-level Netflix-style cinematic urban-fashion collage poster,
 
 ---
 
-### No. 58: ヨガのポーズをとるアスリート系ウェルネス雑誌の表紙
+### No. 117: ヨガのポーズをとるアスリート系ウェルネス雑誌の表紙
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -2420,7 +4689,7 @@ Ultra-realistic athletic wellness magazine cover featuring a radiant Korean woma
 
 ---
 
-### No. 59: 自然なディテールを持つ東アジア人女性のポートレート
+### No. 118: 自然なディテールを持つ東アジア人女性のポートレート
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -2453,7 +4722,7 @@ A full-body three-quarter shot on a 50mm lens; East Asian woman in her mid-twent
 
 ---
 
-### No. 60: ミニマリストのラグジュアリーファッション編集ポートレート
+### No. 119: ミニマリストのラグジュアリーファッション編集ポートレート
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -2486,7 +4755,7 @@ Contemporary minimalist luxury fashion editorial of an adult young man with ligh
 
 ---
 
-### No. 61: 車内でのフォトリアルな東アジア人女性のセルフィー
+### No. 120: 車内でのフォトリアルな東アジア人女性のセルフィー
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -2525,2180 +4794,11 @@ Create a photorealistic 3:4 close-up smartphone selfie of an exceptionally beaut
 
 ---
 
-### No. 62: 女性のミニマリストスタジオポートレート
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-黒いタートルネックを着た女性の横顔を捉えた、質感豊かなミニマリストなスタジオポートレートのためのプロンプトです。
-
-#### 📝 プロンプト
-
-```
-A minimalist studio portrait with a contemplative atmosphere and rich texture of a woman (use the reference image), approximately ... cm tall and weighing ... kg, positioned in a left-side profile. She wears a fitted black turtleneck and black
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16838_0.jpg" width="600" alt="女性のミニマリストスタジオポートレート - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Saul Goodman](https://x.com/Goodmanprotocol)
-- **ソース:** [Twitter Post](https://x.com/Goodmanprotocol/status/2079127996666196142)
-- **公開日:** 2026年7月20日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16838&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 63: ラグジュアリーなスタンレー・クエンチャー ストーリーボードシート
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-クリーンなA4レイアウトと紫色のブランディングを施した、スタンレー・クエンチャーのプレミアムコマーシャル用ストーリーボードを作成するためのプロンプトです。
-
-#### 📝 プロンプト
-
-```
-Create a premium commercial storyboard sheet for a luxury Stanley Quencher 40oz advertisement in a clean A4 portrait layout. White background with elegant purple branding, minimal editorial
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16839_0.jpg" width="600" alt="ラグジュアリーなスタンレー・クエンチャー ストーリーボードシート - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [AI SabaKhan](https://x.com/_Saba_Khan__)
-- **ソース:** [Twitter Post](https://x.com/_Saba_Khan__/status/2079125821986640286)
-- **公開日:** 2026年7月20日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16839&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 64: スケートの午後を撮ったスマホギャラリー風コラージュ
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-友人とのスケート外出で撮影された、スマートフォンのギャラリーに似たカジュアルなコラージュを生成するためのプロンプトです。
-
-#### 📝 プロンプト
-
-```
-A candid photo-dump collage designed to feel like [HUMAN]'s phone gallery from an afternoon skating with friends. [HUMAN] wears a cropped burgundy puffer jacket over a white long-sleeve, black leggings and white ice skates.
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16840_0.jpg" width="600" alt="スケートの午後を撮ったスマホギャラリー風コラージュ - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16840_1.jpg" width="600" alt="スケートの午後を撮ったスマホギャラリー風コラージュ - Image 2">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [K](https://x.com/ChillaiKalan__)
-- **ソース:** [Twitter Post](https://x.com/ChillaiKalan__/status/2079118204904014049)
-- **公開日:** 2026年7月20日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16840&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 65: 大理石の床の上からの俯瞰ポートレート
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-灰色の大理石の床の上で、長い黒髪の人物がカメラを見上げている様子を真上から捉えた、超高精細な写真のためのプロンプトです。
-
-#### 📝 プロンプト
-
-```
-Ultra-realistic overhead portrait photograph, shot from directly above. A person with long, wavy dark hair, facial features matching the reference images image on on elegant grey marble flooring, gazing straight up into the camera with a
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16841_0.jpg" width="600" alt="大理石の床の上からの俯瞰ポートレート - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16841_1.jpg" width="600" alt="大理石の床の上からの俯瞰ポートレート - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16841_2.jpg" width="600" alt="大理石の床の上からの俯瞰ポートレート - Image 3">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Sairah](https://x.com/Sairah_0)
-- **ソース:** [Twitter Post](https://x.com/Sairah_0/status/2079117214628905283)
-- **公開日:** 2026年7月20日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16841&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 66: シルクの巻き布をまとった砂漠の日本人女性
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-アンバー色の水着を着て、流れるような金色のシルクの巻き布をまとい、砂漠を歩く若い日本人女性の画像を生成するためのプロンプトです。
-
-#### 📝 プロンプト
-
-```
-A young Japanese woman wears an amber swimsuit, a gold silk wrap flowing behind her like a ribbon caught in the golden hour breeze. She walks away from camera across the desert, glancing back over her shoulder. Warm
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16842_0.jpg" width="600" alt="シルクの巻き布をまとった砂漠の日本人女性 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16842_1.jpg" width="600" alt="シルクの巻き布をまとった砂漠の日本人女性 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16842_2.jpg" width="600" alt="シルクの巻き布をまとった砂漠の日本人女性 - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16842_3.jpg" width="600" alt="シルクの巻き布をまとった砂漠の日本人女性 - Image 4">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [ToroJushiAi](https://x.com/ToroJushiAi)
-- **ソース:** [Twitter Post](https://x.com/ToroJushiAi/status/2079114092716130612)
-- **公開日:** 2026年7月20日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16842&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 67: シネマティックなブルーアワーのカフェポートレート
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-ブルーアワー（薄暮時）のレトロなダイナーにいる女性の、シネマティックなライフスタイルポートレートのためのプロンプトです。
-
-#### 📝 プロンプト
-
-```
-Ultra-cinematic lifestyle portrait photographed through a café window at blue hour, beautiful young woman seated alone in a cozy retro diner booth, relaxed and contemplative expression, long dark slightly messy hair framing the face, minimal
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16843_0.jpg" width="600" alt="シネマティックなブルーアワーのカフェポートレート - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16843_1.jpg" width="600" alt="シネマティックなブルーアワーのカフェポートレート - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16843_2.jpg" width="600" alt="シネマティックなブルーアワーのカフェポートレート - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16843_3.jpg" width="600" alt="シネマティックなブルーアワーのカフェポートレート - Image 4">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Taaruk](https://x.com/Taaruk_)
-- **ソース:** [Twitter Post](https://x.com/Taaruk_/status/2079095671936975081)
-- **公開日:** 2026年7月20日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16843&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 68: ワールドカップ決勝スタジアムのスペインファン
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-メットライフ・スタジアムの優勝表彰台の下に一人立ち、熱狂的な情熱をたたえたスペイン人女性ファンの、ハイパーリアルなシネマティックポートレートのためのプロンプトです。
-
-#### 📝 プロンプト
-
-```
-8K hyper-realistic cinematic sports portrait photography, master-level World Cup championship glory imagery. A young, beautiful, and elegantly passionate Spanish female fan stands alone beneath the championship podium at MetLife Stadium in New York New
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16844_0.jpg" width="600" alt="ワールドカップ決勝スタジアムのスペインファン - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [sada](https://x.com/sada_ai)
-- **ソース:** [Twitter Post](https://x.com/sada_ai/status/2079094929834569816)
-- **公開日:** 2026年7月20日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16844&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 69: 階層的なブランドカラーシステムプロンプト
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-階層的なブランドカラーシステムを生成するためのプロンプトです。
-
-#### 📝 プロンプト
-
-```
-Create a layered brand color system using this prompt.
-```
-
-#### 📌 詳細
-
-- **作者:** [SRKDAN](https://x.com/SRKDAN)
-- **ソース:** [Twitter Post](https://x.com/SRKDAN/status/2079023519380160866)
-- **公開日:** 2026年7月20日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16708&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 70: 熱帯のビーチでのiPhone自撮りポートレート
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-日差しの強い熱帯のビーチで、手持ちのiPhoneによる自撮りで撮影された、自然な写真品質の超高精細ポートレートです。
-
-#### 📝 プロンプト
-
-```
-Ultra-realistic 4:5 portrait captured as a handheld iPhone selfie on a sunny tropical beach. Natural RAW smartphone photo with no filters, authentic iPhone image quality, subtle grain, realistic skin texture with visible pores, natural shine
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16709_0.jpg" width="600" alt="熱帯のビーチでのiPhone自撮りポートレート - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Aatif J](https://x.com/aatif_j)
-- **ソース:** [Twitter Post](https://x.com/aatif_j/status/2079014545914528255)
-- **公開日:** 2026年7月20日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16709&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 71: 特定の顔立ちと民族的特徴を持つポートレート
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-アップロードされた画像を参照として使用し、被写体の正確な顔のアイデンティティ、自然なフィリピン人の特徴、温かい笑顔、表現力豊かな目、長くウェーブのかかった黒髪、リアルなプロポーションを保持するようAIに指示するプロンプトです。
-
-#### 📝 プロンプト
-
-```
-Use the uploaded image as the main reference. Preserve the subject's exact facial identity, natural Filipina features, warm confident smile, expressive eyes, long wavy black hair, and realistic body proportions.
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16710_0.jpg" width="600" alt="特定の顔立ちと民族的特徴を持つポートレート - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16710_1.jpg" width="600" alt="特定の顔立ちと民族的特徴を持つポートレート - Image 2">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Saira](https://x.com/AiWithSaira)
-- **ソース:** [Twitter Post](https://x.com/AiWithSaira/status/2079009211418349695)
-- **公開日:** 2026年7月20日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16710&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 72: モノクロメカノイド ストーリーボードスケッチ
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-風景の中のメカノイドを描いた、クリーンなモノクロ2Dストーリーボードのラインスケッチのためのプロンプトです。
-
-#### 📝 プロンプト
-
-```
-Create a landscape clean monochrome 2D storyboard line-sketch sheet of a mechanoid
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16711_0.jpg" width="600" alt="モノクロメカノイド ストーリーボードスケッチ - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Kōda](https://x.com/aimikoda)
-- **ソース:** [Twitter Post](https://x.com/aimikoda/status/2078929044469375080)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16711&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 73: シネマティック深度専用ストーリーボードジェネレーター
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-画像とその深度マップから3x3の深度専用ストーリーボードを生成するためのシステムプロンプトです。
-
-#### 📝 プロンプト
-
-```
-You are a cinematic storyboard generator working in DEPTH-ONLY STORYBOARD MODE.
-
-You will receive:
-
-IMAGE 1 —
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16712_0.jpg" width="600" alt="シネマティック深度専用ストーリーボードジェネレーター - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [OAK](https://x.com/_OAK200)
-- **ソース:** [Twitter Post](https://x.com/_OAK200/status/2078916752021336279)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16712&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 74: 物理的に正確なグレースケール深度マップを生成
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-画像を線形深度マップに変換するプロンプトで、白が最も近い点、黒が最も遠い点を表します。
-
-#### 📝 プロンプト
-
-```
-Convert this image into a physically accurate grayscale linear depth map. White = nearest, black = farthest. Preserve geometry
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16713_0.jpg" width="600" alt="物理的に正確なグレースケール深度マップを生成 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16713_1.jpg" width="600" alt="物理的に正確なグレースケール深度マップを生成 - Image 2">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [OAK](https://x.com/_OAK200)
-- **ソース:** [Twitter Post](https://x.com/_OAK200/status/2078916744568066514)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16713&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 75: モノクロ アーバンファッション エディトリアルポスター
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-密集した都会の環境でスタイリッシュな女性をフィーチャーした、シネマティックなIMAXスタイルのポスターのためのプロンプトです。
-
-#### 📝 プロンプト
-
-```
-Ultra-realistic IMAX-level Netflix-style cinematic urban-fashion collage poster, 9:16 vertical composition, create a premium monochrome women-perspective editorial featuring a stylish young adult woman standing full-body at the centre of a dense
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16714_0.jpg" width="600" alt="モノクロ アーバンファッション エディトリアルポスター - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Saira](https://x.com/AiWithSaira)
-- **ソース:** [Twitter Post](https://x.com/AiWithSaira/status/2078899365188612405)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16714&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 76: 音楽を聴く韓国人女性の雑誌表紙
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-リラックスした服装で音楽を深く楽しむ韓国人女性をフィーチャーした、超高精細なエディトリアル雑誌表紙です。
-
-#### 📝 プロンプト
-
-```
-Ultra-realistic editorial lifestyle magazine cover featuring a thoughtful Korean woman in a relaxed oversized cream cashmere knit and wide-leg linen trousers, eyes gently closed in deep listening pleasure, one hand resting on a Sonos Era 300
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16715_0.jpg" width="600" alt="音楽を聴く韓国人女性の雑誌表紙 - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Zephyra Leigh](https://x.com/ZephyraLeigh)
-- **ソース:** [Twitter Post](https://x.com/ZephyraLeigh/status/2078894102033367176)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16715&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 77: シネマティック ブラックアンドホワイト エディトリアルポートレート
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-ブレザーとタートルネックを着た自信に満ちたアスリート男性の、超高精細な白黒ポートレートのためのプロンプトです。
-
-#### 📝 プロンプト
-
-```
-Ultra-realistic cinematic black-and-white editorial portrait of a confident athletic man wearing a tailored black blazer over a fitted gray turtleneck sweater, arms crossed, warm genuine smile, looking slightly off-camera, minimalist dark
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16716_0.jpg" width="600" alt="シネマティック ブラックアンドホワイト エディトリアルポートレート - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16716_1.jpg" width="600" alt="シネマティック ブラックアンドホワイト エディトリアルポートレート - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16716_2.jpg" width="600" alt="シネマティック ブラックアンドホワイト エディトリアルポートレート - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16716_3.jpg" width="600" alt="シネマティック ブラックアンドホワイト エディトリアルポートレート - Image 4">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Taaruk](https://x.com/Taaruk_)
-- **ソース:** [Twitter Post](https://x.com/Taaruk_/status/2078886803608944785)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16716&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 78: 日本人女性の超高精細スマートフォン自撮り
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-色白の肌、茶色の目、ピンクの唇を持つ若い日本人女性のリアルなスマートフォン自撮りを生成するためのプロンプトです。
-
-#### 📝 プロンプト
-
-```
-Ultra-realistic smartphone selfie that genuinely looks like it was casually captured with a modern flagship phone, not a DSLR or AI render. A beautiful young Japanese woman with smooth fair skin, expressive brown eyes, glossy pink lips
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16717_0.jpg" width="600" alt="日本人女性の超高精細スマートフォン自撮り - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16717_1.jpg" width="600" alt="日本人女性の超高精細スマートフォン自撮り - Image 2">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [𝗦𝗮𝗻𝗶𝗮](https://x.com/saniaspeaks_)
-- **ソース:** [Twitter Post](https://x.com/saniaspeaks_/status/2078876021991100543)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16717&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 79: ディオール ルージュ ハイパーリアル リップ中心のビューティーポスター
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-モデルの唇のハイパーリアルなクローズアップに焦点を当てた、プレミアム縦型ビューティー広告ポスターを生成するためのプロンプトです。
-
-#### 📝 プロンプト
-
-```
-Create an ultra-premium vertical beauty advertising poster for Christian Dior, specifically Dior Rouge, built around a hyper-real close-up portrait of a healthy Western female model where the lips become the magnetic visual core of the image without the face
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16718_0.jpg" width="600" alt="ディオール ルージュ ハイパーリアル リップ中心のビューティーポスター - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
-- **ソース:** [Twitter Post](https://x.com/ou_zhen599/status/2078863888461037678)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16718&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 80: ウルトラプレミアム スキンケア広告クローズアップ
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-顔のディテールを極端なクローズアップで捉えた、縦型スキンケア広告ポスターを作成するためのプロンプトです。
-
-#### 📝 プロンプト
-
-```
-Create an ultra-premium vertical skincare advertising poster for La Mer, built around an even more intimate extreme close-up facial crop where the under-eye area, cheek surface, nose-side texture, and upper lip edge become the primary visual territory.
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16719_0.jpg" width="600" alt="ウルトラプレミアム スキンケア広告クローズアップ - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
-- **ソース:** [Twitter Post](https://x.com/ou_zhen599/status/2078857017025073251)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16719&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 81: 銀河を内包したフラクチャード コズミックスカル
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-銀河のシルエットから現れたクロームと骨の頭蓋骨が、クリスタル、目、惑星を放出するために破裂する、サイケデリックなイメージです。
-
-#### 📝 プロンプト
-
-```
-A psychedelic cosmic portrait of a fractured chrome-and-bone skull emerging from a humanoid silhouette made of galaxies and nebulae. The skull bursts open, releasing glowing crystals, floating eyes, planets, sacred geometry.
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16720_0.jpg" width="600" alt="銀河を内包したフラクチャード コズミックスカル - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [LANDCÄSTER](https://x.com/LANDCASTER_92)
-- **ソース:** [Twitter Post](https://x.com/LANDCASTER_92/status/2078854489839161523)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16720&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 82: 巨大なピンクのカメラに座るグラマラスな女性のポートレート
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-巨大なピンクのインスタントカメラに座るグラマラスなブロンド女性の、ハイパーリアルな縦型ポートレートです。
-
-#### 📝 プロンプト
-
-```
-A hyper-realistic vertical portrait of a glamorous young blonde woman with long wavy hair, bold winged eyeliner, glossy nude lips, and gold hoop earrings, sitting perched on top of a giant oversized pink Instax Mini instant camera.
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16721_0.jpg" width="600" alt="巨大なピンクのカメラに座るグラマラスな女性のポートレート - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16721_1.jpg" width="600" alt="巨大なピンクのカメラに座るグラマラスな女性のポートレート - Image 2">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Hania Ai](https://x.com/HaniaAi12)
-- **ソース:** [Twitter Post](https://x.com/HaniaAi12/status/2078853401295954164)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16721&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 83: ノスタルジック デジタルカメラ コラージュプロンプト
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-2000年代初期のデジタルカメラの美学を持つ3フレームのコラージュを生成するプロンプトで、カメラの画面に映る目の極端なクローズアップから始まります。
-
-#### 📝 プロンプト
-
-```
-Create a 3-frame collage image with a nostalgic early-2000s digital camera aesthetic.
-Frame 1 (Top):
-Extreme close-up of my eyes displayed on a silver compact digital camera screen (Sony Cybershot
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16722_0.jpg" width="600" alt="ノスタルジック デジタルカメラ コラージュプロンプト - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16722_1.jpg" width="600" alt="ノスタルジック デジタルカメラ コラージュプロンプト - Image 2">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [H A J R A](https://x.com/codewithhajra)
-- **ソース:** [Twitter Post](https://x.com/codewithhajra/status/2078851715730915709)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16722&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 84: 超プレミアム日本料理キャンペーンボード
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-大きなヒーローパネルと4つの小さなサポートパネルからなる5パネル構成のレストランキャンペーンボードを生成するためのプロンプト。
-
-#### 📝 プロンプト
-
-```
-Create an ultra-premium five-panel restaurant campaign board for OLAH Japanese Dining, preserving the same core menu skeleton of one large hero panel on the left and four smaller supporting panels
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16723_0.jpg" width="600" alt="超プレミアム日本料理キャンペーンボード - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
-- **ソース:** [Twitter Post](https://x.com/ou_zhen599/status/2078848829802303970)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16723&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 85: 超プレミアムシュール・ファッションテック画像
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-テキストやブランディングのない、縦長のシュールなファッションテック画像を作成するためのプロンプト。
-
-#### 📝 プロンプト
-
-```
-Create an ultra-premium vertical surreal fashion-tech image with no readable text, no logo, no title, and no branding. The composition must
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16724_0.jpg" width="600" alt="超プレミアムシュール・ファッションテック画像 - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
-- **ソース:** [Twitter Post](https://x.com/ou_zhen599/status/2078848002526208394)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16724&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 86: 駐車場にいる女性のストリートスタイル写真
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-日差しの降り注ぐ駐車場を歩く、笑顔のダークヘア（シニヨン）でサングラスをかけた若い女性の、自然なストリートスタイル写真のためのプロンプト。
-
-#### 📝 プロンプト
-
-```
-A candid full-body street-style photo of a smiling young woman walking confidently through a sunlit parking lot. She has dark hair tied in a high bun and wears narrow oval black sunglasses.
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16725_0.jpg" width="600" alt="駐車場にいる女性のストリートスタイル写真 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16725_1.jpg" width="600" alt="駐車場にいる女性のストリートスタイル写真 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16725_2.jpg" width="600" alt="駐車場にいる女性のストリートスタイル写真 - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16725_3.jpg" width="600" alt="駐車場にいる女性のストリートスタイル写真 - Image 4">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Aaliya](https://x.com/aaliya_va)
-- **ソース:** [Twitter Post](https://x.com/aaliya_va/status/2078843157975019650)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16725&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 87: ギリシャ旅行ポスター・ポストカードの錯視
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-ヴィンテージのギリシャ旅行ポストカードをテーブル上に置いたような、ハイパーリアリスティックな錯視画像を作成するプロンプト。
-
-#### 📝 プロンプト
-
-```
-Create an ultra-premium tourism advertising poster for GREECE, built as a hyper-real tabletop postcard illusion where a vintage Greece travel postcard lies on a real desk and one single iconic Greek
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16726_0.jpg" width="600" alt="ギリシャ旅行ポスター・ポストカードの錯視 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16726_1.jpg" width="600" alt="ギリシャ旅行ポスター・ポストカードの錯視 - Image 2">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
-- **ソース:** [Twitter Post](https://x.com/ou_zhen599/status/2078841004590031225)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16726&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 88: ハリウッド風シャンプーCM用ストーリーボード
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-フケ防止シャンプーのコマーシャル用、プロフェッショナルなストーリーボードを作成するためのプロンプト。
-
-#### 📝 プロンプト
-
-```
-Create a professional Hollywood advertising storyboard sheet for a premium anti-dandruff shampoo commercial. The storyboard consists of 10 ultra-realistic cinematic
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16727_0.jpg" width="600" alt="ハリウッド風シャンプーCM用ストーリーボード - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Tasbiya AI](https://x.com/TasbiyaWajid)
-- **ソース:** [Twitter Post](https://x.com/TasbiyaWajid/status/2078840464959263037)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16727&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 89: スタジオジブリ風アニメ食品リファレンスシート
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-スタジオジブリのアートスタイルで描かれたピザの具材を特徴とする、アニメスタイルのビジュアルリファレンスシートのためのプロンプト。
-
-#### 📝 プロンプト
-
-```
-Anime visual reference sheet, Studio Ghibli art style, clean cream white background. Bold clean outlines, cel shading, pure 2D anime illustration.
-
-FOOD: Raw dough ball dusted with flour. Stretched thin pizza base. Deep red San Marzano tomato sauce.
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16728_0.jpg" width="600" alt="スタジオジブリ風アニメ食品リファレンスシート - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [TechieSA](https://x.com/TechieBySA)
-- **ソース:** [Twitter Post](https://x.com/TechieBySA/status/2078839322191519856)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16728&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 90: コンクリート壁面のストリートアート風シネマティックポートレート
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-風化したコンクリート壁を背景にした、強い特徴を持つ神秘的な女性のグレースケールポートレート。シネマティックでシュールなストリートアートスタイル。
-
-#### 📝 プロンプト
-
-```
-The composition, inspired by street art and imbued with a cinematic and surreal aesthetic, is set against a weathered concrete wall. The wall features a huge grayscale portrait of a mysterious woman with strong feminine features, a defined
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16729_0.jpg" width="600" alt="コンクリート壁面のストリートアート風シネマティックポートレート - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Laraib Fatima‎](https://x.com/AiwithLariab)
-- **ソース:** [Twitter Post](https://x.com/AiwithLariab/status/2078827260833059286)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16729&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 91: 参照画像からの顔の同一性保持
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-AI画像モデルに対し、アップロードされた画像を唯一の同一性参照として使用し、すべての顔の特徴を100%正確に保持するよう指示するプロンプト。
-
-#### 📝 プロンプト
-
-```
-*Use the uploaded image as the ONLY identity reference. Preserve the exact facial identity with 100% accuracy. Do not change the face, eyes, eyebrows, nose, lips, hairstyle, skin tone, facial proportions, or age. Create a
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16730_0.jpg" width="600" alt="参照画像からの顔の同一性保持 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16730_1.jpg" width="600" alt="参照画像からの顔の同一性保持 - Image 2">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
-- **ソース:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2078824389253218448)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16730&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 92: ミニマリスト風チャーリー・チャップリン かゆみ止めクリーム ポスター
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-チャーリー・チャップリンが笑顔でかゆみ止めクリームを持っている、クリーンでシンプルなスタイルのミニマルなポスターデザイン。
-
-#### 📝 プロンプト
-
-```
-Create a minimalist poster of Charlie Chaplin holding an anti-itch cream from the product image, wearing a smile. Keep the style clean and simple. Left side shows GPT-image-2; right side shows the original.
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16731_0.jpg" width="600" alt="ミニマリスト風チャーリー・チャップリン かゆみ止めクリーム ポスター - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Jannatul Ferdaus](https://x.com/jannatjes28)
-- **ソース:** [Twitter Post](https://x.com/jannatjes28/status/2078823201615004000)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16731&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 93: パーソナライズされた12ヶ月の漫画風ライフカレンダー
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-ユーザーの興味に基づいた月ごとのテーマと、本人の可愛い漫画バージョンをフィーチャーした、パーソナライズされたカレンダーを生成するプロンプト。
-
-#### 📝 プロンプト
-
-```
-Knowing everything you know about me, create a 12-month calendar of my life. Each month should be a different theme based on things I love. Use a cute cartoon version of me
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16732_0.jpg" width="600" alt="パーソナライズされた12ヶ月の漫画風ライフカレンダー - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Jannatul Ferdaus](https://x.com/jannatjes28)
-- **ソース:** [Twitter Post](https://x.com/jannatjes28/status/2078822363953758543)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16732&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 94: 超プレミアム ビーチ・ファッション・エディトリアル
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-ファッションエディトリアルのための、ビーチにいるエレガントな西洋人女性モデルの真上からの俯瞰構図。
-
-#### 📝 プロンプト
-
-```
-Create an ultra-premium beach fashion editorial image with no readable text, no logo, no title, and no branding, built on a strict top-down overhead composition. A real elegant Western female model lies
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16733_0.jpg" width="600" alt="超プレミアム ビーチ・ファッション・エディトリアル - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [lovimg_com](https://x.com/lovimg_com)
-- **ソース:** [Twitter Post](https://x.com/lovimg_com/status/2078820205963383184)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16733&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 95: 参照画像付き 超リアルなエディトリアルポートレート
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-参照被写体の顔と外見を保持した、胸から上のエディトリアルポートレートを生成するためのプロンプト。
-
-#### 📝 プロンプト
-
-```
-Use the girl from the reference image and preserve her face, identity, proportions, and overall appearance exactly. Ultra-realistic 9:16 chest-up editorial portrait. She sits with a slight head tilt,
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16734_0.jpg" width="600" alt="参照画像付き 超リアルなエディトリアルポートレート - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [lovimg_com](https://x.com/lovimg_com)
-- **ソース:** [Twitter Post](https://x.com/lovimg_com/status/2078820107418300537)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16734&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 96: モダンな水彩画風旅行ポスター プロンプト
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-モダンな水彩画とインクスケッチのスタイルで、プレミアムな旅行ポスターを生成するためのプロンプト。
-
-#### 📝 プロンプト
-
-```
-Create a premium hand-painted travel poster for {{CITY_NAME}} in a modern watercolor + ink sketch illustration
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16735_0.jpg" width="600" alt="モダンな水彩画風旅行ポスター プロンプト - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [lovimg_com](https://x.com/lovimg_com)
-- **ソース:** [Twitter Post](https://x.com/lovimg_com/status/2078820032826790336)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16735&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 97: 写真のようにリアルなエディトリアルポートレート（横顔）
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-肩の高さからの右横顔で、魅惑的な若い女性の、写真のようにリアルなエディトリアルポートレートを作成するプロンプト。
-
-#### 📝 プロンプト
-
-```
-Create a photorealistic editorial portrait. Shoulder-level view, right profile view A 20s seductive stunning
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16736_0.jpg" width="600" alt="写真のようにリアルなエディトリアルポートレート（横顔） - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16736_1.jpg" width="600" alt="写真のようにリアルなエディトリアルポートレート（横顔） - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16736_2.jpg" width="600" alt="写真のようにリアルなエディトリアルポートレート（横顔） - Image 3">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Nailai7981](https://x.com/VIBEQUIRKLABS)
-- **ソース:** [Twitter Post](https://x.com/VIBEQUIRKLABS/status/2078820018561958065)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16736&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 98: 東アジア人女性の超リアルなスマートフォン写真
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-白く透き通るような肌を持つ若い東アジア人女性の、リアルなスマートフォン写真を生成するためのプロンプト。
-
-#### 📝 プロンプト
-
-```
-Ultra-realistic smartphone photo, genuinely looks like it was casually captured with a mobile phone, not a DSLR or AI render. A beautiful young East Asian woman with very fair porcelain skin, a delicate
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16737_0.jpg" width="600" alt="東アジア人女性の超リアルなスマートフォン写真 - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [lovimg_com](https://x.com/lovimg_com)
-- **ソース:** [Twitter Post](https://x.com/lovimg_com/status/2078819875255103985)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16737&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 99: リキッドクロームリボンを用いた編集風ポートレート
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-流れるようなリキッドクロームリボンと虹色の反射が融合した、フォトリアリスティックなラグジュアリーな肖像画。
-
-#### 📝 プロンプト
-
-```
-4:5 A photorealistic luxury editorial portrait seamlessly integrated into a flowing liquid-chrome ribbon with shifting iridescent reflections of sapphire blue, emerald green, violet, and molten gold.
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16738_0.jpg" width="600" alt="リキッドクロームリボンを用いた編集風ポートレート - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [lovimg_com](https://x.com/lovimg_com)
-- **ソース:** [Twitter Post](https://x.com/lovimg_com/status/2078819770443641338)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16738&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 100: ウルトラプレミアムビーチファッション編集画
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-浅瀬に立つ優雅な西洋人女性モデルを描いた、ハイエンドなビーチファッション編集用の画像。
-
-#### 📝 プロンプト
-
-```
-Create an ultra-premium beach fashion editorial image with no readable text, no logo, no title, and no branding, built around a real elegant Western female model standing in shallow surf while seawater and
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16739_0.jpg" width="600" alt="ウルトラプレミアムビーチファッション編集画 - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [lovimg_com](https://x.com/lovimg_com)
-- **ソース:** [Twitter Post](https://x.com/lovimg_com/status/2078819620107227216)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16739&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 101: スマートフォンを配した映画的なロンドン旅行ポスター
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-鑑賞者に向けて角度をつけた前景のスマートフォンを特徴とする、超現実的で映画的なロンドン旅行ポスター。
-
-#### 📝 プロンプト
-
-```
-Ultra-realistic, stop-scrolling cinematic travel poster for London, England, featuring a modern black smartphone held naturally in one hand in the foreground, angled toward the viewer. The phone screen acts
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16740_0.jpg" width="600" alt="スマートフォンを配した映画的なロンドン旅行ポスター - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [lovimg_com](https://x.com/lovimg_com)
-- **ソース:** [Twitter Post](https://x.com/lovimg_com/status/2078819490943656095)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16740&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 102: 超リアルなローアングル自撮りポートレート
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-青い夏空の下、ローアングルの自撮り視点から捉えた、若い東アジア系女性のリアルなライフスタイルポートレートのためのプロンプト。
-
-#### 📝 プロンプト
-
-```
-Ultra-realistic lifestyle portrait of a beautiful young East Asian woman captured from a dramatic low-angle handheld selfie perspective beneath a vivid cobalt-blue summer sky filled with soft white clouds.
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16741_0.jpg" width="600" alt="超リアルなローアングル自撮りポートレート - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [lovimg_com](https://x.com/lovimg_com)
-- **ソース:** [Twitter Post](https://x.com/lovimg_com/status/2078819312463380839)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16741&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 103: ウルトラプレミアムカンボジア旅行ノートページ
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-洗練された手書きの旅行メモとしてデザインされた、編集スタイルのカンボジア旅行ノートページ。
-
-#### 📝 プロンプト
-
-```
-Create an ultra-premium editorial travel notebook page for CAMBODIA, designed as a refined hand-kept travel memo rather than a poster with one deliberately oversized hero image. The whole composition
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16742_0.jpg" width="600" alt="ウルトラプレミアムカンボジア旅行ノートページ - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
-- **ソース:** [Twitter Post](https://x.com/ou_zhen599/status/2078816397392785689)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16742&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 104: ウルトラプレミアムマドリード旅行ボード
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-イタリアの雑誌のような美学を持つ、ラグジュアリーな編集風旅行ボードをマドリード用に作成するためのプロンプト。
-
-#### 📝 プロンプト
-
-```
-Create an ultra-premium editorial travel board for MADRID, designed as a collectible luxury city-guide page with a distinctly high-end Italian magazine paper sensibility: exquisite warm paper texture
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16743_0.jpg" width="600" alt="ウルトラプレミアムマドリード旅行ボード - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
-- **ソース:** [Twitter Post](https://x.com/ou_zhen599/status/2078812894347821334)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16743&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 105: エーテルな氷の女王の肖像
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-彫刻のような白髪、氷の装飾品、そして白磁の肌に霜のような輝きを持つ、氷の女王のクローズアップ肖像画。
-
-#### 📝 プロンプト
-
-```
-Ethereal close-up portrait of an ice queen, sculptural white hair styled like frozen feathers and soft snowdrifts, delicate icy adornments woven into the hair, porcelain-pale skin with a frosted glow, subtle pink freckles across the cheeks, large
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16744_0.jpg" width="600" alt="エーテルな氷の女王の肖像 - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Kōda](https://x.com/aimikoda)
-- **ソース:** [Twitter Post](https://x.com/aimikoda/status/2078809413939323289)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16744&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 106: ヨーロッパ人女性のフォトリアリスティック編集ポートレート
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-特定の特徴とスタイリングを持つ若い女性の、超フォトリアリスティックなスタジオポートレートを生成するための詳細なプロンプト。
-
-#### 📝 プロンプト
-
-```
-Ultra-photorealistic editorial studio portrait of a naturally beautiful young European woman with fair skin, soft brown eyes, and dark brown hair styled in a loose, slightly messy updo with a few face-framing strands. She wears a fitted black
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16745_0.jpg" width="600" alt="ヨーロッパ人女性のフォトリアリスティック編集ポートレート - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16745_1.jpg" width="600" alt="ヨーロッパ人女性のフォトリアリスティック編集ポートレート - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16745_2.jpg" width="600" alt="ヨーロッパ人女性のフォトリアリスティック編集ポートレート - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16745_3.jpg" width="600" alt="ヨーロッパ人女性のフォトリアリスティック編集ポートレート - Image 4">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Johnn](https://x.com/john_my07)
-- **ソース:** [Twitter Post](https://x.com/john_my07/status/2078802600552747395)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16745&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 107: 女性のフォトリアリスティック編集ポートレート
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-左横顔の若い日本人または韓国人女性の、詳細でフォトリアリスティックな肖像画を生成するためのプロンプト。
-
-#### 📝 プロンプト
-
-```
-Create a photorealistic editorial portrait. Facial-detail close-up, eye-level view, left profile view A 20s seductive stunning Japanese or Korean woman. sexy tall slim-curvy silhouette, about 168-173 cm visual height and 53-58 kg
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16746_0.jpg" width="600" alt="女性のフォトリアリスティック編集ポートレート - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16746_1.jpg" width="600" alt="女性のフォトリアリスティック編集ポートレート - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16746_2.jpg" width="600" alt="女性のフォトリアリスティック編集ポートレート - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16746_3.jpg" width="600" alt="女性のフォトリアリスティック編集ポートレート - Image 4">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Nailai7981](https://x.com/VIBEQUIRKLABS)
-- **ソース:** [Twitter Post](https://x.com/VIBEQUIRKLABS/status/2078801450977931397)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16746&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 108: プレミアム商業用ストーリーボードプレゼンテーション
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-ラグジュアリー広告向けの、クライアント提出用シングルページストーリーボードを3:4縦長フォーマットで生成するためのプロンプト。
-
-#### 📝 プロンプト
-
-```
-TITLE: Premium Commercial Storyboard Presentation 
-
-FORMAT:
-• Single-page premium storyboard
-• 3:4 Portrait ratio
-• Luxury advertising agency presentation board
-• Client-ready storyboard layout
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16747_0.jpg" width="600" alt="プレミアム商業用ストーリーボードプレゼンテーション - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [AI SabaKhan](https://x.com/_Saba_Khan__)
-- **ソース:** [Twitter Post](https://x.com/_Saba_Khan__/status/2078793130661519478)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16747&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 109: グリッティな編集風ポスター（ディストレスドタイポグラフィ付き）
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-古びた紙の質感と大胆なディストレスド（劣化効果）タイポグラフィを持つ、グリッティな編集スタイルのポスターを作成するためのプロンプト。
-
-#### 📝 プロンプト
-
-```
-Gritty editorial print poster, 4:5 vertical. Aged off-white paper with creases, risograph grain, and ink texture. Giant distressed black word “TUNE” in ultra-condensed bold typography filling the frame behind the subject. Center lower area: young
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16748_0.jpg" width="600" alt="グリッティな編集風ポスター（ディストレスドタイポグラフィ付き） - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16748_1.jpg" width="600" alt="グリッティな編集風ポスター（ディストレスドタイポグラフィ付き） - Image 2">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Eesha](https://x.com/MissDelulu9)
-- **ソース:** [Twitter Post](https://x.com/MissDelulu9/status/2078790098603454566)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16748&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 110: クリーム色のソファに座るパキスタン陸軍将校
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-デジタル迷彩服を着たパキスタン陸軍将校が、特定の姿勢と詳細でくつろいだ様子でクリーム色のソファに座っている画像を生成するためのプロンプト。
-
-#### 📝 プロンプト
-
-```
-A Pakistan Army officer sitting casually on a cream sofa in his digital camouflage uniform. He has a resting his chin on his hand with an elbow on the armrest, legs crossed. Wears tan combat boots. Name tape "Muhammad Rustam"
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16749_0.jpg" width="600" alt="クリーム色のソファに座るパキスタン陸軍将校 - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Dilshad Hussain](https://x.com/DilshadAI1)
-- **ソース:** [Twitter Post](https://x.com/DilshadAI1/status/2078789443557978513)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16749&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 111: アディダスキャップ用インスタグラム投稿デザイン
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-アディダスキャップのインスタグラム投稿用に、鮮やかでモダンなグラフィックデザインを作成するためのプロンプト。
-
-#### 📝 プロンプト
-
-```
-Create one single, scroll-stopping Instagram post (1080x1350 px, portrait) for Adidas caps in a vibrant modern graphic design style: dynamic layout, bold sans-serif typography, geometric shapes and accents, high contrast, clean
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16750_0.jpg" width="600" alt="アディダスキャップ用インスタグラム投稿デザイン - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [ᴍᴜʀᴘʜʏ](https://x.com/Diplomeme)
-- **ソース:** [Twitter Post](https://x.com/Diplomeme/status/2078782353275814183)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16750&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 112: ヘッドフォンを着けた威厳ある鳩の広告ポスター
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-黒いヘッドフォンを着けた街の鳩を、中央対称に配置したハイパーリアリスティックな広告ポスター。
-
-#### 📝 プロンプト
-
-```
-A hyper-realistic premium advertising poster featuring a majestic city pigeon wearing sleek matte black over-ear headphones. The pigeon is perfectly centered in a symmetrical front-facing composition with its eyes gently closed, conveying
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16751_0.jpg" width="600" alt="ヘッドフォンを着けた威厳ある鳩の広告ポスター - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Snow](https://x.com/iamrealsnow)
-- **ソース:** [Twitter Post](https://x.com/iamrealsnow/status/2078773805162606980)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16751&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 113: 巨大ふわふわぬいぐるみに抱かれる女性の肖像
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-巨大な白いぬいぐるみに抱きしめられて微笑む若い女性の、超リアリスティックなスタジオポートレート。
-
-#### 📝 プロンプト
-
-```
-Ultra-realistic studio portrait of a beautiful young woman sitting cross-legged on the floor, smiling softly at the camera while being lovingly hugged from behind by a giant fluffy white plush
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16752_0.jpg" width="600" alt="巨大ふわふわぬいぐるみに抱かれる女性の肖像 - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Noor](https://x.com/noorlewisx)
-- **ソース:** [Twitter Post](https://x.com/noorlewisx/status/2078773664527552869)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16752&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 114: ミッドセンチュリーアームチェアに座る南アジア系女性
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-ミッドセンチュリーモダンのアームチェアに座る若い南アジア系女性の全身を捉えた、編集風ファッション写真を生成するためのプロンプトです。
-
-#### 📝 プロンプト
-
-```
-Generate Full-body editorial fashion photography of a young South Asian woman sitting confidently cross-legged in a mid-century modern wooden armchair with a cane backrest. She has an intense, focused gaze, wearing clear-frame glasses, a pearl
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16753_0.jpg" width="600" alt="ミッドセンチュリーアームチェアに座る南アジア系女性 - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [yusra.](https://x.com/chatgptpaglu)
-- **ソース:** [Twitter Post](https://x.com/chatgptpaglu/status/2078773152956707265)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16753&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 115: カーボベルデ観光キャンペーンポスター
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-巨大な海泡文字を特徴とする、カーボベルデ向けのプレミアム縦型観光ポスターを生成するためのプロンプトです。
-
-#### 📝 プロンプト
-
-```
-Create an ultra-premium vertical tourism campaign poster for Cape Verde, built on the same core visual logic of giant sea-foam destination lettering
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16754_0.jpg" width="600" alt="カーボベルデ観光キャンペーンポスター - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
-- **ソース:** [Twitter Post](https://x.com/ou_zhen599/status/2078769619301810338)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16754&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 116: シネマティックな白黒編集ポートレート
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-質感のある髪型の若い男性がリラックスして内省的なポーズを取る、超現実的な白黒ポートレートです。
-
-#### 📝 プロンプト
-
-```
-Ultra-realistic cinematic black-and-white editorial portrait, young man with thick wavy textured hair, wearing a slightly unbuttoned black dress shirt, seated in a relaxed pose, head tilted downward while looking past the camera, defined
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16755_0.jpg" width="600" alt="シネマティックな白黒編集ポートレート - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16755_1.jpg" width="600" alt="シネマティックな白黒編集ポートレート - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16755_2.jpg" width="600" alt="シネマティックな白黒編集ポートレート - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16755_3.jpg" width="600" alt="シネマティックな白黒編集ポートレート - Image 4">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Taaruk](https://x.com/Taaruk_)
-- **ソース:** [Twitter Post](https://x.com/Taaruk_/status/2078769106711666738)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16755&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 117: アイルランド観光キャンペーンポスター
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-アイルランドのドラマチックな景観道路と崖を特徴とする、縦型観光ポスターを作成するためのプロンプトです。
-
-#### 📝 プロンプト
-
-```
-Create an ultra-premium vertical tourism campaign poster for Ireland, built on a dramatic scenic-road composition where a sweeping cliffside
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16756_0.jpg" width="600" alt="アイルランド観光キャンペーンポスター - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16756_1.jpg" width="600" alt="アイルランド観光キャンペーンポスター - Image 2">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
-- **ソース:** [Twitter Post](https://x.com/ou_zhen599/status/2078767135485264373)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16756&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 118: 夕暮れのプールサイドでアヒルの子を連れた女性
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-夕暮れ時のプールサイドでしゃがみ、スマートフォンと好奇心旺盛なアヒルの子を持った女性の詳細な情景です。
-
-#### 📝 プロンプト
-
-```
-A woman, with the warm summer evening breeze rippling across the water, crouches sideways by the poolside, one hand holding a phone (its screen light illuminating her collarbone), the other gently cupping a fluffy duckling, which tilts its head curiously
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16757_0.jpg" width="600" alt="夕暮れのプールサイドでアヒルの子を連れた女性 - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [sada](https://x.com/sada_ai)
-- **ソース:** [Twitter Post](https://x.com/sada_ai/status/2078766191674569205)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16757&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 119: 顔参照によるアイデンティティ保存プロンプト
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-正確な顔のアイデンティティ、骨格、肌質を保ちながら、顔の参照のみを使用するよう指示するプロンプトです。
-
-#### 📝 プロンプト
-
-```
-ONLY face reference. Preserve the exact facial identity, facial structure, skin
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16758_0.jpg" width="600" alt="顔参照によるアイデンティティ保存プロンプト - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16758_1.jpg" width="600" alt="顔参照によるアイデンティティ保存プロンプト - Image 2">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Avelyrah](https://x.com/AvelyrahnAI)
-- **ソース:** [Twitter Post](https://x.com/AvelyrahnAI/status/2078765564747468805)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16758&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 120: ゴールデンアワーの琥珀色の光の夕焼けシーン
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-暖かい逆光、きらめく水中の光の模様、燃えるようなオレンジとローズ色の空を持つ夕焼けシーンを生成するためのプロンプトです。
-
-#### 📝 プロンプト
-
-```
-Core Lighting & Atmosphere (New Golden Hour Amber Light) Featuring a thick, warm "sunset backlighting" and "shimmering water caustics". The evening sun hangs like molten gold on the horizon, painting the sky in a rich gradient of fiery orange and dusty rose.
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16759_0.jpg" width="600" alt="ゴールデンアワーの琥珀色の光の夕焼けシーン - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [sada](https://x.com/sada_ai)
-- **ソース:** [Twitter Post](https://x.com/sada_ai/status/2078764609008525800)
-- **公開日:** 2026年7月19日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=16759&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
 ## 📚 その他のプロンプト
 
 <div align="center">
 
-### 🎯 3145 さらに多くのプロンプトがあります
+### 🎯 3204 さらに多くのプロンプトがあります
 
 GitHub の表示長制限により、この README では通常プロンプトの先頭 120 件のみ表示しています。
 
@@ -4773,6 +4873,6 @@ GitHub の表示長制限により、この README では通常プロンプト�
 **[📝 プロンプトを提出](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ このリポジトリにスターを付ける](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 この README は自動生成されています。最終更新： 2026-07-21T06:15:27.064Z</sub>
+<sub>🤖 この README は自動生成されています。最終更新： 2026-07-22T04:17:05.943Z</sub>
 
 </div>
