@@ -148,9 +148,9 @@ Khi sử dụng trong Raycast, bạn có thể thay thế động các đối s�
 
 | Chỉ số | Số lượng |
 |--------|-------|
-| 📝 Tổng số câu lệnh | **3330** |
+| 📝 Tổng số câu lệnh | **3392** |
 | ⭐ Nổi bật | **6** |
-| 🔄 Cập nhật lần cuối | **lúc 04:17:06 UTC Thứ Tư, 22 tháng 7, 2026** |
+| 🔄 Cập nhật lần cuối | **lúc 05:58:36 UTC Thứ Năm, 23 tháng 7, 2026** |
 
 </div>
 
@@ -372,7 +372,2249 @@ Một áp phích tham chiếu dọc thể hiện cùng một cụm từ tiếng 
 
 > 📝 Sắp xếp theo ngày xuất bản (mới nhất trước)
 
-### No. 1: Thiếu Nữ Cung Đình Đường Triều với Khuôn Mặt Được Bảo Tồn
+### No. 1: Người Đàn Ông Đẹp Trai Nhất Từ Trước Đến Nay
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một lời nhắc để tạo ra hình ảnh người đàn ông đẹp trai nhất từ trước đến nay.
+
+#### 📝 Câu lệnh
+
+```
+most handsome man ever
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16904_0.jpg" width="600" alt="Người Đàn Ông Đẹp Trai Nhất Từ Trước Đến Nay - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16904_1.jpg" width="600" alt="Người Đàn Ông Đẹp Trai Nhất Từ Trước Đến Nay - Image 2">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [kierbicAI](https://x.com/kierbicAI)
+- **Nguồn:** [Twitter Post](https://x.com/kierbicAI/status/2080125260557701296)
+- **Đã xuất bản:** 23 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16904&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 2: Lời Nhắc Minh Họa Poster Du Lịch Cao Cấp
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một lời nhắc để tạo ra một poster du lịch phong cách vector phẳng, có các địa danh biểu tượng của một địa điểm được chỉ định.
+
+#### 📝 Câu lệnh
+
+```
+Create a premium editorial travel poster illustration of [PLACE]. Automatically identify and depict the most iconic landmarks, architecture, geography, and visual identity associated with [PLACE]. Style: flat vector illustration
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16905_0.jpg" width="600" alt="Lời Nhắc Minh Họa Poster Du Lịch Cao Cấp - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16905_1.jpg" width="600" alt="Lời Nhắc Minh Họa Poster Du Lịch Cao Cấp - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16905_2.jpg" width="600" alt="Lời Nhắc Minh Họa Poster Du Lịch Cao Cấp - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16905_3.jpg" width="600" alt="Lời Nhắc Minh Họa Poster Du Lịch Cao Cấp - Image 4">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [simeon-sanai](https://x.com/Naiknelofar788)
+- **Nguồn:** [Twitter Post](https://x.com/Naiknelofar788/status/2080125207164162108)
+- **Đã xuất bản:** 23 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16905&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 3: Chân Dung Phụ Nữ Nam Á Đội Khăn Hijab Màu Đào
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một bức chân dung siêu thực chụp bằng máy ảnh DSLR của một phụ nữ trẻ Nam Á đội khăn hijab màu đào và đeo kính râm trắng.
+
+#### 📝 Câu lệnh
+
+```
+Ultra-realistic DSLR portrait of a beautiful young South Asian woman wearing a soft peach hijab wrapped elegantly around her head and neck, with stylish white sunglasses resting on top of the hijab. She has smooth fair skin, expressive
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16906_0.jpg" width="600" alt="Chân Dung Phụ Nữ Nam Á Đội Khăn Hijab Màu Đào - Image 1">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
+- **Nguồn:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2080124094453092487)
+- **Đã xuất bản:** 23 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16906&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 4: Người đàn ông phong cách trên sân thượng vào ban đêm
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một cảnh quay điện ảnh góc thấp của một người đàn ông mặc vest dựa vào lan can sân thượng.
+
+#### 📝 Câu lệnh
+
+```
+A cinematic low-angle medium shot captures a stylish man with uploaded face as reference leaning casually back against a concrete rooftop ledge at night, wearing a sharp black suit, unbuttoned white dress shirt, loosened black
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16907_0.jpg" width="600" alt="Người đàn ông phong cách trên sân thượng vào ban đêm - Image 1">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Muhammad Jamil](https://x.com/JamilAI55)
+- **Nguồn:** [Twitter Post](https://x.com/JamilAI55/status/2080118081729290688)
+- **Đã xuất bản:** 23 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16907&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 5: Chân Dung Thành Phố Siêu Thực Phong Cách IMAX Netflix
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một lời nhắc để tạo ra một bức chân dung điện ảnh về một người phụ nữ trong khung cảnh thành phố siêu thực với sự nhất quán nghiêm ngặt về khuôn mặt.
+
+#### 📝 Câu lệnh
+
+```
+Ultra-realistic IMAX-level Netflix-style cinematic surreal city portrait, 3:4 vertical composition, use the uploaded image as the primary facial and composition reference with maximum face consistency, create a beautiful young adult woman standing
+```
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Wandering Corner](https://x.com/WanderingC76)
+- **Nguồn:** [Twitter Post](https://x.com/WanderingC76/status/2080111344473534476)
+- **Đã xuất bản:** 23 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16908&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 6: Chân Dung Cổ Động Viên Bóng Đá Nữ Trong Sân Vận Động Ban Đêm
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một bức chân dung điện ảnh siêu thực về một cổ động viên bóng đá nữ duyên dáng bên trong một sân vận động khổng lồ về đêm.
+
+#### 📝 Câu lệnh
+
+```
+8K resolution, cinematic hyper-realistic portrait photography, master-level sports event imagery. A slim and graceful female football fan with an elegant charm inside a massive nighttime football stadium
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16909_0.jpg" width="600" alt="Chân Dung Cổ Động Viên Bóng Đá Nữ Trong Sân Vận Động Ban Đêm - Image 1">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [sada](https://x.com/sada_ai)
+- **Nguồn:** [Twitter Post](https://x.com/sada_ai/status/2080086964330803671)
+- **Đã xuất bản:** 23 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16909&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 7: Chân Dung Mỹ Thuật Siêu Thực Của Một Người Phụ Nữ
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một lời nhắc để tạo ra một bức chân dung mỹ thuật siêu thực về một người phụ nữ với biểu cảm bình tĩnh, mãnh liệt, đôi mắt xanh lục nhạt và các đường nét tự nhiên.
+
+#### 📝 Câu lệnh
+
+```
+Ultra realistic fine art portrait of a woman with a calm, intense expression, making direct eye contact with the camera. Soft natural freckles, light green eyes, minimal makeup, and slightly textured natural skin. Dark wavy hair loosely pulled back
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16910_0.jpg" width="600" alt="Chân Dung Mỹ Thuật Siêu Thực Của Một Người Phụ Nữ - Image 1">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [BMX](https://x.com/bmx_ai13)
+- **Nguồn:** [Twitter Post](https://x.com/bmx_ai13/status/2080056369387119047)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16910&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 8: Phác Thảo Storyboard Cuộc Rượt Đuổi Trên Sân Thượng Điện Ảnh
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một lời nhắc để tạo ra một storyboard 2D sạch sẽ về một cuộc rượt đuổi đầy kịch tính trên sân thượng giữa một thám tử và một tên tội phạm.
+
+#### 📝 Câu lệnh
+
+```
+Using these two characters as reference. I want you to create a landscape clean 2D storyboard line-sketch sheet laying out a cinematic, action oriented rooftop chase scene between the detective and the criminal
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16911_0.jpg" width="600" alt="Phác Thảo Storyboard Cuộc Rượt Đuổi Trên Sân Thượng Điện Ảnh - Image 1">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [LANDCÄSTER](https://x.com/LANDCASTER_92)
+- **Nguồn:** [Twitter Post](https://x.com/LANDCASTER_92/status/2080047292996780139)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16911&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 9: Chân Dung Bãi Biển Nhiệt Đới Siêu Thực
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một lời nhắc chi tiết để tạo ra một bức chân dung chân thực về một người phụ nữ trên tảng đá núi lửa tại một bãi biển nhiệt đới.
+
+#### 📝 Câu lệnh
+
+```
+Ultra-realistic tropical beach portrait of a young woman seated on a large textured volcanic rock at the shoreline. She has long, wavy black hair draped over one shoulder, a soft natural smile, and a pink plumeria
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16912_0.jpg" width="600" alt="Chân Dung Bãi Biển Nhiệt Đới Siêu Thực - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16912_1.jpg" width="600" alt="Chân Dung Bãi Biển Nhiệt Đới Siêu Thực - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16912_2.jpg" width="600" alt="Chân Dung Bãi Biển Nhiệt Đới Siêu Thực - Image 3">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [ANKIT PATEL 🇮🇳 | AI](https://x.com/Ankit_patel211)
+- **Nguồn:** [Twitter Post](https://x.com/Ankit_patel211/status/2080017827587924024)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16912&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 10: Poster Dark Fantasy Đơn Sắc Phong Cách Rửa Mực
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một lời nhắc để tạo ra một poster dark fantasy dọc, siêu cao cấp theo phong cách rửa mực đơn sắc.
+
+#### 📝 Câu lệnh
+
+```
+Create an ultra-premium vertical monochrome ink-wash dark-fantasy poster illustration, preserving the exact same structural logic of the
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16913_0.jpg" width="600" alt="Poster Dark Fantasy Đơn Sắc Phong Cách Rửa Mực - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16913_1.jpg" width="600" alt="Poster Dark Fantasy Đơn Sắc Phong Cách Rửa Mực - Image 2">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Nguồn:** [Twitter Post](https://x.com/ou_zhen599/status/2080011642100949288)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16913&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 11: Áp Phích Sang Trọng - Sự Lộ Diện Chìm Trong Bóng Tối
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý cho một áp phích sản phẩm sang trọng nơi ánh sáng làm lộ ra các yếu tố chính bằng cách nhấn chìm hầu hết khung cảnh trong bóng tối.
+
+#### 📝 Câu lệnh
+
+```
+submerge the face, hair, torso and background almost entirely in darkness
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16960_0.jpg" width="600" alt="Áp Phích Sang Trọng - Sự Lộ Diện Chìm Trong Bóng Tối - Image 1">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Nguồn:** [Twitter Post](https://x.com/ou_zhen599/status/2080000199284715838)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16960&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 12: Chỉnh Sửa Ảnh Tự Sướng Bằng Điện Thoại Siêu Chân Thực
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một lời nhắc để chỉnh sửa một bức ảnh nhằm tạo ra một bức ảnh tự sướng bằng điện thoại siêu chân thực 8K HDR trong khi vẫn giữ nguyên danh tính của đối tượng.
+
+#### 📝 Câu lệnh
+
+```
+Edit the provided photo without changing the person's face or identity. Preserve facial features, expression, and natural proportions.
+
+Create an ultra-photorealistic, 8K HDR smartphone selfie with authentic RAW smartphone camera
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16914_0.jpg" width="600" alt="Chỉnh Sửa Ảnh Tự Sướng Bằng Điện Thoại Siêu Chân Thực - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16914_1.jpg" width="600" alt="Chỉnh Sửa Ảnh Tự Sướng Bằng Điện Thoại Siêu Chân Thực - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16914_2.jpg" width="600" alt="Chỉnh Sửa Ảnh Tự Sướng Bằng Điện Thoại Siêu Chân Thực - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16914_3.jpg" width="600" alt="Chỉnh Sửa Ảnh Tự Sướng Bằng Điện Thoại Siêu Chân Thực - Image 4">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Ciri](https://x.com/Ciri_ai)
+- **Nguồn:** [Twitter Post](https://x.com/Ciri_ai/status/2079980902923599979)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16914&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 13: Lời Nhắc Storyboard Quảng Cáo Giày Sneaker Hạng Sang
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một lời nhắc để tạo ra một storyboard cao cấp một trang cho chiến dịch quảng cáo giày sneaker hạng sang.
+
+#### 📝 Câu lệnh
+
+```
+Luxury Sneaker Commercial Storyboard
+FORMAT:
+• Single-page premium storyboard
+• 3:4 Portrait
+• Fashion footwear campaign
+• Client presentation
+• 8 cinematic storyboard scenes
+HEADER:
+• Modern luxury typography
+• Sports
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16915_0.jpg" width="600" alt="Lời Nhắc Storyboard Quảng Cáo Giày Sneaker Hạng Sang - Image 1">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [𝐌](https://x.com/Strength04_X)
+- **Nguồn:** [Twitter Post](https://x.com/Strength04_X/status/2079976076898628068)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16915&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 14: Chiến Dịch Đồ Thể Thao Ngôi Sao Bóng Đá Năng Động
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một lời nhắc cho một quảng cáo đồ thể thao siêu cao cấp có hình ảnh một ngôi sao bóng đá đang chuyển động với kiểu chữ 3D.
+
+#### 📝 Câu lệnh
+
+```
+Ultra-premium sportswear campaign featuring a world-class football star captured mid-stride in a dynamic running pose, suspended in motion against a clean monochromatic gradient background. Behind the athlete, oversized extruded 3D typography
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16916_0.jpg" width="600" alt="Chiến Dịch Đồ Thể Thao Ngôi Sao Bóng Đá Năng Động - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16916_1.jpg" width="600" alt="Chiến Dịch Đồ Thể Thao Ngôi Sao Bóng Đá Năng Động - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16916_2.jpg" width="600" alt="Chiến Dịch Đồ Thể Thao Ngôi Sao Bóng Đá Năng Động - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16916_3.jpg" width="600" alt="Chiến Dịch Đồ Thể Thao Ngôi Sao Bóng Đá Năng Động - Image 4">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Taaruk](https://x.com/Taaruk_)
+- **Nguồn:** [Twitter Post](https://x.com/Taaruk_/status/2079969103947935957)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16916&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 15: Hình vẽ nguệch ngoạc thủ công của một phụ nữ phong cách
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một lời nhắc để tạo ra một bản phác thảo đơn giản bằng bút dạ vẽ tay về một phụ nữ trẻ phong cách trong tư thế thư giãn.
+
+#### 📝 Câu lệnh
+
+```
+Create a simple hand-drawn doodle illustration of a stylish young woman in a relaxed standing pose, sketched as if by hand with a black felt-tip marker on a clean white background. Use natural marker strokes with slightly wobbly outlines, subtle
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16917_0.jpg" width="600" alt="Hình vẽ nguệch ngoạc thủ công của một phụ nữ phong cách - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16917_1.jpg" width="600" alt="Hình vẽ nguệch ngoạc thủ công của một phụ nữ phong cách - Image 2">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Jack](https://x.com/j_smeaton99)
+- **Nguồn:** [Twitter Post](https://x.com/j_smeaton99/status/2079964182569775402)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16917&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 16: Chân Dung Thời Trang Phương Tây Chân Thực Như Ảnh Chụp
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một lời nhắc cho một bức chân dung dọc chân thực như ảnh chụp về một phụ nữ Đông Á xinh đẹp theo phong cách phương Tây trên nền studio màu vàng.
+
+#### 📝 Câu lệnh
+
+```
+Create a photorealistic 3:4 vertical Western fashion portrait of an exceptionally beautiful adult East Asian woman in her mid-20s, standing against a seamless glowing golden-yellow studio background. She has a refined oval face, fair natural
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16918_0.jpg" width="600" alt="Chân Dung Thời Trang Phương Tây Chân Thực Như Ảnh Chụp - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16918_1.jpg" width="600" alt="Chân Dung Thời Trang Phương Tây Chân Thực Như Ảnh Chụp - Image 2">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [John](https://x.com/johnAGI168)
+- **Nguồn:** [Twitter Post](https://x.com/johnAGI168/status/2079962172407288131)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16918&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 17: Cô gái trẻ trong quán bar ánh sáng mờ ở Tokyo
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý chụp ảnh chân thực mô tả một cô gái trẻ đang ngồi ở quán bar tại Tokyo, được ghi lại trong một khoảnh khắc tự nhiên.
+
+#### 📝 Câu lệnh
+
+```
+A three-quarter body shot of a single young woman seated on a bar stool inside a low-lit Tokyo bar, authentic daily life photography, natural candid moment. She is mid-turn, glancing toward something off-frame near the entrance — caught in
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16919_0.jpg" width="600" alt="Cô gái trẻ trong quán bar ánh sáng mờ ở Tokyo - Image 1">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [ToroJushiAi](https://x.com/ToroJushiAi)
+- **Nguồn:** [Twitter Post](https://x.com/ToroJushiAi/status/2079959660124377477)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16919&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 18: Chân dung điện ảnh của Saira trong áo len xanh lá
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một chân dung điện ảnh về một cô gái trẻ mặc áo len xanh đậm và kính râm, đứng trước bức tường tối được chiếu sáng bằng đèn spotlight.
+
+#### 📝 Câu lệnh
+
+```
+A high-quality cinematic portrait of an 18-year-old girl named Saira. She is wearing a stylish dark green ombre textured sweater and trendy sunglasses. The background is a solid dark wall with a distinct, dramatic circular spotlight effect
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16920_0.jpg" width="600" alt="Chân dung điện ảnh của Saira trong áo len xanh lá - Image 1">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Saira](https://x.com/AiWithSaira)
+- **Nguồn:** [Twitter Post](https://x.com/AiWithSaira/status/2079956463955624174)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16920&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 19: Áp phích Bao Thuốc Lá Hologram Tương Lai
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý cho áp phích biên tập cao cấp về một bao thuốc lá hologram óng ánh lơ lửng trên nền gradient.
+
+#### 📝 Câu lệnh
+
+```
+Create a premium futuristic editorial product poster featuring a floating iridescent holographic cigarette pack suspended in mid-air against a luxurious black-to-vibrant violet gradient background.
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16921_0.jpg" width="600" alt="Áp phích Bao Thuốc Lá Hologram Tương Lai - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16921_1.jpg" width="600" alt="Áp phích Bao Thuốc Lá Hologram Tương Lai - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16921_2.jpg" width="600" alt="Áp phích Bao Thuốc Lá Hologram Tương Lai - Image 3">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Al-Shamus](https://x.com/im_shahid7)
+- **Nguồn:** [Twitter Post](https://x.com/im_shahid7/status/2079940210146918518)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16921&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 20: Bìa Tạp Chí Cà Phê với Người Phụ Nữ Hàn Quốc Thời Thượng
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý cho bìa tạp chí phong cách sống cà phê siêu thực, mô tả một người phụ nữ thời thượng đang pha espresso.
+
+#### 📝 Câu lệnh
+
+```
+Ultra-realistic coffee lifestyle magazine cover featuring a stylish Korean woman in a caramel-toned silk blouse and tailored trousers, placing a Nespresso Vertuo Next pod into the machine with one hand, holding the freshly brewed espresso cup
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16922_0.jpg" width="600" alt="Bìa Tạp Chí Cà Phê với Người Phụ Nữ Hàn Quốc Thời Thượng - Image 1">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Zephyra Leigh](https://x.com/ZephyraLeigh)
+- **Nguồn:** [Twitter Post](https://x.com/ZephyraLeigh/status/2079936302787727388)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16922&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 21: Người Phụ Nữ Thời Thượng trên Phố Paris
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý cho bức ảnh phong cách đường phố biên tập về một người phụ nữ ở Paris với kiến trúc lịch sử.
+
+#### 📝 Câu lệnh
+
+```
+A candid editorial street-style photo of a stylish woman walking through a quiet Parisian street with historic stone buildings and cobblestone pavement. She has dark brown hair in a messy bun, wears black rectangular sunglasses, a fitted black
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16923_0.jpg" width="600" alt="Người Phụ Nữ Thời Thượng trên Phố Paris - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16923_1.jpg" width="600" alt="Người Phụ Nữ Thời Thượng trên Phố Paris - Image 2">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Kashberg](https://x.com/Kashberg_0)
+- **Nguồn:** [Twitter Post](https://x.com/Kashberg_0/status/2079935974637994027)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16923&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 22: Minh Họa Nhân Vật Màu Nước Tối Giản
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý để tạo minh họa màu nước tối giản về một nhân vật nhỏ bé với màu pastel mềm mại và các đường nét mực tinh tế.
+
+#### 📝 Câu lệnh
+
+```
+Minimalist watercolor illustration on textured handmade watercolor paper, large negative space, tiny centered full- body character, soft pastel color palette, delicate ink line art, subtle watercolor washes, expressive brush
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16924_0.jpg" width="600" alt="Minh Họa Nhân Vật Màu Nước Tối Giản - Image 1">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Zar⭕on](https://x.com/Xaroon_x)
+- **Nguồn:** [Twitter Post](https://x.com/Xaroon_x/status/2079934883309240338)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16924&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 23: Cảnh Cận Cảnh Thiên Hà trong Tách Trà
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Hình ảnh siêu thực về một tách trà chứa một thiên hà xoắn ốc với tinh vân, các hành tinh và phi hành gia.
+
+#### 📝 Câu lệnh
+
+```
+A hyper-realistic macro shot of a delicate porcelain teacup sitting on a wooden table. Instead of tea, the cup contains an entire spiral galaxy with glowing nebulae, orbiting planets, tiny astronauts floating
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16925_0.jpg" width="600" alt="Cảnh Cận Cảnh Thiên Hà trong Tách Trà - Image 1">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Nyla Carter](https://x.com/TheAmmadFiles)
+- **Nguồn:** [Twitter Post](https://x.com/TheAmmadFiles/status/2079930827446579409)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16925&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 24: Áp phích thời trang cao cấp siêu thực với tham chiếu khuôn mặt
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý để tạo áp phích thời trang điện ảnh bằng cách sử dụng tham chiếu khuôn mặt để bảo toàn nét tương đồng của chủ thể.
+
+#### 📝 Câu lệnh
+
+```
+Using uploaded face as reference. Create an ultra-realistic luxury cinematic fashion poster featuring the exact same man from the reference image. Preserve the face 100% identical with the original facial .
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16926_0.jpg" width="600" alt="Áp phích thời trang cao cấp siêu thực với tham chiếu khuôn mặt - Image 1">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Tajammal Hussain](https://x.com/TajammalHu68715)
+- **Nguồn:** [Twitter Post](https://x.com/TajammalHu68715/status/2079930591433384080)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16926&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 25: Bảng Tham Chiếu Hình Ảnh Anime cho Smash Burger
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý để tạo bảng tham chiếu hình ảnh anime theo phong cách Studio Ghibli với chủ đề smash burger.
+
+#### 📝 Câu lệnh
+
+```
+Anime visual reference sheet, Studio Ghibli art style, clean cream beige background #F5F0E8. Bold clean outlines, cel shading, pure 2D anime illustration. Title: SMASH BURGER in large bold dark lettering top left, subtitle: VISUAL REFERENCE SHEET
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16927_0.jpg" width="600" alt="Bảng Tham Chiếu Hình Ảnh Anime cho Smash Burger - Image 1">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [TechieSA](https://x.com/TechieBySA)
+- **Nguồn:** [Twitter Post](https://x.com/TechieBySA/status/2079928546860949896)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16927&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 26: Áp phích Du lịch Cổ Điển với Diorama Đồ Thủ Công 3D
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý cho áp phích du lịch phong cách cổ điển, có hình máy tính bảng hiển thị một cảnh đồ thủ công 3D hòa quyện vào thực tế.
+
+#### 📝 Câu lệnh
+
+```
+A premium vintage travel poster featuring [County, City] with a large tablet placed in the center displaying a handcrafted 3D papercraft diorama of the destination. The scene seamlessly emerges from the tablet screen into the real world
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16928_0.jpg" width="600" alt="Áp phích Du lịch Cổ Điển với Diorama Đồ Thủ Công 3D - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16928_1.jpg" width="600" alt="Áp phích Du lịch Cổ Điển với Diorama Đồ Thủ Công 3D - Image 2">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [H A J R A](https://x.com/codewithhajra)
+- **Nguồn:** [Twitter Post](https://x.com/codewithhajra/status/2079926840332878187)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16928&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 27: Áp phích Biên tập Điện ảnh về Người Đàn Ông trong Phòng Tối
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý để tạo áp phích điện ảnh chân thực về một chàng trai trẻ ngồi trên ghế trong một không gian tối, trống rỗng.
+
+#### 📝 Câu lệnh
+
+```
+Create an ultra-realistic cinematic editorial poster in a vertical 9:16 composition. A young man sits quietly on a simple black chair inside an empty dark
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16929_0.jpg" width="600" alt="Áp phích Biên tập Điện ảnh về Người Đàn Ông trong Phòng Tối - Image 1">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Aegon](https://x.com/Fujimoto_hina)
+- **Nguồn:** [Twitter Post](https://x.com/Fujimoto_hina/status/2079926455094718774)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16929&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 28: Chân dung Kỳ Ảo Điện ảnh trong Nhà Thờ Gothic
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý cho chân dung kỳ ảo điện ảnh về một người phụ nữ với mái tóc đỏ đồng trong một nhà thờ Gothic được thắp sáng bởi nến.
+
+#### 📝 Câu lệnh
+
+```
+A breathtaking cinematic fantasy portrait of a mysterious young woman with long, flowing copper-red wavy hair, standing inside a majestic Gothic cathedral illuminated by warm golden candlelight. She slowly lifts an ornate Venetian
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16930_0.jpg" width="600" alt="Chân dung Kỳ Ảo Điện ảnh trong Nhà Thờ Gothic - Image 1">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Talia](https://x.com/TaliaAariz)
+- **Nguồn:** [Twitter Post](https://x.com/TaliaAariz/status/2079925332073730200)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16930&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 29: Người Phụ Nữ Thể Thao Tự Tin Bước Ra Sân
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý cho một clip video cho thấy một cô gái trẻ tự tin, có phong cách thể thao, đang bước ra sân.
+
+#### 📝 Câu lệnh
+
+```
+0–3s
+A confident young athletic woman walks onto a
+```
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Sophia](https://x.com/sophiaparkerr_)
+- **Nguồn:** [Twitter Post](https://x.com/sophiaparkerr_/status/2079925010928394366)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16931&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 30: Chân dung Điện ảnh về Người Phụ Nữ trong Rừng
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một chân dung siêu thực về một cô gái trẻ trong khu rừng tươi tốt vào giờ vàng với ánh nắng mềm mại và hiệu ứng bokeh.
+
+#### 📝 Câu lệnh
+
+```
+Ultra-realistic cinematic portrait of a beautiful young woman standing in a lush green forest during golden hour, surrounded by soft sunlight filtering through tall trees with a dreamy bokeh background. She has long, wavy dark brown
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16932_0.jpg" width="600" alt="Chân dung Điện ảnh về Người Phụ Nữ trong Rừng - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16932_1.jpg" width="600" alt="Chân dung Điện ảnh về Người Phụ Nữ trong Rừng - Image 2">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
+- **Nguồn:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2079915551154221113)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16932&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 31: Văn Phòng Biên Tập với Áp Phích Tập Trung
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một hình ảnh văn phòng ngăn nắp trong ánh sáng ban mai ấm áp, có một tấm áp phích động viên dễ đọc và một chiếc cốc gốm.
+
+#### 📝 Câu lệnh
+
+```
+warm morning light, a tidy office, and a wall poster reading "Good work starts with focus" in actually legible type. Ceramic mug, zero CGI gloss.
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16961_0.jpg" width="600" alt="Văn Phòng Biên Tập với Áp Phích Tập Trung - Image 1">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Working Dev's Hero](https://x.com/workingdevshero)
+- **Nguồn:** [Twitter Post](https://x.com/workingdevshero/status/2079914611709481448)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16961&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 32: Cô gái anime hậu tận thế với chi giả robot
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý hình ảnh cho bìa sách nghệ thuật retro dieselpunk/cyberpunk, có một cô gái tóc bạc với trang bị tương lai.
+
+#### 📝 Câu lệnh
+
+```
+Post-apocalyptic science fiction and anime-style art book cover (retro dieselpunk/cyberpunk style). A beautiful girl with short, silvery-white hair, wearing futuristic mechanical headphones, a camouflage top, denim shorts, and detailed robotic prosthetics
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16933_0.jpg" width="600" alt="Cô gái anime hậu tận thế với chi giả robot - Image 1">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [HER19845](https://x.com/her19845)
+- **Nguồn:** [Twitter Post](https://x.com/her19845/status/2079909805167088057)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16933&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 33: Chân Dung Ban Đêm Trên Ban Công Ngắm Toàn Cảnh Thành Phố
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một bức chân dung ban đêm siêu thực tế về một phụ nữ trẻ mặc váy kẻ caro màu kem trên ban công với tầm nhìn ra đường chân trời thành phố.
+
+#### 📝 Câu lệnh
+
+```
+Ultra-realistic night portrait of a beautiful young woman standing on a balcony overlooking a city skyline, wearing an elegant sleeveless cream plaid dress, soft blush makeup, natural glossy lips, and a relaxed half-up hairstyle with loose
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16934_0.jpg" width="600" alt="Chân Dung Ban Đêm Trên Ban Công Ngắm Toàn Cảnh Thành Phố - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16934_1.jpg" width="600" alt="Chân Dung Ban Đêm Trên Ban Công Ngắm Toàn Cảnh Thành Phố - Image 2">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [𝗦𝗮𝗻𝗶𝗮](https://x.com/saniaspeaks_)
+- **Nguồn:** [Twitter Post](https://x.com/saniaspeaks_/status/2079908767672738106)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16934&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 34: Bảng Phân Cảnh Phim Tình Cảm Hàn Quốc Điện Ảnh
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý để tạo ra một bảng phân cảnh lãng mạn thực tế có sự xuất hiện nhất quán của một phụ nữ Hàn Quốc trẻ.
+
+#### 📝 Câu lệnh
+
+```
+Create an ultra-realistic cinematic romantic storyboard featuring the same young KoreanEast Asian woman throughout every panel. Maintain identical facial features, long soft ash-brown
+```
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Smiling Khan](https://x.com/AIwithkhan)
+- **Nguồn:** [Twitter Post](https://x.com/AIwithkhan/status/2079906689915211853)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16935&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 35: Quảng Cáo Sản Phẩm Phong Cách Sống Thực Tế Trong Một Cảnh Quay Duy Nhất
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý cho một quảng cáo dọc dài 15 giây được quay trong một cảnh duy nhất, có sản phẩm phong cách sống cao cấp thực tế.
+
+#### 📝 Câu lệnh
+
+```
+15 seconds, 9:16 vertical format, realistic high-end lifestyle product ad, shot in a single take with no hard
+```
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Nguồn:** [Twitter Post](https://x.com/ou_zhen599/status/2079905616571818004)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16936&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 36: Khu Vực Phơi Đồ Trên Mái Nhà Lúc Hoàng Hôn
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Cảnh một người phụ nữ trên mái nhà thành phố lúc hoàng hôn, với những tấm ga trải giường trắng phấp phới được ánh mặt trời lặn chiếu sáng.
+
+#### 📝 Câu lệnh
+
+```
+At dusk on a city rooftop drying area, white sheets billow in the evening breeze, lit golden by the setting sun. She leans against an iron drying rack, one hand holding a phone (its screen light illuminating her side face), the other casually resting on the
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16937_0.jpg" width="600" alt="Khu Vực Phơi Đồ Trên Mái Nhà Lúc Hoàng Hôn - Image 1">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [sada](https://x.com/sada_ai)
+- **Nguồn:** [Twitter Post](https://x.com/sada_ai/status/2079896114871103769)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16937&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 37: Chân Dung Biên Tập Chân Thực Như Ảnh Chụp Của Một Phụ Nữ
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý để tạo ra một bức chân dung chân thực như ảnh chụp từ thắt lưng trở lên của một phụ nữ trẻ châu Á tuyệt đẹp với tỷ lệ cơ thể cụ thể và mái tóc dài gợn sóng.
+
+#### 📝 Câu lệnh
+
+```
+Create a photorealistic editorial portrait. Waist-up portrait, waist-level view, front-right three-quarter view A 20s seductive stunning Japanese or Korean woman, 94-58-92 body proportion anchor, full bust, narrow defined waist, rounded hips, long soft waves
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16938_0.jpg" width="600" alt="Chân Dung Biên Tập Chân Thực Như Ảnh Chụp Của Một Phụ Nữ - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16938_1.jpg" width="600" alt="Chân Dung Biên Tập Chân Thực Như Ảnh Chụp Của Một Phụ Nữ - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16938_2.jpg" width="600" alt="Chân Dung Biên Tập Chân Thực Như Ảnh Chụp Của Một Phụ Nữ - Image 3">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Nailai7981](https://x.com/VIBEQUIRKLABS)
+- **Nguồn:** [Twitter Post](https://x.com/VIBEQUIRKLABS/status/2079894302860489022)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16938&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 38: Áp Phích Nghệ Thuật Sắp Chữ Biên Tập Với Khoảnh Khắc Con Người
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý để tạo ra một áp phích dọc sử dụng các chữ cái cỡ lớn chứa đựng môi trường và một chủ thể con người.
+
+#### 📝 Câu lệnh
+
+```
+Create a 9:16 editorial typography poster built around one human-centered moment.
+
+Use oversized, cropped letters as the main composition structure. Embed the environment inside the letterforms, while the person, body movement, or a foreground
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16939_0.jpg" width="600" alt="Áp Phích Nghệ Thuật Sắp Chữ Biên Tập Với Khoảnh Khắc Con Người - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16939_1.jpg" width="600" alt="Áp Phích Nghệ Thuật Sắp Chữ Biên Tập Với Khoảnh Khắc Con Người - Image 2">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Al-Shamus](https://x.com/im_shahid7)
+- **Nguồn:** [Twitter Post](https://x.com/im_shahid7/status/2079886148261072904)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16939&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 39: Chân Dung Điện Ảnh Đen Trắng
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một bức chân dung siêu thực tế đen trắng của một chủ thể mặc vest trang trọng trong một studio tối giản tối màu.
+
+#### 📝 Câu lệnh
+
+```
+Ultra-realistic cinematic black-and-white portrait of the subject in a formal black suit and tie, captured in a dark minimalist studio. The subject is slightly off-center, facing forward with a calm, serious expression and soft eye focus. Dramatic
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16940_0.jpg" width="600" alt="Chân Dung Điện Ảnh Đen Trắng - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16940_1.jpg" width="600" alt="Chân Dung Điện Ảnh Đen Trắng - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16940_2.jpg" width="600" alt="Chân Dung Điện Ảnh Đen Trắng - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16940_3.jpg" width="600" alt="Chân Dung Điện Ảnh Đen Trắng - Image 4">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Harboris](https://x.com/harboriis)
+- **Nguồn:** [Twitter Post](https://x.com/harboriis/status/2079872579461156924)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16940&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 40: Cảnh Hành Động Thành Phố Neon Phong Cách John Wick
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một cảnh hành động điện ảnh siêu thực tế lấy cảm hứng từ John Wick, đặt trong một thành phố neon vào ban đêm với cách dựng phim nhịp độ nhanh.
+
+#### 📝 Câu lệnh
+
+```
+Style: Hyper-realistic cinematic action film, John Wick-inspired choreography, neon city at night, fast-paced editing, 9:16 vertical
+```
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Natalia](https://x.com/AIwithNatalia)
+- **Nguồn:** [Twitter Post](https://x.com/AIwithNatalia/status/2079871936465678557)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16941&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 41: Video Điện Ảnh Cuộc Sống Hàng Ngày Của Người Hùng Nhện
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý để tạo ra một video điện ảnh siêu thực tế dài 30 giây mô tả cuộc sống hàng ngày của Người Hùng Nhện ở nhiều địa điểm toàn cầu khác nhau.
+
+#### 📝 Câu lệnh
+
+```
+Create a 30-second ultra-realistic cinematic video
+```
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Maverick | AI](https://x.com/RizwanAly07)
+- **Nguồn:** [Twitter Post](https://x.com/RizwanAly07/status/2079864937472762031)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16942&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 42: Áp Phích Biên Tập Sang Trọng Của Người Đi Xe Đạp
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý cho một áp phích biên tập sang trọng siêu thực tế có hình ảnh một người đàn ông phong cách trên xe đạp trong bối cảnh đô thị.
+
+#### 📝 Câu lệnh
+
+```
+Create an ultra-realistic luxury editorial poster with a clean off-white textured paper background and a minimalist magazine layout. A dynamic low-angle cinematic photograph of a stylish young man riding a modern bicycle through an urban
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16943_0.jpg" width="600" alt="Áp Phích Biên Tập Sang Trọng Của Người Đi Xe Đạp - Image 1">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [ORHAN](https://x.com/OrhanGhazi65942)
+- **Nguồn:** [Twitter Post](https://x.com/OrhanGhazi65942/status/2079863903803310373)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16943&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 43: Áp Phích Du Lịch Điện Ảnh Về Một Điểm Đến
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý để tạo ra một áp phích du lịch siêu thực, điện ảnh có hình ảnh một điểm đến và một phụ nữ mặc trang phục phóng khoáng bohemian.
+
+#### 📝 Câu lệnh
+
+```
+[DESTINATION]: A breathtaking cinematic travel poster of [DESTINATION], hyperrealistic digital art style. In the foreground, a young woman in flowing bohemian
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16944_0.jpg" width="600" alt="Áp Phích Du Lịch Điện Ảnh Về Một Điểm Đến - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16944_1.jpg" width="600" alt="Áp Phích Du Lịch Điện Ảnh Về Một Điểm Đến - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16944_2.jpg" width="600" alt="Áp Phích Du Lịch Điện Ảnh Về Một Điểm Đến - Image 3">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Saul Goodman](https://x.com/Goodmanprotocol)
+- **Nguồn:** [Twitter Post](https://x.com/Goodmanprotocol/status/2079861391671111970)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16944&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 44: Phụ Nữ Hàn Quốc Thanh Lịch Trong Hiệu Sách Paris
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một bức ảnh biên tập sang trọng siêu thực tế về một phụ nữ Hàn Quốc thanh lịch với búi tóc mềm mại lộn xộn bên trong một hiệu sách lấy cảm hứng từ Paris.
+
+#### 📝 Câu lệnh
+
+```
+Ultra-realistic luxury editorial lifestyle photograph of the same elegant Korean woman with identical facial features and identity, standing inside a beautiful Parisian-inspired independent bookstore. She has a soft messy bun with delicate
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16945_0.jpg" width="600" alt="Phụ Nữ Hàn Quốc Thanh Lịch Trong Hiệu Sách Paris - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16945_1.jpg" width="600" alt="Phụ Nữ Hàn Quốc Thanh Lịch Trong Hiệu Sách Paris - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16945_2.jpg" width="600" alt="Phụ Nữ Hàn Quốc Thanh Lịch Trong Hiệu Sách Paris - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16945_3.jpg" width="600" alt="Phụ Nữ Hàn Quốc Thanh Lịch Trong Hiệu Sách Paris - Image 4">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Nexora](https://x.com/frametheory058)
+- **Nguồn:** [Twitter Post](https://x.com/frametheory058/status/2079861066297938108)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16945&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 45: Chân Dung Thời Trang Đường Phố Điện Ảnh Vào Giờ Xanh
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một bức chân dung siêu thực tế về một phụ nữ phong cách bên cạnh cửa hàng kính trên một con phố thành phố nhộn nhịp trong giờ xanh (blue hour).
+
+#### 📝 Câu lệnh
+
+```
+Ultra-realistic cinematic street fashion portrait of a stylish young woman standing beside a floor-to-ceiling glass storefront on a bustling city street at blue hour. She wears an oversized charcoal-black wool blazer over a fitted black tank top
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16946_0.jpg" width="600" alt="Chân Dung Thời Trang Đường Phố Điện Ảnh Vào Giờ Xanh - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16946_1.jpg" width="600" alt="Chân Dung Thời Trang Đường Phố Điện Ảnh Vào Giờ Xanh - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16946_2.jpg" width="600" alt="Chân Dung Thời Trang Đường Phố Điện Ảnh Vào Giờ Xanh - Image 3">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Taaruk](https://x.com/Taaruk_)
+- **Nguồn:** [Twitter Post](https://x.com/Taaruk_/status/2079858050719261095)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16946&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 46: Đồ Họa Phân Tích Màu Cá Nhân
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý để tạo ra một đồ họa hiển thị bảng màu theo mùa được áp dụng cho một bức chân dung.
+
+#### 📝 Câu lệnh
+
+```
+Create a personal color analysis graphic using this portrait. Show Spring, Summer, Autumn, and Winter palettes side by side, apply clothing color overlays, highlight the best match with a glow, clean modern UI, visual-first, short labels only.
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16947_0.jpg" width="600" alt="Đồ Họa Phân Tích Màu Cá Nhân - Image 1">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Jannatul Ferdaus](https://x.com/jannatjes28)
+- **Nguồn:** [Twitter Post](https://x.com/jannatjes28/status/2079857766068523092)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16947&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 47: Cảnh Tượng Thu Nhỏ Macro Búp Bê Ôm Thanh KitKat Khổng Lồ
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một cảnh tượng thu nhỏ macro siêu thực tế về một con búp bê dễ thương tự làm đang ôm một thanh KitKat khổng lồ bị cắn một miếng, được nâng lên bởi một ngón tay khổng lồ.
+
+#### 📝 Câu lệnh
+
+```
+Use the uploaded photo as the identity reference. Cute handmade doll hugging a giant bitten KitKat while a giant finger lifts it by the collar, chocolate smudges, macro diorama, dramatic size contrast, warm lighting, ultra-realistic.
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16948_0.jpg" width="600" alt="Cảnh Tượng Thu Nhỏ Macro Búp Bê Ôm Thanh KitKat Khổng Lồ - Image 1">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Jannatul Ferdaus](https://x.com/jannatjes28)
+- **Nguồn:** [Twitter Post](https://x.com/jannatjes28/status/2079856868244209850)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16948&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 48: Đoạn Phim Ngắn Lãng Mạn Điện Ảnh với Khăn Choàng Đỏ
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý để tạo ra một chuỗi phim lãng mạn hành động thật dài 15 giây, bắt đầu với một chiếc khăn choàng màu đỏ bay trong gió mùa đông.
+
+#### 📝 Câu lệnh
+
+```
+Create a 15-second live-action cinematic romantic short following all eight storyboard panels exactly.
+Shot sequence:
+Strong winter wind lifts the woman's bright red scarf into the air.
+The scarf tumbles gracefully across a snowy
+```
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [K](https://x.com/ChillaiKalan__)
+- **Nguồn:** [Twitter Post](https://x.com/ChillaiKalan__/status/2079855648171556953)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16949&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 49: Chân Dung Cắt Dán với Phiên Bản Thu Nhỏ Hoạt Hình
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một bức chân dân theo phong cách cắt dán của một người phụ nữ mặc áo sơ mi lụa và quần tây, được bao quanh bởi các phiên bản thu nhỏ hoạt hình vui nhộn.
+
+#### 📝 Câu lệnh
+
+```
+Collage-style portrait of a beautiful young woman in a brown silk shirt and wide-leg trousers, surrounded by cute cartoon mini versions in playful poses. Modern editorial, vibrant colors, soft lighting, ultra-detailed, high quality.
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16950_0.jpg" width="600" alt="Chân Dung Cắt Dán với Phiên Bản Thu Nhỏ Hoạt Hình - Image 1">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Jannatul Ferdaus](https://x.com/jannatjes28)
+- **Nguồn:** [Twitter Post](https://x.com/jannatjes28/status/2079854674455498752)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16950&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 50: Chân Dung Thời Trang Biên Tập Sang Trọng
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý cho hình ảnh một người phụ nữ phong cách trong áo blazer may đo với mái tóc bóng mượt, kính râm và trang sức tối giản.
+
+#### 📝 Câu lệnh
+
+```
+A luxury fashion editorial portrait of a stylish woman wearing a tailored navy pinstripe double-breasted blazer, sleek straight chestnut-brown hair with a center part, oversized black cat-eye sunglasses, glossy nude lips, and a minimal gold chain
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16951_0.jpg" width="600" alt="Chân Dung Thời Trang Biên Tập Sang Trọng - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16951_1.jpg" width="600" alt="Chân Dung Thời Trang Biên Tập Sang Trọng - Image 2">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Sairah](https://x.com/Sairah_0)
+- **Nguồn:** [Twitter Post](https://x.com/Sairah_0/status/2079854375954997715)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16951&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 51: Áo Hoodie Rộng Trong Ánh Sáng Ban Ngày Scandinavia
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý cho hình ảnh chiếc áo hoodie rộng trong ánh sáng ban ngày dịu nhẹ với phong cách biên tập sạch sẽ của Scandinavia.
+
+#### 📝 Câu lệnh
+
+```
+oversized hoodie, soft daylight, and that clean Scandinavian editorial vibe.
+```
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [ÀBDŪLLÂH](https://x.com/itxabdullaa)
+- **Nguồn:** [Twitter Post](https://x.com/itxabdullaa/status/2079851574843617428)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16952&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 52: Chân Dung Cặp Đôi Lãng Mạn Điện Ảnh
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý để tạo ra một bức chân dung siêu thực, mang tính điện ảnh của một cặp đôi lãng mạn theo phong cách biên tập sang trọng.
+
+#### 📝 Câu lệnh
+
+```
+MASTERPIECE | ULTRA-PREMIUM CINEMATIC ROMANTIC COUPLE PORTRAIT | HOLLYWOOD BLOCKBUSTER VISUAL STORYTELLING | LUXURY VOGUE EDITORIAL | PHOTOREALISTIC | HYPERREALISTIC | 8K ULTRA HD | 16K MICRO DETAIL | HDR10+ | DOLBY VISION | IMAX | RAW | PHASE ONE XF IQ4
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16953_0.jpg" width="600" alt="Chân Dung Cặp Đôi Lãng Mạn Điện Ảnh - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16953_1.jpg" width="600" alt="Chân Dung Cặp Đôi Lãng Mạn Điện Ảnh - Image 2">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Noah | AI](https://x.com/Noahsw695)
+- **Nguồn:** [Twitter Post](https://x.com/Noahsw695/status/2079850174906860002)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16953&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 53: Chân Dung Thời Trang Chân Thực của Người Phụ Nữ Đông Á
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý cho một bức chân dung thời trang toàn thân của một phụ nữ trẻ Đông Á ở ngoài trời dưới bầu trời mùa hè.
+
+#### 📝 Câu lệnh
+
+```
+Create a photorealistic live-action full-body fashion portrait in a 9:16 vertical aspect ratio. An exceptionally beautiful adult East Asian woman in her mid-20s stands outdoors beneath a vivid blue summer sky filled with large soft white
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16954_0.jpg" width="600" alt="Chân Dung Thời Trang Chân Thực của Người Phụ Nữ Đông Á - Image 1">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [John](https://x.com/johnAGI168)
+- **Nguồn:** [Twitter Post](https://x.com/johnAGI168/status/2079849634743115922)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16954&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 54: Bảng Chiến Dịch Bút Chì Siêu Cao Cấp
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý để tạo ra một bảng chiến dịch 4 ô dọc cho bút chì Faber-Castell với thiết kế cao cấp.
+
+#### 📝 Câu lệnh
+
+```
+Create an ultra-premium vertical 4-panel campaign board for Faber-Castell pencils, designed as a
+```
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Nguồn:** [Twitter Post](https://x.com/ou_zhen599/status/2079842545425875230)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16962&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 55: Chân Dung Studio Siêu Thực của Người Phụ Nữ Hàn Quốc
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý để tạo ra một bức chân dung studio chân thực của một phụ nữ Hàn Quốc trong bối cảnh tối giản.
+
+#### 📝 Câu lệnh
+
+```
+Ultra-realistic DSLR studio portrait of a stunning Korean woman posing confidently inside a premium minimalist photography studio. She stands gracefully in front of a seamless neutral backdrop with a relaxed, elegant expression, creating the feel
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16955_0.jpg" width="600" alt="Chân Dung Studio Siêu Thực của Người Phụ Nữ Hàn Quốc - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16955_1.jpg" width="600" alt="Chân Dung Studio Siêu Thực của Người Phụ Nữ Hàn Quốc - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16955_2.jpg" width="600" alt="Chân Dung Studio Siêu Thực của Người Phụ Nữ Hàn Quốc - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16955_3.jpg" width="600" alt="Chân Dung Studio Siêu Thực của Người Phụ Nữ Hàn Quốc - Image 4">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Johnn](https://x.com/john_my07)
+- **Nguồn:** [Twitter Post](https://x.com/john_my07/status/2079837733330231634)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16955&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 56: Chân Dung Siêu Thực Đơn Sắc với Mái Tóc Bay Phấp Phới
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một bức chân dung siêu thực đen trắng của một người phụ nữ vô danh với mái tóc bay phấp phới qua khuôn mặt.
+
+#### 📝 Câu lệnh
+
+```
+A surreal monochrome portrait of an anonymous young woman standing against a pure white studio background, wearing a simple matte black crew-neck shirt. Her long black hair violently sweeps horizontally across her entire face from left to right.
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16956_0.jpg" width="600" alt="Chân Dung Siêu Thực Đơn Sắc với Mái Tóc Bay Phấp Phới - Image 1">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [BMX](https://x.com/bmx_ai13)
+- **Nguồn:** [Twitter Post](https://x.com/bmx_ai13/status/2079835839291642346)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16956&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 57: Chân dung toàn thân với tham chiếu khuôn mặt và tư thế
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một hướng dẫn để tạo ra một bức chân dung toàn thân chân thực bằng cách sử dụng các hình ảnh cụ thể để tham chiếu khuôn mặt và bố cục tư thế.
+
+#### 📝 Câu lệnh
+
+```
+Use the first uploaded image as the primary face reference and preserve the facial identity exactly (100% face consistency). Create a full-body, ultra-realistic portrait in the exact pose and composition of the second reference image. Dress her in the same
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16957_0.jpg" width="600" alt="Chân dung toàn thân với tham chiếu khuôn mặt và tư thế - Image 1">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Soaima](https://x.com/soaima70480)
+- **Nguồn:** [Twitter Post](https://x.com/soaima70480/status/2079830154226864141)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16957&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 58: Chân dung biên tập góc thấp siêu thực
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý để tạo ra một bức chân dung chân thực bằng cách sử dụng hình ảnh tham chiếu, giữ nguyên đặc điểm nhận dạng và có chủ thể đứng cạnh cửa sổ.
+
+#### 📝 Câu lệnh
+
+```
+Use the reference image as the only identity source. Preserve her exact face, proportions, hairstyle, and hair color. Create an ultra-realistic 9:16 low-angle editorial portrait beside an open window. One hand rests on the window frame, the other
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16958_0.jpg" width="600" alt="Chân dung biên tập góc thấp siêu thực - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16958_1.jpg" width="600" alt="Chân dung biên tập góc thấp siêu thực - Image 2">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Eesha](https://x.com/MissDelulu9)
+- **Nguồn:** [Twitter Post](https://x.com/MissDelulu9/status/2079828291083461070)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16958&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 59: Gợi Ý Tham Chiếu Đặc Điểm Khuôn Mặt Nghiêm Ngặt
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý hướng dẫn AI sử dụng hình ảnh đã tải lên làm tham chiếu duy nhất để bảo toàn chính xác các đặc điểm và đặc trưng khuôn mặt của chủ thể.
+
+#### 📝 Câu lệnh
+
+```
+Use the uploaded image as the ONLY strict facial identity reference. Preserve the subject's exact facial identity, facial features, face shape, eyes, eyebrows, nose, lips, skin tone, skin texture, hairstyle, beard, facial
+```
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [NWEKE NELSON .N.](https://x.com/EngrNelsonNweke)
+- **Nguồn:** [Twitter Post](https://x.com/EngrNelsonNweke/status/2079820446686429619)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16959&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 60: Gợi Ý Tạo Thẻ Từ Vựng Tiếng Anh
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý để AI đóng vai trò là một biên tập viên sách giáo khoa tiếng Anh giàu kinh nghiệm và nhà thiết kế đồ họa thông tin để tạo ra các thẻ từ vựng.
+
+#### 📝 Câu lệnh
+
+```
+あなたは経験豊富な英語教材の編集者であり、プロのインフォグラフィックデザイナーです。
+
+今後、私が英単語、熟語、またはフレーズを1つだけ入力します。
+```
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [john jacket](https://x.com/jacket82488)
+- **Nguồn:** [Twitter Post](https://x.com/jacket82488/status/2079805594194858344)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16963&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 61: Chuyển Đổi Ảnh Du Lịch Thành Nam Châm Tủ Lạnh Lưu Niệm
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý để chuyển đổi một bức ảnh du lịch thành một chiếc nam châm tủ lạnh phong cách, vẫn giữ nguyên chủ thể chính và bố cục của ảnh.
+
+#### 📝 Câu lệnh
+
+```
+Travel Souvenir Fridge Magnet
+Refer to the main subject and composition of the uploaded photo, and convert the photo into a stylish fridge magnet. Preserve the core
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16964_0.jpg" width="600" alt="Chuyển Đổi Ảnh Du Lịch Thành Nam Châm Tủ Lạnh Lưu Niệm - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16964_1.jpg" width="600" alt="Chuyển Đổi Ảnh Du Lịch Thành Nam Châm Tủ Lạnh Lưu Niệm - Image 2">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [WithChloe](https://x.com/Chloe_yara123)
+- **Nguồn:** [Twitter Post](https://x.com/Chloe_yara123/status/2079804889157517711)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16964&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 62: Áp Phích Typography Biên Tập với Môi Trường Nhúng
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+
+#### 📖 Mô tả
+
+Một gợi ý để tạo một áp phích dọc sử dụng các chữ cái cỡ lớn làm khung bố cục cho một cảnh tập trung vào con người.
+
+#### 📝 Câu lệnh
+
+```
+Create a 9:16 editorial typography poster built around one human-centered moment. Use oversized, cropped letters as the main composition structure. Embed the environment inside the letterforms, while the person, body movement, or a foreground object
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16965_0.jpg" width="600" alt="Áp Phích Typography Biên Tập với Môi Trường Nhúng - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16965_1.jpg" width="600" alt="Áp Phích Typography Biên Tập với Môi Trường Nhúng - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16965_2.jpg" width="600" alt="Áp Phích Typography Biên Tập với Môi Trường Nhúng - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16965_3.jpg" width="600" alt="Áp Phích Typography Biên Tập với Môi Trường Nhúng - Image 4">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Anissa](https://x.com/SimplyAnnisa)
+- **Nguồn:** [Twitter Post](https://x.com/SimplyAnnisa/status/2079778373924970638)
+- **Đã xuất bản:** 22 tháng 7, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16965&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 63: Thiếu Nữ Cung Đình Đường Triều với Khuôn Mặt Được Bảo Tồn
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -397,7 +2639,7 @@ Preserve only 100% the original face from the reference photo. The hair, clothin
 
 ---
 
-### No. 2: Bản Trình Bày Phân Cảnh Quảng Cáo Cao Cấp
+### No. 64: Bản Trình Bày Phân Cảnh Quảng Cáo Cao Cấp
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -430,7 +2672,7 @@ Create one professional luxury commercial storyboard presentation showing 10 cin
 
 ---
 
-### No. 3: Bìa Tạp Chí Chiến Dịch Chạy Bộ với Vận Động Viên
+### No. 65: Bìa Tạp Chí Chiến Dịch Chạy Bộ với Vận Động Viên
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -463,7 +2705,7 @@ Ultra-realistic running campaign magazine cover featuring an athletic Korean wom
 
 ---
 
-### No. 4: Áp Phích Thời Trang Điện Ảnh Cao Cấp Siêu Thực
+### No. 66: Áp Phích Thời Trang Điện Ảnh Cao Cấp Siêu Thực
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -496,7 +2738,7 @@ Using uploaded face as reference. Create an ultra-realistic luxury cinematic fas
 
 ---
 
-### No. 5: Cụ Bà Người Trung Quốc Làm Việc Nhà Buổi Tối
+### No. 67: Cụ Bà Người Trung Quốc Làm Việc Nhà Buổi Tối
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -522,7 +2764,7 @@ Elderly Chinese woman, late 70s. Natural weathered appearance, deep wrinkles, su
 
 ---
 
-### No. 6: Áp Phích Cắt Dán Thực Tế về Người Phụ Nữ trong Trang Phục Hiện Đại
+### No. 68: Áp Phích Cắt Dán Thực Tế về Người Phụ Nữ trong Trang Phục Hiện Đại
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -555,7 +2797,7 @@ Ultra-realistic 4K collage-style photo poster a woman wearing dressed in a moder
 
 ---
 
-### No. 7: Bảng Nhân Vật Cậu Bé Theo Phong Cách Disney
+### No. 69: Bảng Nhân Vật Cậu Bé Theo Phong Cách Disney
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -588,7 +2830,7 @@ Create a character sheet of a young boy in Disney-like artstyle.
 
 ---
 
-### No. 8: Hình Ảnh Chính Chiến Dịch iOS 26 Tương Lai
+### No. 70: Hình Ảnh Chính Chiến Dịch iOS 26 Tương Lai
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -621,7 +2863,7 @@ Create an ultra premium futuristic iOS 26 campaign key visual in 16:9 cinematic 
 
 ---
 
-### No. 9: Minh Họa Đô Thị Năng Động với Tham Chiếu Khuôn Mặt
+### No. 71: Minh Họa Đô Thị Năng Động với Tham Chiếu Khuôn Mặt
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -672,7 +2914,7 @@ A dynamic full-body urban illustration of the subject (use the exact face from t
 
 ---
 
-### No. 10: Chân Dung Biên Tập Cách Điệu từ Tham Chiếu Khuôn Mặt
+### No. 72: Chân Dung Biên Tập Cách Điệu từ Tham Chiếu Khuôn Mặt
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -725,7 +2967,7 @@ Use the uploaded portrait only as a facial reference, not as an exact photo recr
 
 ---
 
-### No. 11: Cảnh Tượng Điêu Khắc Tách Cà Phê Tảng Băng
+### No. 73: Cảnh Tượng Điêu Khắc Tách Cà Phê Tảng Băng
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -758,7 +3000,7 @@ While retaining the same minimalist poster structure, further transform the area
 
 ---
 
-### No. 12: Áp phích Quảng cáo Dọc Cao cấp cho Starbucks
+### No. 74: Áp phích Quảng cáo Dọc Cao cấp cho Starbucks
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -791,7 +3033,7 @@ Create an ultra-premium vertical advertising poster for Starbucks
 
 ---
 
-### No. 13: Lời Nhắc Bảng Nhân Vật Mèo Xì Gà
+### No. 75: Lời Nhắc Bảng Nhân Vật Mèo Xì Gà
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -831,7 +3073,7 @@ Visual signature: Lean short haired cat, oversized expressive eyes, narrow
 
 ---
 
-### No. 14: Lời Nhắc Tham Chiếu Danh Tính từ Ảnh Khuôn Mặt
+### No. 76: Lời Nhắc Tham Chiếu Danh Tính từ Ảnh Khuôn Mặt
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -864,7 +3106,7 @@ Use the uploaded face photo as the ONLY identity reference. Preserve exact liken
 
 ---
 
-### No. 15: Tham Chiếu Phân Cảnh cho Phân Đoạn Điện Ảnh
+### No. 77: Tham Chiếu Phân Cảnh cho Phân Đoạn Điện Ảnh
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -891,7 +3133,7 @@ GLOBAL (whole 15s video): Use the six embroidered scenes from @[Image] as six cl
 
 ---
 
-### No. 16: Chân Dung Buồn Giờ Vàng trên Chuyến Tàu Ven Biển
+### No. 78: Chân Dung Buồn Giờ Vàng trên Chuyến Tàu Ven Biển
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -930,7 +3172,7 @@ A moody golden-hour portrait of a young brunette woman sitting beside the window
 
 ---
 
-### No. 17: Tác Phẩm Điêu Khắc 3D Siêu Thực Từ Ảnh
+### No. 79: Tác Phẩm Điêu Khắc 3D Siêu Thực Từ Ảnh
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -963,7 +3205,7 @@ Create a surreal hyper-realistic 3D sculpture using the uploaded photo as the ex
 
 ---
 
-### No. 18: Chân Dung Trầm Tư Trên Chuyến Tàu Ven Biển Trong Giờ Vàng
+### No. 80: Chân Dung Trầm Tư Trên Chuyến Tàu Ven Biển Trong Giờ Vàng
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1002,7 +3244,7 @@ moody golden hour portrait of a young brunette woman sitting beside the window i
 
 ---
 
-### No. 19: Ảnh Hồ Sơ Chuyên Nghiệp Độ Phân Giải Cao
+### No. 81: Ảnh Hồ Sơ Chuyên Nghiệp Độ Phân Giải Cao
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1041,7 +3283,7 @@ A professional, high-resolution profile photo, maintaining the exact facial stru
 
 ---
 
-### No. 20: Xe Cổ Điển Được Tái Tưởng Tượng Thành Thiết Kế Ghế Sofa
+### No. 82: Xe Cổ Điển Được Tái Tưởng Tượng Thành Thiết Kế Ghế Sofa
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1092,7 +3334,7 @@ Product design concept: a [year, make, model] reimagined as a sofa, with its sig
 
 ---
 
-### No. 21: Áp phích Quảng bá Sản phẩm trên Bệ đỡ
+### No. 83: Áp phích Quảng bá Sản phẩm trên Bệ đỡ
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1141,7 +3383,7 @@ Create a promotional poster using the uploaded photo. Do not alter the product, 
 
 ---
 
-### No. 22: Hình ảnh Quảng cáo Cao cấp cho Sốt cà chua Heinz
+### No. 84: Hình ảnh Quảng cáo Cao cấp cho Sốt cà chua Heinz
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1174,7 +3416,7 @@ Create an ultra-premium vertical flagship advertising image for Heinz Tomato Ket
 
 ---
 
-### No. 23: Bảng Phân Cảnh Đơn Sắc Cảnh Suzune Chém Sinh Vật
+### No. 85: Bảng Phân Cảnh Đơn Sắc Cảnh Suzune Chém Sinh Vật
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1213,7 +3455,7 @@ Create a 16:9 clean monochrome 2D storyboard line-sketch sheet of Suzune cutting
 
 ---
 
-### No. 24: Áp Phích Du Lịch Diorama Thu Nhỏ 3D
+### No. 86: Áp Phích Du Lịch Diorama Thu Nhỏ 3D
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1264,7 +3506,7 @@ Ultra-detailed 3D miniature diorama travel poster on a clean ivory paper backgro
 
 ---
 
-### No. 25: Bảng Phân Cảnh Quảng Cáo Kính Râm Điện Ảnh
+### No. 87: Bảng Phân Cảnh Quảng Cáo Kính Râm Điện Ảnh
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1300,7 +3542,7 @@ Ultra-premium eyewear art direction, deep cosmic
 
 ---
 
-### No. 26: Cảnh Phòng Ngủ Mộng Mị Trong Bốn Tâm Trạng Màu Sắc
+### No. 88: Cảnh Phòng Ngủ Mộng Mị Trong Bốn Tâm Trạng Màu Sắc
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1351,7 +3593,7 @@ Half awake, half dreaming — soft bedroom light, relaxed poses, and delicate lo
 
 ---
 
-### No. 27: Video Điện Ảnh Buổi Tối Dạo Bước Kiểu Hàn Quốc
+### No. 89: Video Điện Ảnh Buổi Tối Dạo Bước Kiểu Hàn Quốc
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1376,7 +3618,7 @@ Create an ultra-realistic cinematic lifestyle video featuring the same young Kor
 
 ---
 
-### No. 28: Bảng Nhân Vật Nam Theo Phong Cách Skibidi Toilet
+### No. 90: Bảng Nhân Vật Nam Theo Phong Cách Skibidi Toilet
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1409,7 +3651,7 @@ Make a character sheet of male character inspired by the same artstyle and desig
 
 ---
 
-### No. 29: Chân Dung Người Phụ Nữ Trẻ Đông Á Xinh Đẹp
+### No. 91: Chân Dung Người Phụ Nữ Trẻ Đông Á Xinh Đẹp
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1460,7 +3702,7 @@ A beautiful young East Asian woman in her early 20s, fair smooth skin, delicate 
 
 ---
 
-### No. 30: Khóa Chặt Danh Tính Khuôn Mặt Cho Ảnh Du Lịch
+### No. 92: Khóa Chặt Danh Tính Khuôn Mặt Cho Ảnh Du Lịch
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1499,7 +3741,7 @@ Use the provided reference image. STRICT FACE & IDENTITY LOCK: Preserve the woma
 
 ---
 
-### No. 31: Gợi ý Hoạt Hình Người Nhện Sau Giờ Làm Việc
+### No. 93: Gợi ý Hoạt Hình Người Nhện Sau Giờ Làm Việc
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1526,7 +3768,7 @@ Style: Stylized 3D
 
 ---
 
-### No. 32: Người Cầm Tờ Báo Đang Cháy
+### No. 94: Người Cầm Tờ Báo Đang Cháy
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1565,7 +3807,7 @@ A person standing against a black background. The person is holding a newspaper 
 
 ---
 
-### No. 33: Chân dung điện ảnh của một phụ nữ với mái tóc đen
+### No. 95: Chân dung điện ảnh của một phụ nữ với mái tóc đen
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1598,7 +3840,7 @@ Ultra-realistic cinematic vertical collage featuring the same beautiful young wo
 
 ---
 
-### No. 34: Bảng Liên Hệ Thời Trang Đen Trắng
+### No. 96: Bảng Liên Hệ Thời Trang Đen Trắng
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1637,7 +3879,7 @@ Black-and-white fashion casting contact sheet of [HUMAN] with [HAIR], arranged i
 
 ---
 
-### No. 35: Ảnh Chụp Sản Phẩm Chuyên Nghiệp Về Bao Bì Sáng Tạo
+### No. 97: Ảnh Chụp Sản Phẩm Chuyên Nghiệp Về Bao Bì Sáng Tạo
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1688,7 +3930,7 @@ A high-quality professional product photography of a creative structural packagi
 
 ---
 
-### No. 36: Gợi Ý Tạo Ý Tưởng Thiết Kế Sản Phẩm
+### No. 98: Gợi Ý Tạo Ý Tưởng Thiết Kế Sản Phẩm
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1721,7 +3963,7 @@ Generate a [PRODUCT] inspired by [THING].  Rules: - do not merely decorate the p
 
 ---
 
-### No. 37: Áp Phích Công Thức Mì Ichiraku Naruto
+### No. 99: Áp Phích Công Thức Mì Ichiraku Naruto
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1754,7 +3996,7 @@ Create a visual recipe poster for Ichiraku ramen inspired by Naruto. Show the in
 
 ---
 
-### No. 38: Bìa Tạp Chí Biên Tập Siêu Cao Cấp
+### No. 100: Bìa Tạp Chí Biên Tập Siêu Cao Cấp
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1795,7 +4037,7 @@ Surround with 5–8 asymmetrical collage panels of theme-related visuals (landma
 
 ---
 
-### No. 39: Áp Phích Kinh Dị Đại Dương Với Con Thuyền Nhỏ
+### No. 101: Áp Phích Kinh Dị Đại Dương Với Con Thuyền Nhỏ
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1828,7 +4070,7 @@ Create an ultra-premium vertical cinematic ocean-horror poster image, preserving
 
 ---
 
-### No. 40: Chân Dung Biên Tập Siêu Thực Của Người Phụ Nữ Trẻ
+### No. 102: Chân Dung Biên Tập Siêu Thực Của Người Phụ Nữ Trẻ
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1879,7 +4121,7 @@ Create a photorealistic editorial portrait. Half-face close-up, tilted crop, sho
 
 ---
 
-### No. 41: Áp Phích Quảng Cáo Sản Phẩm Với Tính Nhất Quán Thương Hiệu
+### No. 103: Áp Phích Quảng Cáo Sản Phẩm Với Tính Nhất Quán Thương Hiệu
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1928,7 +4170,7 @@ Keep the cup shape, logo placement, typography, proportions, corporate identity 
 
 ---
 
-### No. 42: Chân Dung Điện Ảnh Của Người Phụ Nữ Tự Tin
+### No. 104: Chân Dung Điện Ảnh Của Người Phụ Nữ Tự Tin
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1961,7 +4203,7 @@ A cinematic ultra-realistic chest-up portrait of a confident young woman with lo
 
 ---
 
-### No. 43: Minh Họa Vector Cristiano Ronaldo Thời Trẻ
+### No. 105: Minh Họa Vector Cristiano Ronaldo Thời Trẻ
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -2006,7 +4248,7 @@ Premium sports vector illustration of a young Cristiano Ronaldo in Manchester Un
 
 ---
 
-### No. 44: Chiến dịch Trang sức Cao cấp Dọc
+### No. 106: Chiến dịch Trang sức Cao cấp Dọc
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -2039,7 +4281,7 @@ Create an ultra-premium vertical flagship high-jewelry campaign
 
 ---
 
-### No. 45: Chân Dung Biên Tập Siêu Thực Của Một Người Phụ Nữ
+### No. 107: Chân Dung Biên Tập Siêu Thực Của Một Người Phụ Nữ
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -2084,7 +4326,7 @@ Create a photorealistic editorial portrait. Half-face close-up, tilted crop, eye
 
 ---
 
-### No. 46: Nhân Vật 3D Cách Điệu Dễ Thương Bằng Nỉ
+### No. 108: Nhân Vật 3D Cách Điệu Dễ Thương Bằng Nỉ
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -2123,7 +4365,7 @@ Create a cute stylized 3D character based on the attached photo, with the face r
 
 ---
 
-### No. 47: Gợi Ý Áp Phích Quảng Cáo Xa Xỉ Cao Cấp Phổ Quát
+### No. 109: Gợi Ý Áp Phích Quảng Cáo Xa Xỉ Cao Cấp Phổ Quát
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -2156,7 +4398,7 @@ Create a premium luxury commercial advertising poster featuring [SUBJECT] center
 
 ---
 
-### No. 48: Chân Dung Nghệ Thuật Pop Hiện Đại Của Người Phụ Nữ Đông Á
+### No. 110: Chân Dung Nghệ Thuật Pop Hiện Đại Của Người Phụ Nữ Đông Á
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -2195,7 +4437,7 @@ Create an ultra-detailed modern pop-art portrait of a confident East Asian woman
 
 ---
 
-### No. 49: Sự Ăn Mừng Trong Cơn Mưa Rào Xứ Wales
+### No. 111: Sự Ăn Mừng Trong Cơn Mưa Rào Xứ Wales
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -2246,7 +4488,7 @@ In a wild thunderous rainstorm on a Welsh hillside, a soaked figure joyously cel
 
 ---
 
-### No. 50: Bức ảnh phụ nữ Đông Á trong cửa hàng tiện lợi
+### No. 112: Bức ảnh phụ nữ Đông Á trong cửa hàng tiện lợi
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -2279,7 +4521,7 @@ Create a photorealistic 9:16 smartphone photo of an exceptionally beautiful adul
 
 ---
 
-### No. 51: Chân dung Phụ nữ Trẻ trong Giờ Vàng
+### No. 113: Chân dung Phụ nữ Trẻ trong Giờ Vàng
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -2312,7 +4554,7 @@ Ultra-realistic cinematic portrait of a beautiful woman (FACE GIVEN IN REFRANCE 
 
 ---
 
-### No. 52: Minh họa Phẳng với Phong cách Nguệch ngoạc Vui tươi
+### No. 114: Minh họa Phẳng với Phong cách Nguệch ngoạc Vui tươi
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -2351,7 +4593,7 @@ Reconstruct this image as a single flat illustration infused with playful, child
 
 ---
 
-### No. 53: Ảnh Điện thoại Thô với Phong cách Pinterest
+### No. 115: Ảnh Điện thoại Thô với Phong cách Pinterest
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -2390,7 +4632,7 @@ A raw, authentic smartphone photo with a Pinterest-inspired aesthetic, captured 
 
 ---
 
-### No. 54: Video Phong cách Sống Điện ảnh về Phụ nữ Hàn Quốc
+### No. 116: Video Phong cách Sống Điện ảnh về Phụ nữ Hàn Quốc
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -2415,7 +4657,7 @@ Create an ultra-realistic cinematic lifestyle video featuring the same young Kor
 
 ---
 
-### No. 55: Hình ảnh Siêu Chân thực với Tham chiếu Nhận dạng
+### No. 117: Hình ảnh Siêu Chân thực với Tham chiếu Nhận dạng
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -2466,7 +4708,7 @@ Create an ultra-photorealistic image using the attached reference image as the i
 
 ---
 
-### No. 56: Bản phác Kịch bản Phân cảnh Đơn sắc về Cảnh Nhảy Đá
+### No. 118: Bản phác Kịch bản Phân cảnh Đơn sắc về Cảnh Nhảy Đá
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -2494,7 +4736,7 @@ Minimal header with crisp typography and one thin rule; show
 
 ---
 
-### No. 57: Thiết kế Áp phích Du lịch Dọc Chia đôi
+### No. 119: Thiết kế Áp phích Du lịch Dọc Chia đôi
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -2536,7 +4778,7 @@ TOP HALF (on a soft off-white/cream background, with a faint repeating watermark
 
 ---
 
-### No. 58: Phụ nữ Nhật Bản trên Sa mạc trong Giờ Vàng
+### No. 120: Phụ nữ Nhật Bản trên Sa mạc trong Giờ Vàng
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -2587,2218 +4829,11 @@ A young Japanese woman wears a honey-toned swimsuit with a sheer apricot wrap ti
 
 ---
 
-### No. 59: Áp phích Du lịch Dọc cho một Quốc gia
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý để tạo ra một áp phích du lịch dọc được chia thành hai nửa, với hướng dẫn chi tiết cho phần trên.
-
-#### 📝 Câu lệnh
-
-```
-Vertical travel poster (4:5 ratio) for [COUNTRY NAME], split into two visual halves.
-
-TOP HALF (on a soft off-white/cream background, with a faint repeating watermark pattern):
-- Bold,
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNugMIybwAAjgID.jpg" width="600" alt="Áp phích Du lịch Dọc cho một Quốc gia - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNugM2wbkAAlRqs.jpg" width="600" alt="Áp phích Du lịch Dọc cho một Quốc gia - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNugNd_bQAA_YUr.jpg" width="600" alt="Áp phích Du lịch Dọc cho một Quốc gia - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNugOSVbIAA9epe.jpg" width="600" alt="Áp phích Du lịch Dọc cho một Quốc gia - Image 4">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [Saul Goodman](https://x.com/Goodmanprotocol)
-- **Nguồn:** [Twitter Post](https://x.com/Goodmanprotocol/status/2079431830592532909)
-- **Đã xuất bản:** 21 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16903&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 60: Bố cục Poster Streetwear Siêu Rộng
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý cho poster dọc, siêu chi tiết với phong cách thời trang đường phố Mỹ và bố cục nhiều panel không đều.
-
-#### 📝 Câu lệnh
-
-```
-9:16 vertical ultra-wide full-frame composition, ultra-high-definition with extreme detail. A trendy American streetwear poster aesthetic featuring an irregular multi-panel layout with dynamic depth and overlapping compositions.
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16777_0.jpg" width="600" alt="Bố cục Poster Streetwear Siêu Rộng - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [Aiza](https://x.com/AizaAi12)
-- **Nguồn:** [Twitter Post](https://x.com/AizaAi12/status/2079400488769069208)
-- **Đã xuất bản:** 21 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16777&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 61: Gợi Ý Poster Collage Biên Tập Hiện Đại
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý để tạo poster collage biên tập hiện đại với các panel bo tròn xếp chồng theo chiều dọc.
-
-#### 📝 Câu lệnh
-
-```
-Create a modern editorial collage poster featuring four vertically stacked rounded-rectangle panels in the background, each displaying cinem
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16778_0.jpg" width="600" alt="Gợi Ý Poster Collage Biên Tập Hiện Đại - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [FaKHaR ThInD](https://x.com/fakhar27695)
-- **Nguồn:** [Twitter Post](https://x.com/fakhar27695/status/2079399170662637838)
-- **Đã xuất bản:** 21 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16778&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 62: Minh Họa Nguệch Ngoạc Vẽ Tay Từ Ảnh
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý để tạo một bản vẽ nguệch ngoạc đơn giản với đường nét lắc lư từ một bức ảnh, sử dụng phong cách bút dạ đen.
-
-#### 📝 Câu lệnh
-
-```
-Create a simple hand-drawn doodle illustration of the uploaded photo, as if it were sketched by a person using a black marker. Use natural marker strokes with slightly wobbly lines, subtle hand-drawn imperfections
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16779_0.jpg" width="600" alt="Minh Họa Nguệch Ngoạc Vẽ Tay Từ Ảnh - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16779_1.jpg" width="600" alt="Minh Họa Nguệch Ngoạc Vẽ Tay Từ Ảnh - Image 2">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [simeon-sanai](https://x.com/Naiknelofar788)
-- **Nguồn:** [Twitter Post](https://x.com/Naiknelofar788/status/2079395200678727794)
-- **Đã xuất bản:** 21 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16779&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 63: Chân Dung Tự Họa Poster Bollywood Siêu Thực
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý để tạo một poster điện ảnh Bollywood siêu thực, có tính điện ảnh cao, với người dùng trong một bộ trang phục và tư thế cụ thể.
-
-#### 📝 Câu lệnh
-
-```
-Using uploaded face as reference. Create a Ultra hyper-realistic cinematic Bollywood poster: me in a net sky-color open blazer with white shirt, white pant, white sneakers. Below, the me is sitting on foor
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16780_0.jpg" width="600" alt="Chân Dung Tự Họa Poster Bollywood Siêu Thực - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [Dilshad Hussain](https://x.com/DilshadAI1)
-- **Nguồn:** [Twitter Post](https://x.com/DilshadAI1/status/2079371463954677822)
-- **Đã xuất bản:** 21 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16780&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 64: Gợi Ý Khóa Nhận Diện Khuôn Mặt Tham Chiếu
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý hướng dẫn mô hình AI tạo hình ảnh bảo toàn nghiêm ngặt đặc điểm nhận dạng khuôn mặt từ hình ảnh tham chiếu được tải lên.
-
-#### 📝 Câu lệnh
-
-```
-Use the uploaded face reference as the ONLY identity reference. Identity Lock ON. Preserve the exact facial identity, facial proportions, eye shape, eyebrows, nose, lips, jawline, skin tone, hairstyle, and natural facial expression
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16781_0.jpg" width="600" alt="Gợi Ý Khóa Nhận Diện Khuôn Mặt Tham Chiếu - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [Nina](https://x.com/ninaxmee)
-- **Nguồn:** [Twitter Post](https://x.com/ninaxmee/status/2079341518851125528)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16781&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 65: Người Phụ Nữ Mỉm Cười Bên Đài Phun Nước Plaza de Cibeles
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một người phụ nữ với nụ cười tự tin đứng nghiêng bên đài phun nước tại Plaza de Cibeles ở Madrid, tay cầm một quả bóng đá lúc hoàng hôn.
-
-#### 📝 Câu lệnh
-
-```
-A woman with a bright, confident smile at her lips, her eyes sparkling under the setting sun, standing sideways by the fountain at Madrid's Plaza de Cibeles, one leg slightly bent with toes lightly touching the ground, one hand holding a football
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16782_0.jpg" width="600" alt="Người Phụ Nữ Mỉm Cười Bên Đài Phun Nước Plaza de Cibeles - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [sada](https://x.com/sada_ai)
-- **Nguồn:** [Twitter Post](https://x.com/sada_ai/status/2079321832784871455)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16782&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 66: Chân Dung Nhóm Vận Động Viên Đa Dạng Mang Tính Điện Ảnh
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý cho bức chân dân nhóm mang tính điện ảnh của năm vận động viên trẻ đa dạng trong một studio màu cam cháy.
-
-#### 📝 Câu lệnh
-
-```
-Premium cinematic group portrait of five diverse young adult athletes standing in a loose horizontal formation inside a warm burnt orange photography studio. Each person has a distinct fashion forward athletic identity and confident individual pose: one
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16783_0.jpg" width="600" alt="Chân Dung Nhóm Vận Động Viên Đa Dạng Mang Tính Điện Ảnh - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [BMX](https://x.com/bmx_ai13)
-- **Nguồn:** [Twitter Post](https://x.com/bmx_ai13/status/2079303834149515452)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16783&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 67: Poster Chiến Dịch Biên Tập Sản Phẩm Sang Trọng
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý để tạo một poster quảng cáo cao cấp, sang trọng với phong cách biên tập tối giản.
-
-#### 📝 Câu lệnh
-
-```
-TITLE:
-LUXURY PRODUCT EDITORIAL CAMPAIGN
-
-TOPIC:
-Premium advertising poster for [PRODUCT].
-
-STYLE & ART DIRECTION:
-High-end luxury fashion advertising, premium editorial design, luxury boutique campaign, minimalist luxury branding, sophisticated
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16784_0.jpg" width="600" alt="Poster Chiến Dịch Biên Tập Sản Phẩm Sang Trọng - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16784_1.jpg" width="600" alt="Poster Chiến Dịch Biên Tập Sản Phẩm Sang Trọng - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16784_2.jpg" width="600" alt="Poster Chiến Dịch Biên Tập Sản Phẩm Sang Trọng - Image 3">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [Saul Goodman](https://x.com/Goodmanprotocol)
-- **Nguồn:** [Twitter Post](https://x.com/Goodmanprotocol/status/2079256708904522031)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16784&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 68: Phân Cảnh Điện Ảnh Từ Tham Chiếu Storyboard
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý để tạo một chuỗi video sử dụng hình ảnh tham chiếu làm storyboard, với hướng dẫn cụ thể bỏ qua bố cục panel gốc của nó.
-
-#### 📝 Câu lệnh
-
-```
-Use Image1 as storyboard reference for cinematic sequence. use as first shot 01 CRITICAL COMPOSITION RULE: The reference image contains 9 panels arranged in a 2-row grid (5 panels on top, 4 on bottom). YOU MUST IGNORE THIS LAYOUT
-```
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [Viki](https://x.com/churvikv)
-- **Nguồn:** [Twitter Post](https://x.com/churvikv/status/2079242177687982366)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16785&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 69: Poster Chiến Dịch Ẩm Thực Phương Tây Siêu Cao Cấp
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý để tạo poster dọc cao cấp cho thương hiệu OLV về ẩm thực.
-
-#### 📝 Câu lệnh
-
-```
-Create an ultra-premium vertical western dining campaign poster for OLV, preserving the same core menu-board skeleton of
-```
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Nguồn:** [Twitter Post](https://x.com/ou_zhen599/status/2079240990574121072)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16786&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 70: Bảng Tiền Sản Xuất Hoạt Hình Cho 'The Last Biscuit'
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý để tạo một storyboard tiền sản xuất dọc cho một phim ngắn hoạt hình 3D đầy cảm xúc.
-
-#### 📝 Câu lệnh
-
-```
-Create a single vertical animation pre-production board for an original emotional 3D animated short film titled “The Last Biscuit”.
-```
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [Abhishek](https://x.com/HeyAbhishek)
-- **Nguồn:** [Twitter Post](https://x.com/HeyAbhishek/status/2079238493772075211)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16787&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 71: Chân Dung Người Phụ Nữ Đông Á Chân Thực Như Ảnh Chụp
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý cho bức chân dung toàn thân chụp bằng điện thoại thông minh của một người phụ nữ Đông Á xinh đẹp trong một căn hộ hiện đại.
-
-#### 📝 Câu lệnh
-
-```
-Create a photorealistic 9:16 full-body smartphone portrait of an exceptionally beautiful adult East Asian woman in her mid-20s, posing casually in front of a simple warm-gray textured wall inside a modern apartment.
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16788_0.jpg" width="600" alt="Chân Dung Người Phụ Nữ Đông Á Chân Thực Như Ảnh Chụp - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [John](https://x.com/johnAGI168)
-- **Nguồn:** [Twitter Post](https://x.com/johnAGI168/status/2079232866450563385)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16788&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 72: Bìa Tạp Chí Thể Hình Với Người Phụ Nữ Hàn Quốc
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một bìa tạp chí thể hình siêu thực, với một người phụ nữ Hàn Quốc khỏe khoắn mặc trang phục thể thao và đang kiểm tra vòng đeo tay theo dõi thể lực.
-
-#### 📝 Câu lệnh
-
-```
-Ultra-realistic fitness lifestyle magazine cover featuring a strong Korean woman in a sleek black sports bra and matching bike shorts, wrist raised toward camera showcasing a Whoop 4.0 fitness tracker band, checking her recovery score
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16789_0.jpg" width="600" alt="Bìa Tạp Chí Thể Hình Với Người Phụ Nữ Hàn Quốc - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [Zephyra Leigh](https://x.com/ZephyraLeigh)
-- **Nguồn:** [Twitter Post](https://x.com/ZephyraLeigh/status/2079229875622146052)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16789&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 73: Minh Họa Cú Vô-lê Của Cristiano Ronaldo Thời Trẻ
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một minh họa chi tiết theo phong cách vector của Cristiano Ronaldo thời trẻ trong bộ đồng phục Manchester United thực hiện một cú vô-lê mạnh mẽ.
-
-#### 📝 Câu lệnh
-
-```
-Ultra-detailed sports illustration of a young Cristiano Ronaldo in Manchester United's iconic red Vodafone home kit, captured striking a powerful volley, dynamic mid-air action pose, highly detailed vector painting with sharp brush strokes
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16790_0.jpg" width="600" alt="Minh Họa Cú Vô-lê Của Cristiano Ronaldo Thời Trẻ - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16790_1.jpg" width="600" alt="Minh Họa Cú Vô-lê Của Cristiano Ronaldo Thời Trẻ - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16790_2.jpg" width="600" alt="Minh Họa Cú Vô-lê Của Cristiano Ronaldo Thời Trẻ - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16790_3.jpg" width="600" alt="Minh Họa Cú Vô-lê Của Cristiano Ronaldo Thời Trẻ - Image 4">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [Taaruk](https://x.com/Taaruk_)
-- **Nguồn:** [Twitter Post](https://x.com/Taaruk_/status/2079229015395873173)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16790&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 74: Poster Du Lịch Màu Nước Cho Điểm Đến
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý để tạo một poster du lịch cao cấp với bố cục thế giới kép theo phong cách nghệ thuật màu nước và sổ phác thảo.
-
-#### 📝 Câu lệnh
-
-```
-USER INPUT
-Destination: [DESTINATION]
-
-Create a premium tourism poster for [DESTINATION] using a unique dual-world storytelling composition inspired by watercolor travel illustrations and nostalgic sketchbook art.
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16791_0.jpg" width="600" alt="Poster Du Lịch Màu Nước Cho Điểm Đến - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16791_1.jpg" width="600" alt="Poster Du Lịch Màu Nước Cho Điểm Đến - Image 2">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [simeon-sanai](https://x.com/Naiknelofar788)
-- **Nguồn:** [Twitter Post](https://x.com/Naiknelofar788/status/2079225711714582957)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16791&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 75: Chân dung điện ảnh siêu thực về một người đàn ông
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý để tạo ra chân dung siêu thực về một chàng trai trẻ đẹp trai có râu mặt đang bước đi đầy tự tin.
-
-#### 📝 Câu lệnh
-
-```
-Using uploaded face 100 percent same & realistic. A hyper-realistic, cinematic portrait of a handsome young man with thick styled dark hair, a mustache, and a beard. He is confidently walking forward, looking slightly
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16792_0.jpg" width="600" alt="Chân dung điện ảnh siêu thực về một người đàn ông - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [Tajammal Hussain](https://x.com/TajammalHu68715)
-- **Nguồn:** [Twitter Post](https://x.com/TajammalHu68715/status/2079225221509161094)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16792&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 76: Video Phong Cách Sống Điện Ảnh về Phụ Nữ Hàn Quốc
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý để tạo video điện ảnh siêu thực với hình ảnh nhất quán của một phụ nữ Hàn Quốc trẻ tuổi có mái tóc và đặc điểm cụ thể.
-
-#### 📝 Câu lệnh
-
-```
-Create an ultra-realistic cinematic lifestyle video featuring the same young Korean woman throughout the entire sequence. Maintain identical facial features, long soft ash-brown wavy hair
-```
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [Smiling Khan](https://x.com/AIwithkhan)
-- **Nguồn:** [Twitter Post](https://x.com/AIwithkhan/status/2079224015147925999)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16793&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 77: Áp Phích Cao Cấp Đồ Ăn Nhẹ Trái Cây Welch's
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý để tạo áp phích quảng cáo dọc cho Sản phẩm Đồ Ăn Nhẹ Trái Cây Hỗn Hợp Welch's với trọng tâm là quả dâu tây.
-
-#### 📝 Câu lệnh
-
-```
-Create an ultra-premium vertical advertising poster for Welch’s, specifically Welch’s Mixed Fruit Fruit Snacks with a strong strawberry flavor focus, preserving the same ingredient-to-product evolution skeleton but upgrading both the main direction and the
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16794_0.jpg" width="600" alt="Áp Phích Cao Cấp Đồ Ăn Nhẹ Trái Cây Welch's - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Nguồn:** [Twitter Post](https://x.com/ou_zhen599/status/2079223876165541961)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16794&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 78: Chân dung Tự Nhiên trong Đồng Cỏ Lúc Hoàng Hôn
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý cho bức ảnh biên tập tự nhiên siêu thực về một người phụ nữ đang đi bộ qua đồng cỏ mùa hè lúc hoàng hôn.
-
-#### 📝 Câu lệnh
-
-```
-Ultra-realistic candid editorial photograph with a natural Canon G7X RAW aesthetic and subtle cinematic film grain. Vertical 9:16.
-
-A woman is captured in a fleeting, unposed moment while walking through a summer meadow at dusk. Seen mostly from
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16795_0.jpg" width="600" alt="Chân dung Tự Nhiên trong Đồng Cỏ Lúc Hoàng Hôn - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [Jack](https://x.com/j_smeaton99)
-- **Nguồn:** [Twitter Post](https://x.com/j_smeaton99/status/2079214458648604795)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16795&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 79: Bảng Chiến Dịch Lancôme Hypnôse Doll Eyes
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý để tạo bảng chiến dịch làm đẹp chín ô cho sản phẩm Hypnôse Doll Eyes của Lancôme.
-
-#### 📝 Câu lệnh
-
-```
-Create an ultra-premium nine-panel beauty campaign board for Lancôme, specifically Hypnôse Doll Eyes, preserving the same strict 3x3 editorial grid and the same one-model multi-pose interaction logic, while pushing two
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16796_0.jpg" width="600" alt="Bảng Chiến Dịch Lancôme Hypnôse Doll Eyes - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Nguồn:** [Twitter Post](https://x.com/ou_zhen599/status/2079207607924056556)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16796&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 80: Chân dung Giờ Vàng trong Quán Cà Phê Mưa
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một bức chân dung điện ảnh về một người phụ nữ trong quán cà phê vintage vào giờ vàng, được nhìn qua cửa sổ lấm tấm mưa.
-
-#### 📝 Câu lệnh
-
-```
-Cinematic golden hour portrait photographed through the rain-speckled window of a vintage roadside café, beautiful young woman with warm olive-toned skin and soft brunette hair sitting quietly by the window, gently holding a ceramic coffee cup
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16797_0.jpg" width="600" alt="Chân dung Giờ Vàng trong Quán Cà Phê Mưa - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16797_1.jpg" width="600" alt="Chân dung Giờ Vàng trong Quán Cà Phê Mưa - Image 2">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [Eesha](https://x.com/MissDelulu9)
-- **Nguồn:** [Twitter Post](https://x.com/MissDelulu9/status/2079207547295404150)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16797&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 81: Phụ Nữ Trẻ trong Quán Bar Kiểu Nhật Ánh Sáng Mờ
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một bức ảnh cận trung của một phụ nữ trẻ trong quán bar kiểu Nhật ánh sáng mờ, ghi lại khoảnh khắc tự nhiên, tĩnh lặng.
-
-#### 📝 Câu lệnh
-
-```
-A medium close-up of a single young woman inside a dimly lit Japanese-style bar, authentic daily life photography, natural candid moment. The frame catches a suspended quiet between conversations — the kind of stillness that only exists late
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16798_0.jpg" width="600" alt="Phụ Nữ Trẻ trong Quán Bar Kiểu Nhật Ánh Sáng Mờ - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16798_1.jpg" width="600" alt="Phụ Nữ Trẻ trong Quán Bar Kiểu Nhật Ánh Sáng Mờ - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16798_2.jpg" width="600" alt="Phụ Nữ Trẻ trong Quán Bar Kiểu Nhật Ánh Sáng Mờ - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16798_3.jpg" width="600" alt="Phụ Nữ Trẻ trong Quán Bar Kiểu Nhật Ánh Sáng Mờ - Image 4">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [ToroJushiAi](https://x.com/ToroJushiAi)
-- **Nguồn:** [Twitter Post](https://x.com/ToroJushiAi/status/2079204681365250240)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16798&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 82: Bảng Tham Chiếu Hình Ảnh Bánh Sừng Bò Phong Cách Ghibli
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý cho bảng tham chiếu hình ảnh phong cách anime của một chiếc bánh sừng bò theo phong cách nghệ thuật Studio Ghibli.
-
-#### 📝 Câu lệnh
-
-```
-Anime visual reference sheet, Studio Ghibli art style, clean cream white background. Bold clean outlines, cel shading, pure 2D anime illustration. Title: CROISSANT — Visual Reference Sheet — Studio Ghibli Style. INGREDIENTS PANEL: Raw dough ball
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16799_0.jpg" width="600" alt="Bảng Tham Chiếu Hình Ảnh Bánh Sừng Bò Phong Cách Ghibli - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [TechieSA](https://x.com/TechieBySA)
-- **Nguồn:** [Twitter Post](https://x.com/TechieBySA/status/2079202546288115744)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16799&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 83: Chân dung Thời Trang Biên Tập Xa Xỉ của Siêu Mẫu
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một bức chân dung thời trang biên tập xa xỉ cao cấp về một siêu mẫu Đông Á tuyệt đẹp với vẻ đẹp hoàn hảo và biểu cảm tự tin.
-
-#### 📝 Câu lệnh
-
-```
-Create an ultra-premium luxury editorial fashion portrait of a stunning East Asian supermodel with flawless natural beauty, luminous skin, defined facial features, glossy soft waves, and a confident high-fashion expression.
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16800_0.jpg" width="600" alt="Chân dung Thời Trang Biên Tập Xa Xỉ của Siêu Mẫu - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16800_1.jpg" width="600" alt="Chân dung Thời Trang Biên Tập Xa Xỉ của Siêu Mẫu - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16800_2.jpg" width="600" alt="Chân dung Thời Trang Biên Tập Xa Xỉ của Siêu Mẫu - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16800_3.jpg" width="600" alt="Chân dung Thời Trang Biên Tập Xa Xỉ của Siêu Mẫu - Image 4">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [Nexora](https://x.com/frametheory058)
-- **Nguồn:** [Twitter Post](https://x.com/frametheory058/status/2079201371640021427)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16800&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 84: Áp Phích Cắt Dán Biên Tập Hiện Đại
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý để tạo áp phích cắt dán biên tập hiện đại với các ô hình chữ nhật bo tròn xếp chồng theo chiều dọc.
-
-#### 📝 Câu lệnh
-
-```
-Create a modern editorial collage poster featuring four vertically stacked rounded-rectangle panels in the background, each displaying cinematic
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16801_0.jpg" width="600" alt="Áp Phích Cắt Dán Biên Tập Hiện Đại - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [Muhammad Jamil](https://x.com/JamilAI55)
-- **Nguồn:** [Twitter Post](https://x.com/JamilAI55/status/2079200078133395655)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16801&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 85: Cảnh Tưởng Tượng Thu Nhỏ Siêu Thực
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý để tạo ra một cảnh thu nhỏ tỉ mỉ, kỳ ảo, tái hiện trung thực ngoại hình cụ thể của một cô gái.
-
-#### 📝 Câu lệnh
-
-```
-Create an ultra-realistic whimsical miniature fantasy scene featuring the exact same girl from the uploaded image, preserving her facial identity 100%, hairstyle, skin tone, and expression with extremely high fidelity.
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16802_0.jpg" width="600" alt="Cảnh Tưởng Tượng Thu Nhỏ Siêu Thực - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16802_1.jpg" width="600" alt="Cảnh Tưởng Tượng Thu Nhỏ Siêu Thực - Image 2">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
-- **Nguồn:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2079193426457944079)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16802&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 86: Phụ Nữ Thời Thượng với Bóng Bay Bạc
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý cho bức chân dung một người phụ nữ cầm những quả bóng bay số bằng giấy bạc cỡ lớn dựa vào tường studio.
-
-#### 📝 Câu lệnh
-
-```
-A stylish young woman standing against a clean studio wall, holding oversized silver foil number balloons "1"
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16803_0.jpg" width="600" alt="Phụ Nữ Thời Thượng với Bóng Bay Bạc - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16803_1.jpg" width="600" alt="Phụ Nữ Thời Thượng với Bóng Bay Bạc - Image 2">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [Laraib Fatima‎](https://x.com/AiwithLariab)
-- **Nguồn:** [Twitter Post](https://x.com/AiwithLariab/status/2079191078377496757)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16803&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 87: Chân dung Kỳ Ảo Phong Cách IMAX Netflix
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý cho một bức chân dung kỳ ảo điện ảnh siêu thực theo định dạng dọc, sử dụng tham chiếu hình ảnh.
-
-#### 📝 Câu lệnh
-
-```
-Ultra-realistic IMAX-level Netflix-style cinematic fantasy portrait, 9:16 vertical composition, use the uploaded image as the primary creative and composition reference, create a powerful women-perspective
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16804_0.jpg" width="600" alt="Chân dung Kỳ Ảo Phong Cách IMAX Netflix - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [lovimg_com](https://x.com/lovimg_com)
-- **Nguồn:** [Twitter Post](https://x.com/lovimg_com/status/2079187305777221922)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16804&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 88: Chân dung Điện Ảnh Đen Trắng Nghệ Thuật Đường Phố
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một tác phẩm nghệ thuật đường phố điện ảnh và siêu thực có hình chân dung lớn đen trắng của một người phụ nữ bí ẩn trên bức tường bê tông phong hóa.
-
-#### 📝 Câu lệnh
-
-```
-The composition, inspired by street art and imbued with a cinematic and surreal aesthetic, is set against a weathered concrete wall. The wall features a huge grayscale portrait of a mysterious woman with
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16805_0.jpg" width="600" alt="Chân dung Điện Ảnh Đen Trắng Nghệ Thuật Đường Phố - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [lovimg_com](https://x.com/lovimg_com)
-- **Nguồn:** [Twitter Post](https://x.com/lovimg_com/status/2079187103733457386)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16805&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 89: Phụ nữ trẻ mặc váy mùa hè trong đồng cỏ
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý để tạo hình ảnh một phụ nữ trẻ mặc váy mùa hè nhẹ nhàng đang thực hiện một hành động trong đồng cỏ hoa dại hoặc khu vườn.
-
-#### 📝 Câu lệnh
-
-```
-Subject: [young woman / character]
-Dress: [color and style of light summer dress]
-Scene: [wildflower meadow / green hillside / summer garden]
-Action: [running / turning back / spinning / walking through
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16806_0.jpg" width="600" alt="Phụ nữ trẻ mặc váy mùa hè trong đồng cỏ - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [lovimg_com](https://x.com/lovimg_com)
-- **Nguồn:** [Twitter Post](https://x.com/lovimg_com/status/2079186984069943609)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16806&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 90: Chân dung điện ảnh về người phụ nữ trong váy dạ hội màu xanh
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một chân dung điện ảnh về một phụ nữ trẻ trong chiếc váy dạ hội màu xanh nhạt thanh lịch với chi tiết ren.
-
-#### 📝 Câu lệnh
-
-```
-A high-quality, cinematic portrait of a beautiful young woman captured in a series of elegant poses. She is wearing an exquisite, floor-length light blue ballgown with intricate lace detailing on the bodice
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16807_0.jpg" width="600" alt="Chân dung điện ảnh về người phụ nữ trong váy dạ hội màu xanh - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [lovimg_com](https://x.com/lovimg_com)
-- **Nguồn:** [Twitter Post](https://x.com/lovimg_com/status/2079186872472129943)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16807&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 91: Chân dung thời trang Haute Couture với hoa hồng
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý tạo hình ảnh cho một chân dung thời trang xa xỉ đặt trong một đại sảnh cung điện nguy nga được quấn quanh bởi những bông hồng đỏ.
-
-#### 📝 Câu lệnh
-
-```
-Create an ultra-luxury haute couture fashion portrait for a fashion house built entirely around red roses.
-
-The model stands in the center of a grand palace hall with white marble archways entwined with
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16808_0.jpg" width="600" alt="Chân dung thời trang Haute Couture với hoa hồng - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [lovimg_com](https://x.com/lovimg_com)
-- **Nguồn:** [Twitter Post](https://x.com/lovimg_com/status/2079186777332695162)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16808&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 92: Gợi ý Chân dung Kỳ ảo Đen tối mang tính điện ảnh
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý để tạo ra một chân dung kỳ ảo đen tối siêu thực, mang tính điện ảnh theo định dạng dọc.
-
-#### 📝 Câu lệnh
-
-```
-Ultra-realistic IMAX-level Netflix-style cinematic dark-fantasy portrait, 9:16 vertical composition, use the uploaded image as the primary style and composition reference, create a beautiful young adult
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16809_0.jpg" width="600" alt="Gợi ý Chân dung Kỳ ảo Đen tối mang tính điện ảnh - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [lovimg_com](https://x.com/lovimg_com)
-- **Nguồn:** [Twitter Post](https://x.com/lovimg_com/status/2079186540765528329)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16809&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 93: Chân dung biên tập theo phong cách Victoria của một phụ nữ trẻ
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một chân dung siêu thực lấy cảm hứng từ thời đại Victoria của một phụ nữ trẻ với làn da sứ và đôi mắt xanh xám.
-
-#### 📝 Câu lệnh
-
-```
-A refined, ultra-realistic Victorian/Edwardian-inspired editorial portrait of a young woman photographed from the chest upward. She has porcelain fair skin, luminous blue-grey eyes, softly arched dark
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16810_0.jpg" width="600" alt="Chân dung biên tập theo phong cách Victoria của một phụ nữ trẻ - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [lovimg_com](https://x.com/lovimg_com)
-- **Nguồn:** [Twitter Post](https://x.com/lovimg_com/status/2079186303749636203)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16810&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 94: Gợi ý Khóa chặt khuôn mặt và nhận dạng
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý hướng dẫn AI giữ nguyên chính xác ngoại hình của một người phụ nữ từ hình ảnh tham chiếu.
-
-#### 📝 Câu lệnh
-
-```
-Use the provided reference image. STRICT FACE & IDENTITY LOCK: Preserve the woman's appearance exactly as in the reference photo. Do not change her facial features, facial proportions, skin texture, hair
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16811_0.jpg" width="600" alt="Gợi ý Khóa chặt khuôn mặt và nhận dạng - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [lovimg_com](https://x.com/lovimg_com)
-- **Nguồn:** [Twitter Post](https://x.com/lovimg_com/status/2079186182509093362)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16811&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 95: Phụ nữ Hàn Quốc trên trang bìa biên tập với áo len cashmere màu kem
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một trang bìa tạp chí biên tập siêu thực mô tả một phụ nữ Hàn Quốc trầm tư trong trang phục thư giãn, sang trọng.
-
-#### 📝 Câu lệnh
-
-```
-Ultra-realistic editorial lifestyle magazine cover featuring a thoughtful Korean woman in a relaxed oversized cream cashmere knit and wide-leg linen trousers, eyes gently closed in deep listening pleasure
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16812_0.jpg" width="600" alt="Phụ nữ Hàn Quốc trên trang bìa biên tập với áo len cashmere màu kem - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [lovimg_com](https://x.com/lovimg_com)
-- **Nguồn:** [Twitter Post](https://x.com/lovimg_com/status/2079186026728460448)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16812&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 96: Phụ nữ Hàn Quốc trong váy blazer trên trang bìa tạp chí
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một trang bìa tạp chí thiết kế siêu thực mô tả một phụ nữ Hàn Quốc đĩnh đạc trong váy blazer may đo đang nằm thư giãn trên ghế Eames.
-
-#### 📝 Câu lệnh
-
-```
-Ultra-realistic design magazine cover featuring a poised Korean woman in a tailored charcoal structured blazer dress, reclining in a designer Eames chair, wearing Bang & Olufsen Beoplay H100 over-ear
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16813_0.jpg" width="600" alt="Phụ nữ Hàn Quốc trong váy blazer trên trang bìa tạp chí - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [lovimg_com](https://x.com/lovimg_com)
-- **Nguồn:** [Twitter Post](https://x.com/lovimg_com/status/2079185527623061929)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16813&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 97: Người phụ nữ Nhật Bản trên sa mạc với khăn choàng lụa vàng
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý để tạo hình ảnh một phụ nữ trong bộ đồ bơi màu hổ phách đang đi bộ qua sa mạc vào giờ vàng.
-
-#### 📝 Câu lệnh
-
-```
-A young Japanese woman wears an amber swimsuit, a gold silk wrap flowing behind her like a ribbon caught in the golden hour breeze. She walks away from camera across the desert, glancing back over her shoulder.
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16814_0.jpg" width="600" alt="Người phụ nữ Nhật Bản trên sa mạc với khăn choàng lụa vàng - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [lovimg_com](https://x.com/lovimg_com)
-- **Nguồn:** [Twitter Post](https://x.com/lovimg_com/status/2079185433532260470)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16814&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 98: Áp phích Chân dung Biên tập Cao cấp
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý cho một chân dung cận ngực tương phản cao của một đối tượng đang nhìn đi chỗ khác với biểu cảm bình thản.
-
-#### 📝 Câu lệnh
-
-```
-Create a premium editorial portrait poster featuring a single subject from the chest up, looking slightly upward and away from the camera with a calm, confident expression. Use a high-contrast
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16815_0.jpg" width="600" alt="Áp phích Chân dung Biên tập Cao cấp - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [lovimg_com](https://x.com/lovimg_com)
-- **Nguồn:** [Twitter Post](https://x.com/lovimg_com/status/2079185071270228227)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16815&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 99: Chân dung Thời trang Biên tập Siêu chân thực
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một chân dung phòng thu tối giản với nền xám than chì và ánh sáng điện ảnh dịu nhẹ.
-
-#### 📝 Câu lệnh
-
-```
-Ultra-photorealistic editorial fashion portrait in a minimalist photography studio with a seamless charcoal-gray backdrop. Soft cinematic low-key lighting using a single large softbox, premium
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16816_0.jpg" width="600" alt="Chân dung Thời trang Biên tập Siêu chân thực - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [lovimg_com](https://x.com/lovimg_com)
-- **Nguồn:** [Twitter Post](https://x.com/lovimg_com/status/2079184987463762053)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16816&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 100: Phụ nữ châu Á trong trang phục thường ngày đang đi bộ, mang tính điện ảnh
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một minh họa điện ảnh siêu thực về một phụ nữ trẻ châu Á trong trang phục thường ngày đang bước về phía trước.
-
-#### 📝 Câu lệnh
-
-```
-Ultra-realistic cinematic illustration, full-body of a beautiful young Asian woman with long black hair, oversized white tshirt, loose khaki pants, and clean white sneakers. She walks forward with a bright,
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16817_0.jpg" width="600" alt="Phụ nữ châu Á trong trang phục thường ngày đang đi bộ, mang tính điện ảnh - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [lovimg_com](https://x.com/lovimg_com)
-- **Nguồn:** [Twitter Post](https://x.com/lovimg_com/status/2079184911987323106)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16817&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 101: Bảng phân cảnh đơn sắc cho nghi thức Usucha
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý để tạo một tờ bảng phân cảnh phong cảnh đơn sắc dạng phác thảo đường nét mô tả nghi thức phục vụ trà nhạt (usucha).
-
-#### 📝 Câu lệnh
-
-```
-Create a 16:9 landscape monochrome storyboard line-sketch sheet for one usucha service; show
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16818_0.jpg" width="600" alt="Bảng phân cảnh đơn sắc cho nghi thức Usucha - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [Kōda](https://x.com/aimikoda)
-- **Nguồn:** [Twitter Post](https://x.com/aimikoda/status/2079179291548357065)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16818&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 102: Gợi ý Bảng phân cảnh Quảng cáo Mỹ phẩm Cao cấp
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý để tạo ra một bảng phân cảnh chuyên nghiệp kiểu Hollywood cho quảng cáo kem dưỡng ẩm da mặt.
-
-#### 📝 Câu lệnh
-
-```
-Create a professional Hollywood advertising storyboard sheet for a premium moisturizing face cream commercial inspired by world-class hydration
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16819_0.jpg" width="600" alt="Gợi ý Bảng phân cảnh Quảng cáo Mỹ phẩm Cao cấp - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [Tasbiya AI](https://x.com/TasbiyaWajid)
-- **Nguồn:** [Twitter Post](https://x.com/TasbiyaWajid/status/2079177830924267934)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16819&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 103: Bảng phân cảnh Quảng cáo Kem cao cấp
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý cho bảng phân cảnh quảng cáo cao cấp với hình ảnh kem cao cấp trong bố cục điện ảnh.
-
-#### 📝 Câu lệnh
-
-```
-TITLE:
-Premium Ice Cream Commercial
-
-FORMAT:
-• Premium dessert commercial storyboard
-• Single-page portrait layout
-• High-end luxury editorial presentation
-• 9 cinematic storyboard scenes
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16820_0.jpg" width="600" alt="Bảng phân cảnh Quảng cáo Kem cao cấp - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [AI SabaKhan](https://x.com/_Saba_Khan__)
-- **Nguồn:** [Twitter Post](https://x.com/_Saba_Khan__/status/2079176891051995148)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16820&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 104: Cảnh quay nửa trên của người phụ nữ Đông Á
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý cho một chân dung chính diện của một phụ nữ với các đặc điểm khuôn mặt, kiểu tóc và cài đặt máy ảnh cụ thể.
-
-#### 📝 Câu lệnh
-
-```
-An upper-body frontal shot on a 70mm lens, slight elevation angle looking down at roughly 10 degrees; same East Asian woman, same warm-brown shoulder-length hair, same high cheekbones and almond-shaped dark eyes, gaze directed upward
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16821_0.jpg" width="600" alt="Cảnh quay nửa trên của người phụ nữ Đông Á - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [ToroJushiAi](https://x.com/ToroJushiAi)
-- **Nguồn:** [Twitter Post](https://x.com/ToroJushiAi/status/2079174486570745975)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16821&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 105: Chân dung điện ảnh siêu thực về một người đàn ông
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một lời nhắc để tạo ra chân dung siêu thực, mang phong cách điện ảnh của một chàng trai trẻ đẹp trai có râu mặt đang bước đi đầy tự tin.
-
-#### 📝 Câu lệnh
-
-```
-Using uploaded face 100 percent same & realistic. A hyper-realistic, cinematic portrait of a handsome young man with thick styled dark hair, a mustache, and a beard. He is confidently walking forward, looking slightly off-camera
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16822_0.jpg" width="600" alt="Chân dung điện ảnh siêu thực về một người đàn ông - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [FaKHaR ThInD](https://x.com/fakhar27695)
-- **Nguồn:** [Twitter Post](https://x.com/fakhar27695/status/2079172898053636366)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16822&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 106: Kịch bản phân cảnh quảng cáo Kem cao cấp
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một lời nhắc cho bố cục kịch bản phân cảnh quảng cáo cao cấp, bao gồm chín cảnh điện ảnh được sắp xếp trong lưới biên tập kiểu Thụy Sĩ.
-
-#### 📝 Câu lệnh
-
-```
-TITLE:
-Premium Ice Cream Commercial
-
-FORMAT:
-• Premium dessert commercial storyboard
-• Single-page portrait layout
-• High-end luxury editorial presentation
-• 9 cinematic storyboard scenes
-• Swiss editorial grid
-• Client
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16823_0.jpg" width="600" alt="Kịch bản phân cảnh quảng cáo Kem cao cấp - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [𝐌](https://x.com/Strength04_X)
-- **Nguồn:** [Twitter Post](https://x.com/Strength04_X/status/2079163007326933088)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16823&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 107: Tổng hợp thời trang đường phố đô thị theo phong cách biên tập
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một lời nhắc để tạo ra một tác phẩm tổng hợp thời trang đô thị siêu thực với graffiti, nghệ thuật chữ và ánh sáng góc cạnh, gai góc.
-
-#### 📝 Câu lệnh
-
-```
-urban street fashion collage, young model, graffiti textures, ripped posters, bold typography layers, vibrant colors, harsh lighting, editorial magazine style, dynamic composition, high contrast shadows, gritty aesthetic, ultra realistic
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16824_0.jpg" width="600" alt="Tổng hợp thời trang đường phố đô thị theo phong cách biên tập - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [Jannatul Ferdaus](https://x.com/jannatjes28)
-- **Nguồn:** [Twitter Post](https://x.com/jannatjes28/status/2079162045522735468)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16824&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 108: Lữ khách hiện đại tại Cung điện bích họa Đôn Hoàng
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Hình ảnh một lữ khách hiện đại đứng trước cổng cung điện, với cung điện mang phong cách và các yếu tố của bích họa Đôn Hoàng.
-
-#### 📝 Câu lệnh
-
-```
-A modern traveler standing at the gates of a palace — but the palace looks like it stepped out of a Dunhuang mural. Green-gold flying eaves, cloud ribbons curling through the air, hand-painted mineral texture on every beam. The colors feel ancient and vivid at the same time.
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16825_0.jpg" width="600" alt="Lữ khách hiện đại tại Cung điện bích họa Đôn Hoàng - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16825_1.jpg" width="600" alt="Lữ khách hiện đại tại Cung điện bích họa Đôn Hoàng - Image 2">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [WithChloe](https://x.com/Chloe_yara123)
-- **Nguồn:** [Twitter Post](https://x.com/Chloe_yara123/status/2079157442685071559)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16825&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 109: Chân dung biên tập chân thực như ảnh chụp của một người phụ nữ
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một lời nhắc cho bức chân dung biên tập chân thực tỷ lệ 16:9, có cận cảnh một phụ nữ trẻ Nhật Bản hoặc Hàn Quốc quyến rũ đang đeo kính râm màu.
-
-#### 📝 Câu lệnh
-
-```
-Create a 16:9 photorealistic editorial portrait. Tight face close-up, tilted frame, front view A 20s seductive stunning Japanese or Korean woman with sunglasses with tinted lenses, sexy
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16826_0.jpg" width="600" alt="Chân dung biên tập chân thực như ảnh chụp của một người phụ nữ - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16826_1.jpg" width="600" alt="Chân dung biên tập chân thực như ảnh chụp của một người phụ nữ - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16826_2.jpg" width="600" alt="Chân dung biên tập chân thực như ảnh chụp của một người phụ nữ - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16826_3.jpg" width="600" alt="Chân dung biên tập chân thực như ảnh chụp của một người phụ nữ - Image 4">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [Nailai7981](https://x.com/VIBEQUIRKLABS)
-- **Nguồn:** [Twitter Post](https://x.com/VIBEQUIRKLABS/status/2079155362197012880)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16826&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 110: Phụ nữ Nhật Bản chụp ảnh tự sướng trên xe máy
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một bức ảnh tự sướng siêu thực chụp bằng điện thoại thông minh, hình một phụ nữ trẻ Nhật Bản trên chiếc xe máy màu xanh lá cây chanh trong khoảng thời gian ánh sáng vàng.
-
-#### 📝 Câu lệnh
-
-```
-Ultra-realistic smartphone selfie of a beautiful young Japanese woman sitting on a glossy lime-green sport motorcycle parked on a quiet residential street during golden hour. She has smooth
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16827_0.jpg" width="600" alt="Phụ nữ Nhật Bản chụp ảnh tự sướng trên xe máy - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [lovimg_com](https://x.com/lovimg_com)
-- **Nguồn:** [Twitter Post](https://x.com/lovimg_com/status/2079155238809047155)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16827&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 111: Chân dung phòng thu tối giản của một người phụ nữ
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một lời nhắc cho bức chân dung phòng thu tối giản, có kết cấu, chụp nghiêng trái một người phụ nữ với tâm trạng trầm tư.
-
-#### 📝 Câu lệnh
-
-```
-A minimalist studio portrait with a contemplative atmosphere and rich texture of a woman (use the reference image), approximately... cm tall and weighing... kg, positioned in a left-side profile.
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16828_0.jpg" width="600" alt="Chân dung phòng thu tối giản của một người phụ nữ - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [lovimg_com](https://x.com/lovimg_com)
-- **Nguồn:** [Twitter Post](https://x.com/lovimg_com/status/2079155158144143646)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16828&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 112: Gấu trúc và Thỏ hoạt hình theo phong cách 3D
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một lời nhắc để tạo ra hai cảnh hoạt hình 3D dễ thương: một chú gấu trúc đạp xe với hoa và một chú thỏ trong chiếc xe ô tô hình củ cà rốt.
-
-#### 📝 Câu lệnh
-
-```
-A cute cartoon panda riding a bicycle with a basket of flowers, 3D style, playful and cheerful, white background
-2: A cute cartoon bunny driving a car shaped like a carrot, 3D style, playful and cheerful
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16829_0.jpg" width="600" alt="Gấu trúc và Thỏ hoạt hình theo phong cách 3D - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16829_1.jpg" width="600" alt="Gấu trúc và Thỏ hoạt hình theo phong cách 3D - Image 2">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [lovimg_com](https://x.com/lovimg_com)
-- **Nguồn:** [Twitter Post](https://x.com/lovimg_com/status/2079155086392242457)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16829&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 113: Bìa tạp chí thể thao sức khỏe với tư thế yoga chiến binh
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một bìa tạp chí siêu thực, hình một phụ nữ Hàn Quốc trong tư thế yoga chiến binh trên thảm nút chai, mặc trang phục thể thao Lululemon.
-
-#### 📝 Câu lệnh
-
-```
-Ultra-realistic athletic wellness magazine cover featuring a radiant Korean woman mid-yoga warrior pose on a premium cork mat, wearing a Lululemon Align ribbed sports bra and high-rise leggings in soft clay
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16830_0.jpg" width="600" alt="Bìa tạp chí thể thao sức khỏe với tư thế yoga chiến binh - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [lovimg_com](https://x.com/lovimg_com)
-- **Nguồn:** [Twitter Post](https://x.com/lovimg_com/status/2079154867093098784)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16830&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 114: Lời nhắc Khóa chặt khuôn mặt và danh tính
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một lời nhắc hướng dẫn AI giữ nguyên chính xác diện mạo của đối tượng từ một hình ảnh tham chiếu.
-
-#### 📝 Câu lệnh
-
-```
-Use the provided reference image. STRICT FACE & IDENTITY LOCK: Preserve the subject's appearance 100% exactly. Do not change the facial features, facial proportions, skin texture, hair color, or overall
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16831_0.jpg" width="600" alt="Lời nhắc Khóa chặt khuôn mặt và danh tính - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16831_1.jpg" width="600" alt="Lời nhắc Khóa chặt khuôn mặt và danh tính - Image 2">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [lovimg_com](https://x.com/lovimg_com)
-- **Nguồn:** [Twitter Post](https://x.com/lovimg_com/status/2079154793877291030)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16831&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 115: Ấn phẩm biên tập chiến dịch làm đẹp Hàn Quốc sang trọng
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một lời nhắc cho ấn phẩm thời trang biên tập cao cấp, siêu thực dành cho quảng cáo mỹ phẩm làm đẹp và sô cô la sang trọng của Hàn Quốc.
-
-#### 📝 Câu lệnh
-
-```
-((MASTERPIECE)), ((BEST QUALITY)), ((ULTRA REALISTIC)), ((8K RAW)), ((Luxury Korean Beauty Campaign)), ((High-End Fashion Editorial)), ((Premium Chocolate Cosmetic Advertisement)), Vogue Korea, Harper's
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16832_0.jpg" width="600" alt="Ấn phẩm biên tập chiến dịch làm đẹp Hàn Quốc sang trọng - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [lovimg_com](https://x.com/lovimg_com)
-- **Nguồn:** [Twitter Post](https://x.com/lovimg_com/status/2079154694002467247)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16832&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 116: Áp phích tổng hợp thời trang đô thị điện ảnh
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một lời nhắc để tạo ra một áp phích điện ảnh siêu thực, đạt cấp độ IMAX, theo định dạng dọc với chủ đề thời trang đô thị.
-
-#### 📝 Câu lệnh
-
-```
-Ultra-realistic IMAX-level Netflix-style cinematic urban-fashion collage poster, 9:16 vertical composition, use the uploaded image as the primary facial, outfit and layout reference with strong identity
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16833_0.jpg" width="600" alt="Áp phích tổng hợp thời trang đô thị điện ảnh - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [lovimg_com](https://x.com/lovimg_com)
-- **Nguồn:** [Twitter Post](https://x.com/lovimg_com/status/2079154515346141615)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16833&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 117: Bìa tạp chí thể thao sức khỏe với tư thế Yoga
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một lời nhắc cho bìa tạp chí siêu thực, hình một phụ nữ Hàn Quốc trong tư thế yoga chiến binh mặc trang phục thể thao Lululemon.
-
-#### 📝 Câu lệnh
-
-```
-Ultra-realistic athletic wellness magazine cover featuring a radiant Korean woman mid-yoga warrior pose on a premium cork mat, wearing a Lululemon Align ribbed sports bra and high-rise leggings in soft clay colorway, fabric smoothly hugging
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16834_0.jpg" width="600" alt="Bìa tạp chí thể thao sức khỏe với tư thế Yoga - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [Zephyra Leigh](https://x.com/ZephyraLeigh)
-- **Nguồn:** [Twitter Post](https://x.com/ZephyraLeigh/status/2079147487433208022)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16834&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 118: Chân dung phụ nữ Đông Á với các chi tiết tự nhiên
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một lời nhắc để tạo ra chân dung toàn thân chân thực, chi tiết của một phụ nữ trẻ Đông Á với các đặc điểm khuôn mặt và kiểu tóc cụ thể.
-
-#### 📝 Câu lệnh
-
-```
-A full-body three-quarter shot on a 50mm lens; East Asian woman in her mid-twenties, high cheekbones, softly almond-shaped dark eyes, natural pores visible on nose bridge, slight natural asymmetry in features, medium-length warm-brown hair
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16835_0.jpg" width="600" alt="Chân dung phụ nữ Đông Á với các chi tiết tự nhiên - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [ToroJushiAi](https://x.com/ToroJushiAi)
-- **Nguồn:** [Twitter Post](https://x.com/ToroJushiAi/status/2079144293604675596)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16835&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 119: Chân dung biên tập thời trang sang trọng tối giản
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một lời nhắc cho bức chân dung biên tập thời trang sang trọng đương đại, tối giản, hình một chàng trai trẻ tự tin.
-
-#### 📝 Câu lệnh
-
-```
-Contemporary minimalist luxury fashion editorial of an adult young man with light skin, defined jawline, dark messy medium-length hair, and a well-groomed beard. Calm, confident expression with direct eye contact.
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16836_0.jpg" width="600" alt="Chân dung biên tập thời trang sang trọng tối giản - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [Zar⭕on](https://x.com/Xaroon_x)
-- **Nguồn:** [Twitter Post](https://x.com/Xaroon_x/status/2079140607252181176)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16836&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 120: Bức Ảnh Tự Sướng Chân Thực của Người Phụ Nữ Đông Á Trong Xe Hơi
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-Một gợi ý để tạo ra bức ảnh tự sướng cận cảnh chân thực về một người phụ nữ Đông Á xinh đẹp trong chiếc xe hơi sang trọng.
-
-#### 📝 Câu lệnh
-
-```
-Create a photorealistic 3:4 close-up smartphone selfie of an exceptionally beautiful adult East Asian woman in her early 30s, sitting upright in the front seat of a parked luxury car. She has an elegant, mature and
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16837_0.jpg" width="600" alt="Bức Ảnh Tự Sướng Chân Thực của Người Phụ Nữ Đông Á Trong Xe Hơi - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16837_1.jpg" width="600" alt="Bức Ảnh Tự Sướng Chân Thực của Người Phụ Nữ Đông Á Trong Xe Hơi - Image 2">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [John](https://x.com/johnAGI168)
-- **Nguồn:** [Twitter Post](https://x.com/johnAGI168/status/2079129757216600110)
-- **Đã xuất bản:** 20 tháng 7, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=16837&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
 ## 📚 Thêm câu lệnh có sẵn
 
 <div align="center">
 
-### 🎯 3204 câu lệnh khác không hiển thị ở đây
+### 🎯 3266 câu lệnh khác không hiển thị ở đây
 
 Do gioi han do dai noi dung cua GitHub, README nay chi hien thi 120 prompt thong thuong dau tien.
 
@@ -4873,6 +4908,6 @@ Xem [CONTRIBUTING.md](docs/CONTRIBUTING.md) để biết hướng dẫn chi ti�
 **[📝 Gửi một câu lệnh](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Đánh dấu sao cho kho lưu trữ này](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 README này được tạo tự động. Cập nhật lần cuối: 2026-07-22T04:17:06.286Z</sub>
+<sub>🤖 README này được tạo tự động. Cập nhật lần cuối: 2026-07-23T05:58:36.053Z</sub>
 
 </div>
