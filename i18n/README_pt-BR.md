@@ -150,7 +150,7 @@ Quando usado no Raycast, você pode substituir dinamicamente os argumentos para 
 |--------|-------|
 | 📝 Total de prompts | **3392** |
 | ⭐ Destaque | **6** |
-| 🔄 Última atualização | **domingo, 26 de julho de 2026 às 04:44:49 UTC** |
+| 🔄 Última atualização | **segunda-feira, 27 de julho de 2026 às 04:59:08 UTC** |
 
 </div>
 
@@ -4908,6 +4908,6 @@ Licenciado sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[📝 Enviar um prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Dar estrela a este repositório](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Este README é gerado automaticamente. Última atualização: 2026-07-26T04:44:49.916Z</sub>
+<sub>🤖 Este README é gerado automaticamente. Última atualização: 2026-07-27T04:59:08.880Z</sub>
 
 </div>

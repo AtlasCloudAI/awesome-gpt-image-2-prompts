@@ -150,7 +150,7 @@ by {argument name="author" default="Steve Jobs"}
 |--------|-------|
 | 📝 提示词总数 | **3392** |
 | ⭐ 精选 | **6** |
-| 🔄 最后更新 | **2026年7月26日星期日 UTC 04:44:48** |
+| 🔄 最后更新 | **2026年7月27日星期一 UTC 04:59:07** |
 
 </div>
 
@@ -4908,6 +4908,6 @@ A young Japanese woman wears a honey-toned swimsuit with a sheer apricot wrap ti
 **[📝 提交提示词](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ 给仓库点星](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 此 README 自动生成。最后更新： 2026-07-26T04:44:48.769Z</sub>
+<sub>🤖 此 README 自动生成。最后更新： 2026-07-27T04:59:07.769Z</sub>
 
 </div>
