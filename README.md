@@ -150,7 +150,7 @@ When used in Raycast, you can dynamically replace the arguments for quick iterat
 |--------|-------|
 | 📝 Total Prompts | **3392** |
 | ⭐ Featured | **6** |
-| 🔄 Last Updated | **Wednesday, July 29, 2026 at 5:04:08 AM UTC** |
+| 🔄 Last Updated | **Thursday, July 30, 2026 at 5:05:00 AM UTC** |
 
 </div>
 
@@ -4908,6 +4908,6 @@ Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[📝 Submit a Prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Star this repo](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 This README is automatically generated. Last updated: 2026-07-29T05:04:08.703Z</sub>
+<sub>🤖 This README is automatically generated. Last updated: 2026-07-30T05:05:00.289Z</sub>
 
 </div>
