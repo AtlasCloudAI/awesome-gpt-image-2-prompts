@@ -150,7 +150,7 @@ Raycast में उपयोग करते समय, आप त्वरि
 |--------|-------|
 | 📝 कुल प्रॉम्पट्स | **3392** |
 | ⭐ विशेष | **6** |
-| 🔄 अंतिम अपडेट | **शनिवार, 1 अगस्त 2026 को 4:39:19 am UTC बजे** |
+| 🔄 अंतिम अपडेट | **रविवार, 2 अगस्त 2026 को 4:39:51 am UTC बजे** |
 
 </div>
 
@@ -4908,6 +4908,6 @@ Gallery me ye features bhi hain:
 **[📝 एक प्रॉम्पट जमा करें](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ इस रिपॉजिटरी को स्टार करें](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 यह README स्वचालित रूप से जेनरेट किया गया है। अंतिम अपडेट: 2026-08-01T04:39:19.625Z</sub>
+<sub>🤖 यह README स्वचालित रूप से जेनरेट किया गया है। अंतिम अपडेट: 2026-08-02T04:39:51.098Z</sub>
 
 </div>
