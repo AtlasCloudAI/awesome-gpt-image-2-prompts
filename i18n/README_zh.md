@@ -150,7 +150,7 @@ by {argument name="author" default="Steve Jobs"}
 |--------|-------|
 | 📝 提示词总数 | **3491** |
 | ⭐ 精选 | **6** |
-| 🔄 最后更新 | **2026年8月3日星期一 UTC 07:23:55** |
+| 🔄 最后更新 | **2026年8月3日星期一 UTC 07:23:58** |
 
 </div>
 
@@ -5147,6 +5147,6 @@ A candid editorial street-style photo of a stylish woman walking through a quiet
 **[📝 提交提示词](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ 给仓库点星](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 此 README 自动生成。最后更新： 2026-08-03T07:23:55.380Z</sub>
+<sub>🤖 此 README 自动生成。最后更新： 2026-08-03T07:23:58.038Z</sub>
 
 </div>
