@@ -5,7 +5,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-gpt-image-2-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](docs/CONTRIBUTING.md)
-[![Prompts](https://img.shields.io/badge/prompts-3300%2B-blue.svg)](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-3400%2B-blue.svg)](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
 
 > 🎨 คอลเลกชันคำสั่งสร้างสรรค์สำหรับ OpenAI GPT Image 2 — with **real previews generated via Atlas Cloud**.
 
@@ -148,9 +148,9 @@ by {argument name="author" default="Steve Jobs"}
 
 | เมตริก | จำนวน |
 |--------|-------|
-| 📝 คำสั่งทั้งหมด | **3392** |
+| 📝 คำสั่งทั้งหมด | **3491** |
 | ⭐ แนะนำ | **6** |
-| 🔄 อัปเดตล่าสุด | **วันอาทิตย์ที่ 2 สิงหาคม พ.ศ. 2569 เวลา 4 นาฬิกา 39 นาที 50 วินาที UTC** |
+| 🔄 อัปเดตล่าสุด | **วันจันทร์ที่ 3 สิงหาคม พ.ศ. 2569 เวลา 7 นาฬิกา 23 นาที 55 วินาที UTC** |
 
 </div>
 
@@ -372,7 +372,3899 @@ by {argument name="author" default="Steve Jobs"}
 
 > 📝 เรียงตามวันที่เผยแพร่ (ใหม่ล่าสุดก่อน)
 
-### No. 1: ชายหนุ่มหล่อที่สุดในโลก
+### No. 1: Created With Gpt Image 2 { "Prompt": "Raw
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Created with GPT image 2
+
+{
+  "prompt": "RAW ultra-realistic smartphone photo of a cute young Japanese woman standing outside a trendy clothing boutique.
+
+#### 📝 คำสั่ง
+
+```
+Created with GPT image 2
+
+{
+  "prompt": "RAW ultra-realistic smartphone photo of a cute young Japanese woman standing outside a trendy clothing boutique. She has fair porcelain skin, large dark brown eyes, a small nose, soft pink lips, and shoulder-length straight black hair with
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16966_0.jpg" width="600" alt="Created With Gpt Image 2 { "Prompt": "Raw - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16966_1.jpg" width="600" alt="Created With Gpt Image 2 { "Prompt": "Raw - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [𝗦𝗮𝗻𝗶𝗮](https://x.com/saniaspeaks_)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/saniaspeaks_/status/2084115793134895489)
+- **เผยแพร่เมื่อ:** 3 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16966&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 2: Who Said Travel Outfits Can'T Steal The Spotlight?
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Who said travel outfits can't steal the spotlight?
+
+#### 📝 คำสั่ง
+
+```
+Style: Fast-paced, cinematic, luxury fashion, IMAX-quality visuals, dramatic lighting, premium color grading, energetic editing, no dialogue, powerful https://t.co/OHrInBzYqF
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Sophia](https://x.com/sophiaparkerr_)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/sophiaparkerr_/status/2084113223633248321)
+- **เผยแพร่เมื่อ:** 3 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16967&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 3: My Experience With Starbucks 🧋 Using Seedance With
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+My experience with Starbucks 🧋
+
+Using Seedance with GPT Image 2 for Storyboard reference 
+
+Prompt 👇 
+
+Use the uploaded storyboard as the exact visual reference.
+
+#### 📝 คำสั่ง
+
+```
+My experience with Starbucks 🧋
+
+Using Seedance with GPT Image 2 for Storyboard reference 
+
+Prompt 👇 
+
+Use the uploaded storyboard as the exact visual reference. Preserve the same young woman throughout every scene with identical facial features, hairstyle, outfit, accessories,
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Smiling Khan](https://x.com/AIwithkhan)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/AIwithkhan/status/2084110948646932966)
+- **เผยแพร่เมื่อ:** 3 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16968&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 4: Made With Gpt Image 2 On Chatgpt Prompt
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Made with GPT image 2 on chatgpt prompt 👇 
+A cozy anime-inspired living room meets a peaceful nature-filled world in these beautiful images.
+
+#### 📝 คำสั่ง
+
+```
+Made with GPT image 2 on chatgpt prompt 👇 
+A cozy anime-inspired living room meets a peaceful nature-filled world in these beautiful images. The young woman appears surrounded by beloved anime characters in a warm, stylish home, while also enjoying quiet moments among lush
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16969_0.jpg" width="600" alt="Made With Gpt Image 2 On Chatgpt Prompt - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16969_1.jpg" width="600" alt="Made With Gpt Image 2 On Chatgpt Prompt - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2084110486879297943)
+- **เผยแพร่เมื่อ:** 3 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16969&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 5: Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Cinematic
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+GPT Image 2 On ChatGpt
+
+Prompt:
+
+Ultra-realistic cinematic portrait of a confident man in perfect side profile with eyes closed, wearing a premium black leather jacket with a high collar.
+
+#### 📝 คำสั่ง
+
+```
+Ultra-realistic cinematic portrait of a confident man in perfect side profile with eyes closed, wearing a premium black leather jacket with a high collar. Thick, voluminous clouds of colored smoke swirl dramatically around and behind him, blending https://t.co/Qe50laFSYE
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16970_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Cinematic - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16970_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Cinematic - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Sairah](https://x.com/Sairah_0)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Sairah_0/status/2084108242792407154)
+- **เผยแพร่เมื่อ:** 3 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16970&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 6: Monday Calling ☎️ Seedance 2.0 And Gpt Image
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Monday calling ☎️
+
+Seedance 2.0 and GPT Image 2
+
+Prompt :
+
+Use the uploaded reference image as the exact character reference.
+
+#### 📝 คำสั่ง
+
+```
+Use the uploaded reference image as the exact character reference. Preserve her facial identity, hairstyle, eye color, makeup, skin tone, body proportions, and facial consistency throughout every shot. Maintain the same https://t.co/Tm3QyA73yd
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Synthia](https://x.com/AIwithSynthia)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/AIwithSynthia/status/2084107248910152167)
+- **เผยแพร่เมื่อ:** 3 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16971&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 7: Gpt Image 2 On Chatgpt Prompt: Create An
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+GPT Image 2 on ChatGPT 
+
+Prompt:
+Create an ultra-photorealistic fashion editorial portrait of a young woman standing in a lush meadow filled with delicate blue and white wildflowers.
+
+#### 📝 คำสั่ง
+
+```
+Create an ultra-photorealistic fashion editorial portrait of a young woman standing in a lush meadow filled with delicate blue and white wildflowers. Capture her from a slightly low perspective in a flattering three-quarter composition as she https://t.co/RGxFjDkgAk
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16972_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create An - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16972_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create An - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Meem](https://x.com/mehvishs25)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/mehvishs25/status/2084106074731511875)
+- **เผยแพร่เมื่อ:** 3 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16972&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 8: Gpt Image 2 On Chat Gpt Prompt: Young
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Gpt IMAGE 2 on chat gpt 
+
+Prompt:
+young woman with the exact facial features, eye shape, skin tone, and identity from the reference image.
+
+#### 📝 คำสั่ง
+
+```
+young woman with the exact facial features, eye shape, skin tone, and identity from the reference image. She is sitting comfortably on a modern sofa in a bright, cozy living room with a soft blurred background and indoor plants. She wears an https://t.co/vbarHBsgHq
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16973_0.jpg" width="600" alt="Gpt Image 2 On Chat Gpt Prompt: Young - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Anaya Ai](https://x.com/Anaya_Ai12)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Anaya_Ai12/status/2084103255689191925)
+- **เผยแพร่เมื่อ:** 3 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16973&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 9: Gpt Image2 Prompt:⤵️ A Graphic Collage-Style Portrait Of
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+GPT Image2
+
+Prompt:⤵️
+A graphic collage-style portrait of the attached model.
+
+#### 📝 คำสั่ง
+
+```
+⤵️
+A graphic collage-style portrait of the attached model. The background is textured cream paper overlaid with a complex, Japanese constructivist-style graphic design in vibrant black and red. The left side features a dense collage of Japanese text (e.g., https://t.co/sdRP4rdH6m
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16974_0.jpg" width="600" alt="Gpt Image2 Prompt:⤵️ A Graphic Collage-Style Portrait Of - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16974_1.jpg" width="600" alt="Gpt Image2 Prompt:⤵️ A Graphic Collage-Style Portrait Of - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [HER19845](https://x.com/her19845)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/her19845/status/2084095658680561740)
+- **เผยแพร่เมื่อ:** 3 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16974&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 10: Gpt Image 2 On Higgesfield Prompt: &Gt; Create
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+GPT IMAGE 2 on higgesfield 
+
+Prompt:
+&gt; Create a vibrant loose pen-and-watercolor fashion sketch illustration in the same expressive ink linework and colorful abstract watercolor wash style as the r
+
+#### 📝 คำสั่ง
+
+```
+&gt; Create a vibrant loose pen-and-watercolor fashion sketch illustration in the same expressive ink linework and colorful abstract watercolor wash style as the reference. A young woman wears an orange bandana tied around her head, black-framed https://t.co/DKwzXTjnre
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16975_0.jpg" width="600" alt="Gpt Image 2 On Higgesfield Prompt: &Gt; Create - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Hania Ai](https://x.com/HaniaAi12)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/HaniaAi12/status/2084095515390808284)
+- **เผยแพร่เมื่อ:** 3 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16975&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 11: 🎨 Level Up Your Creative Workflow With Gpt-Image-2
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+🎨 Level up your creative workflow with GPT-Image-2 by  !
+
+#### 📝 คำสั่ง
+
+```
+🎨 Level up your creative workflow with GPT-Image-2 by @ChatGPT !
+
+Now available on Lobster Studio. Perfect for concept art, digital design, and high-res assets with zero hassle.
+
+1️⃣ Input prompt
+2️⃣ Generate in seconds
+3️⃣ Export in high quality
+
+Start creating 👇
+🔗
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16976_0.jpg" width="600" alt="🎨 Level Up Your Creative Workflow With Gpt-Image-2 - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Project Lobster](https://x.com/lobsternft_lol)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/lobsternft_lol/status/2084092267355365428)
+- **เผยแพร่เมื่อ:** 3 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16976&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 12: Gpt Image 2 Prompt： Theme: Kenya Masai Mara
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+gpt image 2 prompt：
+
+
+Theme: Kenya Masai Mara · Hot Air Balloon Safari Over the Great Migration (Early Morning)
+
+In the frame is an Asian female traveler around 25 years old.
+
+#### 📝 คำสั่ง
+
+```
+https://t.co/pED5yBLQ6C
+
+Theme: Kenya Masai Mara · Hot Air Balloon Safari Over the Great Migration (Early Morning)
+
+In the frame is an Asian female traveler around 25 years old. Facial features refer to the image you provided (e.g., a smooth forehead, soft https://t.co/KLFVi1v8gX
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16977_0.jpg" width="600" alt="Gpt Image 2 Prompt： Theme: Kenya Masai Mara - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [sada](https://x.com/sada_ai)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/sada_ai/status/2084090832936915006)
+- **เผยแพร่เมื่อ:** 3 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16977&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 13: ① Open Gpt Image 2/ Nano Banana Pro/
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+① Open GPT Image 2/ Nano Banana pro/ Gemeni / Grok 
+② Add your image
+③ Paste the prompt
+④ Create the result
+
+Use the uploaded image as the only facial reference and preserve 100% facial identity, hair
+
+#### 📝 คำสั่ง
+
+```
+① Open GPT Image 2/ Nano Banana pro/ Gemeni / Grok 
+② Add your image
+③ Paste the prompt
+④ Create the result
+
+Use the uploaded image as the only facial reference and preserve 100% facial identity, hairstyle, beard, skin tone, and natural skin texture.
+A stylish man with light
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16978_0.jpg" width="600" alt="① Open Gpt Image 2/ Nano Banana Pro/ - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Dilshad Hussain](https://x.com/DilshadAI1)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/DilshadAI1/status/2084086986437255456)
+- **เผยแพร่เมื่อ:** 3 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16978&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 14: I'M At This Stage Rn. The Best Workflow
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+I'm at this stage rn.
+
+#### 📝 คำสั่ง
+
+```
+@gidian83427 @metatransformr I'm at this stage rn. the best workflow i've come up with up to this point is creating 2d plots within a unity grid preview tool i made(read from json files). from there; agent can easily translate into a readable 3d blockout via mcp.
+
+its pretty basic at this stage; so I take it
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Daniel Montenegro](https://x.com/monodeemono)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/monodeemono/status/2084086842987626614)
+- **เผยแพร่เมื่อ:** 3 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16979&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 15: Gpt Image 2 | Nano Banana 2| Grok|
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+GPT IMAGE 2 | Nano banana 2| Grok| Gemini app|
+
+Prompt :
+Based on the uploaded image, generate an ultra-realistic 8K native camera photograph with cinematic lighting, a first-person POV selfie perspec
+
+#### 📝 คำสั่ง
+
+```
+Based on the uploaded image, generate an ultra-realistic 8K native camera photograph with cinematic lighting, a first-person POV selfie perspective, and a dramatic forced-perspective composition where a giant iPhone screen https://t.co/HlK6SuEIa2
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16980_0.jpg" width="600" alt="Gpt Image 2 | Nano Banana 2| Grok| - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Aiza](https://x.com/AizaAi12)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/AizaAi12/status/2084082847879659687)
+- **เผยแพร่เมื่อ:** 3 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16980&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 16: 📸Prompt: Gpt Image 2/Chatgpt Create A Photorealistic Vertical
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+📸Prompt:
+
+GPT Image 2/ChatGpt
+
+Create a photorealistic vertical close-range smartphone portrait of one clearly adult woman photographed in extremely low light under one dominant saturated red-orange l
+
+#### 📝 คำสั่ง
+
+```
+GPT Image 2/ChatGpt
+
+Create a photorealistic vertical close-range smartphone portrait of one clearly adult woman photographed in extremely low light under one dominant saturated red-orange light source. Position the camera at very close arm’s-length distance using a https://t.co/0yCethEGok
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16981_0.jpg" width="600" alt="📸Prompt: Gpt Image 2/Chatgpt Create A Photorealistic Vertical - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16981_1.jpg" width="600" alt="📸Prompt: Gpt Image 2/Chatgpt Create A Photorealistic Vertical - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16981_2.jpg" width="600" alt="📸Prompt: Gpt Image 2/Chatgpt Create A Photorealistic Vertical - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16981_3.jpg" width="600" alt="📸Prompt: Gpt Image 2/Chatgpt Create A Photorealistic Vertical - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Rouge Halo Productions](https://x.com/RougeHalo_AI)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/RougeHalo_AI/status/2084072684061684125)
+- **เผยแพร่เมื่อ:** 3 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16981&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 17: She Trained In Silence. She Strikes Without Warning
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+She trained in silence.
+
+#### 📝 คำสั่ง
+
+```
+She trained in silence. She strikes without warning.
+
+One girl. Light blue robes. Zero mercy.
+
+Watch her turn a wooden dummy into splinters, then walk straight into a 3-on-1 ambush and make it look effortless.
+
+Made with GPT Image 2 and Seedance 2.0 on @thankyouai_hq
+
+🎁 Want to
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Jessica Collins](https://x.com/AIwithJessica)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/AIwithJessica/status/2084071763630293465)
+- **เผยแพร่เมื่อ:** 3 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16982&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 18: One Song. One Destination. One Unforgettable Memory... Gpt
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+One song.
+
+#### 📝 คำสั่ง
+
+```
+Create a premium Instagram-ready aspect ratio 4:5 vertical handcrafted travel illustration inspired by {LOCATION}. Blend adorable 3D chibi characters, soft matte plasticine clay, miniature diorama https://t.co/wVPZ2MKUzr
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16983_0.jpg" width="600" alt="One Song. One Destination. One Unforgettable Memory... Gpt - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16983_1.jpg" width="600" alt="One Song. One Destination. One Unforgettable Memory... Gpt - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16983_2.jpg" width="600" alt="One Song. One Destination. One Unforgettable Memory... Gpt - Image 3">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Saul Goodman](https://x.com/Goodmanprotocol)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Goodmanprotocol/status/2084069723516658032)
+- **เผยแพร่เมื่อ:** 3 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16983&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 19: The Pipeline: → Stills: Gpt Image 2 Via
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+the pipeline:
+
+→ stills: GPT Image 2 via  - one reusable prompt skeleton so every artwork shares the same painting style
+→ motion: seedance 2 turns the stills into slow films
+→ build: claude code runn
+
+#### 📝 คำสั่ง
+
+```
+the pipeline:
+
+→ stills: GPT Image 2 via @higgsfield - one reusable prompt skeleton so every artwork shares the same painting style
+→ motion: seedance 2 turns the stills into slow films
+→ build: claude code running fable 5, straight to production. no figma file exists
+
+the
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Pear](https://x.com/peardotno)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/peardotno/status/2084063983225499688)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16984&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 20: Gpt Image 2 Prompt： Vertical Outdoor Selfie, ~20Yo
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+gpt image 2 prompt：
+
+
+Vertical outdoor selfie, ~20yo woman, fair textured skin, oval face, narrow jaw, small nose, full pink pouty lips.
+
+#### 📝 คำสั่ง
+
+```
+https://t.co/Z8RTapXV9t
+
+Vertical outdoor selfie, ~20yo woman, fair textured skin, oval face, narrow jaw, small nose, full pink pouty lips. Gray-brown eyes, long lashes, warm pink shadow, fine liner, tiny moles. Chestnut hair with copper highlights, center https://t.co/DJbraT0rBG
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16985_0.jpg" width="600" alt="Gpt Image 2 Prompt： Vertical Outdoor Selfie, ~20Yo - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [sada](https://x.com/sada_ai)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/sada_ai/status/2084057307143602484)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16985&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 21: Gpt Image 2 Character Sheet Prompt: Create A
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+GPT Image 2 Character Sheet Prompt:
+
+Create a premium, modern high-fashion CHARACTER CONCEPT ART SHEET in a 16:9 widescreen layout on a pure white background.
+
+#### 📝 คำสั่ง
+
+```
+Create a premium, modern high-fashion CHARACTER CONCEPT ART SHEET in a 16:9 widescreen layout on a pure white background. THE ATTACHED REFERENCE IMAGE DEFINES THE ART STYLE — treat it as a strict style bible and reproduce its exact rendering https://t.co/HBHfulLxHx
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16986_0.jpg" width="600" alt="Gpt Image 2 Character Sheet Prompt: Create A - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [PixieVerse](https://x.com/itsPixieVerse)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/itsPixieVerse/status/2084055805704503762)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16986&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 22: Seedance 2 + Gpt Image 2 Prompt Share
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Seedance 2 + GPT Image 2 Prompt Share
+
+VERA —The Crimson-Glass Enforcer
+
+Made with 
+
+Prompts in replies 👇
+
+#### 📝 คำสั่ง
+
+```
+Seedance 2 + GPT Image 2 Prompt Share
+
+VERA —The Crimson-Glass Enforcer
+
+Made with @wavespeed_ai
+
+Prompts in replies 👇
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [PixieVerse](https://x.com/itsPixieVerse)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/itsPixieVerse/status/2084055801115873740)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16987&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 23: I Put Minimax H3 In Pixverse Ai To
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+I put MiniMax H3 in PixVerse AI to the test—and turned one storyboard into a complete 30-second AI fast-food commercial.
+
+#### 📝 คำสั่ง
+
+```
+I put MiniMax H3 in PixVerse AI to the test—and turned one storyboard into a complete 30-second AI fast-food commercial. 🍔
+
+So I took my Alexa Grey AI character, reimagined her as an Anime × Pixar-inspired 3D character, created a GPT Image 2 detailed storyboard, and turned the
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [LAPTOP LIFESTYLE BLOGGER](https://x.com/MonetizationDon)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/MonetizationDon/status/2084047306479817205)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16988&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 24: Cyber Oni Models: Midjourney + Gpt Image-2 +
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Cyber Oni
+
+Models: Midjourney + GPT Image-2 + Grok
+
+Prompt: Close-up vertical cyberpunk anime portrait of a futuristic oni demon girl in a neon-soaked megacity at night.
+
+#### 📝 คำสั่ง
+
+```
+Close-up vertical cyberpunk anime portrait of a futuristic oni demon girl in a neon-soaked megacity at night. She has long flowing silver-white hair, two glossy curved horns glowing pink at the tips, pointed ears, and https://t.co/DZ64yORggu
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16989_0.jpg" width="600" alt="Cyber Oni Models: Midjourney + Gpt Image-2 + - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [LANDCÄSTER](https://x.com/LANDCASTER_92)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/LANDCASTER_92/status/2084046440137990436)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16989&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 25: Gpt Image 2 Prompt： A Woman In Her
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+gpt image 2 prompt：
+
+
+A woman in her twenties, with long dark brown flowing hair and a gentle smile, looking at the camera.
+
+#### 📝 คำสั่ง
+
+```
+https://t.co/pED5yBLQ6C
+
+A woman in her twenties, with long dark brown flowing hair and a gentle smile, looking at the camera. She is wearing a tight light blue ribbed knit camisole sleepwear with delicate white lace trim along the V-neckline and thin https://t.co/nsGvCFz6b7
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16990_0.jpg" width="600" alt="Gpt Image 2 Prompt： A Woman In Her - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [sada](https://x.com/sada_ai)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/sada_ai/status/2084033347643396163)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16990&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 26: Gpt Image 2 Prompt： Vertical Outdoor Selfie, ~20Yo
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+gpt image 2 prompt：
+
+
+Vertical outdoor selfie, ~20yo woman, fair textured skin, oval face, narrow jaw, small nose, full pink pouty lips.
+
+#### 📝 คำสั่ง
+
+```
+https://t.co/Z8RTapXV9t
+
+Vertical outdoor selfie, ~20yo woman, fair textured skin, oval face, narrow jaw, small nose, full pink pouty lips. Gray-brown eyes, long lashes, warm pink shadow, fine liner, tiny moles. Chestnut hair with copper highlights, center https://t.co/y9PZYGctnn
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16991_0.jpg" width="600" alt="Gpt Image 2 Prompt： Vertical Outdoor Selfie, ~20Yo - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [sada](https://x.com/sada_ai)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/sada_ai/status/2084023685892235610)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16991&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 27: The Forest Holds Its Breath As The Last
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+The forest holds its breath
+as the last light paints the water gold.
+
+#### 📝 คำสั่ง
+
+```
+A highly detailed vintage-style landscape illustration of a quiet forest wetland at dusk, rendered with the look of an engraved print or scratchboard artwork. The scene is dominated https://t.co/utdFpZUc8H
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16992_0.jpg" width="600" alt="The Forest Holds Its Breath As The Last - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Viki](https://x.com/churvikv)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/churvikv/status/2084020765167427879)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16992&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 28: Art-Directed Prompt System [V02] / Gpt Image 2
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Art-directed prompt system [v02] / GPT Image 2
+
+Works with Google Nano Banana, too
+
+Prompt 🔽
+
+#### 📝 คำสั่ง
+
+```
+Art-directed prompt system [v02] / GPT Image 2
+
+Works with Google Nano Banana, too
+
+Prompt 🔽
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16993_0.jpg" width="600" alt="Art-Directed Prompt System [V02] / Gpt Image 2 - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [AI Pulse](https://x.com/youraipulse)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/youraipulse/status/2084005051027071448)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16993&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 29: Art-Directed Prompt System [V02] / Gpt Image 2
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Art-directed prompt system [v02] / GPT Image 2
+
+I built a 3-variable prompt system for turning any brand logo or symbol into a realistic metallic 3D object - without rebuilding the material, lighting 
+
+#### 📝 คำสั่ง
+
+```
+Art-directed prompt system [v02] / GPT Image 2
+
+I built a 3-variable prompt system for turning any brand logo or symbol into a realistic metallic 3D object - without rebuilding the material, lighting &amp; structure
+
+Tip:
+To generate your own logo - add it as a ref image
+
+Prompt 🔽
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16994_0.jpg" width="600" alt="Art-Directed Prompt System [V02] / Gpt Image 2 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16994_1.jpg" width="600" alt="Art-Directed Prompt System [V02] / Gpt Image 2 - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16994_2.jpg" width="600" alt="Art-Directed Prompt System [V02] / Gpt Image 2 - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16994_3.jpg" width="600" alt="Art-Directed Prompt System [V02] / Gpt Image 2 - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [AmirMušić](https://x.com/AmirMushich)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/AmirMushich/status/2084003622753354096)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16994&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 30: Gpt Image 2 On Chatgpt Prompt: Create A
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+GPT Image 2 on ChatGPT  
+
+Prompt:
+Create a premium advertising poster for [Doritos] featuring [Doritos].
+
+#### 📝 คำสั่ง
+
+```
+Create a premium advertising poster for [Doritos] featuring [Doritos].
+Transform the product into the center of a cinematic miniature world inspired by its brand DNA, category, function, texture, flavor, material, emotional promise, and cultural https://t.co/maiTgT2WbS
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16995_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16995_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Aatif J](https://x.com/aatif_j)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/aatif_j/status/2083978097653891449)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16995&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 31: Just Me, My Cart, And Bad Financial Decisions
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Just me, my cart, and bad financial decisions
+
+GPT image 2 on chatgpt 
+
+Prompt:
+Young woman pushing shopping cart filled with snack bags and water bottles in brightly lit supermarket aisle at night, w
+
+#### 📝 คำสั่ง
+
+```
+Young woman pushing shopping cart filled with snack bags and water bottles in brightly lit supermarket aisle at night, wearing oversized graphic t-shirt, sunglasses, bracelet on wrist, leaning forward https://t.co/t080m3WHah
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16996_0.jpg" width="600" alt="Just Me, My Cart, And Bad Financial Decisions - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [simeon-sanai](https://x.com/Naiknelofar788)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Naiknelofar788/status/2083976567143932106)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16996&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 32: I'Ve Rebuilt My Ai Ecom Toolkit For August
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+I've rebuilt my AI Ecom Toolkit for August 2026.
+
+#### 📝 คำสั่ง
+
+```
+I've rebuilt my AI Ecom Toolkit for August 2026.
+
+→ 150+ prompts for research, offers, PDPs, ads, and email
+→ Claude skills for full store builds
+→ Seedance 2.0 + GPT Image 2 prompt library
+→ The updated $0 → $10k/day workflow
+
+Comment "TOOLKIT" + RT and I'll send it over.
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Kamil Sattar | The Ecom King](https://x.com/kamil_sattar)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/kamil_sattar/status/2083976127194747304)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16997&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 33: Made With Seedance 2.0 + Gpt Image 2
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Made with Seedance 2.0 + GPT image 2
+🚗《Porsche Girls》
+
+Seedance 2 prompt👇
+Use the provided 9-panel storyboard as a direct, sequential visual keyframe reference for the entire 15-second video.
+
+#### 📝 คำสั่ง
+
+```
+Made with Seedance 2.0 + GPT image 2
+🚗《Porsche Girls》
+
+Seedance 2 prompt👇
+Use the provided 9-panel storyboard as a direct, sequential visual keyframe reference for the entire 15-second video. Strictly adhere to the 9-beat progression, compositional logic, emotional build-up,
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Loriel.AI](https://x.com/ou_zhen599)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/ou_zhen599/status/2083972703045013823)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16998&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 34: Gpt Image 2 On Chatgpt Prompt: Luxury Vogue
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+GPT image 2 on chatgpt  
+
+Prompt:
+
+Luxury Vogue poster, 9:16.
+
+#### 📝 คำสั่ง
+
+```
+Luxury Vogue poster, 9:16. Woman in oversized black streetwear on a chrome chair, dark studio, bold "I AM A CREATOR" behind. Hyper-realistic, minimalist, high contrast, 8K. Bottom-left quote + "ESTD. 2024". Face preservation max. https://t.co/qvwqAI7YBy
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16999_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Luxury Vogue - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Jannatul Ferdaus](https://x.com/jannatjes28)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/jannatjes28/status/2083972056518128092)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16999&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 35: Made With Gpt Image 2 Prompt Using The
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Made with GPT image 2
+
+Prompt 
+Using the uploaded photo as the definitive likeness reference, generate a tall, high-end portrait that pairs a photorealistic rendering of the subject with a smaller, st
+
+#### 📝 คำสั่ง
+
+```
+Made with GPT image 2
+
+Prompt 
+Using the uploaded photo as the definitive likeness reference, generate a tall, high-end portrait that pairs a photorealistic rendering of the subject with a smaller, stylized anime version of the same person matching facial features, hair,
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17000_0.jpg" width="600" alt="Made With Gpt Image 2 Prompt Using The - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Ahmad Faraz](https://x.com/iamahmedfaraz66)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/iamahmedfaraz66/status/2083968161423233408)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17000&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 36: Minimalist Watercolored Cities Travel Illustration Gpt Image 2
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Minimalist watercolored cities travel illustration
+
+GPT Image 2
+
+Prompt:
+Minimalist watercolor travel poster illustration of [LOCATION/LANDMARK], elegant architectural sketch with expressive ink linew
+
+#### 📝 คำสั่ง
+
+```
+Minimalist watercolor travel poster illustration of [LOCATION/LANDMARK], elegant architectural sketch with expressive ink linework and loose watercolor washes, bright white paper background with generous https://t.co/AHsHYBy9aq
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17001_0.jpg" width="600" alt="Minimalist Watercolored Cities Travel Illustration Gpt Image 2 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17001_1.jpg" width="600" alt="Minimalist Watercolored Cities Travel Illustration Gpt Image 2 - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17001_2.jpg" width="600" alt="Minimalist Watercolored Cities Travel Illustration Gpt Image 2 - Image 3">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Saul Goodman](https://x.com/Goodmanprotocol)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Goodmanprotocol/status/2083968147988856942)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17001&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 37: Photorealistic Studio Portrait Created Using Gpt Image 2
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Photorealistic studio portrait created using GPT Image 2 on ChatGPT.
+
+#### 📝 คำสั่ง
+
+```
+Create an ultra-photorealistic luxury fashion editorial portrait using the uploaded blue-background reference image as the composition guide.Recreate the original photograph with near-identical https://t.co/a2bE57ngpB
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17002_0.jpg" width="600" alt="Photorealistic Studio Portrait Created Using Gpt Image 2 - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Sidra](https://x.com/kakarPathan_)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/kakarPathan_/status/2083962581715423253)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17002&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 38: Watch His Hands🔪 Seedance 2.0 + Gpt Image
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Watch his hands🔪
+
+Seedance 2.0 + GPT Image 2
+
+Prompt👇🏻
+
+#### 📝 คำสั่ง
+
+```
+Watch his hands🔪
+
+Seedance 2.0 + GPT Image 2
+
+Prompt👇🏻
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [TechieSA](https://x.com/TechieBySA)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/TechieBySA/status/2083958926656045281)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17003&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 39: Gpt Image 2 On Chatgpt Prompt: Bold Surreal
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+GPT IMAGE 2 on CHATGPT 
+
+PROMPT:
+
+Bold surreal editorial portrait of [CHARACTER], shown in a centered frontal chest-up composition, wearing [CLOTHING].
+
+#### 📝 คำสั่ง
+
+```
+Bold surreal editorial portrait of [CHARACTER], shown in a centered frontal chest-up composition, wearing [CLOTHING]. Keep the portrait highly realistic and symmetrical, but interrupt one full vertical section of the subject with translucent https://t.co/9QsFkYsRmt
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17004_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Bold Surreal - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17004_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Bold Surreal - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Anissa](https://x.com/SimplyAnnisa)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/SimplyAnnisa/status/2083955533481173197)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17004&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 40: Gpt Image 2 On Chatgpt Prompt: Create A
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+GPT Image 2 on ChatGPT  
+
+Prompt:
+Create a premium advertising poster for [Doritos] featuring [Doritos].
+
+#### 📝 คำสั่ง
+
+```
+Create a premium advertising poster for [Doritos] featuring [Doritos].
+Transform the product into the center of a cinematic miniature world inspired by its brand DNA, category, function, texture, flavor, material, emotional promise, and cultural https://t.co/QtRIneXq6b
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17005_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17005_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [H A J R A](https://x.com/codewithhajra)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/codewithhajra/status/2083955020047794485)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17005&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 41: Elegant Black Stockings Teacher Image 1: Gpt Image
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Elegant Black Stockings Teacher
+
+Image 1: GPT Image 2
+Image 2: Flux + Lora
+Image 3: Seedream 5.0 Lite + Reference Image
+Image 4: Banana 2 + Reference Image
+
+Ref.
+
+#### 📝 คำสั่ง
+
+```
+Elegant Black Stockings Teacher
+
+Image 1: GPT Image 2
+Image 2: Flux + Lora
+Image 3: Seedream 5.0 Lite + Reference Image
+Image 4: Banana 2 + Reference Image
+
+Ref. Prompt (SFW) See reply, welcome to send photos.
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17006_0.jpg" width="600" alt="Elegant Black Stockings Teacher Image 1: Gpt Image - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17006_1.jpg" width="600" alt="Elegant Black Stockings Teacher Image 1: Gpt Image - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17006_2.jpg" width="600" alt="Elegant Black Stockings Teacher Image 1: Gpt Image - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17006_3.jpg" width="600" alt="Elegant Black Stockings Teacher Image 1: Gpt Image - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [jee chen](https://x.com/AIjee_tpe)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/AIjee_tpe/status/2083945305888989246)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17006&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 42: Gpt Image 2 On Chatgpt Prompt: Create A
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+GPT IMAGE 2 on Chatgpt 
+
+Prompt:
+Create a cinematic fashion editorial portrait at blue hour in an open wildflower field.
+
+#### 📝 คำสั่ง
+
+```
+Create a cinematic fashion editorial portrait at blue hour in an open wildflower field. A beautiful young woman with short, softly wavy dark hair and natural makeup stands among blooming pink and white poppies, wearing an oversized white crew-neck https://t.co/iekMVimzCZ
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17007_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17007_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17007_2.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17007_3.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Taaruk](https://x.com/Taaruk_)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Taaruk_/status/2083942638307483665)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17007&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 43: Desk Of Tatoo Artist By Gpt Image 2
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Desk Of Tatoo Artist by GPT Image 2
+
+Prompt in alt👇
+
+Try your professions and show your desks!
+
+#### 📝 คำสั่ง
+
+```
+Desk Of Tatoo Artist by GPT Image 2
+
+Prompt in alt👇
+
+Try your professions and show your desks!
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17008_0.jpg" width="600" alt="Desk Of Tatoo Artist By Gpt Image 2 - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Ilyas Salaoui](https://x.com/qoolstudio)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/qoolstudio/status/2083931009129558526)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17008&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 44: No Brakes Only Drift And Fast Speed Gpt
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+No Brakes only Drift and Fast Speed
+GPT Image 2 + Seedance 2
+
+Creation on  
+
+Prompt Shared Below 👇
+
+#### 📝 คำสั่ง
+
+```
+No Brakes only Drift and Fast Speed
+GPT Image 2 + Seedance 2
+
+Creation on @openart_ai 
+
+Prompt Shared Below 👇
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [ANKIT PATEL 🇮🇳 | AI](https://x.com/Ankit_patel211)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Ankit_patel211/status/2083930170868789545)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17009&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 45: 准备出门的美女👧 Gpt- Image 2 Prompt 👇 Create A
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+准备出门的美女👧
+
+GPT- image 2 prompt 👇
+
+Create a photorealistic 3:4 full-body smartphone portrait of an exceptionally beautiful and subtly sexy adult East Asian woman posing inside a modest apartment entrywa
+
+#### 📝 คำสั่ง
+
+```
+准备出门的美女👧
+
+GPT- image 2 prompt 👇
+
+Create a photorealistic 3:4 full-body smartphone portrait of an exceptionally beautiful and subtly sexy adult East Asian woman posing inside a modest apartment entryway. She has a slim yet naturally curvy hourglass figure, a full bust,
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17010_0.jpg" width="600" alt="准备出门的美女👧 Gpt- Image 2 Prompt 👇 Create A - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [John](https://x.com/johnAGI168)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/johnAGI168/status/2083924668868706584)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17010&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 46: Summer In Style Long Days, Golden Light, And
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Summer in Style
+
+Long days, golden light, and effortless style.
+
+#### 📝 คำสั่ง
+
+```
+Summer in Style
+
+Long days, golden light, and effortless style. Summer fashion feels best when it moves with the season light fabrics, vibrant colors, and cities that shine just as brightly as the people walking through them. ☀️🌿
+
+GPT image 2 prompt ⤵️
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17011_0.jpg" width="600" alt="Summer In Style Long Days, Golden Light, And - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17011_1.jpg" width="600" alt="Summer In Style Long Days, Golden Light, And - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17011_2.jpg" width="600" alt="Summer In Style Long Days, Golden Light, And - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17011_3.jpg" width="600" alt="Summer In Style Long Days, Golden Light, And - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Banana Prompts](https://x.com/bananaprompts)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/bananaprompts/status/2083918198643044622)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17011&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 47: This Is How It Looks When Ai Finally
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+This is how it looks when AI finally renders jump rope right 🪢
+
+Seedance 2.0 + GPT Image 2
+
+Prompt👇🏻
+
+#### 📝 คำสั่ง
+
+```
+This is how it looks when AI finally renders jump rope right 🪢
+
+Seedance 2.0 + GPT Image 2
+
+Prompt👇🏻
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [TechieSA](https://x.com/TechieBySA)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/TechieBySA/status/2083918161791897608)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17012&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 48: China Summer Diary Day 1 — Noon Escape
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+CHINA SUMMER DIARY
+Day 1 — Noon Escape
+
+Coffee in hand.
+
+#### 📝 คำสั่ง
+
+```
+CHINA SUMMER DIARY
+Day 1 — Noon Escape
+
+Coffee in hand.
+Sun above.
+A brand-new city to explore.
+
+📍 Shanghai, China 🇨🇳
+
+Created with GPT Image 2
+ARIF N STUDIOS
+
+Prompt ada di utas 
+
+#GPTImage2 #ChinaSummerDiary #NoonEscape #Shanghai #ARIFNSTUDIOS
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17013_0.jpg" width="600" alt="China Summer Diary Day 1 — Noon Escape - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17013_1.jpg" width="600" alt="China Summer Diary Day 1 — Noon Escape - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17013_2.jpg" width="600" alt="China Summer Diary Day 1 — Noon Escape - Image 3">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Haneul (하늘) N](https://x.com/KJr09687370)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/KJr09687370/status/2083915592420245643)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17013&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 49: 15 Seconds Made With Just Prompts?? 🔥 +
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+15 seconds made with just prompts??
+
+#### 📝 คำสั่ง
+
+```
+@itsshara_ai @Flovaai @Flovaai_Japan 15 seconds made with just prompts?? 🔥
+
+@Flovaai + Seedance 2.0 + GPT Image 2 is wild 
+No reference images. No animators. No team. 
+
+Just: idea → prompt → clip
+
+This is the future of solo creators right here.
+Drop the prompt 👇 need to try this
+
+@Flovaai_Japan #Flovaai
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Elara AI](https://x.com/ElaraAiLab)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/ElaraAiLab/status/2083914923344904399)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17014&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 50: Created This Pickle Ad Using Seedance 2.0 And
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Created this pickle ad using Seedance 2.0 and GPT Image 2
+
+Prompt 👇 
+
+Use the uploaded reference image as the exact character reference.
+
+#### 📝 คำสั่ง
+
+```
+Created this pickle ad using Seedance 2.0 and GPT Image 2
+
+Prompt 👇 
+
+Use the uploaded reference image as the exact character reference. Preserve her facial identity, hairstyle, eye color, makeup, skin tone, body proportions, white fitted graphic T-shirt, and overall appearance
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Smiling Khan](https://x.com/AIwithkhan)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/AIwithkhan/status/2083913109375516763)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17015&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 51: Home Seemed Peaceful Until Jarvis Casually Changed Everything
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Home seemed peaceful until Jarvis casually changed everything with one update.
+
+#### 📝 คำสั่ง
+
+```
+Home seemed peaceful until Jarvis casually changed everything with one update.
+
+GPT Image 2 + Seedance 2.0 on @budgetpixel 
+
+prompt
+
+Use the storyboard grid Image1 as the exact visual reference for character design, apartment layout, clothing, handbag, props, lighting, and
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Sharon Riley](https://x.com/Just_sharon7)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Just_sharon7/status/2083912532692001128)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17016&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 52: Beautiful Concept. The Transition From A Cozy Café
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Beautiful concept.
+
+#### 📝 คำสั่ง
+
+```
+@Zarnab_with_Ai Beautiful concept. The transition from a cozy café scene to a sunflower field feels like stepping into a dream. GPT Image 2 keeps proving that a well-crafted prompt can turn simple ideas into cinematic artwork.
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Abkr Sadiq](https://x.com/abs_uiux)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/abs_uiux/status/2083912381696974957)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17017&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 53: Luxury Sports Car Road Trip Gpt Image 2×
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Luxury Sports Car Road Trip 
+
+GPT image 2× Seedance 2.0 on  
+
+Prompt : Reference: Use the uploaded storyboard as the exact visual sequence and timing reference.
+
+#### 📝 คำสั่ง
+
+```
+Reference: Use the uploaded storyboard as the exact visual sequence and timing reference.
+Duration: 15 seconds. Aspect ratio: 16:9
+Style: ultra realistic cinematic luxury travel commercial. https://t.co/eCeSEnzgzx
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [𝐌](https://x.com/Strength04_X)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Strength04_X/status/2083911027989639467)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17018&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 54: See Every Moment In Style 🕶️ Using Seedance
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+See every moment in style 🕶️
+
+Using Seedance and GPT Image 2 
+
+Prompt :
+
+Create an ultra-realistic premium luxury eyewear commercial featuring the same young East Asian woman throughout the entire seq
+
+#### 📝 คำสั่ง
+
+```
+Create an ultra-realistic premium luxury eyewear commercial featuring the same young East Asian woman throughout the entire sequence. Maintain identical facial features, shoulder-length soft ash-brown wavy https://t.co/2Zpu4kNRHu
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Synthia](https://x.com/AIwithSynthia)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/AIwithSynthia/status/2083909727034003967)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17019&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 55: Coastal Rhythm Travel Set Created With Gpt-Image-2 On
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Coastal Rhythm Travel Set
+
+Created with gpt-image-2 on King of Prompt.
+
+#### 📝 คำสั่ง
+
+```
+Coastal Rhythm Travel Set
+
+Created with gpt-image-2 on King of Prompt.
+
+Web App &amp; Instagram links are in bio — comment under our Instagram posts or visit the website to get the prompt.
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17020_0.jpg" width="600" alt="Coastal Rhythm Travel Set Created With Gpt-Image-2 On - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17020_1.jpg" width="600" alt="Coastal Rhythm Travel Set Created With Gpt-Image-2 On - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [mertzabun.ai](https://x.com/mertzabunai)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/mertzabunai/status/2083909471546245299)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17020&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 56: 电商详情页-11™️What A Pet Food Product Page Should Really
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+电商详情页-11™️What a pet food product page should really be selling isn’t “formulation jargon,” but a chain of trust that pet owners can verify step by step: check the packaging, check the ingredients, ch
+
+#### 📝 คำสั่ง
+
+```
+电商详情页-11™️What a pet food product page should really be selling isn’t “formulation jargon,” but a chain of trust that pet owners can verify step by step: check the packaging, check the ingredients, check their pet’s condition, and check the instructions for switching to the
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17021_0.jpg" width="600" alt="电商详情页-11™️What A Pet Food Product Page Should Really - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17021_1.jpg" width="600" alt="电商详情页-11™️What A Pet Food Product Page Should Really - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Loriel.AI](https://x.com/ou_zhen599)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/ou_zhen599/status/2083909344920555841)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17021&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 57: Apple'S Product Pages Have That Scroll Effect. The
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Apple's product pages have that scroll effect.
+
+#### 📝 คำสั่ง
+
+```
+Apple's product pages have that scroll effect. The camera flies through a 3D world. Products float. Scenes transition. No cuts. One continuous flight driven by your scroll wheel.
+
+Here is what one costs to build in 2026.
+
+Big storytelling agencies (Noomo, WithLore, Utsubo):
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Freya Lawson](https://x.com/Freyabuilds)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Freyabuilds/status/2083908289046454447)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17022&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 58: Gpt Image 2 Prompt： Hyperrealistic Bio-Organic Fantasy Sci-Fi
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+GPT Image 2 Prompt：
+hyperrealistic bio-organic fantasy sci-fi 3D render, sprawling futuristic gothic megacity built from bone-white biomechanical spires resembling melted wax or coral formations, two 
+
+#### 📝 คำสั่ง
+
+```
+hyperrealistic bio-organic fantasy sci-fi 3D render, sprawling futuristic gothic megacity built from bone-white biomechanical spires resembling melted wax or coral formations, two towering twin needle spires piercing storm clouds at the vanishing point, https://t.co/dIsNYNeVjR
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17023_0.jpg" width="600" alt="Gpt Image 2 Prompt： Hyperrealistic Bio-Organic Fantasy Sci-Fi - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [leolee](https://x.com/listudio)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/listudio/status/2083907857418965449)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17023&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 59: Gpt Image 2 On Chatgpt An Ethereal Chinese
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+GPT IMAGE 2 on CHATGPT 
+
+An ethereal Chinese celestial empress floating above the heavens, wearing an exquisite flowing Hanfu in crimson red, ivory white and rich gold embroidery, endless silk ribbons
+
+#### 📝 คำสั่ง
+
+```
+GPT IMAGE 2 on CHATGPT 
+
+An ethereal Chinese celestial empress floating above the heavens, wearing an exquisite flowing Hanfu in crimson red, ivory white and rich gold embroidery, endless silk ribbons and translucent fabric dancing dramatically in the wind, ornate golden phoenix
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17024_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt An Ethereal Chinese - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17024_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt An Ethereal Chinese - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Simply Ray](https://x.com/kingofdairyque)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/kingofdairyque/status/2083906468936339797)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17024&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 60: Gpt Image 2 On Chatgpt App Base Prompt
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+GPT Image 2 on ChatGPT app
+
+Base prompt: A dramatic low-angle dusk view of an ultra-exclusive floating mega-yacht anchored in crystal-clear turquoise waters of a secluded tropical lagoon.
+
+#### 📝 คำสั่ง
+
+```
+A dramatic low-angle dusk view of an ultra-exclusive floating mega-yacht anchored in crystal-clear turquoise waters of a secluded tropical lagoon. The expansive upper deck features a polished teak helipad that seamlessly incorporates a https://t.co/ZN9qXf8Qo1
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17025_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt App Base Prompt - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17025_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt App Base Prompt - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17025_2.jpg" width="600" alt="Gpt Image 2 On Chatgpt App Base Prompt - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17025_3.jpg" width="600" alt="Gpt Image 2 On Chatgpt App Base Prompt - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Mr Das](https://x.com/MrDasOnX)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/MrDasOnX/status/2083905745163288993)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17025&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 61: Gpt Image 2 On Chatgpt Prompt; An Ultra-Realistic
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+GPT Image 2 on ChatGPT 
+
+Prompt;
+
+An ultra-realistic documentary-style photograph of a stylish young woman spending a relaxed Friday evening inside a bustling independent record store in the heart of 
+
+#### 📝 คำสั่ง
+
+```
+GPT Image 2 on ChatGPT 
+
+Prompt;
+
+An ultra-realistic documentary-style photograph of a stylish young woman spending a relaxed Friday evening inside a bustling independent record store in the heart of a lively downtown neighborhood during the late 1980s. Warm incandescent ceiling
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17026_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt; An Ultra-Realistic - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17026_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt; An Ultra-Realistic - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Jack](https://x.com/j_smeaton99)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/j_smeaton99/status/2083905245890195468)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17026&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 62: Golden Hour Hits Different When The View Matches
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Golden hour hits different when the view matches the vibe 🖤
+
+GPT Image 2 
+
+Prompt
+
+Ultra-realistic DSLR portrait of a handsome bearded South Asian man sitting casually on stone steps beside a waterfro
+
+#### 📝 คำสั่ง
+
+```
+Golden hour hits different when the view matches the vibe 🖤
+
+GPT Image 2 
+
+Prompt
+
+Ultra-realistic DSLR portrait of a handsome bearded South Asian man sitting casually on stone steps beside a waterfront café during golden hour. He wears a loose black button-up shirt, off-white
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17027_0.jpg" width="600" alt="Golden Hour Hits Different When The View Matches - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Zar⭕on](https://x.com/Xaroon_x)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Xaroon_x/status/2083903811140350223)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17027&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 63: Gpt Image 2 Prompt : Create A 9:16
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Gpt Image 2
+Prompt :
+Create a 9:16 photorealistic editorial portrait.
+
+#### 📝 คำสั่ง
+
+```
+Create a 9:16 photorealistic editorial portrait.
+
+Waist-up portrait, high angle, looking down, front-left three-quarter view
+
+A 20s seductive stunning Japanese or Korean woman. full bust, narrow defined waist, flat abdomen, young beautiful Korean idol face, https://t.co/lWee2w4Zkf
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17028_0.jpg" width="600" alt="Gpt Image 2 Prompt : Create A 9:16 - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Nailai7981](https://x.com/VIBEQUIRKLABS)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/VIBEQUIRKLABS/status/2083900842265219129)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17028&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 64: Made With Gpt Image 2 On Chatgpt Prompt
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Made with GPT image 2 on chatgpt prompt 👇 
+A cozy café moment and a golden sunflower field come together to create a warm, dreamy aesthetic.
+
+#### 📝 คำสั่ง
+
+```
+Made with GPT image 2 on chatgpt prompt 👇 
+A cozy café moment and a golden sunflower field come together to create a warm, dreamy aesthetic. In the first scene, a young woman sits on the edge of an oversized iced coffee cup, enjoying her drink in a charming coffeehouse
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17029_0.jpg" width="600" alt="Made With Gpt Image 2 On Chatgpt Prompt - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17029_1.jpg" width="600" alt="Made With Gpt Image 2 On Chatgpt Prompt - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2083899944570847241)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17029&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 65: Let Me Take You To My Boxing Classes
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Let me take you to my boxing classes 🥊 
+
+GPT Image 2 and Seedance 
+
+Prompt 👇 
+
+Use the uploaded reference image as the exact character reference.
+
+#### 📝 คำสั่ง
+
+```
+Let me take you to my boxing classes 🥊 
+
+GPT Image 2 and Seedance 
+
+Prompt 👇 
+
+Use the uploaded reference image as the exact character reference. Preserve her facial identity, hairstyle, eye color, makeup, skin tone, body proportions, and facial consistency throughout every
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Nexa Tech Ai](https://x.com/Nexa_Tech_Ai)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Nexa_Tech_Ai/status/2083896734271553645)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17030&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 66: Art-Directed Prompt System / Gpt Image 2 If
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Art-directed prompt system / GPT Image 2
+
+If you generate slop, it means you don’t know how to explain your ideas to AI.
+
+#### 📝 คำสั่ง
+
+```
+Art-directed prompt system / GPT Image 2
+
+If you generate slop, it means you don’t know how to explain your ideas to AI. That’s okay if you’re not a designer 
+
+I did the work for you
+Learn below 👇
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17031_0.jpg" width="600" alt="Art-Directed Prompt System / Gpt Image 2 If - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [AmirMušić](https://x.com/AmirMushich)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/AmirMushich/status/2083895488294568180)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17031&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 67: No Pool. Just Summer. Generated With Gpt-Image-2. Full
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+No pool.
+
+#### 📝 คำสั่ง
+
+```
+No pool. Just summer.
+
+Generated with gpt-image-2. Full prompt in thread. 🧵
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17032_0.jpg" width="600" alt="No Pool. Just Summer. Generated With Gpt-Image-2. Full - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Nine-Shell](https://x.com/Nine_Shell)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Nine_Shell/status/2083894403366821984)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17032&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 68: Gpt Image 2 On Chatgpt Prompt : Use
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+GPT image  2 on chatgpt
+
+prompt : Use the single uploaded reference image as the primary and exclusive identity, appearance, outfit, and styling reference for the same clearly adult woman.
+
+#### 📝 คำสั่ง
+
+```
+Use the single uploaded reference image as the primary and exclusive identity, appearance, outfit, and styling reference for the same clearly adult woman.
+
+REFERENCE RULE
+
+Preserve only the traits visibly shown in the uploaded reference:
+
+- https://t.co/u3n17eL9f6
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17033_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt : Use - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17033_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt : Use - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17033_2.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt : Use - Image 3">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Pyona](https://x.com/pyona_ai)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/pyona_ai/status/2083893809696375040)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17033&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 69: Gpt Image 2 On Chatgpt Prompt : Use
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+GPT image  2 on chatgpt
+
+prompt : Use the single uploaded reference image as the primary and exclusive identity, hairstyle, accessory, outfit, and styling reference for the same clearly adult woman.
+
+#### 📝 คำสั่ง
+
+```
+Use the single uploaded reference image as the primary and exclusive identity, hairstyle, accessory, outfit, and styling reference for the same clearly adult woman.
+
+REFERENCE RULE
+
+Preserve only what is visibly shown in the uploaded reference https://t.co/eJEVzteand
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17034_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt : Use - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17034_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt : Use - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17034_2.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt : Use - Image 3">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Pyona](https://x.com/pyona_ai)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/pyona_ai/status/2083892379808133383)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17034&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 70: Gpt Image 2 On Chatgpt Prompt – Me
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+GPT image 2 on Chatgpt 
+
+ PROMPT – ME AND MY MINI CARTOON VERSION Open ChatGPT, 
+.upload your photo, and copy/paste the prompt below: 
+ 
+Use the uploaded reference photo and preserve 100% of the perso
+
+#### 📝 คำสั่ง
+
+```
+GPT image 2 on Chatgpt 
+
+ PROMPT – ME AND MY MINI CARTOON VERSION Open ChatGPT, 
+.upload your photo, and copy/paste the prompt below: 
+ 
+Use the uploaded reference photo and preserve 100% of the person's actual physical features, including: Face shape Eyes Eyebrows Nose Mouth
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17035_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt – Me - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Soul | AI](https://x.com/iamsoulAI)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/iamsoulAI/status/2083889550506832383)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17035&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 71: Gpt Image 2 On Chatgpt Prompt : Use
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+GPT image  2 on chatgpt
+
+prompt : Use the single uploaded reference image as the primary and exclusive identity, hairstyle, accessory, outfit, and styling reference for the same clearly adult woman.
+
+#### 📝 คำสั่ง
+
+```
+Use the single uploaded reference image as the primary and exclusive identity, hairstyle, accessory, outfit, and styling reference for the same clearly adult woman.
+
+REFERENCE RULE
+
+Preserve only what is visibly shown in the uploaded reference https://t.co/Pz50lghTgG
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17036_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt : Use - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17036_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt : Use - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17036_2.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt : Use - Image 3">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Pyona](https://x.com/pyona_ai)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/pyona_ai/status/2083882299695780199)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17036&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 72: Gpt Image 2 On Chat Gpt Prompt: A
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+GPT image 2 on chat GPT
+
+Prompt:
+A 3D pop-out illusion digital artwork featuring a stylish young girl with a vibrant purple bob haircut and light freckles on her face.
+
+#### 📝 คำสั่ง
+
+```
+A 3D pop-out illusion digital artwork featuring a stylish young girl with a vibrant purple bob haircut and light freckles on her face. She is wearing trendy translucent yellow-tinted sunglasses, a bright orange streetwear tracksuit (matching https://t.co/o5pFtYTwOP
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17037_0.jpg" width="600" alt="Gpt Image 2 On Chat Gpt Prompt: A - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Oops X](https://x.com/Oops007_X)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Oops007_X/status/2083879264860999865)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17037&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 73: The Vibrance In Her Style Made With Gpt
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+The vibrance in her style
+Made with GPT IMAGE 2
+Prompt:
+
+Surreal maximalist fashion artwork, naturally beautiful young woman, full body, near foreground, facing camera with calm magnetic expression.
+
+#### 📝 คำสั่ง
+
+```
+Surreal maximalist fashion artwork, naturally beautiful young woman, full body, near foreground, facing camera with calm magnetic expression. Relaxed plain white cotton T shirt, faded medium blue straight leg jeans, https://t.co/z4eZHRH29p
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17038_0.jpg" width="600" alt="The Vibrance In Her Style Made With Gpt - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Al-Shamus](https://x.com/im_shahid7)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/im_shahid7/status/2083879200336097658)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17038&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 74: 电商详情页-8™️If You Want Your Ice Cream Product Page
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+电商详情页-8™️If you want your ice cream product page to look both sweet and sophisticated, don’t clutter the entire page with colors: assign just one main color to each section, and the colors will natura
+
+#### 📝 คำสั่ง
+
+```
+电商详情页-8™️If you want your ice cream product page to look both sweet and sophisticated, don’t clutter the entire page with colors: assign just one main color to each section, and the colors will naturally guide the user through the page.
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17039_0.jpg" width="600" alt="电商详情页-8™️If You Want Your Ice Cream Product Page - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17039_1.jpg" width="600" alt="电商详情页-8™️If You Want Your Ice Cream Product Page - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Loriel.AI](https://x.com/ou_zhen599)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/ou_zhen599/status/2083878831002362187)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17039&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 75: Gpt Image 2 On Chatgpt Prompt: Use The
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+GPT Image 2 on ChatGPT 
+
+Prompt:
+Use the uploaded reference image as the only identity reference.
+
+#### 📝 คำสั่ง
+
+```
+Use the uploaded reference image as the only identity reference. Preserve the subject’s exact facial features, face shape, eye shape, nose, lips, skin tone, hairstyle, hair texture, body proportions, and overall recognizable appearance with high https://t.co/IEZfe5Z621
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17040_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Use The - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17040_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Use The - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Meem](https://x.com/mehvishs25)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/mehvishs25/status/2083878000639307983)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17040&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 76: Country Suitcase By Gpt Image 2 Prompt In
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Country Suitcase by GPT Image 2
+
+Prompt in alt👇
+
+Try your country, the best ones I will repost🔁
+
+#### 📝 คำสั่ง
+
+```
+Country Suitcase by GPT Image 2
+
+Prompt in alt👇
+
+Try your country, the best ones I will repost🔁
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17041_0.jpg" width="600" alt="Country Suitcase By Gpt Image 2 Prompt In - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17041_1.jpg" width="600" alt="Country Suitcase By Gpt Image 2 Prompt In - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17041_2.jpg" width="600" alt="Country Suitcase By Gpt Image 2 Prompt In - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17041_3.jpg" width="600" alt="Country Suitcase By Gpt Image 2 Prompt In - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Ilyas Salaoui](https://x.com/qoolstudio)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/qoolstudio/status/2083876646054957339)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17041&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 77: Try This Editorial Portrait Poster Using Gpt Image
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Try this editorial portrait poster using GPT Image 2 prompt 👇
+Reply with "Portrait3" and I'll send you the prompt.
+
+#### 📝 คำสั่ง
+
+```
+Try this editorial portrait poster using GPT Image 2 prompt 👇
+Reply with "Portrait3" and I'll send you the prompt.
+Up next: Dreamina Seedance 25 is live.
+#GPTImage2 #aiphotoediting #aiprompts
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17042_0.jpg" width="600" alt="Try This Editorial Portrait Poster Using Gpt Image - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Uzair Baig](https://x.com/aiwithuzair)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/aiwithuzair/status/2083875011371078137)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17042&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 78: 电商详情页-7™️The Sophisticated Look Of A Hand-Drawn Product Detail
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+电商详情页-7™️The sophisticated look of a hand-drawn product detail page isn’t about turning the product into an illustration: it’s about preserving the drink’s realistic icy texture and using notes that l
+
+#### 📝 คำสั่ง
+
+```
+电商详情页-7™️The sophisticated look of a hand-drawn product detail page isn’t about turning the product into an illustration: it’s about preserving the drink’s realistic icy texture and using notes that look like “barista’s notes” to explain its flavors.
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17043_0.jpg" width="600" alt="电商详情页-7™️The Sophisticated Look Of A Hand-Drawn Product Detail - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17043_1.jpg" width="600" alt="电商详情页-7™️The Sophisticated Look Of A Hand-Drawn Product Detail - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Loriel.AI](https://x.com/ou_zhen599)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/ou_zhen599/status/2083872370297876820)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17043&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 79: Gpt Image 2 Or Chatgpt Prompt: Premium Paint
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Gpt image 2 or chatgpt
+
+Prompt:
+Premium paint ad poster, realistic ColorMax Paint can, glossy blue, orange, yellow &amp; white paint splashes, modern interior + exterior background, dramatic lighting,
+
+#### 📝 คำสั่ง
+
+```
+Premium paint ad poster, realistic ColorMax Paint can, glossy blue, orange, yellow &amp; white paint splashes, modern interior + exterior background, dramatic lighting, luxury commercial, photorealistic, clean typography, ultra-detailed, 9:16. https://t.co/tzvrvPlvtC
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17044_0.jpg" width="600" alt="Gpt Image 2 Or Chatgpt Prompt: Premium Paint - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Jannatul Ferdaus](https://x.com/jannatjes28)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/jannatjes28/status/2083871146739728432)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17044&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 80: Gpt Image 2 Created Really Beautiful Image With
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+GPT image 2 created really beautiful image with the simple prompt
+
+#### 📝 คำสั่ง
+
+```
+@nagarjuncreates GPT image 2 created really beautiful image with the simple prompt
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [mini singh](https://x.com/KaminiKamini222)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/KaminiKamini222/status/2083869719640109195)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17045&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 81: “Golden Hour” — A Premium Lifestyle Tvc Concept
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+“Golden Hour” — a premium lifestyle TVC concept built around quiet luxury.
+
+#### 📝 คำสั่ง
+
+```
+"Golden Hour" · TVC · 15s · Mediterranean Summer
+Ad Type: TVC
+Script Type: Premium Lifestyle
+Aspect Ratio: 9:16
+Platform: Instagram Reels / TikTok
+I. Style &amp; https://t.co/dPu3uDG2PO
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Ima Studio](https://x.com/ImaStudio_ai)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/ImaStudio_ai/status/2083867907956875594)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17046&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 82: Minimax H3 Shipped Last Week. We Spent A
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+MiniMax H3 shipped last week.
+
+#### 📝 คำสั่ง
+
+```
+MiniMax H3 shipped last week. We spent a few days going through what the community built with it. What stands out:
+
+Native 2K with audio in the same pass. 2560×1440, 24fps, 4–15s. The audio isn't bolted on — ambience, foley and dialogue land on the frame you specify. Write "heels
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17047_0.jpg" width="600" alt="Minimax H3 Shipped Last Week. We Spent A - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [super Lewis](https://x.com/superlewis88)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/superlewis88/status/2083867707032617219)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17047&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 83: I Made This 15-Second Clip Using Created With
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+I made this 15-second clip using  
+
+Created with Seedance 2.0 + GPT Image 2.
+
+#### 📝 คำสั่ง
+
+```
+I made this 15-second clip using  @Flovaai
+
+Created with Seedance 2.0 + GPT Image 2.
+
+No reference images. No animators. Just prompts
+
+Prompt below:
+@Flovaai_Japan  #Flovaai #Flovacpp
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Shara I Ai Video Creator](https://x.com/itsshara_ai)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/itsshara_ai/status/2083867032467214653)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17048&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 84: Since The Launch Of Gpt Image 2 And
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Since the launch of  GPT Image 2 and our latest prompt, we've seen a huge improvement in the quality of our AI-generated transfer announcements.
+
+#### 📝 คำสั่ง
+
+```
+Since the launch of @OpenAI's GPT Image 2 and our latest prompt, we've seen a huge improvement in the quality of our AI-generated transfer announcements.
+
+Generating artwork for thousands of footballers from around the world isn't always straightforward, especially for
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17049_0.jpg" width="600" alt="Since The Launch Of Gpt Image 2 And - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17049_1.jpg" width="600" alt="Since The Launch Of Gpt Image 2 And - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Ultimate XI](https://x.com/ultimate_xi_io)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/ultimate_xi_io/status/2083865895642812815)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17049&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 85: My Honest Review Of Hailuo 3 After Testing
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+My honest review of Hailuo 3 after testing it on PixVerse...
+
+#### 📝 คำสั่ง
+
+```
+My honest review of Hailuo 3 after testing it on PixVerse...
+
+One thing that genuinely surprised me was how well it handled scenes that are often difficult for AI video models. It was able to generate clips that other models might flag or heavily restrict, while still producing
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [LAPTOP LIFESTYLE BLOGGER](https://x.com/MonetizationDon)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/MonetizationDon/status/2083862644872630304)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17050&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 86: That Gpt Image 2 Prompt Is Basically A
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+That GPT IMAGE 2 prompt is basically a recipe for a stylized, wobbly-ink alt character poster with huge eyes, chunky shapes, and hand-painted vibes.
+
+#### 📝 คำสั่ง
+
+```
+@SimplyAnnisa That GPT IMAGE 2 prompt is basically a recipe for a stylized, wobbly-ink alt character poster with huge eyes, chunky shapes, and hand-painted vibes.
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [ÀBDŪLLÂH](https://x.com/itxabdullaa)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/itxabdullaa/status/2083861956310741085)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17051&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 87: That Gpt Image 2 Prompt Is Built For
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+That GPT IMAGE 2 prompt is built for a museum-cover vibe — photoreal face meets Bauhaus surrealism in perfect mid-century tones.
+
+#### 📝 คำสั่ง
+
+```
+@Taaruk_ That GPT IMAGE 2 prompt is built for a museum-cover vibe — photoreal face meets Bauhaus surrealism in perfect mid-century tones.
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [ÀBDŪLLÂH](https://x.com/itxabdullaa)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/itxabdullaa/status/2083860256912760955)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17052&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 88: Summer Vibes Luxury Style And Ai Bringing It
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Summer vibes luxury style and AI bringing it all together.
+
+#### 📝 คำสั่ง
+
+```
+Ultra-realistic fashion portrait of a stylish young woman outdoors under a vivid blue summer sky with soft white clouds. Low-angle smartphone perspective from chest level https://t.co/0NEhLt1jQo https://t.co/tudjVChLDc
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17053_0.jpg" width="600" alt="Summer Vibes Luxury Style And Ai Bringing It - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [king jomo](https://x.com/themostjomo)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/themostjomo/status/2083859744507199505)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17053&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 89: 电商详情页-5™️For Food Pages With A Wide Variety Of
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+电商详情页-5™️For food pages with a wide variety of products, there’s no need to design them like supermarket posters: Have each banner correspond to a single purchasing motivation, and users will be able 
+
+#### 📝 คำสั่ง
+
+```
+电商详情页-5™️For food pages with a wide variety of products, there’s no need to design them like supermarket posters: Have each banner correspond to a single purchasing motivation, and users will be able to find “what they feel like eating today” more quickly.
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17054_0.jpg" width="600" alt="电商详情页-5™️For Food Pages With A Wide Variety Of - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17054_1.jpg" width="600" alt="电商详情页-5™️For Food Pages With A Wide Variety Of - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Loriel.AI](https://x.com/ou_zhen599)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/ou_zhen599/status/2083859571588890762)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17054&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 90: Gpt Image 2 On Chatgpt Prompt: Create A
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+GPT IMAGE 2 on Chatgpt 
+
+Prompt:
+Create a contemporary editorial collage portrait that seamlessly merges fashion photography with modern geometric graphic design.
+
+#### 📝 คำสั่ง
+
+```
+Create a contemporary editorial collage portrait that seamlessly merges fashion photography with modern geometric graphic design. Center a photorealistic waist-up portrait facing directly toward the camera with a neutral, confident expression. https://t.co/e1XnU6YyqQ
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17055_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17055_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17055_2.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 3">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Taaruk](https://x.com/Taaruk_)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Taaruk_/status/2083856573982535929)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17055&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 91: Crafted To Perfection. Designed To Be Unforgettable. Burgundy
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+Crafted to perfection.
+
+#### 📝 คำสั่ง
+
+```
+Crafted to perfection. Designed to be unforgettable. Burgundy never looked this iconic. ❤️
+
+Create with GPT IMAGE 2+ seedance 2.0
+
+Prompt⤵️:
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17056_0.jpg" width="600" alt="Crafted To Perfection. Designed To Be Unforgettable. Burgundy - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Hania Ai](https://x.com/HaniaAi12)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/HaniaAi12/status/2083856545440305261)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17056&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 92: This Is Stunning! Gpt Image 2 Absolutely Nailed
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+This is stunning!
+
+#### 📝 คำสั่ง
+
+```
+@noorlewisx This is stunning! GPT Image 2 absolutely nailed the natural lighting and skin texture. The park setting feels incredibly lifelike, and thanks for sharing the full prompt! 🙌
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Maria](https://x.com/thisismariaa25)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/thisismariaa25/status/2083851240123822187)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17057&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 93: 电商详情页-3™️The Star Of A Juice Product Page Shouldn’T
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+电商详情页-3™️The star of a juice product page shouldn’t be overshadowed by the fruit: Make the packaging the focal point of the page, with the fruit serving only as “proof of freshness” arranged around it
+
+#### 📝 คำสั่ง
+
+```
+电商详情页-3™️The star of a juice product page shouldn’t be overshadowed by the fruit: Make the packaging the focal point of the page, with the fruit serving only as “proof of freshness” arranged around it.
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17058_0.jpg" width="600" alt="电商详情页-3™️The Star Of A Juice Product Page Shouldn’T - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17058_1.jpg" width="600" alt="电商详情页-3™️The Star Of A Juice Product Page Shouldn’T - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Loriel.AI](https://x.com/ou_zhen599)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/ou_zhen599/status/2083845067413016617)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17058&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 94: This Is Stunning Gpt Image 2 Absolutely Crushed
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+This is stunning  GPT Image 2 absolutely crushed the natural lighting and skin texture.
+
+#### 📝 คำสั่ง
+
+```
+@noorlewisx This is stunning  GPT Image 2 absolutely crushed the natural lighting and skin texture. The park atmosphere feels so real. Thanks for sharing the full prompt!
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Abkr Sadiq](https://x.com/abs_uiux)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/abs_uiux/status/2083840970882236526)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17059&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 95: 电商详情页-2™️The Biggest Mistake On A Product Detail Page
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+电商详情页-2™️The biggest mistake on a product detail page is cramming all the selling points onto the first screen: by breaking down the questions users are likely to ask into three columns, the page will
+
+#### 📝 คำสั่ง
+
+```
+电商详情页-2™️The biggest mistake on a product detail page is cramming all the selling points onto the first screen: by breaking down the questions users are likely to ask into three columns, the page will look more like a sophisticated “buying guide.”
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17060_0.jpg" width="600" alt="电商详情页-2™️The Biggest Mistake On A Product Detail Page - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17060_1.jpg" width="600" alt="电商详情页-2™️The Biggest Mistake On A Product Detail Page - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Loriel.AI](https://x.com/ou_zhen599)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/ou_zhen599/status/2083839536229147124)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17060&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 96: 电商详情页-1™️E-Commerce Product Detail Pages Shouldn’T Start With “Selling
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+电商详情页-1™️E-commerce product detail pages shouldn’t start with “selling points”; instead, they should be structured according to the user’s purchasing psychology: first, the desire to buy; then, buildi
+
+#### 📝 คำสั่ง
+
+```
+电商详情页-1™️E-commerce product detail pages shouldn’t start with “selling points”; instead, they should be structured according to the user’s purchasing psychology: first, the desire to buy; then, building trust; next, making a choice; and finally, adding to the cart.
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17061_0.jpg" width="600" alt="电商详情页-1™️E-Commerce Product Detail Pages Shouldn’T Start With “Selling - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17061_1.jpg" width="600" alt="电商详情页-1™️E-Commerce Product Detail Pages Shouldn’T Start With “Selling - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17061_2.jpg" width="600" alt="电商详情页-1™️E-Commerce Product Detail Pages Shouldn’T Start With “Selling - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17061_3.jpg" width="600" alt="电商详情页-1™️E-Commerce Product Detail Pages Shouldn’T Start With “Selling - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Loriel.AI](https://x.com/ou_zhen599)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/ou_zhen599/status/2083838916579217887)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17061&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 97: Gpt Image 2 On Chatgpt This Is The
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+GPT image  2 on ChatGPT   
+
+This is the revised version.
+
+#### 📝 คำสั่ง
+
+```
+Use the uploaded reference image as the primary identity reference for the same clearly adult person.
+
+Preserve the subject’s recognizable identity and overall impression based only on what is visible in the
+```
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Pyona](https://x.com/pyona_ai)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/pyona_ai/status/2083838562395717774)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17062&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 98: ™️E-Commerce Product Detail Pages Shouldn’T Start With “Selling
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+™️E-commerce product detail pages shouldn’t start with “selling points”; instead, they should be structured according to the user’s purchasing psychology: first, the desire to buy; then, building trus
+
+#### 📝 คำสั่ง
+
+```
+™️E-commerce product detail pages shouldn’t start with “selling points”; instead, they should be structured according to the user’s purchasing psychology: first, the desire to buy; then, building trust; next, making a choice; and finally, adding to the cart.
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17063_0.jpg" width="600" alt="™️E-Commerce Product Detail Pages Shouldn’T Start With “Selling - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17063_1.jpg" width="600" alt="™️E-Commerce Product Detail Pages Shouldn’T Start With “Selling - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17063_2.jpg" width="600" alt="™️E-Commerce Product Detail Pages Shouldn’T Start With “Selling - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17063_3.jpg" width="600" alt="™️E-Commerce Product Detail Pages Shouldn’T Start With “Selling - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Loriel.AI](https://x.com/ou_zhen599)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/ou_zhen599/status/2083830994675871947)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17063&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 99: Gpt Image 2 Prompt: Product Alibi The Product
+
+![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
+
+#### 📖 คำอธิบาย
+
+GPT Image 2 Prompt: Product Alibi
+
+The product did nothing.
+
+#### 📝 คำสั่ง
+
+```
+Product Alibi
+
+The product did nothing. The evidence says otherwise.
+
+Build the ad from the aftermath not the action.
+
+Nike splits the track. Dyson bends the room. Polaroid traps light. Tabasco scorches the table.
+
+Full prompt in the next comment https://t.co/M01WHSfbQN
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17064_0.jpg" width="600" alt="Gpt Image 2 Prompt: Product Alibi The Product - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17064_1.jpg" width="600" alt="Gpt Image 2 Prompt: Product Alibi The Product - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17064_2.jpg" width="600" alt="Gpt Image 2 Prompt: Product Alibi The Product - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17064_3.jpg" width="600" alt="Gpt Image 2 Prompt: Product Alibi The Product - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [AZIZ | AI 🇸🇦](https://x.com/aziz4ai)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/aziz4ai/status/2083826777978208381)
+- **เผยแพร่เมื่อ:** 2 สิงหาคม 2569
+- **ภาษา:** TH-TH
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=17064&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 100: ชายหนุ่มหล่อที่สุดในโลก
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -411,7 +4303,7 @@ most handsome man ever
 
 ---
 
-### No. 2: คำสั่งสำหรับภาพประกอบโปสเตอร์ท่องเที่ยวระดับพรีเมียม
+### No. 101: คำสั่งสำหรับภาพประกอบโปสเตอร์ท่องเที่ยวระดับพรีเมียม
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -462,7 +4354,7 @@ Create a premium editorial travel poster illustration of [PLACE]. Automatically 
 
 ---
 
-### No. 3: ภาพบุคคลหญิงเอเชียใต้ในฮิญาบสีพีช
+### No. 102: ภาพบุคคลหญิงเอเชียใต้ในฮิญาบสีพีช
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -495,7 +4387,7 @@ Ultra-realistic DSLR portrait of a beautiful young South Asian woman wearing a s
 
 ---
 
-### No. 4: ชายสไตล์บนดาดฟ้ายามค่ำคืน
+### No. 103: ชายสไตล์บนดาดฟ้ายามค่ำคืน
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -528,7 +4420,7 @@ A cinematic low-angle medium shot captures a stylish man with uploaded face as r
 
 ---
 
-### No. 5: ภาพบุคคลเมืองเหนือจริงสไตล์ IMAX Netflix
+### No. 104: ภาพบุคคลเมืองเหนือจริงสไตล์ IMAX Netflix
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -553,7 +4445,7 @@ Ultra-realistic IMAX-level Netflix-style cinematic surreal city portrait, 3:4 ve
 
 ---
 
-### No. 6: ภาพบุคคลแฟนบอลหญิงในสนามกีฬายามค่ำคืน
+### No. 105: ภาพบุคคลแฟนบอลหญิงในสนามกีฬายามค่ำคืน
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -586,7 +4478,7 @@ Ultra-realistic IMAX-level Netflix-style cinematic surreal city portrait, 3:4 ve
 
 ---
 
-### No. 7: ภาพบุคคลศิลปะวิจิตรสมจริงระดับสูงของหญิงสาว
+### No. 106: ภาพบุคคลศิลปะวิจิตรสมจริงระดับสูงของหญิงสาว
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -619,7 +4511,7 @@ Ultra realistic fine art portrait of a woman with a calm, intense expression, ma
 
 ---
 
-### No. 8: สเก็ตช์สตอรี่บอร์ดไล่ล่าบนดาดฟ้าแบบภาพยนตร์
+### No. 107: สเก็ตช์สตอรี่บอร์ดไล่ล่าบนดาดฟ้าแบบภาพยนตร์
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -652,7 +4544,7 @@ Using these two characters as reference. I want you to create a landscape clean 
 
 ---
 
-### No. 9: ภาพบุคคลชายหาดเขตร้อนสมจริงระดับสูง
+### No. 108: ภาพบุคคลชายหาดเขตร้อนสมจริงระดับสูง
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -697,7 +4589,7 @@ Ultra-realistic tropical beach portrait of a young woman seated on a large textu
 
 ---
 
-### No. 10: โปสเตอร์แฟนตาซีมืดสีโมโนโครมสไตล์ภาพวาดหมึก
+### No. 109: โปสเตอร์แฟนตาซีมืดสีโมโนโครมสไตล์ภาพวาดหมึก
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -736,7 +4628,7 @@ Create an ultra-premium vertical monochrome ink-wash dark-fantasy poster illustr
 
 ---
 
-### No. 11: โปสเตอร์หรู การเปิดเผยในความมืดใต้น้ำ
+### No. 110: โปสเตอร์หรู การเปิดเผยในความมืดใต้น้ำ
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -769,7 +4661,7 @@ submerge the face, hair, torso and background almost entirely in darkness
 
 ---
 
-### No. 12: การแต่งภาพเซลฟี่สมจริงระดับสูงจากสมาร์ทโฟน
+### No. 111: การแต่งภาพเซลฟี่สมจริงระดับสูงจากสมาร์ทโฟน
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -822,7 +4714,7 @@ Create an ultra-photorealistic, 8K HDR smartphone selfie with authentic RAW smar
 
 ---
 
-### No. 13: คำสั่งสำหรับสตอรี่บอร์ดโฆษณารองเท้าสนีกเกอร์ระดับหรู
+### No. 112: คำสั่งสำหรับสตอรี่บอร์ดโฆษณารองเท้าสนีกเกอร์ระดับหรู
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -864,7 +4756,7 @@ HEADER:
 
 ---
 
-### No. 14: แคมเปญเสื้อผ้ากีฬาดาวฟุตบอลในท่วงท่าเคลื่อนไหว
+### No. 113: แคมเปญเสื้อผ้ากีฬาดาวฟุตบอลในท่วงท่าเคลื่อนไหว
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -915,7 +4807,7 @@ Ultra-premium sportswear campaign featuring a world-class football star captured
 
 ---
 
-### No. 15: ภาพสเก็ตช์ลายเส้นมือของหญิงสาวสไตล์
+### No. 114: ภาพสเก็ตช์ลายเส้นมือของหญิงสาวสไตล์
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -954,7 +4846,7 @@ Create a simple hand-drawn doodle illustration of a stylish young woman in a rel
 
 ---
 
-### No. 16: ภาพบุคคลแฟชั่นตะวันตกสมจริงระดับภาพถ่าย
+### No. 115: ภาพบุคคลแฟชั่นตะวันตกสมจริงระดับภาพถ่าย
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -993,7 +4885,7 @@ Create a photorealistic 3:4 vertical Western fashion portrait of an exceptionall
 
 ---
 
-### No. 17: หญิงสาวในบาร์แสงสลัวแห่งโตเกียว
+### No. 116: หญิงสาวในบาร์แสงสลัวแห่งโตเกียว
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1026,7 +4918,7 @@ A three-quarter body shot of a single young woman seated on a bar stool inside a
 
 ---
 
-### No. 18: ภาพบุคคลแบบภาพยนตร์ของไซร่าในเสื้อสเวตเตอร์สีเขียว
+### No. 117: ภาพบุคคลแบบภาพยนตร์ของไซร่าในเสื้อสเวตเตอร์สีเขียว
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1059,7 +4951,7 @@ A high-quality cinematic portrait of an 18-year-old girl named Saira. She is wea
 
 ---
 
-### No. 19: โปสเตอร์ซองบุหรี่โฮโลแกรมแนวอนาคต
+### No. 118: โปสเตอร์ซองบุหรี่โฮโลแกรมแนวอนาคต
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1104,7 +4996,7 @@ Create a premium futuristic editorial product poster featuring a floating irides
 
 ---
 
-### No. 20: ปกนิตยสารกาแฟกับหญิงสาวเกาหลีสไตล์ล้ำ
+### No. 119: ปกนิตยสารกาแฟกับหญิงสาวเกาหลีสไตล์ล้ำ
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1137,7 +5029,7 @@ Ultra-realistic coffee lifestyle magazine cover featuring a stylish Korean woman
 
 ---
 
-### No. 21: หญิงสาวสไตล์ล้ำบนถนนในปารีส
+### No. 120: หญิงสาวสไตล์ล้ำบนถนนในปารีส
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1176,3664 +5068,11 @@ A candid editorial street-style photo of a stylish woman walking through a quiet
 
 ---
 
-### No. 22: ภาพประกอบตัวละครสีน้ำมินิมอล
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำบรรยายสำหรับการสร้างภาพประกอบสีน้ำมินิมอลของตัวละครตัวจิ๋วด้วยสีพาสเทลอ่อนนุ่มและเส้นหมึกละเอียดอ่อน
-
-#### 📝 คำสั่ง
-
-```
-Minimalist watercolor illustration on textured handmade watercolor paper, large negative space, tiny centered full- body character, soft pastel color palette, delicate ink line art, subtle watercolor washes, expressive brush
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16924_0.jpg" width="600" alt="ภาพประกอบตัวละครสีน้ำมินิมอล - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Zar⭕on](https://x.com/Xaroon_x)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/Xaroon_x/status/2079934883309240338)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16924&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 23: ภาพมาโครกาแล็กซีในถ้วยชา
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-ภาพสมจริงยิ่งยวดของถ้วยชาที่มีกาแล็กซีแบบก้นหอย เนบิวลา ดาวเคราะห์ และนักบินอวกาศอยู่ภายใน
-
-#### 📝 คำสั่ง
-
-```
-A hyper-realistic macro shot of a delicate porcelain teacup sitting on a wooden table. Instead of tea, the cup contains an entire spiral galaxy with glowing nebulae, orbiting planets, tiny astronauts floating
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16925_0.jpg" width="600" alt="ภาพมาโครกาแล็กซีในถ้วยชา - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Nyla Carter](https://x.com/TheAmmadFiles)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/TheAmmadFiles/status/2079930827446579409)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16925&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 24: โปสเตอร์แฟชั่นหรูสมจริงยิ่งยวดพร้อมอ้างอิงใบหน้า
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำบรรยายเพื่อสร้างโปสเตอร์แฟชั่นแบบภาพยนตร์โดยใช้อ้างอิงใบหน้าเพื่อรักษาความเหมือนของบุคคล
-
-#### 📝 คำสั่ง
-
-```
-Using uploaded face as reference. Create an ultra-realistic luxury cinematic fashion poster featuring the exact same man from the reference image. Preserve the face 100% identical with the original facial .
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16926_0.jpg" width="600" alt="โปสเตอร์แฟชั่นหรูสมจริงยิ่งยวดพร้อมอ้างอิงใบหน้า - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Tajammal Hussain](https://x.com/TajammalHu68715)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/TajammalHu68715/status/2079930591433384080)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16926&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 25: ชีทรีฟเฟอเรนซ์ภาพอนิเมะสำหรับสแมชเบอร์เกอร์
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำบรรยายเพื่อสร้างชีทรีฟเฟอเรนซ์ภาพแบบอนิเมะสไตล์สตูดิโอจิบลิที่มีธีมสแมชเบอร์เกอร์
-
-#### 📝 คำสั่ง
-
-```
-Anime visual reference sheet, Studio Ghibli art style, clean cream beige background #F5F0E8. Bold clean outlines, cel shading, pure 2D anime illustration. Title: SMASH BURGER in large bold dark lettering top left, subtitle: VISUAL REFERENCE SHEET
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16927_0.jpg" width="600" alt="ชีทรีฟเฟอเรนซ์ภาพอนิเมะสำหรับสแมชเบอร์เกอร์ - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [TechieSA](https://x.com/TechieBySA)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/TechieBySA/status/2079928546860949896)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16927&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 26: โปสเตอร์ท่องเที่ยววินเทจพร้อมไดโอรามาเปเปอร์คราฟต์ 3 มิติ
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำบรรยายสำหรับโปสเตอร์ท่องเที่ยวสไตล์วินเทจที่มีแท็บเล็ตแสดงฉากเปเปอร์คราฟต์ 3 มิติที่ผสานเข้ากับความเป็นจริง
-
-#### 📝 คำสั่ง
-
-```
-A premium vintage travel poster featuring [County, City] with a large tablet placed in the center displaying a handcrafted 3D papercraft diorama of the destination. The scene seamlessly emerges from the tablet screen into the real world
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16928_0.jpg" width="600" alt="โปสเตอร์ท่องเที่ยววินเทจพร้อมไดโอรามาเปเปอร์คราฟต์ 3 มิติ - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16928_1.jpg" width="600" alt="โปสเตอร์ท่องเที่ยววินเทจพร้อมไดโอรามาเปเปอร์คราฟต์ 3 มิติ - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [H A J R A](https://x.com/codewithhajra)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/codewithhajra/status/2079926840332878187)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16928&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 27: โปสเตอร์บรรณาธิการแบบภาพยนตร์ของชายในห้องมืด
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำบรรยายสำหรับการสร้างโปสเตอร์ภาพยนตร์สมจริง แสดงชายหนุ่มนั่งบนเก้าอี้ในพื้นที่ว่างเปล่ามืดสนิท
-
-#### 📝 คำสั่ง
-
-```
-Create an ultra-realistic cinematic editorial poster in a vertical 9:16 composition. A young man sits quietly on a simple black chair inside an empty dark
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16929_0.jpg" width="600" alt="โปสเตอร์บรรณาธิการแบบภาพยนตร์ของชายในห้องมืด - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Aegon](https://x.com/Fujimoto_hina)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/Fujimoto_hina/status/2079926455094718774)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16929&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 28: ภาพบุคคลแฟนตาซีแบบภาพยนตร์ในมหาวิหารกอธิก
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำบรรยายสำหรับภาพบุคคลแฟนตาซีแบบภาพยนตร์ของหญิงสาวที่มีผมสีแดงทองในมหาวิหารกอธิกที่มีแสงเทียน
-
-#### 📝 คำสั่ง
-
-```
-A breathtaking cinematic fantasy portrait of a mysterious young woman with long, flowing copper-red wavy hair, standing inside a majestic Gothic cathedral illuminated by warm golden candlelight. She slowly lifts an ornate Venetian
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16930_0.jpg" width="600" alt="ภาพบุคคลแฟนตาซีแบบภาพยนตร์ในมหาวิหารกอธิก - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Talia](https://x.com/TaliaAariz)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/TaliaAariz/status/2079925332073730200)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16930&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 29: หญิงนักกีฬามั่นใจเดินเข้าสู่สนาม
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำบรรยายสำหรับคลิปวิดีโอที่แสดงหญิงสาวนักกีฬาหนุ่มสาวผู้มั่นใจกำลังเดินเข้าสู่สนาม
-
-#### 📝 คำสั่ง
-
-```
-0–3s
-A confident young athletic woman walks onto a
-```
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Sophia](https://x.com/sophiaparkerr_)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/sophiaparkerr_/status/2079925010928394366)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16931&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 30: ภาพบุคคลแบบภาพยนตร์ของหญิงสาวในป่า
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-ภาพบุคคลสมจริงยิ่งยวดของหญิงสาวในป่าอันเขียวชอุ่มช่วงโกลเด้นอัวร์ที่มีแสงอาทิตย์อ่อนและโบเก้
-
-#### 📝 คำสั่ง
-
-```
-Ultra-realistic cinematic portrait of a beautiful young woman standing in a lush green forest during golden hour, surrounded by soft sunlight filtering through tall trees with a dreamy bokeh background. She has long, wavy dark brown
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16932_0.jpg" width="600" alt="ภาพบุคคลแบบภาพยนตร์ของหญิงสาวในป่า - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16932_1.jpg" width="600" alt="ภาพบุคคลแบบภาพยนตร์ของหญิงสาวในป่า - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2079915551154221113)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16932&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 31: ออฟฟิศเอ็ดดิทอเรียลกับโปสเตอร์โฟกัส
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-ภาพออฟฟิศที่เรียบร้อยในแสงยามเช้าอุ่นๆ มีโปสเตอร์ให้กำลังใจที่อ่านได้ชัดเจนและแก้วเซรามิก
-
-#### 📝 คำสั่ง
-
-```
-warm morning light, a tidy office, and a wall poster reading "Good work starts with focus" in actually legible type. Ceramic mug, zero CGI gloss.
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16961_0.jpg" width="600" alt="ออฟฟิศเอ็ดดิทอเรียลกับโปสเตอร์โฟกัส - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Working Dev's Hero](https://x.com/workingdevshero)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/workingdevshero/status/2079914611709481448)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16961&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 32: สาวอนิเมะยุคหลังวิกฤตกับแขนขาเทียมหุ่นยนต์
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำบรรยายภาพสำหรับปกหนังสือศิลปะแนวดีเซลพังก์/ไซเบอร์พังก์เรโทร แสดงเด็กผู้หญิงผมสีเงินพร้อมอุปกรณ์แห่งอนาคต
-
-#### 📝 คำสั่ง
-
-```
-Post-apocalyptic science fiction and anime-style art book cover (retro dieselpunk/cyberpunk style). A beautiful girl with short, silvery-white hair, wearing futuristic mechanical headphones, a camouflage top, denim shorts, and detailed robotic prosthetics
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16933_0.jpg" width="600" alt="สาวอนิเมะยุคหลังวิกฤตกับแขนขาเทียมหุ่นยนต์ - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [HER19845](https://x.com/her19845)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/her19845/status/2079909805167088057)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16933&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 33: ภาพบุคคลยามค่ำคืนบนระเบียงที่มองเห็นเมือง
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-ภาพบุคคลยามค่ำคืนที่สมจริงยิ่งยวดของหญิงสาวในชุดลายตารางสีครีมบนระเบียงพร้อมวิวเส้นขอบฟ้าเมือง
-
-#### 📝 คำสั่ง
-
-```
-Ultra-realistic night portrait of a beautiful young woman standing on a balcony overlooking a city skyline, wearing an elegant sleeveless cream plaid dress, soft blush makeup, natural glossy lips, and a relaxed half-up hairstyle with loose
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16934_0.jpg" width="600" alt="ภาพบุคคลยามค่ำคืนบนระเบียงที่มองเห็นเมือง - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16934_1.jpg" width="600" alt="ภาพบุคคลยามค่ำคืนบนระเบียงที่มองเห็นเมือง - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [𝗦𝗮𝗻𝗶𝗮](https://x.com/saniaspeaks_)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/saniaspeaks_/status/2079908767672738106)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16934&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 34: สตอรี่บอร์ดหนังรักเกาหลีแบบภาพยนตร์
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-พรอมต์สำหรับสร้างสตอรี่บอร์ดโรแมนติกสมจริงที่มีตัวละครหญิงสาวชาวเกาหลีคนเดิมอย่างสม่ำเสมอ
-
-#### 📝 คำสั่ง
-
-```
-Create an ultra-realistic cinematic romantic storyboard featuring the same young KoreanEast Asian woman throughout every panel. Maintain identical facial features, long soft ash-brown
-```
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Smiling Khan](https://x.com/AIwithkhan)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/AIwithkhan/status/2079906689915211853)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16935&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 35: โฆษณาสินค้าไลฟ์สไตล์สมจริงในช็อตเดียว
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-พรอมต์สำหรับโฆษณาแนวตั้งความยาว 15 วินาทีที่ถ่ายทำในช็อตเดียว นำเสนอสินค้าไลฟ์สไตล์ระดับไฮเอนด์สมจริง
-
-#### 📝 คำสั่ง
-
-```
-15 seconds, 9:16 vertical format, realistic high-end lifestyle product ad, shot in a single take with no hard
-```
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Loriel.AI](https://x.com/ou_zhen599)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/ou_zhen599/status/2079905616571818004)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16936&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 36: พื้นที่ตากผ้าบนดาดฟ้ายามพลบค่ำ
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-ฉากของหญิงสาวบนดาดฟ้าในเมืองยามพลบค่ำ พร้อมผ้าปูที่นอนสีขาวปลิวไสวส่องสว่างโดยแสงอาทิตย์ตก
-
-#### 📝 คำสั่ง
-
-```
-At dusk on a city rooftop drying area, white sheets billow in the evening breeze, lit golden by the setting sun. She leans against an iron drying rack, one hand holding a phone (its screen light illuminating her side face), the other casually resting on the
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16937_0.jpg" width="600" alt="พื้นที่ตากผ้าบนดาดฟ้ายามพลบค่ำ - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [sada](https://x.com/sada_ai)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/sada_ai/status/2079896114871103769)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16937&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 37: ภาพบุคคลบรรณาธิการสมจริงเหมือนถ่ายของหญิงสาว
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-พรอมต์สำหรับสร้างภาพบุคคลจากเอวขึ้นที่สมจริงเหมือนถ่ายของหญิงสาวชาวเอเชียสุดสวยที่มีสัดส่วนร่างกายเฉพาะและผมยาวเป็นลอน
-
-#### 📝 คำสั่ง
-
-```
-Create a photorealistic editorial portrait. Waist-up portrait, waist-level view, front-right three-quarter view A 20s seductive stunning Japanese or Korean woman, 94-58-92 body proportion anchor, full bust, narrow defined waist, rounded hips, long soft waves
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16938_0.jpg" width="600" alt="ภาพบุคคลบรรณาธิการสมจริงเหมือนถ่ายของหญิงสาว - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16938_1.jpg" width="600" alt="ภาพบุคคลบรรณาธิการสมจริงเหมือนถ่ายของหญิงสาว - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16938_2.jpg" width="600" alt="ภาพบุคคลบรรณาธิการสมจริงเหมือนถ่ายของหญิงสาว - Image 3">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Nailai7981](https://x.com/VIBEQUIRKLABS)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/VIBEQUIRKLABS/status/2079894302860489022)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16938&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 38: โปสเตอร์ตัวพิมพ์บรรณาธิการพร้อมช่วงเวลาของมนุษย์
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-พรอมต์สำหรับสร้างโปสเตอร์แนวตั้งโดยใช้ตัวอักษรขนาดใหญ่ที่บรรจุสภาพแวดล้อมและตัวแบบมนุษย์ไว้ภายใน
-
-#### 📝 คำสั่ง
-
-```
-Create a 9:16 editorial typography poster built around one human-centered moment.
-
-Use oversized, cropped letters as the main composition structure. Embed the environment inside the letterforms, while the person, body movement, or a foreground
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16939_0.jpg" width="600" alt="โปสเตอร์ตัวพิมพ์บรรณาธิการพร้อมช่วงเวลาของมนุษย์ - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16939_1.jpg" width="600" alt="โปสเตอร์ตัวพิมพ์บรรณาธิการพร้อมช่วงเวลาของมนุษย์ - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Al-Shamus](https://x.com/im_shahid7)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/im_shahid7/status/2079886148261072904)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16939&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 39: ภาพบุคคลขาวดำแบบภาพยนตร์
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-ภาพบุคคลขาวดำสมจริงยิ่งยวดของตัวแบบในชุดสูททางการภายในสตูดิโอมินิมอลสีเข้ม
-
-#### 📝 คำสั่ง
-
-```
-Ultra-realistic cinematic black-and-white portrait of the subject in a formal black suit and tie, captured in a dark minimalist studio. The subject is slightly off-center, facing forward with a calm, serious expression and soft eye focus. Dramatic
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16940_0.jpg" width="600" alt="ภาพบุคคลขาวดำแบบภาพยนตร์ - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16940_1.jpg" width="600" alt="ภาพบุคคลขาวดำแบบภาพยนตร์ - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16940_2.jpg" width="600" alt="ภาพบุคคลขาวดำแบบภาพยนตร์ - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16940_3.jpg" width="600" alt="ภาพบุคคลขาวดำแบบภาพยนตร์ - Image 4">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Harboris](https://x.com/harboriis)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/harboriis/status/2079872579461156924)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16940&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 40: ฉากแอคชั่นเมืองนีออนสไตล์จอห์น วิค
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-ฉากแอคชั่นภาพยนตร์สมจริงยิ่งยวดที่ได้รับแรงบันดาลใจจากจอห์น วิค เกิดขึ้นในเมืองนีออนยามค่ำคืนพร้อมการตัดต่อที่รวดเร็ว
-
-#### 📝 คำสั่ง
-
-```
-Style: Hyper-realistic cinematic action film, John Wick-inspired choreography, neon city at night, fast-paced editing, 9:16 vertical
-```
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Natalia](https://x.com/AIwithNatalia)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/AIwithNatalia/status/2079871936465678557)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16941&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 41: วิดีโอภาพยนตร์ชีวิตประจำวันของสไปเดอร์ฮีโร่
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-พรอมต์เพื่อสร้างวิดีโอภาพยนตร์สมจริงยิ่งยวดความยาว 30 วินาทีที่พรรณนาชีวิตประจำวันของสไปเดอร์ฮีโร่ในสถานที่ต่างๆ ทั่วโลก
-
-#### 📝 คำสั่ง
-
-```
-Create a 30-second ultra-realistic cinematic video
-```
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Maverick | AI](https://x.com/RizwanAly07)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/RizwanAly07/status/2079864937472762031)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16942&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 42: โปสเตอร์บรรณาธิการหรูของนักปั่นจักรยาน
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-พรอมต์สำหรับโปสเตอร์บรรณาธิการหรูสมจริงยิ่งยวดที่มีผู้ชายสไตล์ล้ำขี่จักรยานในฉากเมือง
-
-#### 📝 คำสั่ง
-
-```
-Create an ultra-realistic luxury editorial poster with a clean off-white textured paper background and a minimalist magazine layout. A dynamic low-angle cinematic photograph of a stylish young man riding a modern bicycle through an urban
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16943_0.jpg" width="600" alt="โปสเตอร์บรรณาธิการหรูของนักปั่นจักรยาน - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [ORHAN](https://x.com/OrhanGhazi65942)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/OrhanGhazi65942/status/2079863903803310373)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16943&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 43: โปสเตอร์ท่องเที่ยวแบบภาพยนตร์ของจุดหมายปลายทาง
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-พรอมต์สำหรับสร้างโปสเตอร์ท่องเที่ยวแบบภาพยนตร์สมจริงยิ่งยวดที่มีจุดหมายปลายทางและหญิงสาวในชุดโบฮีเมียน
-
-#### 📝 คำสั่ง
-
-```
-[DESTINATION]: A breathtaking cinematic travel poster of [DESTINATION], hyperrealistic digital art style. In the foreground, a young woman in flowing bohemian
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16944_0.jpg" width="600" alt="โปสเตอร์ท่องเที่ยวแบบภาพยนตร์ของจุดหมายปลายทาง - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16944_1.jpg" width="600" alt="โปสเตอร์ท่องเที่ยวแบบภาพยนตร์ของจุดหมายปลายทาง - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16944_2.jpg" width="600" alt="โปสเตอร์ท่องเที่ยวแบบภาพยนตร์ของจุดหมายปลายทาง - Image 3">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Saul Goodman](https://x.com/Goodmanprotocol)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/Goodmanprotocol/status/2079861391671111970)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16944&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 44: หญิงสาวเกาหลีผู้สง่างามในร้านหนังสือปารีส
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-ภาพถ่ายบรรณาธิการหรูสมจริงยิ่งยวดของหญิงสาวชาวเกาหลีผู้สง่างามที่มีผมมวยยุ่งอ่อนนุ่มภายในร้านหนังสือที่ได้รับแรงบันดาลใจจากปารีส
-
-#### 📝 คำสั่ง
-
-```
-Ultra-realistic luxury editorial lifestyle photograph of the same elegant Korean woman with identical facial features and identity, standing inside a beautiful Parisian-inspired independent bookstore. She has a soft messy bun with delicate
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16945_0.jpg" width="600" alt="หญิงสาวเกาหลีผู้สง่างามในร้านหนังสือปารีส - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16945_1.jpg" width="600" alt="หญิงสาวเกาหลีผู้สง่างามในร้านหนังสือปารีส - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16945_2.jpg" width="600" alt="หญิงสาวเกาหลีผู้สง่างามในร้านหนังสือปารีส - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16945_3.jpg" width="600" alt="หญิงสาวเกาหลีผู้สง่างามในร้านหนังสือปารีส - Image 4">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Nexora](https://x.com/frametheory058)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/frametheory058/status/2079861066297938108)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16945&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 45: ภาพบุคคลแฟชั่นถนนแบบภาพยนตร์ยามบลูฮาวร์
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-ภาพบุคคลสมจริงยิ่งยวดของหญิงสาวสไตล์ล้ำข้างหน้าร้านค้ากระจกบนถนนในเมืองที่คึกคักยามบลูฮาวร์
-
-#### 📝 คำสั่ง
-
-```
-Ultra-realistic cinematic street fashion portrait of a stylish young woman standing beside a floor-to-ceiling glass storefront on a bustling city street at blue hour. She wears an oversized charcoal-black wool blazer over a fitted black tank top
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16946_0.jpg" width="600" alt="ภาพบุคคลแฟชั่นถนนแบบภาพยนตร์ยามบลูฮาวร์ - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16946_1.jpg" width="600" alt="ภาพบุคคลแฟชั่นถนนแบบภาพยนตร์ยามบลูฮาวร์ - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16946_2.jpg" width="600" alt="ภาพบุคคลแฟชั่นถนนแบบภาพยนตร์ยามบลูฮาวร์ - Image 3">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Taaruk](https://x.com/Taaruk_)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/Taaruk_/status/2079858050719261095)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16946&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 46: กราฟิกวิเคราะห์สีส่วนบุคคล
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-พรอมต์เพื่อสร้างกราฟิกที่แสดงพาเลทสีตามฤดูกาลที่นำไปใช้กับภาพบุคคล
-
-#### 📝 คำสั่ง
-
-```
-Create a personal color analysis graphic using this portrait. Show Spring, Summer, Autumn, and Winter palettes side by side, apply clothing color overlays, highlight the best match with a glow, clean modern UI, visual-first, short labels only.
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16947_0.jpg" width="600" alt="กราฟิกวิเคราะห์สีส่วนบุคคล - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Jannatul Ferdaus](https://x.com/jannatjes28)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/jannatjes28/status/2079857766068523092)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16947&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 47: หุ่นตุ๊กตากอดคิทแคทยักษ์ในไดโอรามาแมโคร
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-ไดโอรามาแมโครสมจริงยิ่งยวดของตุ๊กตาน่ารักทำมือที่กำลังกอดคิทแคทยักษ์ที่ถูกกัดไปแล้ว ถูกยกขึ้นโดยนิ้วมือยักษ์
-
-#### 📝 คำสั่ง
-
-```
-Use the uploaded photo as the identity reference. Cute handmade doll hugging a giant bitten KitKat while a giant finger lifts it by the collar, chocolate smudges, macro diorama, dramatic size contrast, warm lighting, ultra-realistic.
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16948_0.jpg" width="600" alt="หุ่นตุ๊กตากอดคิทแคทยักษ์ในไดโอรามาแมโคร - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Jannatul Ferdaus](https://x.com/jannatjes28)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/jannatjes28/status/2079856868244209850)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16948&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 48: หนังโรแมนติกสั้นสุดซีนีมาติกกับผ้าพันคอสีแดง
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-พรอมต์สำหรับสร้างลำดับภาพยนตร์โรแมนติกไลฟ์แอคชั่นความยาว 15 วินาที เริ่มต้นด้วยผ้าพันคอสีแดงปลิวไสวในสายลมฤดูหนาว
-
-#### 📝 คำสั่ง
-
-```
-Create a 15-second live-action cinematic romantic short following all eight storyboard panels exactly.
-Shot sequence:
-Strong winter wind lifts the woman's bright red scarf into the air.
-The scarf tumbles gracefully across a snowy
-```
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [K](https://x.com/ChillaiKalan__)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/ChillaiKalan__/status/2079855648171556953)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16949&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 49: ภาพคอลลาจบุคคลกับมินิแคร์ตูน
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-ภาพคอลลาจสไตล์ภาพบุคคลของผู้หญิงในเสื้อเชิ้ตผ้าไหมและกางเกงขายาว ล้อมรอบด้วยมินิแคร์ตูนตัวเล็กๆ แสนน่ารัก
-
-#### 📝 คำสั่ง
-
-```
-Collage-style portrait of a beautiful young woman in a brown silk shirt and wide-leg trousers, surrounded by cute cartoon mini versions in playful poses. Modern editorial, vibrant colors, soft lighting, ultra-detailed, high quality.
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16950_0.jpg" width="600" alt="ภาพคอลลาจบุคคลกับมินิแคร์ตูน - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Jannatul Ferdaus](https://x.com/jannatjes28)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/jannatjes28/status/2079854674455498752)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16950&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 50: ภาพแฟชั่นเอ็ดดิทอเรียลสุดหรู
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-พรอมต์สำหรับภาพผู้หญิงสไตล์ล้ำสมัยในเสื้อเบลเซอร์ตัดเย็บสมบูรณ์แบบ ผมเรียบลื่น ใส่แว่นกันแดด และเครื่องประดับน้อยชิ้น
-
-#### 📝 คำสั่ง
-
-```
-A luxury fashion editorial portrait of a stylish woman wearing a tailored navy pinstripe double-breasted blazer, sleek straight chestnut-brown hair with a center part, oversized black cat-eye sunglasses, glossy nude lips, and a minimal gold chain
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16951_0.jpg" width="600" alt="ภาพแฟชั่นเอ็ดดิทอเรียลสุดหรู - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16951_1.jpg" width="600" alt="ภาพแฟชั่นเอ็ดดิทอเรียลสุดหรู - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Sairah](https://x.com/Sairah_0)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/Sairah_0/status/2079854375954997715)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16951&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 51: เสื้อฮู้ดดี้ไซส์ใหญ่ในแสงวันแบบสแกนดิเนเวียน
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-พรอมต์สำหรับสร้างภาพเสื้อฮู้ดดี้ไซส์ใหญ่ในแสงนุ่มๆ ของเวลากลางวัน ด้วยสไตล์เอ็ดดิทอเรียลที่สะอาดตาแบบสแกนดิเนเวียน
-
-#### 📝 คำสั่ง
-
-```
-oversized hoodie, soft daylight, and that clean Scandinavian editorial vibe.
-```
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [ÀBDŪLLÂH](https://x.com/itxabdullaa)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/itxabdullaa/status/2079851574843617428)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16952&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 52: ภาพบุคคลคู่รักสุดซีนีมาติก
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-พรอมต์สำหรับสร้างภาพบุคคลคู่รักแบบไฮเปอร์เรียลลิสติก ซีนีมาติก ในสไตล์เอ็ดดิทอเรียลสุดหรู
-
-#### 📝 คำสั่ง
-
-```
-MASTERPIECE | ULTRA-PREMIUM CINEMATIC ROMANTIC COUPLE PORTRAIT | HOLLYWOOD BLOCKBUSTER VISUAL STORYTELLING | LUXURY VOGUE EDITORIAL | PHOTOREALISTIC | HYPERREALISTIC | 8K ULTRA HD | 16K MICRO DETAIL | HDR10+ | DOLBY VISION | IMAX | RAW | PHASE ONE XF IQ4
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16953_0.jpg" width="600" alt="ภาพบุคคลคู่รักสุดซีนีมาติก - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16953_1.jpg" width="600" alt="ภาพบุคคลคู่รักสุดซีนีมาติก - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Noah | AI](https://x.com/Noahsw695)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/Noahsw695/status/2079850174906860002)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16953&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 53: ภาพแฟชั่นโฟโตเรียลลิสติกของหญิงชาวเอเชียตะวันออก
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-พรอมต์สำหรับภาพแฟชั่นโฟโตเรียลลิสติกเต็มตัวของหญิงสาวชาวเอเชียตะวันออกกลางแจ้ง ใต้ท้องฟ้ายามฤดูร้อน
-
-#### 📝 คำสั่ง
-
-```
-Create a photorealistic live-action full-body fashion portrait in a 9:16 vertical aspect ratio. An exceptionally beautiful adult East Asian woman in her mid-20s stands outdoors beneath a vivid blue summer sky filled with large soft white
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16954_0.jpg" width="600" alt="ภาพแฟชั่นโฟโตเรียลลิสติกของหญิงชาวเอเชียตะวันออก - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [John](https://x.com/johnAGI168)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/johnAGI168/status/2079849634743115922)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16954&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 54: บอร์ดแคมเปญดินสอระดับพรีเมียมสุดพิเศษ
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-พรอมต์สำหรับสร้างบอร์ดแคมเปญแนวตั้ง 4 ช่อง สำหรับดินสอ Faber-Castell ด้วยดีไซน์ระดับพรีเมียม
-
-#### 📝 คำสั่ง
-
-```
-Create an ultra-premium vertical 4-panel campaign board for Faber-Castell pencils, designed as a
-```
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Loriel.AI](https://x.com/ou_zhen599)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/ou_zhen599/status/2079842545425875230)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16962&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 55: ภาพสตูดิโอหญิงสาวเกาหลีสุดสมจริง
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-พรอมต์สำหรับสร้างภาพสตูดิโอสมจริงของหญิงสาวชาวเกาหลีในบรรยากาศมินิมอล
-
-#### 📝 คำสั่ง
-
-```
-Ultra-realistic DSLR studio portrait of a stunning Korean woman posing confidently inside a premium minimalist photography studio. She stands gracefully in front of a seamless neutral backdrop with a relaxed, elegant expression, creating the feel
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16955_0.jpg" width="600" alt="ภาพสตูดิโอหญิงสาวเกาหลีสุดสมจริง - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16955_1.jpg" width="600" alt="ภาพสตูดิโอหญิงสาวเกาหลีสุดสมจริง - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16955_2.jpg" width="600" alt="ภาพสตูดิโอหญิงสาวเกาหลีสุดสมจริง - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16955_3.jpg" width="600" alt="ภาพสตูดิโอหญิงสาวเกาหลีสุดสมจริง - Image 4">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Johnn](https://x.com/john_my07)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/john_my07/status/2079837733330231634)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16955&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 56: ภาพบุคคลเซอร์เรียลขาวดำกับผมพลิ้วไหว
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-ภาพบุคคลเซอร์เรียลขาวดำของผู้หญิงนิรนามที่มีเส้นผมพลิ้วไหวปกคลุมใบหน้า
-
-#### 📝 คำสั่ง
-
-```
-A surreal monochrome portrait of an anonymous young woman standing against a pure white studio background, wearing a simple matte black crew-neck shirt. Her long black hair violently sweeps horizontally across her entire face from left to right.
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16956_0.jpg" width="600" alt="ภาพบุคคลเซอร์เรียลขาวดำกับผมพลิ้วไหว - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [BMX](https://x.com/bmx_ai13)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/bmx_ai13/status/2079835839291642346)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16956&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 57: ภาพเต็มตัวพร้อมอ้างอิงใบหน้าและท่าทาง
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างภาพบุคคลเต็มตัวสมจริงโดยใช้ภาพเฉพาะเจาะจงเป็นข้อมูลอ้างอิงใบหน้าและการจัดวางท่าทาง
-
-#### 📝 คำสั่ง
-
-```
-Use the first uploaded image as the primary face reference and preserve the facial identity exactly (100% face consistency). Create a full-body, ultra-realistic portrait in the exact pose and composition of the second reference image. Dress her in the same
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16957_0.jpg" width="600" alt="ภาพเต็มตัวพร้อมอ้างอิงใบหน้าและท่าทาง - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Soaima](https://x.com/soaima70480)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/soaima70480/status/2079830154226864141)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16957&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 58: ภาพเอ็ดดิทอเรียลมุมต่ำสุดสมจริง
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-พรอมต์สำหรับสร้างภาพบุคคลสมจริงโดยใช้ภาพอ้างอิง รักษาเอกลักษณ์ของตัวแบบ และมีตัวแบบอยู่ใกล้หน้าต่าง
-
-#### 📝 คำสั่ง
-
-```
-Use the reference image as the only identity source. Preserve her exact face, proportions, hairstyle, and hair color. Create an ultra-realistic 9:16 low-angle editorial portrait beside an open window. One hand rests on the window frame, the other
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16958_0.jpg" width="600" alt="ภาพเอ็ดดิทอเรียลมุมต่ำสุดสมจริง - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16958_1.jpg" width="600" alt="ภาพเอ็ดดิทอเรียลมุมต่ำสุดสมจริง - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Eesha](https://x.com/MissDelulu9)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/MissDelulu9/status/2079828291083461070)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16958&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 59: พรอมต์อ้างอิงเอกลักษณ์ใบหน้าแบบเข้มงวด
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-พรอมต์ที่สั่งให้ AI ใช้ภาพที่อัปโหลดเป็นข้อมูลอ้างอิงเพียงอย่างเดียว เพื่อรักษารายละเอียดและลักษณะเฉพาะของใบหน้าตัวแบบให้เหมือนเดิมทุกประการ
-
-#### 📝 คำสั่ง
-
-```
-Use the uploaded image as the ONLY strict facial identity reference. Preserve the subject's exact facial identity, facial features, face shape, eyes, eyebrows, nose, lips, skin tone, skin texture, hairstyle, beard, facial
-```
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [NWEKE NELSON .N.](https://x.com/EngrNelsonNweke)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/EngrNelsonNweke/status/2079820446686429619)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16959&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 60: พรอมต์สร้างการ์ดคำศัพท์ภาษาอังกฤษ
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-พรอมต์สำหรับให้ AI ทำหน้าที่เป็นบรรณาธิการหนังสือเรียนภาษาอังกฤษและนักออกแบบอินโฟกราฟิกที่มีประสบการณ์ เพื่อสร้างการ์ดคำศัพท์
-
-#### 📝 คำสั่ง
-
-```
-あなたは経験豊富な英語教材の編集者であり、プロのインフォグラフィックデザイナーです。
-
-今後、私が英単語、熟語、またはフレーズを1つだけ入力します。
-```
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [john jacket](https://x.com/jacket82488)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/jacket82488/status/2079805594194858344)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16963&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 61: การแปลงรูปภาพท่องเที่ยวเป็นแม่เหล็กติดตู้เย็นของที่ระลึก
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับการแปลงภาพถ่ายท่องเที่ยวให้กลายเป็นแม่เหล็กติดตู้เย็นสไตล์สวยงาม โดยคงรักษาวิธีการจัดวางและตัวแบบหลักของภาพไว้
-
-#### 📝 คำสั่ง
-
-```
-Travel Souvenir Fridge Magnet
-Refer to the main subject and composition of the uploaded photo, and convert the photo into a stylish fridge magnet. Preserve the core
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16964_0.jpg" width="600" alt="การแปลงรูปภาพท่องเที่ยวเป็นแม่เหล็กติดตู้เย็นของที่ระลึก - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16964_1.jpg" width="600" alt="การแปลงรูปภาพท่องเที่ยวเป็นแม่เหล็กติดตู้เย็นของที่ระลึก - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [WithChloe](https://x.com/Chloe_yara123)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/Chloe_yara123/status/2079804889157517711)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16964&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 62: โปสเตอร์ตัวพิมพ์สื่อสารบทบรรณาธิการพร้อมสภาพแวดล้อมที่ฝังตัว
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับการสร้างโปสเตอร์แนวตั้งโดยใช้ตัวอักษรขนาดใหญ่เป็นกรอบการจัดองค์ประกอบสำหรับฉากที่เน้นมนุษย์เป็นศูนย์กลาง
-
-#### 📝 คำสั่ง
-
-```
-Create a 9:16 editorial typography poster built around one human-centered moment. Use oversized, cropped letters as the main composition structure. Embed the environment inside the letterforms, while the person, body movement, or a foreground object
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16965_0.jpg" width="600" alt="โปสเตอร์ตัวพิมพ์สื่อสารบทบรรณาธิการพร้อมสภาพแวดล้อมที่ฝังตัว - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16965_1.jpg" width="600" alt="โปสเตอร์ตัวพิมพ์สื่อสารบทบรรณาธิการพร้อมสภาพแวดล้อมที่ฝังตัว - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16965_2.jpg" width="600" alt="โปสเตอร์ตัวพิมพ์สื่อสารบทบรรณาธิการพร้อมสภาพแวดล้อมที่ฝังตัว - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16965_3.jpg" width="600" alt="โปสเตอร์ตัวพิมพ์สื่อสารบทบรรณาธิการพร้อมสภาพแวดล้อมที่ฝังตัว - Image 4">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Anissa](https://x.com/SimplyAnnisa)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/SimplyAnnisa/status/2079778373924970638)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16965&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 63: หญิงชาววังสมัยราชวงศ์ถังกับใบหน้าที่ได้รับการอนุรักษ์
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างภาพหญิงสาวสง่างามในสไตล์ภาพวาดหญิงชาววังสมัยราชวงศ์ถัง โดยอนุรักษ์เฉพาะใบหน้าตามต้นฉบับจากภาพอ้างอิง
-
-#### 📝 คำสั่ง
-
-```
-Preserve only 100% the original face from the reference photo. The hair, clothing, accessories, pose, and background should be created based on the prompt. Rendered in the style of a Tang Dynasty court lady painting, the subject is a graceful woman
-```
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Wandering Corner](https://x.com/WanderingC76)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/WanderingC76/status/2079762523163955654)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16845&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 64: การนำเสนอสตอรี่บอร์ดเชิงพาณิชย์หรูหรา
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างสตอรี่บอร์ดมืออาชีพด้วยเฟรมภาพยนตร์ 10 เฟรมในรูปแบบตาราง 2x5
-
-#### 📝 คำสั่ง
-
-```
-Create one professional luxury commercial storyboard presentation showing 10 cinematic frames arranged in a clean 2×5 grid on a white presentation board. Thin black borders separate each frame. Each panel contains: scene
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNzL8nsbcAAgTgQ.jpg" width="600" alt="การนำเสนอสตอรี่บอร์ดเชิงพาณิชย์หรูหรา - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [GPTProto Official](https://x.com/gptproto)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/gptproto/status/2079761396519325727)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16846&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 65: ปกนิตยสารแคมเปญวิ่งพร้อมนักกีฬา
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-ปกนิตยสารสมจริงระดับสูงสุดที่แสดงภาพหญิงชาวเกาหลีนักกีฬากำลังวิ่งบนเส้นทางภูเขาที่มีหมอกบางๆ สวมรองเท้าวิ่งรุ่นเฉพาะ
-
-#### 📝 คำสั่ง
-
-```
-Ultra-realistic running campaign magazine cover featuring an athletic Korean woman mid-stride on a misty mountain trail, wearing On Running Cloudmonster shoes in glacier-white colorway, CloudTec sole pods visible mid-impact, full athletic
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNy8geaXUAATFob.jpg" width="600" alt="ปกนิตยสารแคมเปญวิ่งพร้อมนักกีฬา - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Zephyra Leigh](https://x.com/ZephyraLeigh)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/ZephyraLeigh/status/2079744452172660763)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16847&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 66: โปสเตอร์แฟชั่นหรูระดับภาพยนตร์สมจริงสุดขีด
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-สร้างโปสเตอร์แฟชั่นหรูโดยอนุรักษ์ใบหน้าของชายคนหนึ่งตามภาพอ้างอิง
-
-#### 📝 คำสั่ง
-
-```
-Using uploaded face as reference. Create an ultra-realistic luxury cinematic fashion poster featuring the exact same man from the reference image. Preserve the face 100% identical with the original facial
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNyzRUraoAAkrPR.jpg" width="600" alt="โปสเตอร์แฟชั่นหรูระดับภาพยนตร์สมจริงสุดขีด - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Dilshad Hussain](https://x.com/DilshadAI1)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/DilshadAI1/status/2079734253072609761)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16848&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 67: หญิงชราชาวจีนกับงานบ้านยามเย็น
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างภาพหญิงชราชาวจีนที่มีใบหน้าแสดงร่องรอยแห่งกาลเวลากำลังทำงานบ้านยามเย็นในเขตภูเขา
-
-#### 📝 คำสั่ง
-
-```
-[SUBJECT]
-Elderly Chinese woman, late 70s. Natural weathered appearance, deep wrinkles, sun-spotted skin, kind tired eyes. Grey hair in a low bun under a faded dark headscarf. Simple navy-blue cotton work
-```
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [dmitriy](https://x.com/qzxcle)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/qzxcle/status/2079727878996983995)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16849&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 68: โปสเตอร์คอลลาจสมจริงของหญิงสาวในชุดสมัยใหม่
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างโปสเตอร์ภาพถ่ายสไตล์คอลลาจสมจริงระดับ 4K แสดงภาพหญิงสาวในชุดสมัยใหม่ที่มีหลายช็อตผสมผสานกัน
-
-#### 📝 คำสั่ง
-
-```
-Ultra-realistic 4K collage-style photo poster a woman wearing dressed in a modern brown leather pink open jacket, white tee, and jeans. White boots volumnes hairs cute cute smile Multiple creative shots blended together one close-up portrait, one full-body
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNynP61aAAEFA9T.jpg" width="600" alt="โปสเตอร์คอลลาจสมจริงของหญิงสาวในชุดสมัยใหม่ - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Aiza](https://x.com/AizaAi12)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/AizaAi12/status/2079721040016736733)
-- **เผยแพร่เมื่อ:** 22 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16850&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 69: ชีตตัวละครเด็กชายสไตล์ดิสนีย์
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างชีตตัวละครเด็กชายในสไตล์ศิลปะคล้ายดิสนีย์
-
-#### 📝 คำสั่ง
-
-```
-Create a character sheet of a young boy in Disney-like artstyle.
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNx7896a8AAYLvb.jpg" width="600" alt="ชีตตัวละครเด็กชายสไตล์ดิสนีย์ - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Kinovi.AI](https://x.com/kinovi_ai)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/kinovi_ai/status/2079673590262485212)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16851&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 70: คีย์วิชวลแคมเปญ iOS 26 แนวฟิวเจอริสติก
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างคีย์วิชวลแนวภาพยนตร์ ฟิวเจอริสติก ที่แสดงภาพศีรษะมนุษย์ลึกลับที่มีพื้นผิวออร์แกนิกสีดำและเทาแบบเงามัน
-
-#### 📝 คำสั่ง
-
-```
-Create an ultra premium futuristic iOS 26 campaign key visual in 16:9 cinematic widescreen format. A mysterious human head is shown in dramatic side profile, facing right. The face and neck are formed from intricate glossy black and charcoal gray organic
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNxfXGUbQAA5RVU.jpg" width="600" alt="คีย์วิชวลแคมเปญ iOS 26 แนวฟิวเจอริสติก - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [BMX](https://x.com/bmx_ai13)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/bmx_ai13/status/2079641985208680914)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16852&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 71: ภาพวาดเมืองแบบไดนามิกพร้อมอ้างอิงใบหน้า
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างภาพวาดเต็มตัวแนวเมืองโดยใช้ใบหน้าอ้างอิงเฉพาะและชุดเสื้อผ้าขนาดใหญ่โอเวอร์ไซส์
-
-#### 📝 คำสั่ง
-
-```
-A dynamic full-body urban illustration of the subject (use the exact face from the provided reference image, ensuring high facial accuracy and identity preservation). The subject wears an oversized outfit with subtle accent details, paired with
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNxXbZka8AA81Qy.jpg" width="600" alt="ภาพวาดเมืองแบบไดนามิกพร้อมอ้างอิงใบหน้า - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNxXcA1boAAWj1f.jpg" width="600" alt="ภาพวาดเมืองแบบไดนามิกพร้อมอ้างอิงใบหน้า - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNxXcoNaoAAjzuo.jpg" width="600" alt="ภาพวาดเมืองแบบไดนามิกพร้อมอ้างอิงใบหน้า - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNxXdRpbwAAdoBY.jpg" width="600" alt="ภาพวาดเมืองแบบไดนามิกพร้อมอ้างอิงใบหน้า - Image 4">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Saul Goodman](https://x.com/Goodmanprotocol)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/Goodmanprotocol/status/2079633297895043438)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16853&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 72: ภาพบุคคลแนวบรรณาธิการแบบมีสไตล์จากอ้างอิงใบหน้า
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างภาพบุคคลแนวบรรณาธิการแบบมีสไตล์โดยใช้ลักษณะใบหน้าของบุคคลเป็นแรงบันดาลใจ ไม่ใช่เพื่อสร้างขึ้นมาใหม่ให้เหมือนกันทุกประการ
-
-#### 📝 คำสั่ง
-
-```
-[CAR NAME]
-
-Use the uploaded portrait only as a facial reference, not as an exact photo recreation. Create a stylized, editorial portrait inspired by the person's facial features, hairstyle, beard, and overall appearance while maintaining a
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNxSJTAakAACg-k.jpg" width="600" alt="ภาพบุคคลแนวบรรณาธิการแบบมีสไตล์จากอ้างอิงใบหน้า - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNxSJTOacAAeJyb.jpg" width="600" alt="ภาพบุคคลแนวบรรณาธิการแบบมีสไตล์จากอ้างอิงใบหน้า - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNxSJTGa4AAyMcb.jpg" width="600" alt="ภาพบุคคลแนวบรรณาธิการแบบมีสไตล์จากอ้างอิงใบหน้า - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNxSLwGbsAA5o4_.jpg" width="600" alt="ภาพบุคคลแนวบรรณาธิการแบบมีสไตล์จากอ้างอิงใบหน้า - Image 4">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Saurabh Sharma | AI Resources & Tech Tips](https://x.com/saurabh_uix)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/saurabh_uix/status/2079630359961170149)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16854&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 73: ฉากประติมากรรมถ้วยกาแฟภูเขาน้ำแข็ง
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งเพื่อเปลี่ยนรูปทรงก้นถ้วยให้เป็นภาพตัดขวางประติมากรรมกาแฟภูเขาน้ำแข็งที่มีรอยแตกของน้ำแข็งและคอลด์บริว
-
-#### 📝 คำสั่ง
-
-```
-While retaining the same minimalist poster structure, further transform the area at the bottom of the cup containing the ice cubes into a sculptural scene that more closely resembles a “cross-section of an iceberg coffee,” allowing the ice cracks, melting water, and cold brew
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNxTsqxbAAAcPIp.jpg" width="600" alt="ฉากประติมากรรมถ้วยกาแฟภูเขาน้ำแข็ง - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Loriel.AI](https://x.com/ou_zhen599)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/ou_zhen599/status/2079629176542495045)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16855&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 74: โปสเตอร์โฆษณาแนวตั้งระดับพรีเมียมสำหรับสตาร์บัคส์
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำอธิบายสำหรับการสร้างโปสเตอร์โฆษณาแนวตั้งระดับไฮเอนด์สำหรับสตาร์บัคส์
-
-#### 📝 คำสั่ง
-
-```
-Create an ultra-premium vertical advertising poster for Starbucks
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNxNer9aMAAL_Ic.jpg" width="600" alt="โปสเตอร์โฆษณาแนวตั้งระดับพรีเมียมสำหรับสตาร์บัคส์ - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Loriel.AI](https://x.com/ou_zhen599)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/ou_zhen599/status/2079622341110497684)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16899&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 75: คำสั่งชีตตัวละคร Cigar Cat
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างชีตตัวละครของ Cigar Cat ตัวละครหลักแนวต่อต้านฮีโร่ที่มีทัศนคติมืดหม่น ขบขัน และรู้ทันโลก
-
-#### 📝 คำสั่ง
-
-```
-GPT Image 2 Character Sheet Prompt Main Cat
-
-1. Character Identity Summary: 
-Name: Cigar Cat
-Role: Main anti hero
-Age: Adult cat
-Emotional function: Darkly comic confidence, curiosity, streetwise attitude
-Visual signature: Lean short haired cat, oversized expressive eyes, narrow
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNxL0beaUAAF1xB.jpg" width="600" alt="คำสั่งชีตตัวละคร Cigar Cat - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [BMX](https://x.com/bmx_ai13)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/bmx_ai13/status/2079621128872693864)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16856&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 76: คำสั่งอ้างอิงอัตลักษณ์จากภาพถ่ายใบหน้า
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งที่แนะนำให้ AI ใช้ภาพถ่ายใบหน้าที่อัปโหลดมาเพียงภาพเดียวเป็นแหล่งอ้างอิงอัตลักษณ์เพียงอย่างเดียว โดยอนุรักษ์รายละเอียดใบหน้าทั้งหมดและห้ามทำการเปลี่ยนแปลง
-
-#### 📝 คำสั่ง
-
-```
-Use the uploaded face photo as the ONLY identity reference. Preserve exact likeness, age, facial proportions, eyes, nose, lips, skin tone, hair texture, natural skin texture and overall appearance. No face drift, no face mixing, no beautifying
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNxFBxwasAApCMB.jpg" width="600" alt="คำสั่งอ้างอิงอัตลักษณ์จากภาพถ่ายใบหน้า - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Oogie](https://x.com/oggii_0)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/oggii_0/status/2079613105571828043)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16857&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 77: อ้างอิงสตอรี่บอร์ดสำหรับลำดับภาพยนตร์
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งเพื่อสร้างวิดีโอความยาว 15 วินาทีโดยใช้ฉากปักผ้าจากภาพจำนวน 6 ฉากเป็นช็อตภาพเดี่ยวๆ
-
-#### 📝 คำสั่ง
-
-```
-Use @[Image] as storyboard reference for cinematic sequence. use as first shot 01
-
-GLOBAL (whole 15s video): Use the six embroidered scenes from @[Image] as six clean standalone shots in the order of their white labels 1 to 6. Remove
-```
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Viki](https://x.com/churvikv)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/churvikv/status/2079612848825663835)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16858&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 78: ภาพบุคคลในยามโกลเด้นฮาวร์บนรถไฟชายฝั่ง
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับภาพบุคคลของหญิงสาววัยรุ่นที่ครุ่นคิดอยู่ริมหน้าต่างรถไฟในยามโกลเด้นฮาวร์
-
-#### 📝 คำสั่ง
-
-```
-A moody golden-hour portrait of a young brunette woman sitting beside the window inside a dimly lit coastal train. She has turned away from the passing scenery and is glancing quietly toward the camera with a relaxed, thoughtful expression.
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNxAJxTbsAUoJ5L.jpg" width="600" alt="ภาพบุคคลในยามโกลเด้นฮาวร์บนรถไฟชายฝั่ง - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNxAJxAbsAMPa-p.jpg" width="600" alt="ภาพบุคคลในยามโกลเด้นฮาวร์บนรถไฟชายฝั่ง - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Ciri](https://x.com/Ciri_ai)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/Ciri_ai/status/2079611662693507130)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16859&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 79: ประติมากรรม 3 มิติเหนือจริงแบบไฮเปอร์เรียลลิสติกจากภาพถ่าย
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับการสร้างประติมากรรม 3 มิติเหนือจริงแบบไฮเปอร์เรียลลิสติกโดยอ้างอิงจากภาพถ่ายที่อัปโหลด โดยคงเอกลักษณ์และลักษณะเฉพาะของบุคคลนั้นไว้
-
-#### 📝 คำสั่ง
-
-```
-Create a surreal hyper-realistic 3D sculpture using the uploaded photo as the exact facial reference. Preserve the person’s identity, facial features, hairstyle, skin tone, and proportions. Show only the head and upper shoulders emerging
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNxCjLvXAAEYMMT.jpg" width="600" alt="ประติมากรรม 3 มิติเหนือจริงแบบไฮเปอร์เรียลลิสติกจากภาพถ่าย - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Amy G](https://x.com/amynys)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/amynys/status/2079610305097699662)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16860&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 80: ภาพบุคคลในช่วงโกลเด้นฮาวร์อารมณ์หนักแน่นบนรถไฟชายฝั่ง
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับภาพบุคคลของหญิงสาวครุ่นคิดข้างหน้าต่างรถไฟในช่วงแสงทอง (โกลเด้นฮาวร์)
-
-#### 📝 คำสั่ง
-
-```
-moody golden hour portrait of a young brunette woman sitting beside the window inside a dim coastal train, turning away from the passing landscape to glance toward the camera, relaxed thoughtful expression, soft sunlight catching one side of her
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNxAJxTbsAUoJ5L.jpg" width="600" alt="ภาพบุคคลในช่วงโกลเด้นฮาวร์อารมณ์หนักแน่นบนรถไฟชายฝั่ง - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNxAJxAbsAMPa-p.jpg" width="600" alt="ภาพบุคคลในช่วงโกลเด้นฮาวร์อารมณ์หนักแน่นบนรถไฟชายฝั่ง - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Ciri](https://x.com/Ciri_ai)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/Ciri_ai/status/2079607676385079598)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16861&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 81: ภาพโปรไฟล์ระดับมืออาชีพความละเอียดสูง
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างภาพโปรไฟล์ระดับมืออาชีพที่คงเอกลักษณ์ของบุคคล โดยใช้การจัดเฟรมแบบครึ่งตัวขึ้นไป
-
-#### 📝 คำสั่ง
-
-```
-A professional, high-resolution profile photo, maintaining the exact facial structure, identity, and key features of the person in the input image. The subject is framed from the chest up, with ample headroom. The person looks directly at the camera.
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNw-WDybIAAYSnI.jpg" width="600" alt="ภาพโปรไฟล์ระดับมืออาชีพความละเอียดสูง - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNw-WD3bkAAc2Xz.jpg" width="600" alt="ภาพโปรไฟล์ระดับมืออาชีพความละเอียดสูง - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Sairah](https://x.com/Sairah_0)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/Sairah_0/status/2079605685965533679)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16862&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 82: รถยนต์วินเทจที่ถูกออกแบบใหม่เป็นโซฟา
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คอนเซปต์การออกแบบผลิตภัณฑ์ที่เปลี่ยนรายละเอียดอันเป็นเอกลักษณ์ของรถยนต์วินเทจให้กลายเป็นลวดลายผ้าหุ้มและรูปทรงของเฟอร์นิเจอร์โซฟา
-
-#### 📝 คำสั่ง
-
-```
-Product design concept: a [year, make, model] reimagined as a sofa, with its signature design details (grille, tailfins, headlights, and trim) translated into upholstery and furniture forms
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNw-QSBXoAALBz1.jpg" width="600" alt="รถยนต์วินเทจที่ถูกออกแบบใหม่เป็นโซฟา - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNw-Q6HWAAAn_Rf.jpg" width="600" alt="รถยนต์วินเทจที่ถูกออกแบบใหม่เป็นโซฟา - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNw-RrQWYAExM-I.jpg" width="600" alt="รถยนต์วินเทจที่ถูกออกแบบใหม่เป็นโซฟา - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNw-SlVXoAAFCFn.jpg" width="600" alt="รถยนต์วินเทจที่ถูกออกแบบใหม่เป็นโซฟา - Image 4">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Shams](https://x.com/ShamsAmin56)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/ShamsAmin56/status/2079605629077815670)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16863&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 83: โปสเตอร์โปรโมตสินค้าบนแท่นวาง
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำแนะนำสำหรับการสร้างโปสเตอร์โปรโมตสินค้าแบบมินิมอลที่มีผลิตภัณฑ์จัดวางบนแท่นวางสีขาว
-
-#### 📝 คำสั่ง
-
-```
-Brand Name :
-Product Name :
-Price :
-
-Create a promotional poster using the uploaded photo. Do not alter the product, logo, packaging, shape, texture, or colors in any way. Arrange the products on minimalist white pedestals with a layered composition to
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNw56MWbMAARKPe.jpg" width="600" alt="โปสเตอร์โปรโมตสินค้าบนแท่นวาง - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNw5667bgAA0KqA.jpg" width="600" alt="โปสเตอร์โปรโมตสินค้าบนแท่นวาง - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNw57pGaIAAdATt.jpg" width="600" alt="โปสเตอร์โปรโมตสินค้าบนแท่นวาง - Image 3">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Anissa](https://x.com/SimplyAnnisa)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/SimplyAnnisa/status/2079600835894661388)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16900&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 84: ภาพโฆษณาไฮนซ์ซอสมะเขือเทศระดับพรีเมียม
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำอธิบายสำหรับการสร้างโฆษณาแนวตั้งระดับไฮเอนด์สำหรับไฮนซ์ซอสมะเขือเทศ
-
-#### 📝 คำสั่ง
-
-```
-Create an ultra-premium vertical flagship advertising image for Heinz Tomato Ketchup
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNw093GaAAAmMwB.jpg" width="600" alt="ภาพโฆษณาไฮนซ์ซอสมะเขือเทศระดับพรีเมียม - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Loriel.AI](https://x.com/ou_zhen599)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/ou_zhen599/status/2079595387242066415)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16901&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 85: สตอรี่บอร์ดขาวดำฉากซูซูเนะตัดสิ่งมีชีวิต
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างแผ่นสเก็ตช์สตอรี่บอร์ด 2 มิติที่สะอาดตา แสดงฉากแอ็กชันที่มีรายละเอียดองค์ประกอบภาพเฉพาะเจาะจง
-
-#### 📝 คำสั่ง
-
-```
-Create a 16:9 clean monochrome 2D storyboard line-sketch sheet of Suzune cutting creatures across falling rocks; show four foot contacts and feminine silhouettes, and do not render bracketed labels. Minimal header with one thin rule;
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNw0KW3WwAApiAL.jpg" width="600" alt="สตอรี่บอร์ดขาวดำฉากซูซูเนะตัดสิ่งมีชีวิต - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNw0MHOWwAAVqwx.jpg" width="600" alt="สตอรี่บอร์ดขาวดำฉากซูซูเนะตัดสิ่งมีชีวิต - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Kōda](https://x.com/aimikoda)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/aimikoda/status/2079594607470399876)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16864&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 86: โปสเตอร์ท่องเที่ยวไดโอรามา 3 มิติขนาดเล็ก
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างโปสเตอร์ท่องเที่ยวไดโอรามา 3 มิติขนาดเล็กที่มีรายละเอียดบนพื้นหลังสีงาช้าง พร้อมตัวอักษรแบบกำหนดเอง
-
-#### 📝 คำสั่ง
-
-```
-Ultra-detailed 3D miniature diorama travel poster on a clean ivory paper background, featuring [COUNTRY NAME] in bold expressive brush typography at the top with a small national flag icon and an elegant travel tagline beneath. A hyper-realistic
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNwytGubsAARbZ1.jpg" width="600" alt="โปสเตอร์ท่องเที่ยวไดโอรามา 3 มิติขนาดเล็ก - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNwyuVUagAEO7y5.jpg" width="600" alt="โปสเตอร์ท่องเที่ยวไดโอรามา 3 มิติขนาดเล็ก - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNwyvJDaQAAik0_.jpg" width="600" alt="โปสเตอร์ท่องเที่ยวไดโอรามา 3 มิติขนาดเล็ก - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNwyv6Aa0AAaZit.jpg" width="600" alt="โปสเตอร์ท่องเที่ยวไดโอรามา 3 มิติขนาดเล็ก - Image 4">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Taaruk](https://x.com/Taaruk_)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/Taaruk_/status/2079592938074755414)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16865&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 87: สตอรี่บอร์ดโฆษณาแว่นกันแดดแบบภาพยนตร์
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างสตอรี่บอร์ดพรีเมียมระดับภาพยนตร์สำหรับโฆษณาแว่นกันแดด
-
-#### 📝 คำสั่ง
-
-```
-Create a professional cinematic commercial storyboard in 16:9 landscape format, designed like a premium shot list presentation for a LUMIS ECLIPSE ONE premium sunglasses product ad.
-
-Overall design:
-Ultra-premium eyewear art direction, deep cosmic
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNwsipHawAAOkaq.jpg" width="600" alt="สตอรี่บอร์ดโฆษณาแว่นกันแดดแบบภาพยนตร์ - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [𝐌](https://x.com/Strength04_X)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/Strength04_X/status/2079586138130657751)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16866&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 88: ฉากห้องนอนแสนฝันในสี่อารมณ์
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับฉากที่นุ่มนวลและใกล้ชิดของร่างที่กำลังตื่นครึ่งหลับในแสงห้องนอนอันอ่อนโยน พร้อมชุดลาวน์สวมใส่สบาย นำเสนอในสี่อารมณ์สี
-
-#### 📝 คำสั่ง
-
-```
-Half awake, half dreaming — soft bedroom light, relaxed poses, and delicate loungewear create a gentle, intimate atmosphere. 4 sleepy moods: 1. Blush sunset 2. Ivory morning 3. Misty lilac afternoon 4. Warm
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNwryFka4AAp6G6.jpg" width="600" alt="ฉากห้องนอนแสนฝันในสี่อารมณ์ - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNwry-DboAAB54I.jpg" width="600" alt="ฉากห้องนอนแสนฝันในสี่อารมณ์ - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNwrzUIbkAAviLO.jpg" width="600" alt="ฉากห้องนอนแสนฝันในสี่อารมณ์ - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNwsbluacAAtn_u.jpg" width="600" alt="ฉากห้องนอนแสนฝันในสี่อารมณ์ - Image 4">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Larus Canus](https://x.com/MrLarus)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/MrLarus/status/2079586130903851472)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16867&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 89: วิดีโอภาพยนตร์การเดินเล่นยามเย็นแบบเกาหลี
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างวิดีโอภาพยนตร์สมจริงสุดขีดของหญิงสาวชาวเกาหลีที่กำลังเดินเล่นยามเย็น
-
-#### 📝 คำสั่ง
-
-```
-Create an ultra-realistic cinematic lifestyle video featuring the same young Korean East Asian woman throughout the entire sequence. Maintain identical facial features, long soft ash-brown wavy hair, glowing skin, body
-```
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Smiling Khan](https://x.com/AIwithkhan)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/AIwithkhan/status/2079583235403862319)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16868&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 90: ชีทตัวละครชายสไตล์ Skibidi Toilet
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างชีทแสดงตัวละครชายในสไตล์ศิลปะของ Skibidi Toilet
-
-#### 📝 คำสั่ง
-
-```
-Make a character sheet of male character inspired by the same artstyle and designs as the uploaded images. He is male.
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNwpPKWa0AA8008.jpg" width="600" alt="ชีทตัวละครชายสไตล์ Skibidi Toilet - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Kinovi.AI](https://x.com/kinovi_ai)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/kinovi_ai/status/2079582833954398244)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16869&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 91: ภาพบุคคลหญิงสาวชาวเอเชียตะวันออกที่สวยงาม
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างภาพบุคคลของหญิงสาวชาวเอเชียตะวันออกที่มีผิวขาวใส ใบหน้าเรียวละเอียด และดวงตากลมโตแสดงอารมณ์
-
-#### 📝 คำสั่ง
-
-```
-A beautiful young East Asian woman in her early 20s, fair smooth skin, delicate facial features, large expressive eyes, subtle
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNwmwxaaAAEbIyr.jpg" width="600" alt="ภาพบุคคลหญิงสาวชาวเอเชียตะวันออกที่สวยงาม - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNwmwxYakAEgPLG.jpg" width="600" alt="ภาพบุคคลหญิงสาวชาวเอเชียตะวันออกที่สวยงาม - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNwmwxYaUAES6Lw.jpg" width="600" alt="ภาพบุคคลหญิงสาวชาวเอเชียตะวันออกที่สวยงาม - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNwmwxdaUAA2PMD.jpg" width="600" alt="ภาพบุคคลหญิงสาวชาวเอเชียตะวันออกที่สวยงาม - Image 4">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [David](https://x.com/tealdog2)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/tealdog2/status/2079579753183629561)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16870&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 92: การล็อกเอกลักษณ์ใบหน้าแบบเข้มงวดสำหรับภาพถ่ายท่องเที่ยว
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งที่กำชับให้ AI รักษาเอกลักษณ์ใบหน้าของผู้หญิงจากภาพอ้างอิงให้ตรงเป๊ะ สำหรับภาพถ่ายท่องเที่ยวสมจริงสุดขีดระดับ DSLR
-
-#### 📝 คำสั่ง
-
-```
-Use the provided reference image. STRICT FACE & IDENTITY LOCK: Preserve the woman's face, facial proportions, skin tone, hairstyle, and overall identity exactly as in the reference image. Do not alter her appearance. Ultra-realistic DSLR travel
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNwmkWra8AAzEAe.jpg" width="600" alt="การล็อกเอกลักษณ์ใบหน้าแบบเข้มงวดสำหรับภาพถ่ายท่องเที่ยว - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNwmlIdbAAA9IdJ.jpg" width="600" alt="การล็อกเอกลักษณ์ใบหน้าแบบเข้มงวดสำหรับภาพถ่ายท่องเที่ยว - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Meem](https://x.com/mehvishs25)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/mehvishs25/status/2079579559666790712)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16871&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 93: พรอมต์แอนิเมชันฮีโร่แมงมุมยามดึก
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับส่วนแอนิเมชัน 3 มิติที่มีสไตล์ นำเสนอซูเปอร์ฮีโร่ที่กำลังปฏิบัติหน้าที่
-
-#### 📝 คำสั่ง
-
-```
-Part 1 – Hero on Duty (0–15s)
-
-Style: Stylized 3D
-```
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Zyra AI](https://x.com/Zyra_AI1)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/Zyra_AI1/status/2079577081902674160)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16872&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 94: บุคคลถือหนังสือพิมพ์ที่กำลังไหม้
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-บุคคลยืนอยู่บนพื้นหลังสีดำ ถือหนังสือพิมพ์ที่มีข้อความว่า 'LATEST NEWS' ซึ่งกำลังไหม้ไฟบางส่วนด้วยเปลวไฟและควันสีฟ้าที่มีสไตล์
-
-#### 📝 คำสั่ง
-
-```
-A person standing against a black background. The person is holding a newspaper labeled 'LATEST NEWS', which is partially on fire at one corner, with blue flames and a faint smoke trail. The fire should be stylized and visually striking.
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNweMSibgAAfnyA.jpg" width="600" alt="บุคคลถือหนังสือพิมพ์ที่กำลังไหม้ - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNweMVQa8AA8nyd.jpg" width="600" alt="บุคคลถือหนังสือพิมพ์ที่กำลังไหม้ - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Mr Das](https://x.com/MrDasOnX)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/MrDasOnX/status/2079570345833758828)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16873&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 95: ภาพบุคคลแบบภาพยนตร์ของหญิงสาวผมสีเข้ม
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับคอลลาจแนวตั้งแบบภาพยนตร์สมจริงสุดขีดของหญิงสาวผมยาวสีเข้มที่มีสีหน้าสงบนิ่ง
-
-#### 📝 คำสั่ง
-
-```
-Ultra-realistic cinematic vertical collage featuring the same beautiful young woman with long wavy dark brown hair, soft natural makeup, expressive brown eyes, and a calm, elegant expression. She is wearing a crisp white oversized
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNwQ8GmbUAEWcco.jpg" width="600" alt="ภาพบุคคลแบบภาพยนตร์ของหญิงสาวผมสีเข้ม - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2079555764914675824)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16874&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 96: แผ่นคอนแทคชีตแฟชั่นขาวดำ
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างแผ่นคอนแทคชีตแฟชั่นขาวดำแบบตาราง 2x2 กรอบภาพบุคคล
-
-#### 📝 คำสั่ง
-
-```
-Black-and-white fashion casting contact sheet of [HUMAN] with [HAIR], arranged in a clean 2x2 grid of four close portrait frames against [BACKGROUND], wearing [CLOTHING] and [ACCESSORY]. Each frame
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNwObyfXMAAEjgk.jpg" width="600" alt="แผ่นคอนแทคชีตแฟชั่นขาวดำ - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNwObydXwAAk-Sm.jpg" width="600" alt="แผ่นคอนแทคชีตแฟชั่นขาวดำ - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [H A J R A](https://x.com/codewithhajra)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/codewithhajra/status/2079553002629677478)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16875&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 97: ภาพถ่ายผลิตภัณฑ์ระดับมืออาชีพของบรรจุภัณฑ์สร้างสรรค์
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างภาพคุณภาพสูงของการออกแบบบรรจุภัณฑ์โครงสร้างสร้างสรรค์ที่ทำจากกระดาษลูกฟูกราคาแพง
-
-#### 📝 คำสั่ง
-
-```
-A high-quality professional product photography of a creative structural packaging design for [Item Name]. The packaging is made of premium corrugated cardboard, intricately
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNwDd56W4AActx3.jpg" width="600" alt="ภาพถ่ายผลิตภัณฑ์ระดับมืออาชีพของบรรจุภัณฑ์สร้างสรรค์ - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNwDe-3X0AABtc0.jpg" width="600" alt="ภาพถ่ายผลิตภัณฑ์ระดับมืออาชีพของบรรจุภัณฑ์สร้างสรรค์ - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNwDfv8XoAASHTy.jpg" width="600" alt="ภาพถ่ายผลิตภัณฑ์ระดับมืออาชีพของบรรจุภัณฑ์สร้างสรรค์ - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNwDgejXQAAyVS8.jpg" width="600" alt="ภาพถ่ายผลิตภัณฑ์ระดับมืออาชีพของบรรจุภัณฑ์สร้างสรรค์ - Image 4">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [ΛRMIN](https://x.com/Arminn_Ai)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/Arminn_Ai/status/2079540998720409895)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16876&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 98: คำสั่งสร้างแนวคิดการออกแบบผลิตภัณฑ์
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างแนวคิดการออกแบบผลิตภัณฑ์โดยอนุมานดีเอ็นเอการออกแบบจากแหล่งแรงบันดาลใจ
-
-#### 📝 คำสั่ง
-
-```
-Generate a [PRODUCT] inspired by [THING].  Rules: - do not merely decorate the product with the subject - infer DESIGN_DNA
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNogJqQW4AAJHle.jpg" width="600" alt="คำสั่งสร้างแนวคิดการออกแบบผลิตภัณฑ์ - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Gadgetify](https://x.com/Gdgtify)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/Gdgtify/status/2079537876837245221)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16877&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 99: โปสเตอร์สูตรราเมนอิจิราคุจากเรื่องนารูโตะ
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสร้างโปสเตอร์สูตรอาหารภาพสำหรับราเมนอิจิราคุในสไตล์ของเรื่องนารูโตะ
-
-#### 📝 คำสั่ง
-
-```
-Create a visual recipe poster for Ichiraku ramen inspired by Naruto. Show the ingredients, cooking steps, and the final
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNv45oAWEAAXJne.jpg" width="600" alt="โปสเตอร์สูตรราเมนอิจิราคุจากเรื่องนารูโตะ - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Pierrick Chevallier | IA](https://x.com/CharaspowerAI)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/CharaspowerAI/status/2079529325322211732)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16878&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 100: ปกนิตยสารบรรณาธิการระดับพรีเมียมสุดขีด
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างปกนิตยสารแบบภาพยนตร์ที่มีตัวแบบหลักและแผงภาพตัดปะโดยรอบ
-
-#### 📝 คำสั่ง
-
-```
-Ultra-premium editorial magazine cover featuring [SUBJECT] as the main focus (60–70% of the frame) in a cinematic three-quarter pose with detailed styling. 
-
-Surround with 5–8 asymmetrical collage panels of theme-related visuals (landmarks,
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNvs1HxaUAECnLv.jpg" width="600" alt="ปกนิตยสารบรรณาธิการระดับพรีเมียมสุดขีด - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNvs2mkbMAAhHPp.jpg" width="600" alt="ปกนิตยสารบรรณาธิการระดับพรีเมียมสุดขีด - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Eesha](https://x.com/MissDelulu9)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/MissDelulu9/status/2079516100568682772)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16879&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 101: โปสเตอร์สยองขวัญท้องทะเลกับเรือเล็กๆ
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างโปสเตอร์สยองขวัญท้องทะเลแบบภาพยนตร์ที่มีเรือเล็กๆ จากมุมมองด้านบน
-
-#### 📝 คำสั่ง
-
-```
-Create an ultra-premium vertical cinematic ocean-horror poster image, preserving the same top-down or near top-down composition: a seemingly calm tiny boat floats exactly in the
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNvruw0a4AALPzS.jpg" width="600" alt="โปสเตอร์สยองขวัญท้องทะเลกับเรือเล็กๆ - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Loriel.AI](https://x.com/ou_zhen599)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/ou_zhen599/status/2079515041058160861)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16880&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 102: ภาพบุคคลบรรณาธิการสมจริงของหญิงสาว
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างภาพบุคคลบรรณาธิการแบบครึ่งหน้าใกล้สมจริงของหญิงสาวญี่ปุ่นหรือเกาหลีที่ดูเย้ายวน
-
-#### 📝 คำสั่ง
-
-```
-Create a photorealistic editorial portrait. Half-face close-up, tilted crop, shoulder-level view A 20s seductive stunning Japanese or Korean
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNvqRvDaIAAnHBA.jpg" width="600" alt="ภาพบุคคลบรรณาธิการสมจริงของหญิงสาว - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNvqRvEbIAAd6it.jpg" width="600" alt="ภาพบุคคลบรรณาธิการสมจริงของหญิงสาว - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNvqndRbIAAp-ZR.jpg" width="600" alt="ภาพบุคคลบรรณาธิการสมจริงของหญิงสาว - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNvqnejbkAAaGAb.jpg" width="600" alt="ภาพบุคคลบรรณาธิการสมจริงของหญิงสาว - Image 4">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Nailai7981](https://x.com/VIBEQUIRKLABS)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/VIBEQUIRKLABS/status/2079514878302367896)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16881&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 103: โปสเตอร์โฆษณาผลิตภัณฑ์ด้วยความสม่ำเสมอของแบรนด์
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสร้างโปสเตอร์โฆษณาที่รักษาอัตลักษณ์ทางภาพของผลิตภัณฑ์อย่างเคร่งครัดโดยใช้อัปโหลดภาพเป็นข้อมูลอ้างอิง
-
-#### 📝 คำสั่ง
-
-```
-Advertising poster
-
-Use the uploaded product image as your main reference point.
-
-Keep the cup shape, logo placement, typography, proportions, corporate identity elements, lid design, textures, colors, materials, and overall brand style exactly as
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNvq6upbcAAsn0c.jpg" width="600" alt="โปสเตอร์โฆษณาผลิตภัณฑ์ด้วยความสม่ำเสมอของแบรนด์ - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNvq6uhaAAABhXn.jpg" width="600" alt="โปสเตอร์โฆษณาผลิตภัณฑ์ด้วยความสม่ำเสมอของแบรนด์ - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNvq6ulbUAILQDP.jpg" width="600" alt="โปสเตอร์โฆษณาผลิตภัณฑ์ด้วยความสม่ำเสมอของแบรนด์ - Image 3">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Al-Shamus](https://x.com/im_shahid7)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/im_shahid7/status/2079513962685866076)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16882&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 104: ภาพบุคคลแบบภาพยนตร์ของหญิงสาวมั่นใจ
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับภาพบุคคลระดับหน้าอกขึ้นไปสมจริงสุดขีดของหญิงสาวผมดำยาวพลิ้ว
-
-#### 📝 คำสั่ง
-
-```
-A cinematic ultra-realistic chest-up portrait of a confident young woman with long, voluminous wavy black hair flowing
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNvkgNdW4AACAJw.jpg" width="600" alt="ภาพบุคคลแบบภาพยนตร์ของหญิงสาวมั่นใจ - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Zyrella](https://x.com/Zyrellix)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/Zyrellix/status/2079507123155988873)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16883&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 105: ภาพประกอบเวกเตอร์ของคริสเตียโน โรนัลโดวัยเยาว์
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-ภาพประกอบสไตล์เวกเตอร์รายละเอียดสูงของคริสเตียโน โรนัลโดวัยเยาว์ในชุดแมนเชสเตอร์ยูไนเต็ดกำลังเดาะฟุตบอล
-
-#### 📝 คำสั่ง
-
-```
-Premium sports vector illustration of a young Cristiano Ronaldo in Manchester United's iconic red Vodafone home kit, calmly juggling a football, clean athletic stance, hyper-detailed digital painting with crisp vector edges, vivid red jersey
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNveSYbbMAAOVO1.jpg" width="600" alt="ภาพประกอบเวกเตอร์ของคริสเตียโน โรนัลโดวัยเยาว์ - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNveTmvaQAA5mVg.jpg" width="600" alt="ภาพประกอบเวกเตอร์ของคริสเตียโน โรนัลโดวัยเยาว์ - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNveVqlaMAAOxmx.jpg" width="600" alt="ภาพประกอบเวกเตอร์ของคริสเตียโน โรนัลโดวัยเยาว์ - Image 3">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Taaruk](https://x.com/Taaruk_)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/Taaruk_/status/2079500151547449706)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16884&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 106: แคมเปญโฆษณาเครื่องประดับระดับสูงแนวตั้ง
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำอธิบายสำหรับการสร้างภาพแคมเปญเครื่องประดับระดับไฮเอนด์แนวตั้ง
-
-#### 📝 คำสั่ง
-
-```
-Create an ultra-premium vertical flagship high-jewelry campaign
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNvaX2uaoAAOUzd.jpg" width="600" alt="แคมเปญโฆษณาเครื่องประดับระดับสูงแนวตั้ง - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Loriel.AI](https://x.com/ou_zhen599)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/ou_zhen599/status/2079495797436256473)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16902&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 107: ภาพบุคคลบรรณาธิการสมจริงของหญิงสาว
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างภาพบุคคลครึ่งหน้าใกล้สมจริงของหญิงสาวญี่ปุ่นหรือเกาหลีผมสั้นปลายพลิ้วออก
-
-#### 📝 คำสั่ง
-
-```
-Create a photorealistic editorial portrait. Half-face close-up, tilted crop, eye-level view, front view A 20s seductive stunning Japanese or Korean woman, short flipped-out hair, retro outward ends, polished playful movement around the jawline.
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNvZ-WjbkAALayy.jpg" width="600" alt="ภาพบุคคลบรรณาธิการสมจริงของหญิงสาว - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNvaAhlaEAAhv8Q.jpg" width="600" alt="ภาพบุคคลบรรณาธิการสมจริงของหญิงสาว - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNvaAe2bEAA1T6j.jpg" width="600" alt="ภาพบุคคลบรรณาธิการสมจริงของหญิงสาว - Image 3">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Nailai7981](https://x.com/VIBEQUIRKLABS)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/VIBEQUIRKLABS/status/2079495562437783912)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16885&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 108: ตัวละคร 3D สไตล์น่ารักจากผ้าสักหลาด
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างตัวละคร 3D จากภาพถ่าย ด้วยสุนทรียะผ้าสักหลาดและถักไหมพรม และใบหน้าที่ตรงกับต้นฉบับ
-
-#### 📝 คำสั่ง
-
-```
-Create a cute stylized 3D character based on the attached photo, with the face recreated as an exact 100% match to the original. The entire character should be made of soft, fluffy felt and knitted fabric. The clothing, accessories, details, and
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNvYzYYb0AA0wo4.jpg" width="600" alt="ตัวละคร 3D สไตล์น่ารักจากผ้าสักหลาด - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNvYzYraQAA_Idy.jpg" width="600" alt="ตัวละคร 3D สไตล์น่ารักจากผ้าสักหลาด - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [K](https://x.com/ChillaiKalan__)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/ChillaiKalan__/status/2079494156901310544)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16886&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 109: คำสั่งโปสเตอร์โฆษณาระดับหรูพรีเมียมสากล
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างโปสเตอร์โฆษณาระดับหรูสมมาตร ศูนย์กลาง มีตัวแบบกำลังถือผลิตภัณฑ์
-
-#### 📝 คำสั่ง
-
-```
-Create a premium luxury commercial advertising poster featuring [SUBJECT] centered in the frame, facing directly toward the camera with perfect symmetry. The subject gently holds [PRODUCT]
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNvV2Mla4AA2APN.jpg" width="600" alt="คำสั่งโปสเตอร์โฆษณาระดับหรูพรีเมียมสากล - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Saul Goodman](https://x.com/Goodmanprotocol)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/Goodmanprotocol/status/2079490788795531724)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16887&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 110: ภาพบุคคลป๊อปอาร์ตสมัยใหม่ของหญิงเอเชียตะวันออก
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-ภาพบุคคลป๊อปอาร์ตสมัยใหม่รายละเอียดสูงสุดของหญิงเอเชียตะวันออกที่มั่นใจในโปรไฟล์ด้านซ้ายที่สะอาดตา
-
-#### 📝 คำสั่ง
-
-```
-Create an ultra-detailed modern pop-art portrait of a confident East Asian woman in a clean left-side profile, looking slightly upward with a calm, determined expression. She has a sleek chin-length bob haircut with soft wispy bangs, silky
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNvRAwTa8AABd1r.jpg" width="600" alt="ภาพบุคคลป๊อปอาร์ตสมัยใหม่ของหญิงเอเชียตะวันออก - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNvRAv_bsAAHbMW.jpg" width="600" alt="ภาพบุคคลป๊อปอาร์ตสมัยใหม่ของหญิงเอเชียตะวันออก - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Sairah](https://x.com/Sairah_0)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/Sairah_0/status/2079485485102272558)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16888&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 111: การเฉลิมฉลองในพายุฝนเวลส์
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งอธิบายบุคคลที่เปรมปรีดิ์กำลังเฉลิมฉลองในพายุฝนอันดุเดือดบนเนินเขาในเวลส์
-
-#### 📝 คำสั่ง
-
-```
-In a wild thunderous rainstorm on a Welsh hillside, a soaked figure joyously celebrates. The dark sky, overwhelmed with
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNvL6rUXoAA_cta.jpg" width="600" alt="การเฉลิมฉลองในพายุฝนเวลส์ - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNvMLTHW8AAbUj4.jpg" width="600" alt="การเฉลิมฉลองในพายุฝนเวลส์ - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNvMdv6XkAAcSZF.jpg" width="600" alt="การเฉลิมฉลองในพายุฝนเวลส์ - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNvMjyyXsAAJMns.jpg" width="600" alt="การเฉลิมฉลองในพายุฝนเวลส์ - Image 4">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [The Emperor Poofius Maximus](https://x.com/IlPoofto)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/IlPoofto/status/2079481063009595836)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16889&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 112: ภาพผู้หญิงเอเชียตะวันออกในร้านสะดวกซื้อ
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำอธิบายสำหรับภาพถ่ายสมาร์ทโฟนสมจริงของหญิงสาวชาวเอเชียตะวันออกวัยเยาว์นั่งยองอยู่ข้างชั้นวางขนมในร้านสะดวกซื้อสว่างไสวสไตล์เอเชีย
-
-#### 📝 คำสั่ง
-
-```
-Create a photorealistic 9:16 smartphone photo of an exceptionally beautiful adult East Asian woman in her mid-20s, crouching beside the snack shelves of a brightly lit Asian convenience store
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNvGXM3XcAALHyr.jpg" width="600" alt="ภาพผู้หญิงเอเชียตะวันออกในร้านสะดวกซื้อ - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [John](https://x.com/johnAGI168)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/johnAGI168/status/2079473781580468552)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16890&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 113: ภาพบุคคลหญิงสาวในยามโกลเด้นฮาวร์
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำอธิบายสำหรับภาพบุคคลแนวภาพยนตร์สมจริงระดับสูงสุดของหญิงสาวกลางแจ้งในช่วงเวลาทองคำ (โกลเด้นฮาวร์)
-
-#### 📝 คำสั่ง
-
-```
-Ultra-realistic cinematic portrait of a beautiful woman (FACE GIVEN IN REFRANCE IMAGE) in her early 20s standing outdoors during golden hour, facing the camera directly. She has a soft oval face, flawless fair skin, natural makeup, warm brown
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNu7t1DaYAAxBQD.jpg" width="600" alt="ภาพบุคคลหญิงสาวในยามโกลเด้นฮาวร์ - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [auqib](https://x.com/auqibhabib)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/auqibhabib/status/2079462059180495187)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16891&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 114: ภาพประกอบเรียบง่ายสไตล์ดรอว์อิ้งเล่นๆ
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำอธิบายสำหรับการเปลี่ยนรูปภาพให้เป็นภาพประกอบเรียบๆ สีสันสดใส ด้วยสุนทรียะแบบภาพวาดเล่นๆ อย่างที่เด็กๆ วาด
-
-#### 📝 คำสั่ง
-
-```
-Reconstruct this image as a single flat illustration infused with playful, childlike doodle elements. Use a bold, vibrant, and whimsical color palette, simplifying every detail into clean, flat shapes. Incorporate a handcrafted feel with slightly
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNu1eZxbsAAjv2s.jpg" width="600" alt="ภาพประกอบเรียบง่ายสไตล์ดรอว์อิ้งเล่นๆ - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNu1ey9bwAA4Txh.jpg" width="600" alt="ภาพประกอบเรียบง่ายสไตล์ดรอว์อิ้งเล่นๆ - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Oogie](https://x.com/oggii_0)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/oggii_0/status/2079455201896075492)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16892&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 115: ภาพถ่ายสมาร์ทโฟนดิบๆ สไตล์ Pinterest
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำอธิบายสำหรับภาพถ่ายสมาร์ทโฟนในยามโกลเด้นฮาวร์ ที่มีพื้นผิวผิวหนังตามธรรมชาติและรูปลักษณ์ที่ได้รับแรงบันดาลใจจาก Pinterest
-
-#### 📝 คำสั่ง
-
-```
-A raw, authentic smartphone photo with a Pinterest-inspired aesthetic, captured during golden hour. No CGI, no AI-generated look, and no excessive retouching. Beautiful, healthy, smooth skin with realistic pores and natural skin texture.
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNu1F8ibYAABu-M.jpg" width="600" alt="ภาพถ่ายสมาร์ทโฟนดิบๆ สไตล์ Pinterest - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNu1F8jbgAEx-l9.jpg" width="600" alt="ภาพถ่ายสมาร์ทโฟนดิบๆ สไตล์ Pinterest - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Ciri](https://x.com/Ciri_ai)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/Ciri_ai/status/2079454780204920900)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16893&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 116: วิดีโอไลฟ์สไตล์แนวภาพยนตร์ของหญิงสาวเกาหลี
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-วิดีโอแนวภาพยนตร์สมจริงระดับสูงสุด ที่แสดงหญิงสาวชาวเกาหลีวัยเยาว์ที่มีลักษณะใบหน้าเหมือนกันอย่างต่อเนื่อง
-
-#### 📝 คำสั่ง
-
-```
-Create an ultra-realistic cinematic lifestyle video featuring the same young Korean woman consistently throughout the entire film. Preserve identical facial features, soft
-```
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Cherry 2.O](https://x.com/Mind_Boticni)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/Mind_Boticni/status/2079452386876154277)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16894&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 117: ภาพสมจริงระดับสูงพร้อมอ้างอิงตัวตน
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำอธิบายสำหรับการสร้างภาพสมจริงที่ตรงกับลักษณะใบหน้าและโทนสีผิวของบุคคลอ้างอิงอย่างใกล้ชิด
-
-#### 📝 คำสั่ง
-
-```
-Create an ultra-photorealistic image using the attached reference image as the identity reference. Ensure the subject closely resembles the person in the reference image, preserving the same facial features, facial proportions, skin tone, and
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNuyi42acAAlJ2I.jpg" width="600" alt="ภาพสมจริงระดับสูงพร้อมอ้างอิงตัวตน - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNuyjd9bMAAn03p.jpg" width="600" alt="ภาพสมจริงระดับสูงพร้อมอ้างอิงตัวตน - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNuykLhbkAApFrh.jpg" width="600" alt="ภาพสมจริงระดับสูงพร้อมอ้างอิงตัวตน - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNuyk8BaAAEoc8H.jpg" width="600" alt="ภาพสมจริงระดับสูงพร้อมอ้างอิงตัวตน - Image 4">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Meem](https://x.com/mehvishs25)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/mehvishs25/status/2079452011947610398)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16895&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 118: สเก็ตช์สตอรี่บอร์ดขาวดำเรื่องกระโดดหิน
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำอธิบายสำหรับการสร้างแผ่นสตอรี่บอร์ด 2 มิติที่สะอาดตาและสมดุล แสดงการไล่ล่าการกระโดดหินด้วยการสัมผัสพื้นสี่จุด
-
-#### 📝 คำสั่ง
-
-```
-Create a balanced 16:9 landscape clean monochrome 2D storyboard line-sketch sheet for a rock-jumping pursuit; show four foot contacts, and do not render bracketed labels.
-
-[HEADER]
-Minimal header with crisp typography and one thin rule; show
-```
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Kōda](https://x.com/aimikoda)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/aimikoda/status/2079449815604236644)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16896&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 119: โปสเตอร์ท่องเที่ยวแนวตั้งแบบแบ่งครึ่ง
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำอธิบายสำหรับการสร้างโปสเตอร์ท่องเที่ยวแนวตั้งที่แบ่งออกเป็นสองซีก พร้อมคำแนะนำโดยละเอียดสำหรับตัวพิมพ์และพื้นหลัง
-
-#### 📝 คำสั่ง
-
-```
-A vertical travel poster (4:5 ratio) for [COUNTRY NAME], split into two visual halves.
-
-TOP HALF (on a soft off-white/cream background, with a faint repeating watermark pattern):
-- Bold, hand-brushed/marker-style typography
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNuwCEHbkAAsdBP.jpg" width="600" alt="โปสเตอร์ท่องเที่ยวแนวตั้งแบบแบ่งครึ่ง - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNuwCEIbIAA4LcI.jpg" width="600" alt="โปสเตอร์ท่องเที่ยวแนวตั้งแบบแบ่งครึ่ง - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [simeon-sanai](https://x.com/Naiknelofar788)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/Naiknelofar788/status/2079449214363320534)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16897&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 120: หญิงสาวญี่ปุ่นในทะเลทรายยามโกลเด้นฮาวร์
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-ภาพระยะกลางของหญิงสาวชาวญี่ปุ่นวัยเยาว์ในชุดว่ายน้ำ นั่งอยู่บนสันเขาทะเลทรายในช่วงเวลาทองคำ (โกลเด้นฮาวร์) มีแสงส่องจากด้านข้างให้ความอบอุ่น
-
-#### 📝 คำสั่ง
-
-```
-A young Japanese woman wears a honey-toned swimsuit with a sheer apricot wrap tied around her hips, seated on a sun-warmed desert ridge at golden hour. Warm side light sculpts her face and shoulders, medium shot
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNgrwbVW0AAUNe4.jpg" width="600" alt="หญิงสาวญี่ปุ่นในทะเลทรายยามโกลเด้นฮาวร์ - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNgrwbUWEAEjVmY.jpg" width="600" alt="หญิงสาวญี่ปุ่นในทะเลทรายยามโกลเด้นฮาวร์ - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNgrwbNXYAAdKOu.jpg" width="600" alt="หญิงสาวญี่ปุ่นในทะเลทรายยามโกลเด้นฮาวร์ - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HNgrwcQW8AAoCSD.jpg" width="600" alt="หญิงสาวญี่ปุ่นในทะเลทรายยามโกลเด้นฮาวร์ - Image 4">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [ToroJushiAi](https://x.com/ToroJushiAi)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/ToroJushiAi/status/2079446273665679385)
-- **เผยแพร่เมื่อ:** 21 กรกฎาคม 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=16898&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
 ## 📚 มีคำสั่งเพิ่มเติม
 
 <div align="center">
 
-### 🎯 3266 คำสั่งเพิ่มเติมที่ไม่ได้แสดงที่นี่
+### 🎯 3365 คำสั่งเพิ่มเติมที่ไม่ได้แสดงที่นี่
 
 เนื่องจากข้อจำกัดด้านความยาวของเนื้อหาใน GitHub README นี้จะแสดงพรอมต์ทั่วไปเพียง 120 รายการแรกเท่านั้น
 
@@ -4908,6 +5147,6 @@ A young Japanese woman wears a honey-toned swimsuit with a sheer apricot wrap ti
 **[📝 ส่งคำสั่ง](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ ให้ดาวกับที่เก็บนี้](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 README นี้ถูกสร้างขึ้นโดยอัตโนมัติ อัปเดตล่าสุด: 2026-08-02T04:39:50.910Z</sub>
+<sub>🤖 README นี้ถูกสร้างขึ้นโดยอัตโนมัติ อัปเดตล่าสุด: 2026-08-03T07:23:55.975Z</sub>
 
 </div>
