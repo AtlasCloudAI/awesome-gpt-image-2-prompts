@@ -5,7 +5,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-gpt-image-2-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](docs/CONTRIBUTING.md)
-[![Prompts](https://img.shields.io/badge/prompts-3500%2B-blue.svg)](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-3700%2B-blue.svg)](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)
 
 > 🎨 OpenAI'nin GPT Image 2'si için yaratıcı istemler koleksiyonu — with **real previews generated via Atlas Cloud**.
 
@@ -148,9 +148,9 @@ Raycast'te kullanıldığında, hızlı yinelemeler için argümanları dinamik 
 
 | Metrik | Sayı |
 |--------|-------|
-| 📝 Toplam İstem | **3591** |
+| 📝 Toplam İstem | **3700** |
 | ⭐ Öne Çıkan | **6** |
-| 🔄 Son Güncelleme | **5 Ağustos 2026 Çarşamba 07:08:37 UTC** |
+| 🔄 Son Güncelleme | **6 Ağustos 2026 Perşembe 06:22:51 UTC** |
 
 </div>
 
@@ -372,7 +372,4351 @@ Aynı Çince ifadenin beş ünlü kaligrafi stilinde işlendiği dikey bir refer
 
 > 📝 Yayın tarihine göre sıralandı (en yeni önce)
 
-### No. 1: Gpt Image 2 On Chatgpt Prompt: Editorial Poster
+### No. 1: Gpt Image 2 On Chatgpt Prompt: Create A
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+GPT image 2 on chatgpt
+
+Prompt:
+
+Create a triptych graphic poster on a vertical canvas divided into three horizontal panels, featuring the same Japanese manga-style character in every panel.
+
+#### 📝 İstem
+
+```
+Create a triptych graphic poster on a vertical canvas divided into three horizontal panels, featuring the same Japanese manga-style character in every panel. Keep the face, eyes, nose, mouth, face shape, age, and hair color identical, changing https://t.co/5PfTLoDq3s
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17165_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17165_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Laraib Fatima‎](https://x.com/AiwithLariab)
+- **Kaynak:** [Twitter Post](https://x.com/AiwithLariab/status/2085198214693843417)
+- **Yayınlandı:** 6 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17165&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 2: Gpt Image2 Prompt:⤵️ A Retro Poster Art Illustration
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+GPT Image2
+
+Prompt:⤵️
+
+A retro poster art illustration, photorealistic in style but with film grain and aged texture, depicting an elite special forces operator at night.
+
+#### 📝 İstem
+
+```
+⤵️
+
+A retro poster art illustration, photorealistic in style but with film grain and aged texture, depicting an elite special forces operator at night. The woman, whose face is attached to the image and who wears a black tactical wetsuit with harnesses, is https://t.co/bRk40JN45V
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17166_0.jpg" width="600" alt="Gpt Image2 Prompt:⤵️ A Retro Poster Art Illustration - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [HER19845](https://x.com/her19845)
+- **Kaynak:** [Twitter Post](https://x.com/her19845/status/2085197418337837249)
+- **Yayınlandı:** 6 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17166&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 3: Gpt Image 2 Prompt： The Character'S Appearance Strictly
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+gpt image 2 prompt：
+
+
+The character's appearance strictly refers to the input photo.
+
+#### 📝 İstem
+
+```
+https://t.co/pED5yBLQ6C
+
+The character's appearance strictly refers to the input photo. Ubud, Bali, Indonesia, summer dry season afternoon, sunlight streaming through tall coconut palms onto layered emerald rice terraces, the scent of damp earth and rice https://t.co/DfDKWjX7WS
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17167_0.jpg" width="600" alt="Gpt Image 2 Prompt： The Character'S Appearance Strictly - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [sada](https://x.com/sada_ai)
+- **Kaynak:** [Twitter Post](https://x.com/sada_ai/status/2085194302146465913)
+- **Yayınlandı:** 6 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17167&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 4: Gpt Image 2 On Chatgpt Prompt: Use The
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+GPT Image 2 on ChatGPT 
+
+Prompt:
+Use the uploaded reference image as the only identity reference.
+
+#### 📝 İstem
+
+```
+Use the uploaded reference image as the only identity reference. Preserve her facial features, face shape, skin tone, body proportions, hairstyle, and overall appearance exactly as in the reference.
+
+Create an ultra-photorealistic mirror selfie of https://t.co/cBBDewJV8f
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17168_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Use The - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17168_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Use The - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Meem](https://x.com/mehvishs25)
+- **Kaynak:** [Twitter Post](https://x.com/mehvishs25/status/2085193731213602823)
+- **Yayınlandı:** 6 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17168&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 5: She Was Never Just A Character On Your
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+She was never just a character on your screen...
+
+#### 📝 İstem
+
+```
+Aspect Ratio: 16:9
+
+🎭 Character Description
+
+The Fox Spirit https://t.co/nrSLNl6Avc
+```
+
+#### 📌 Detaylar
+
+- **Yazar:** [Shami](https://x.com/ShamiWeb3)
+- **Kaynak:** [Twitter Post](https://x.com/ShamiWeb3/status/2085180676748501216)
+- **Yayınlandı:** 6 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17169&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 6: Gpt Image 2 On Higgesfield Prompt: A Vibrant
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+GPT IMAGE 2 on higgesfield 
+
+Prompt:
+A vibrant, premium fashion advertisement featuring the exact same young woman from the reference image, preserving her identical identity, facial structure, fair s
+
+#### 📝 İstem
+
+```
+A vibrant, premium fashion advertisement featuring the exact same young woman from the reference image, preserving her identical identity, facial structure, fair skin, soft freckles across the cheeks and nose, expressive brown eyes, and short https://t.co/ppIIGE4plD
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17170_0.jpg" width="600" alt="Gpt Image 2 On Higgesfield Prompt: A Vibrant - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Aiza](https://x.com/AizaAi12)
+- **Kaynak:** [Twitter Post](https://x.com/AizaAi12/status/2085179595419164874)
+- **Yayınlandı:** 6 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17170&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 7: Kaleidoscopic Paladin Model: Gpt Image-2 Prompt: A Formidable
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Kaleidoscopic Paladin
+
+Model: GPT Image-2
+
+Prompt: A formidable medieval paladin standing full-body in a heroic, grounded pose, clad in ornate silver plate armor with realistic engraved metalwork, lay
+
+#### 📝 İstem
+
+```
+A formidable medieval paladin standing full-body in a heroic, grounded pose, clad in ornate silver plate armor with realistic engraved metalwork, layered chainmail, worn edges, and subtle battle patina. Over the armor hangs a https://t.co/eccFrWAoIe
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17171_0.jpg" width="600" alt="Kaleidoscopic Paladin Model: Gpt Image-2 Prompt: A Formidable - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [LANDCÄSTER.EXE](https://x.com/LANDCASTER_92)
+- **Kaynak:** [Twitter Post](https://x.com/LANDCASTER_92/status/2085177933648343044)
+- **Yayınlandı:** 6 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17171&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 8: Video Prompt: Aspect Ratio: 16:9 Style: Ultra-Realistic Cinematic
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Video Prompt:
+Aspect ratio: 16:9
+Style: ultra-realistic cinematic superhero action, POV/rear-follow/low-angle tracking, aggressive parallax, foreground occlusion, no dead-center framing, no empty fore
+
+#### 📝 İstem
+
+```
+Aspect ratio: 16:9
+Style: ultra-realistic cinematic superhero action, POV/rear-follow/low-angle tracking, aggressive parallax, foreground occlusion, no dead-center framing, no empty foreground, no music — diegetic sound only.
+
+PART 1 | 0–15s
+Cut 1 (0–4s): Extreme
+```
+
+#### 📌 Detaylar
+
+- **Yazar:** [Jessica Collins](https://x.com/AIwithJessica)
+- **Kaynak:** [Twitter Post](https://x.com/AIwithJessica/status/2085176458067181702)
+- **Yayınlandı:** 6 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17172&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 9: Thanks For Sharing This Great Prompt With Gpt
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Thanks for sharing this great prompt
+With GPT Image 2
+
+#### 📝 İstem
+
+```
+@HustleXR Thanks for sharing this great prompt
+With GPT Image 2
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17173_0.jpg" width="600" alt="Thanks For Sharing This Great Prompt With Gpt - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17173_1.jpg" width="600" alt="Thanks For Sharing This Great Prompt With Gpt - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17173_2.jpg" width="600" alt="Thanks For Sharing This Great Prompt With Gpt - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17173_3.jpg" width="600" alt="Thanks For Sharing This Great Prompt With Gpt - Image 4">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Courtois Nicolas | AI](https://x.com/CourtoisNicola9)
+- **Kaynak:** [Twitter Post](https://x.com/CourtoisNicola9/status/2085175654006313161)
+- **Yayınlandı:** 6 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17173&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 10: Gpt Image 2 Prompt: Ultra-Realistic Imax-Level Netflix-Style Cinematic
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+GPT IMAGE 2 
+
+Prompt: 
+Ultra-realistic IMAX-level Netflix-style cinematic sports fashion poster, 4:5 vertical composition, use the uploaded image as the primary visual reference for composition and po
+
+#### 📝 İstem
+
+```
+Ultra-realistic IMAX-level Netflix-style cinematic sports fashion poster, 4:5 vertical composition, use the uploaded image as the primary visual reference for composition and pose, create a breathtakingly beautiful young adult woman captured in a powerful https://t.co/J1z7TRoOf2 https://t.co/XniF8dAXnO
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17174_0.jpg" width="600" alt="Gpt Image 2 Prompt: Ultra-Realistic Imax-Level Netflix-Style Cinematic - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17174_1.jpg" width="600" alt="Gpt Image 2 Prompt: Ultra-Realistic Imax-Level Netflix-Style Cinematic - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Hania Ai](https://x.com/HaniaAi12)
+- **Kaynak:** [Twitter Post](https://x.com/HaniaAi12/status/2085175554605797492)
+- **Yayınlandı:** 6 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17174&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 11: ① Open Gpt Image 2/ Nano Banana Pro/
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+① Open GPT Image 2/ Nano Banana pro/ Gemeni / Grok 
+② Add your image
+③ Paste the prompt
+④ Create the result
+
+Three-quarter angle shot, young Indian woman BKT character leaning back against a teal-and-
+
+#### 📝 İstem
+
+```
+① Open GPT Image 2/ Nano Banana pro/ Gemeni / Grok 
+② Add your image
+③ Paste the prompt
+④ Create the result
+
+Three-quarter angle shot, young Indian woman BKT character leaning back against a teal-and-pink geometric painted wall, playful glance over shoulder at camera, biting
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17175_0.jpg" width="600" alt="① Open Gpt Image 2/ Nano Banana Pro/ - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Kiran Ai](https://x.com/Kiran_AI1)
+- **Kaynak:** [Twitter Post](https://x.com/Kiran_AI1/status/2085171261664293086)
+- **Yayınlandı:** 6 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17175&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 12: Who Needs Illustrator Skills When Ai Understands The
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Who needs Illustrator skills when AI understands the vision?
+
+#### 📝 İstem
+
+```
+Who needs Illustrator skills when AI understands the vision?
+
+Made with GPT image 2 on ChatGPT 
+
+(prompt in Comments)
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17176_0.jpg" width="600" alt="Who Needs Illustrator Skills When Ai Understands The - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Abkr Sadiq](https://x.com/abs_uiux)
+- **Kaynak:** [Twitter Post](https://x.com/abs_uiux/status/2085104658910158890)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17176&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 13: A Cinematic Moment Straight From Your Playlist Created
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+A cinematic moment straight from your playlist
+
+Created with GPT Image 2 on ChatGPT
+
+Prompt:
+Ultra-realistic smartphone street portrait of a young man leaning casually against a tall metal pole in an 
+
+#### 📝 İstem
+
+```
+Ultra-realistic smartphone street portrait of a young man leaning casually against a tall metal pole in an open urban plaza during bright daytime. He has curly black hair, wears black https://t.co/aquH92agt2
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17177_0.jpg" width="600" alt="A Cinematic Moment Straight From Your Playlist Created - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17177_1.jpg" width="600" alt="A Cinematic Moment Straight From Your Playlist Created - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Aatif J](https://x.com/aatif_j)
+- **Kaynak:** [Twitter Post](https://x.com/aatif_j/status/2085100220283748507)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17177&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 14: Gpt Image 2 + Gemini Omni = Insanely
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+GPT Image 2 + Gemini Omni = insanely cracked AI Claymation ads 🤯
+
+These ads are absolutely ripping on Meta right now, nothing else in the feed looks like them.
+
+#### 📝 İstem
+
+```
+GPT Image 2 + Gemini Omni = insanely cracked AI Claymation ads 🤯
+
+These ads are absolutely ripping on Meta right now, nothing else in the feed looks like them.
+
+Perfect for DTC brands who want a character ad without booking a studio or a shoot.
+
+How the ad gets made:
+
+→ Write 7
+```
+
+#### 📌 Detaylar
+
+- **Yazar:** [Mike Futia](https://x.com/mikefutia)
+- **Kaynak:** [Twitter Post](https://x.com/mikefutia/status/2085095632214069534)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17178&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 15: A Simple Prompt Using Gpt Image 2. Lighting
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+A simple prompt using GPT Image 2.
+
+#### 📝 İstem
+
+```
+A simple prompt using GPT Image 2. Lighting and camera direction take this from an AI generated look, to something that appears candid and real.
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17179_0.jpg" width="600" alt="A Simple Prompt Using Gpt Image 2. Lighting - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [LunaRaze](https://x.com/Luna_R4ze)
+- **Kaynak:** [Twitter Post](https://x.com/Luna_R4ze/status/2085091973212647788)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17179&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 16: 📸Prompt: Chatgpt / Gpt Image 2 "Create A
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+📸Prompt:
+
+ChatGPT / GPT Image 2
+
+"Create a photorealistic vertical full-body nighttime arrival photograph of one glamorous adult woman walking toward the camera along dark textured asphalt beside a pa
+
+#### 📝 İstem
+
+```
+ChatGPT / GPT Image 2
+
+"Create a photorealistic vertical full-body nighttime arrival photograph of one glamorous adult woman walking toward the camera along dark textured asphalt beside a parked sand-beige boxy luxury SUV.
+
+Place the woman slightly left of center and https://t.co/OQSTNOvc5A
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17180_0.jpg" width="600" alt="📸Prompt: Chatgpt / Gpt Image 2 "Create A - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17180_1.jpg" width="600" alt="📸Prompt: Chatgpt / Gpt Image 2 "Create A - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17180_2.jpg" width="600" alt="📸Prompt: Chatgpt / Gpt Image 2 "Create A - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17180_3.jpg" width="600" alt="📸Prompt: Chatgpt / Gpt Image 2 "Create A - Image 4">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Rouge Halo Productions](https://x.com/RougeHalo_AI)
+- **Kaynak:** [Twitter Post](https://x.com/RougeHalo_AI/status/2085090911868829738)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17180&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 17: Qt Your Sword Model: Gpt Image-2 Prompt: A
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+QT Your Sword
+
+Model: GPT Image-2
+
+ Prompt: A striking vertical fantasy-anime portrait of an elegant female warrior in ornate black, bronze, and gold engraved armor, shown in three-quarter profile.
+
+#### 📝 İstem
+
+```
+A striking vertical fantasy-anime portrait of an elegant female warrior in ornate black, bronze, and gold engraved armor, shown in three-quarter profile. She holds a tall polished sword vertically beside her face, its blade catching https://t.co/5AI2ZP9LKD https://t.co/Dvc6MaVCS7
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17181_0.jpg" width="600" alt="Qt Your Sword Model: Gpt Image-2 Prompt: A - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [LANDCÄSTER.EXE](https://x.com/LANDCASTER_92)
+- **Kaynak:** [Twitter Post](https://x.com/LANDCASTER_92/status/2085089149217091965)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17181&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 18: 📸Prompt: Chatgpt / Gpt Image 2 Create A
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+📸Prompt:
+
+ChatGPT / GPT Image 2
+
+Create a photorealistic vertical 3:4 intimate bedroom portrait of one clearly adult woman lying flat or nearly flat on her back across a thick white plush faux-fur bla
+
+#### 📝 İstem
+
+```
+ChatGPT / GPT Image 2
+
+Create a photorealistic vertical 3:4 intimate bedroom portrait of one clearly adult woman lying flat or nearly flat on her back across a thick white plush faux-fur blanket. Arrange her body laterally within the upright frame: place her head and https://t.co/FGA6TQn2Td
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17182_0.jpg" width="600" alt="📸Prompt: Chatgpt / Gpt Image 2 Create A - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17182_1.jpg" width="600" alt="📸Prompt: Chatgpt / Gpt Image 2 Create A - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17182_2.jpg" width="600" alt="📸Prompt: Chatgpt / Gpt Image 2 Create A - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17182_3.jpg" width="600" alt="📸Prompt: Chatgpt / Gpt Image 2 Create A - Image 4">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Rouge Halo Productions](https://x.com/RougeHalo_AI)
+- **Kaynak:** [Twitter Post](https://x.com/RougeHalo_AI/status/2085080692333965387)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17182&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 19: Goth Fashion Poster Model: Gpt Image-2 Prompt: Gothic
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Goth Fashion Poster
+
+Model: GPT Image-2
+
+Prompt: Gothic femme fatale in a tight frontal portrait, confident confrontational gaze, piercing sharply rendered eyes, jet-black hair with razor-sharp bangs,
+
+#### 📝 İstem
+
+```
+Gothic femme fatale in a tight frontal portrait, confident confrontational gaze, piercing sharply rendered eyes, jet-black hair with razor-sharp bangs, dramatic makeup. She wears a sheer lace bodysuit, strappy black leather harness https://t.co/11Dcl7E7JT
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17183_0.jpg" width="600" alt="Goth Fashion Poster Model: Gpt Image-2 Prompt: Gothic - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [LANDCÄSTER.EXE](https://x.com/LANDCASTER_92)
+- **Kaynak:** [Twitter Post](https://x.com/LANDCASTER_92/status/2085079989570142661)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17183&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 20: 📸Prompt: Chatgpt / Gpt Image 2 Create A
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+📸Prompt:
+
+ChatGPT / GPT Image 2
+
+Create a photorealistic vertical full-length studio-fashion portrait of one clearly adult woman seated on the front-right edge of a simple white office desk inside a b
+
+#### 📝 İstem
+
+```
+ChatGPT / GPT Image 2
+
+Create a photorealistic vertical full-length studio-fashion portrait of one clearly adult woman seated on the front-right edge of a simple white office desk inside a bright seamless white cyclorama. Frame the complete seated figure from the top https://t.co/zc0CeiAGUk
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17184_0.jpg" width="600" alt="📸Prompt: Chatgpt / Gpt Image 2 Create A - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17184_1.jpg" width="600" alt="📸Prompt: Chatgpt / Gpt Image 2 Create A - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17184_2.jpg" width="600" alt="📸Prompt: Chatgpt / Gpt Image 2 Create A - Image 3">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Rouge Halo Productions](https://x.com/RougeHalo_AI)
+- **Kaynak:** [Twitter Post](https://x.com/RougeHalo_AI/status/2085074890906829145)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17184&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 21: Dark Metal 3D Logo In Gpt Image 2
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+dark metal 3D logo in GPT Image 2
+
+prompt⬇️
+
+#### 📝 İstem
+
+```
+dark metal 3D logo in GPT Image 2
+
+prompt⬇️
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17185_0.jpg" width="600" alt="Dark Metal 3D Logo In Gpt Image 2 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17185_1.jpg" width="600" alt="Dark Metal 3D Logo In Gpt Image 2 - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Viktor Poletaev](https://x.com/poletaeviktor)
+- **Kaynak:** [Twitter Post](https://x.com/poletaeviktor/status/2085067609788031178)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17185&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 22: 📸Prompt: Chatgpt / Gpt Image 2 Create A
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+📸Prompt:
+
+ChatGPT / GPT Image 2
+
+Create a photorealistic vertical interior editorial portrait of an adult woman seated sideways at a bathroom or dressing-room vanity, photographed from slightly behind
+
+#### 📝 İstem
+
+```
+ChatGPT / GPT Image 2
+
+Create a photorealistic vertical interior editorial portrait of an adult woman seated sideways at a bathroom or dressing-room vanity, photographed from slightly behind and to her left so her actual body appears in the dark foreground while her https://t.co/6ZF45Od7aZ
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17186_0.jpg" width="600" alt="📸Prompt: Chatgpt / Gpt Image 2 Create A - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17186_1.jpg" width="600" alt="📸Prompt: Chatgpt / Gpt Image 2 Create A - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17186_2.jpg" width="600" alt="📸Prompt: Chatgpt / Gpt Image 2 Create A - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17186_3.jpg" width="600" alt="📸Prompt: Chatgpt / Gpt Image 2 Create A - Image 4">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Rouge Halo Productions](https://x.com/RougeHalo_AI)
+- **Kaynak:** [Twitter Post](https://x.com/RougeHalo_AI/status/2085062459912536575)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17186&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 23: 📸Prompt: Chatgpt / Gpt Image 2 Create A
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+📸Prompt:
+
+ChatGPT / GPT Image 2
+
+Create a photorealistic vertical interior editorial portrait of an adult woman seated sideways at a bathroom or dressing-room vanity, photographed from slightly behind
+
+#### 📝 İstem
+
+```
+ChatGPT / GPT Image 2
+
+Create a photorealistic vertical interior editorial portrait of an adult woman seated sideways at a bathroom or dressing-room vanity, photographed from slightly behind and to her left so her actual body appears in the dark foreground while her
+```
+
+#### 📌 Detaylar
+
+- **Yazar:** [Rouge Halo Productions](https://x.com/RougeHalo_AI)
+- **Kaynak:** [Twitter Post](https://x.com/RougeHalo_AI/status/2085062408234528958)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17187&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 24: 📸Prompt: Chatgpt / Gpt Image 2 Create A
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+📸Prompt:
+
+ChatGPT / GPT Image 2
+
+Create a photorealistic vertical studio beauty close-up of one clearly adult woman, framed frontally from the top of her wet platinum-blonde hair through the upper che
+
+#### 📝 İstem
+
+```
+ChatGPT / GPT Image 2
+
+Create a photorealistic vertical studio beauty close-up of one clearly adult woman, framed frontally from the top of her wet platinum-blonde hair through the upper chest and collarbones. She faces the camera squarely while her pale blue-gray eyes https://t.co/YhgNdx9gye
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17188_0.jpg" width="600" alt="📸Prompt: Chatgpt / Gpt Image 2 Create A - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17188_1.jpg" width="600" alt="📸Prompt: Chatgpt / Gpt Image 2 Create A - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17188_2.jpg" width="600" alt="📸Prompt: Chatgpt / Gpt Image 2 Create A - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17188_3.jpg" width="600" alt="📸Prompt: Chatgpt / Gpt Image 2 Create A - Image 4">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Rouge Halo Productions](https://x.com/RougeHalo_AI)
+- **Kaynak:** [Twitter Post](https://x.com/RougeHalo_AI/status/2085061629180305718)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17188&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 25: 🚗手绘设计风不是把效果图加一层铅笔滤镜，而是保留“设计还在被推敲”的证据。 真正有力量的草图，焦点处最清晰，探索区允许反复和不完美。 ★ Repeated Ex
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+🚗手绘设计风不是把效果图加一层铅笔滤镜，而是保留“设计还在被推敲”的证据。
+
+#### 📝 İstem
+
+```
+🚗手绘设计风不是把效果图加一层铅笔滤镜，而是保留“设计还在被推敲”的证据。
+真正有力量的草图，焦点处最清晰，探索区允许反复和不完美。
+★ repeated exploratory contour lines
+车顶、轮拱、肩线周围保留多次试探线，说明比例仍在被寻找；但最终轮廓必须有一条最明确的主线。
+★ gray marker sweeps
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17260_0.jpg" width="600" alt="🚗手绘设计风不是把效果图加一层铅笔滤镜，而是保留“设计还在被推敲”的证据。 真正有力量的草图，焦点处最清晰，探索区允许反复和不完美。 ★ Repeated Ex - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17260_1.jpg" width="600" alt="🚗手绘设计风不是把效果图加一层铅笔滤镜，而是保留“设计还在被推敲”的证据。 真正有力量的草图，焦点处最清晰，探索区允许反复和不完美。 ★ Repeated Ex - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2085059299479626102)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17260&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 26: Art-Directed Prompt System [V_05] / Gpt Image 2-Variable
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Art-directed prompt system [v_05] / GPT Image 
+
+2-variable prompt system, turns any brand logo/text into a dark metal 3D emblem 
+
+Change the [BRAND NAME] &amp; [BG COLOR] in the prompt (works with tex
+
+#### 📝 İstem
+
+```
+Art-directed prompt system [v_05] / GPT Image 
+
+2-variable prompt system, turns any brand logo/text into a dark metal 3D emblem 
+
+Change the [BRAND NAME] &amp; [BG COLOR] in the prompt (works with text as well)
+
+Prompt 🔽
+(animate it here:
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17189_0.jpg" width="600" alt="Art-Directed Prompt System [V_05] / Gpt Image 2-Variable - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17189_1.jpg" width="600" alt="Art-Directed Prompt System [V_05] / Gpt Image 2-Variable - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17189_2.jpg" width="600" alt="Art-Directed Prompt System [V_05] / Gpt Image 2-Variable - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17189_3.jpg" width="600" alt="Art-Directed Prompt System [V_05] / Gpt Image 2-Variable - Image 4">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [AmirMušić](https://x.com/AmirMushich)
+- **Kaynak:** [Twitter Post](https://x.com/AmirMushich/status/2085055575117697113)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17189&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 27: He Added A Ball Each Time The Crowd
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+He added a ball each time the crowd got louder 🔴🔵🟡
+
+Seedance 2.0 + GPT Image 2 on  
+
+Prompt👇🏻
+
+#### 📝 İstem
+
+```
+He added a ball each time the crowd got louder 🔴🔵🟡
+
+Seedance 2.0 + GPT Image 2 on @DomoAI_ 
+
+Prompt👇🏻
+
+#DomoAI #DomoAICPP
+```
+
+#### 📌 Detaylar
+
+- **Yazar:** [TechieSA](https://x.com/TechieBySA)
+- **Kaynak:** [Twitter Post](https://x.com/TechieBySA/status/2085052774723506530)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17190&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 28: Image Analyser: Claude Sonnet 4.6 For Both, Json
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Image analyser: 
+Claude Sonnet 4.6 for both, JSON output, used as-is.
+
+#### 📝 İstem
+
+```
+Image analyser: 
+Claude Sonnet 4.6 for both, JSON output, used as-is. 
+
+Image generator for model A: 
+Nano Banana 2 (1k) 
+
+Image generator for model B: 
+GPT Image 2 (medium) 
+
+1:1, no seed lock.  
+
+First generation wins. 
+No rerolls, no skips. 
+All 25 steps get published.
+```
+
+#### 📌 Detaylar
+
+- **Yazar:** [GENO](https://x.com/geno_spot)
+- **Kaynak:** [Twitter Post](https://x.com/geno_spot/status/2085049320382889986)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17191&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 29: Recipe Of Nostalgia By Gpt Image 2 Prompt
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Recipe Of Nostalgia by GPT Image 2
+
+Prompt in alt👇
+
+#### 📝 İstem
+
+```
+Recipe Of Nostalgia by GPT Image 2
+
+Prompt in alt👇
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17192_0.jpg" width="600" alt="Recipe Of Nostalgia By Gpt Image 2 Prompt - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Ilyas Salaoui](https://x.com/qoolstudio)
+- **Kaynak:** [Twitter Post](https://x.com/qoolstudio/status/2085045439116530104)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17192&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 30: Image 2 — Ui Style, In Gpt Image
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Image 2 — UI Style, in GPT Image 2
+
+Prompt:
+
+AAA fantasy RPG game interface design, elegant magical HUD inspired by ancient manuscripts and royal fantasy design.
+
+#### 📝 İstem
+
+```
+AAA fantasy RPG game interface design, elegant magical HUD inspired by ancient manuscripts and royal fantasy design. Ornate golden frames, glowing blue magical energy lines, detailed health bar with engraved metal edges, circular https://t.co/QUmhffmrjb
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17193_0.jpg" width="600" alt="Image 2 — Ui Style, In Gpt Image - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Alexandra Aisling](https://x.com/AllaAisling)
+- **Kaynak:** [Twitter Post](https://x.com/AllaAisling/status/2085038614988177807)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17193&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 31: Image 1 — Game World / Art Direction
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Image 1 — Game World / Art Direction, with GPT Image 2
+
+Prompt:
+
+AAA fantasy action RPG gameplay screenshot, third-person camera inside a gigantic abandoned cathedral transformed into a magical living
+
+#### 📝 İstem
+
+```
+AAA fantasy action RPG gameplay screenshot, third-person camera inside a gigantic abandoned cathedral transformed into a magical living painting. Ancient marble architecture covered with enormous Renaissance-style https://t.co/y7ceHZlcEV
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17194_0.jpg" width="600" alt="Image 1 — Game World / Art Direction - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Alexandra Aisling](https://x.com/AllaAisling)
+- **Kaynak:** [Twitter Post](https://x.com/AllaAisling/status/2085038259986416037)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17194&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 32: Girlfriend Who Has Just Finished Watching The Spider-Man
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Girlfriend who has just finished watching the Spider-Man movie🎬 🕷🦸‍♀️
+
+GPT- image 2 prompt 👇
+
+Create a photorealistic 9:16 full-body smartphone cosplay portrait of an exceptionally beautiful adult Eas
+
+#### 📝 İstem
+
+```
+Girlfriend who has just finished watching the Spider-Man movie🎬 🕷🦸‍♀️
+
+GPT- image 2 prompt 👇
+
+Create a photorealistic 9:16 full-body smartphone cosplay portrait of an exceptionally beautiful adult East Asian woman standing alone on a large pale-gray marble-tile floor. She has a
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17195_0.jpg" width="600" alt="Girlfriend Who Has Just Finished Watching The Spider-Man - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17195_1.jpg" width="600" alt="Girlfriend Who Has Just Finished Watching The Spider-Man - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [John](https://x.com/johnAGI168)
+- **Kaynak:** [Twitter Post](https://x.com/johnAGI168/status/2085035602940961124)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17195&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 33: Gpt Image 2 On Chatgpt Prompt: A Fashionable
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+GPT Image 2 on ChatGPT 
+
+Prompt:
+A fashionable young woman stands casually outside an elegant boutique coffee house, dressed in an oversized vibrant fuchsia button-up shirt layered over a fitted black
+
+#### 📝 İstem
+
+```
+A fashionable young woman stands casually outside an elegant boutique coffee house, dressed in an oversized vibrant fuchsia button-up shirt layered over a fitted black cropped tank and a black pleated mini skirt. Her dark hair is gathered into a https://t.co/BiYoEApc0D
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17196_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: A Fashionable - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17196_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: A Fashionable - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Meem](https://x.com/mehvishs25)
+- **Kaynak:** [Twitter Post](https://x.com/mehvishs25/status/2085030517645475967)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17196&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 34: Made With Seedance 2.0 + Gpt Image 2
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Made with Seedance 2.0 + GPT Image 2 on Ima Studio.
+
+#### 📝 İstem
+
+```
+Made with Seedance 2.0 + GPT Image 2 on Ima Studio.
+A lazy boy. A pair of sneakers. One chaotic workout. 👟
+A simple animated product idea turned into a full comedy commercial.
+Prompt👇
+
+Create a 15-second 16:9 animated comedy commercial in a high-quality stylized 3D
+```
+
+#### 📌 Detaylar
+
+- **Yazar:** [Ima Studio](https://x.com/ImaStudio_ai)
+- **Kaynak:** [Twitter Post](https://x.com/ImaStudio_ai/status/2085029815376048139)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17197&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 35: Two Worlds. One Ocean. Created In Model: Gpt
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Two worlds.
+
+#### 📝 İstem
+
+```
+Two worlds.
+One ocean.
+
+Created in @Somake_ai
+Model: GPT Image 2        
+
+Prompt 1:
+A surreal, conceptual digital art piece featuring a single white sailboat sailing on a calm, circular patch of ocean that floats in a neutral, light grey void. The body of water extends downwards
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17198_0.jpg" width="600" alt="Two Worlds. One Ocean. Created In Model: Gpt - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17198_1.jpg" width="600" alt="Two Worlds. One Ocean. Created In Model: Gpt - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Viki](https://x.com/churvikv)
+- **Kaynak:** [Twitter Post](https://x.com/churvikv/status/2085027553916395718)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17198&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 36: Gpt Image2 Prompt:⤵️ A Surreal, Science-Fiction Digital Artwork
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+GPT Image2
+
+Prompt:⤵️
+A surreal, science-fiction digital artwork with a poster aesthetic.
+
+#### 📝 İstem
+
+```
+⤵️
+A surreal, science-fiction digital artwork with a poster aesthetic. In the foreground, the attached model contemplates a vast, chaotic, floating structure. The structure is a massive and complex assemblage of crumbling architecture, metal scaffolding, a https://t.co/1XGKdLciCf
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17199_0.jpg" width="600" alt="Gpt Image2 Prompt:⤵️ A Surreal, Science-Fiction Digital Artwork - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17199_1.jpg" width="600" alt="Gpt Image2 Prompt:⤵️ A Surreal, Science-Fiction Digital Artwork - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [HER19845](https://x.com/her19845)
+- **Kaynak:** [Twitter Post](https://x.com/her19845/status/2085024026510897168)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17199&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 37: She Took Her New Sneakers For A Parkour
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+She took her new Sneakers for a parkour run 🩷
+
+Seedance 2.0 + GPT Image 2
+
+Prompt👇🏻
+
+#### 📝 İstem
+
+```
+She took her new Sneakers for a parkour run 🩷
+
+Seedance 2.0 + GPT Image 2
+
+Prompt👇🏻
+```
+
+#### 📌 Detaylar
+
+- **Yazar:** [TechieSA](https://x.com/TechieBySA)
+- **Kaynak:** [Twitter Post](https://x.com/TechieBySA/status/2085010189246218359)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17200&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 38: Hidden Dragons Models: Midjourney + Gpt Image-2 +
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Hidden Dragons
+
+Models: Midjourney + GPT Image-2 + Grok
+
+Prompt: Ink wave dot work, a dragon traveling in the ancient town of Jiangnan, colorful, Wu Guanzhong style, palekh
+
+#### 📝 İstem
+
+```
+Ink wave dot work, a dragon traveling in the ancient town of Jiangnan, colorful, Wu Guanzhong style, palekh https://t.co/sKUGNmfWxe https://t.co/0FRqNYkYq0
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17201_0.jpg" width="600" alt="Hidden Dragons Models: Midjourney + Gpt Image-2 + - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [LANDCÄSTER.EXE](https://x.com/LANDCASTER_92)
+- **Kaynak:** [Twitter Post](https://x.com/LANDCASTER_92/status/2084999427274539049)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17201&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 39: Hidden Dragons Models: Midjourney + Gpt Image-2 +
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Hidden Dragons
+
+Models: Midjourney + GPT Image-2 + Grok
+
+Prompt: Ink wave dot work, a dragon traveling in the ancient town of Jiangnan, colorful, Wu Guanzhong style, palekh
+
+#### 📝 İstem
+
+```
+Ink wave dot work, a dragon traveling in the ancient town of Jiangnan, colorful, Wu Guanzhong style, palekh https://t.co/ewHfwP0d10 https://t.co/0FRqNYkYq0
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17202_0.jpg" width="600" alt="Hidden Dragons Models: Midjourney + Gpt Image-2 + - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [LANDCÄSTER.EXE](https://x.com/LANDCASTER_92)
+- **Kaynak:** [Twitter Post](https://x.com/LANDCASTER_92/status/2084999340779504057)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17202&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 40: Editorial Hedcut Identity Portrait Created With Gpt Image
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Editorial Hedcut Identity Portrait
+
+Created with GPT Image 2 High on King of Prompt.
+
+#### 📝 İstem
+
+```
+Editorial Hedcut Identity Portrait
+
+Created with GPT Image 2 High on King of Prompt.
+
+Web App &amp; Instagram links are in bio — comment under our Instagram posts or visit the website to get the prompt.
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17203_0.jpg" width="600" alt="Editorial Hedcut Identity Portrait Created With Gpt Image - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17203_1.jpg" width="600" alt="Editorial Hedcut Identity Portrait Created With Gpt Image - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [mertzabun.ai](https://x.com/mertzabunai)
+- **Kaynak:** [Twitter Post](https://x.com/mertzabunai/status/2084996642378232092)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17203&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 41: Which Scene Do You Like Better? Gpt Image
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Which scene do you like better?
+
+#### 📝 İstem
+
+```
+Which scene do you like better?
+
+GPT image 2 on ChatGPT
+
+full prompt👇
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17204_0.jpg" width="600" alt="Which Scene Do You Like Better? Gpt Image - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17204_1.jpg" width="600" alt="Which Scene Do You Like Better? Gpt Image - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Tim_AI](https://x.com/Tim_AIProduct)
+- **Kaynak:** [Twitter Post](https://x.com/Tim_AIProduct/status/2084990831925297488)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17204&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 42: Gpt Image 2 On Chatgpt Prompt: Preserve The
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+GPT Image 2 on ChatGPT 
+
+Prompt:
+Preserve the subject's facial features exactly as they are.
+
+#### 📝 İstem
+
+```
+Preserve the subject's facial features exactly as they are. Create a cinematic portrait with subtle analog film grain, rich texture, and highly realistic skin featuring natural pores and a matte, plastic-free finish.
+A stylish young woman is https://t.co/5UvCyaCK8q
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17205_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Preserve The - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17205_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Preserve The - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17205_2.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Preserve The - Image 3">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Johnn](https://x.com/john_my07)
+- **Kaynak:** [Twitter Post](https://x.com/john_my07/status/2084990379573846060)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17205&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 43: Turn Gpt Image 2 Into A Brand System
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Turn GPT Image 2 into a brand system engine.
+
+#### 📝 İstem
+
+```
+Turn GPT Image 2 into a brand system engine. 
+
+Strict logo phase. Exact reference handoff. 
+
+One mascot that never changes. 
+
+Prompt ⤵️
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17206_0.jpg" width="600" alt="Turn Gpt Image 2 Into A Brand System - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17206_1.jpg" width="600" alt="Turn Gpt Image 2 Into A Brand System - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17206_2.jpg" width="600" alt="Turn Gpt Image 2 Into A Brand System - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17206_3.jpg" width="600" alt="Turn Gpt Image 2 Into A Brand System - Image 4">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [SaaS Junction ✦ Daily AI News & Prompts](https://x.com/SaasJunctionHQ)
+- **Kaynak:** [Twitter Post](https://x.com/SaasJunctionHQ/status/2084988841191186880)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17206&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 44: 🎨 Ai Art &Amp; Visuals Roundup — August
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+🎨 AI ART &amp; VISUALS ROUNDUP — August 05, 2026
+
+1️⃣ MINIMAX H3 GOES FULLY OPEN-SOURCE — 1.5M VIEWS IN 48 HOURS
+
+MiniMax officially released MiniMax H3 as a publicly available, open-weight video gene
+
+#### 📝 İstem
+
+```
+🎨 AI ART &amp; VISUALS ROUNDUP — August 05, 2026
+
+1️⃣ MINIMAX H3 GOES FULLY OPEN-SOURCE — 1.5M VIEWS IN 48 HOURS
+
+MiniMax officially released MiniMax H3 as a publicly available, open-weight video generation model on Hugging Face. The demo showcases cinematic-quality motion with
+```
+
+#### 📌 Detaylar
+
+- **Yazar:** [AlexAImaginator](https://x.com/TraffAlex)
+- **Kaynak:** [Twitter Post](https://x.com/TraffAlex/status/2084985102052807088)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17207&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 45: Created With Gpt Image 2 🎨 Prompt: Create
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Created with GPT Image 2
+
+🎨 Prompt:
+Create a premium flagship Amazon-style hero sales poster for a self-created fresh milk brand, strictly preserving 100% of the original composition logic, exaggerate
+
+#### 📝 İstem
+
+```
+Create a premium flagship Amazon-style hero sales poster for a self-created fresh milk brand, strictly preserving 100% of the original composition logic, exaggerated low-angle perspective, central character https://t.co/8hyRpBLhiD
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17208_0.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: Create - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2084984992594026803)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17208&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 46: Created With Gpt Image 2 🎨 Prompt: Create
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Created with GPT Image 2
+
+🎨 Prompt:
+Create a restrained studio fashion portrait with an exact vertical aspect ratio of 736:981 in a full-body vertical crop.
+
+#### 📝 İstem
+
+```
+Create a restrained studio fashion portrait with an exact vertical aspect ratio of 736:981 in a full-body vertical crop. The raised hand above the head is physically cropped by the top edge with 0% https://t.co/XoK1tWJRic
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17209_0.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: Create - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2084984873467490810)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17209&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 47: Created With Gpt Image 2 🎨 Prompt: A
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Created with GPT Image 2
+
+🎨 Prompt:
+A cozy café moment and a golden sunflower field come together to create a warm, dreamy aesthetic.
+
+#### 📝 İstem
+
+```
+A cozy café moment and a golden sunflower field come together to create a warm, dreamy aesthetic. In the first scene, a young woman sits on the edge of an oversized iced coffee cup, enjoying her drink in a https://t.co/FjfiLVrCa2
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17210_0.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: A - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2084984777938018793)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17210&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 48: Created With Gpt Image 2 🎨 Prompt: An
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Created with GPT Image 2
+
+🎨 Prompt:
+An illustration featuring delicate watercolors and rich ink, depicting a young Korean woman in her 20s traveling in New York, standing on a ferry deck with the Stat
+
+#### 📝 İstem
+
+```
+An illustration featuring delicate watercolors and rich ink, depicting a young Korean woman in her 20s traveling in New York, standing on a ferry deck with the Statue of Liberty rising in the distance https://t.co/jfc4W9VrMT
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17211_0.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: An - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2084984499759112579)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17211&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 49: Created With Gpt Image 2 🎨 Prompt: Ultra-Detailed
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Created with GPT Image 2
+
+🎨 Prompt:
+Ultra-detailed watercolor and ink illustration in a delicate vintage storybook style, inspired by classic European children's book art.
+
+#### 📝 İstem
+
+```
+Ultra-detailed watercolor and ink illustration in a delicate vintage storybook style, inspired by classic European children's book art. A charming young girl with large expressive blue eyes, rosy cheeks, https://t.co/RV9gp0jhni
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17212_0.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: Ultra-Detailed - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2084984140244332601)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17212&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 50: Created With Gpt Image 2 🎨 Prompt: 1
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Created with GPT Image 2
+
+🎨 Prompt:
+1- A slim young woman taking a mirror selfie in a fitting room, wearing a tight red and blue spider-themed bodysuit (inspired by Spider-Man), long straight dark hai
+
+#### 📝 İstem
+
+```
+1- A slim young woman taking a mirror selfie in a fitting room, wearing a tight red and blue spider-themed bodysuit (inspired by Spider-Man), long straight dark hair with bangs, holding phone with flash https://t.co/RRb92XNXgF
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17213_0.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: 1 - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2084983980546248835)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17213&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 51: Created With Gpt Image 2 🎨 Prompt: Transform
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Created with GPT Image 2
+
+🎨 Prompt:
+Transform the image into a premium soft anime illustration inspired by modern cinematic anime artwork.
+
+#### 📝 İstem
+
+```
+Transform the image into a premium soft anime illustration inspired by modern cinematic anime artwork. Maintain my exact identity while converting it into a beautifully hand-painted anime character with https://t.co/Q2Xs3KDcUC
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17214_0.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: Transform - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2084983903979270320)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17214&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 52: Created With Gpt Image 2 🎨 Prompt: Ultra
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Created with GPT Image 2
+
+🎨 Prompt:
+Ultra photorealistic surreal haute couture fashion photograph of a stunning female supermodel wearing an extraordinary transparent aquarium gown filled with real wa
+
+#### 📝 İstem
+
+```
+Ultra photorealistic surreal haute couture fashion photograph of a stunning female supermodel wearing an extraordinary transparent aquarium gown filled with real water and colorful tropical fish. The https://t.co/uHHjpGYoAs
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17215_0.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: Ultra - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2084983803164926445)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17215&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 53: Created With Gpt Image 2 🎨 Prompt: A
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Created with GPT Image 2
+
+🎨 Prompt:
+A cinematic black-and-white night street portrait of the uploaded subject, captured on a rain-soaked city street with glowing streetlights, blurred traffic, and sof
+
+#### 📝 İstem
+
+```
+A cinematic black-and-white night street portrait of the uploaded subject, captured on a rain-soaked city street with glowing streetlights, blurred traffic, and soft urban bokeh in the background. The https://t.co/5ASX9X2qoa
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17216_0.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: A - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2084983719136301548)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17216&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 54: Created With Gpt Image 2 🎨 Prompt: Superstar
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Created with GPT Image 2
+
+🎨 Prompt:
+Superstar in a mid-air action pose performing a dunk, jumpshot, or intense celebration.
+
+#### 📝 İstem
+
+```
+Superstar in a mid-air action pose performing a dunk, jumpshot, or intense celebration. Cinematic sports illustration style with highly detailed muscular anatomy, dramatic motion, realistic face featuring https://t.co/LDLJF95SZY
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17217_0.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: Superstar - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2084983649322086491)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17217&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 55: Created With Gpt Image 2 🎨 Prompt: A
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Created with GPT Image 2
+
+🎨 Prompt:
+A highly detailed miniature diorama of [DESTINATION/LANDMARK], designed as a handcrafted glossy clay and resin sculpture.
+
+#### 📝 İstem
+
+```
+A highly detailed miniature diorama of [DESTINATION/LANDMARK], designed as a handcrafted glossy clay and resin sculpture. Cinematic composition with the iconic landmark as the focal point, surrounded by https://t.co/5BNoqq2sli
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17218_0.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: A - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2084983571530363347)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17218&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 56: Created With Gpt Image 2 🎨 Prompt: Create
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Created with GPT Image 2
+
+🎨 Prompt:
+Create a premium travel journal-style collage poster inspired by {LOCATION} on a clean off-white or textured paper background.
+
+#### 📝 İstem
+
+```
+Create a premium travel journal-style collage poster inspired by {LOCATION} on a clean off-white or textured paper background. Place a realistic hand holding a vertical travel pass or postcard at the https://t.co/TNvoNMTslk
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17219_0.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: Create - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2084983480799101022)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17219&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 57: Created With Gpt Image 2 🎨 Prompt: Prompt
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Created with GPT Image 2
+
+🎨 Prompt:
+Prompt 👇
+{
+ "style_name": "Kinetic Spec Sheets",
+ "style_slug": "neon-italic-hero-object-poster",
+ "canvas": "4:5 portrait, near-black field 
+ "lighting": {
+ "schem
+
+#### 📝 İstem
+
+```
+Prompt 👇
+{
+ "style_name": "Kinetic Spec Sheets",
+ "style_slug": "neon-italic-hero-object-poster",
+ "canvas": "4:5 portrait, near-black field #070708",
+ "lighting": {
+ "scheme": "single accent hue is the https://t.co/17LwXXb6lB
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17220_0.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: Prompt - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2084983135104586167)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17220&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 58: Created With Gpt Image 2 🎨 Prompt: An
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Created with GPT Image 2
+
+🎨 Prompt:
+An Enchanted Forest scene with [SUBJECT] surrounded by Firefly Bokeh, where glowing light orbs mimic the magical glow of bioluminescent insects.
+
+#### 📝 İstem
+
+```
+An Enchanted Forest scene with [SUBJECT] surrounded by Firefly Bokeh, where glowing light orbs mimic the magical glow of bioluminescent insects. Utilize a color scheme of [COLOR1] and [COLOR2] to create a https://t.co/FDSO8L4JhO
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17221_0.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: An - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2084983057468023217)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17221&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 59: Created With Gpt Image 2 🎨 Prompt: A
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Created with GPT Image 2
+
+🎨 Prompt:
+A beautiful young woman sitting on a white picnic blanket beneath the Eiffel Tower at golden hour, smiling warmly while holding a green glass bottle.
+
+#### 📝 İstem
+
+```
+A beautiful young woman sitting on a white picnic blanket beneath the Eiffel Tower at golden hour, smiling warmly while holding a green glass bottle. She wears a cozy white cardigan over a white top with https://t.co/BTzIh2sFI4
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17222_0.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: A - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2084982852928581706)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17222&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 60: Created With Gpt Image 2 🎨 Prompt: Ultra-Realistic
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Created with GPT Image 2
+
+🎨 Prompt:
+Ultra-realistic, cinematic studio beauty portrait of a stunning young East Asian woman with flawless porcelain skin, soft almond-shaped dark brown eyes, naturally d
+
+#### 📝 İstem
+
+```
+Ultra-realistic, cinematic studio beauty portrait of a stunning young East Asian woman with flawless porcelain skin, soft almond-shaped dark brown eyes, naturally defined eyebrows, glossy nude lips, and https://t.co/CSLlMTfdyB
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17223_0.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: Ultra-Realistic - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2084982701392576610)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17223&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 61: Created With Gpt Image 2 🎨 Prompt: Keep
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Created with GPT Image 2
+
+🎨 Prompt:
+Keep the same white oversized T-shirt, red athletic shorts with white trim, hairstyle, makeup, white studio background and lighting exactly.
+
+#### 📝 İstem
+
+```
+Keep the same white oversized T-shirt, red athletic shorts with white trim, hairstyle, makeup, white studio background and lighting exactly. Ultra photorealistic luxury cinematic editorial. Three-quarter https://t.co/wzPYOtGhoB
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17224_0.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: Keep - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2084982238181982638)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17224&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 62: Created With Gpt Image 2 🎨 Prompt: Ultra-Realistic
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Created with GPT Image 2
+
+🎨 Prompt:
+Ultra-realistic cinematic beauty portrait of a young East Asian woman, extreme close-up headshot, perfectly symmetrical face, luminous porcelain skin with natural s
+
+#### 📝 İstem
+
+```
+Ultra-realistic cinematic beauty portrait of a young East Asian woman, extreme close-up headshot, perfectly symmetrical face, luminous porcelain skin with natural subsurface scattering, large warm brown https://t.co/Ft6hHw6ugL
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17225_0.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: Ultra-Realistic - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2084982165222109204)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17225&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 63: Created With Gpt Image 2 🎨 Prompt: A
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Created with GPT Image 2
+
+🎨 Prompt:
+A modern editorial fashion poster in a bold Y2K streetwear graphic design style.
+
+#### 📝 İstem
+
+```
+A modern editorial fashion poster in a bold Y2K streetwear graphic design style.
+
+A young woman with a short black bob haircut and straight blunt bangs looks directly into the camera with a confident, calm https://t.co/PIuGVJ4KSn
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17226_0.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: A - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2084982054660321716)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17226&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 64: Created With Gpt Image 2 🎨 Prompt: Ultra
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Created with GPT Image 2
+
+🎨 Prompt:
+Ultra photorealistic surreal luxury beauty campaign featuring a gigantic glossy red lipstick launching into space like a powerful rocket.
+
+#### 📝 İstem
+
+```
+Ultra photorealistic surreal luxury beauty campaign featuring a gigantic glossy red lipstick launching into space like a powerful rocket. The enormous lipstick stands vertically on a futuristic Cape https://t.co/ZXFeGc2kr2
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17227_0.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: Ultra - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2084981931020566862)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17227&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 65: Made With Gpt Image 2 On Chatgpt Prompt
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Made with GPT image 2 on chatgpt prompt 👇 
+Ultra-realistic 8K lifestyle portrait of a young woman sitting casually on a modern light-gray fabric sofa in a stylish minimalist living room, wearing an ov
+
+#### 📝 İstem
+
+```
+Made with GPT image 2 on chatgpt prompt 👇 
+Ultra-realistic 8K lifestyle portrait of a young woman sitting casually on a modern light-gray fabric sofa in a stylish minimalist living room, wearing an oversized black sweatshirt, black jogger pants, and clean white sneakers. She has
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17228_0.jpg" width="600" alt="Made With Gpt Image 2 On Chatgpt Prompt - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
+- **Kaynak:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2084981822576816490)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17228&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 66: Created With Gpt Image 2 🎨 Prompt: A
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Created with GPT Image 2
+
+🎨 Prompt:
+A stylish woman with a short, textured afro strides confidently in profile, wearing a structured trench coat adorned with large black polka dots over a vibrant oran
+
+#### 📝 İstem
+
+```
+A stylish woman with a short, textured afro strides confidently in profile, wearing a structured trench coat adorned with large black polka dots over a vibrant orange jumpsuit. The composition integrates
+```
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2084981773138583657)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17229&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 67: Created With Gpt Image 2 🎨 Prompt: Prompt
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Created with GPT Image 2
+
+🎨 Prompt:
+Prompt 1:
+"Use the face from the reference photo and preserve the exact identity, facial features, proportions, expression, skin tone, and natural skin texture.
+
+#### 📝 İstem
+
+```
+Prompt 1:
+"Use the face from the reference photo and preserve the exact identity, facial features, proportions, expression, skin tone, and natural skin texture. Maintain visible pores and authentic facial https://t.co/rGscR0UbH4
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17230_0.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: Prompt - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2084981412902441218)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17230&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 68: Created With Gpt Image 2 🎨 Prompt: Create
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Created with GPT Image 2
+
+🎨 Prompt:
+Create a premium vertical digital infographic poster for a [Recipe Name] using a warm, rustic color palette with earthy beige, soft browns, terracotta, and subtle b
+
+#### 📝 İstem
+
+```
+Create a premium vertical digital infographic poster for a [Recipe Name] using a warm, rustic color palette with earthy beige, soft browns, terracotta, and subtle botanical accents. Feature a bold, elegant https://t.co/XuIhOKXPR5
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17231_0.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: Create - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2084980979232370937)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17231&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 69: Created With Gpt Image 2 🎨 Prompt: A
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Created with GPT Image 2
+
+🎨 Prompt:
+A cinematic side-by-side portrait of two elegant young women seated at a sidewalk café, bathed in warm, natural sunlight.
+
+#### 📝 İstem
+
+```
+A cinematic side-by-side portrait of two elegant young women seated at a sidewalk café, bathed in warm, natural sunlight. Both subjects wear high-necked black tops, one in a sleek ribbed turtleneck and the https://t.co/3LcppGjfYp
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17232_0.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: A - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17232_1.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: A - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2084980824512901574)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17232&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 70: Created With Gpt Image 2 🎨 Prompt: A
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Created with GPT Image 2
+
+🎨 Prompt:
+A cinematic, selective-color street photography scene featuring a stylish young woman walking along a wet, cobblestone European alleyway during a rainy day.
+
+#### 📝 İstem
+
+```
+A cinematic, selective-color street photography scene featuring a stylish young woman walking along a wet, cobblestone European alleyway during a rainy day. Rendered in a dramatic black-and-white aesthetic https://t.co/fW64JSsLgc
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17233_0.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: A - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2084980012206149845)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17233&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 71: Created With Gpt Image 2 🎨 Prompt: A
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Created with GPT Image 2
+
+🎨 Prompt:
+A professional studio fashion photoshoot of an elegant female model with long wavy brown hair, wearing a form-fitting, floor-length sequined evening gown with intri
+
+#### 📝 İstem
+
+```
+A professional studio fashion photoshoot of an elegant female model with long wavy brown hair, wearing a form-fitting, floor-length sequined evening gown with intricate geometric patterns, long sleeves, and https://t.co/aSr8m7qTCx
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17234_0.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: A - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17234_1.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: A - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2084979930568212503)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17234&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 72: Created With Gpt Image 2 🎨 Prompt: A
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Created with GPT Image 2
+
+🎨 Prompt:
+A dreamy close-up beauty portrait of a young woman lying on a soft cream-colored bed, looking thoughtfully away from the camera.
+
+#### 📝 İstem
+
+```
+A dreamy close-up beauty portrait of a young woman lying on a soft cream-colored bed, looking thoughtfully away from the camera. Long chestnut-brown hair gently scattered around her face with wispy strands https://t.co/Gk0l0cqUbc
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17235_0.jpg" width="600" alt="Created With Gpt Image 2 🎨 Prompt: A - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [lovimg_com](https://x.com/lovimg_com)
+- **Kaynak:** [Twitter Post](https://x.com/lovimg_com/status/2084979789853503784)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17235&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 73: A Cinematic Moment Straight From Your Playlist Created
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+A cinematic moment straight from your playlist
+
+Created with GPT Image 2 on ChatGPT
+
+Prompt:
+Ultra-realistic smartphone street portrait of a young man leaning casually against a tall metal pole in an 
+
+#### 📝 İstem
+
+```
+Ultra-realistic smartphone street portrait of a young man leaning casually against a tall metal pole in an open urban plaza during bright daytime. He has curly black hair, wears black https://t.co/udchOYzopE
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17236_0.jpg" width="600" alt="A Cinematic Moment Straight From Your Playlist Created - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17236_1.jpg" width="600" alt="A Cinematic Moment Straight From Your Playlist Created - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Harboris](https://x.com/harboriis)
+- **Kaynak:** [Twitter Post](https://x.com/harboriis/status/2084977429341450331)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17236&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 74: Made With Gpt Image 2 Prompt: Surreal Editorial
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Made with GPT IMAGE 2
+Prompt:
+
+Surreal editorial photograph of [PERSON] seated calmly on [SEAT] in the foreground, wearing [CLOTHING], with [ANIMAL] beside them.
+
+#### 📝 İstem
+
+```
+Surreal editorial photograph of [PERSON] seated calmly on [SEAT] in the foreground, wearing [CLOTHING], with [ANIMAL] beside them. The subject is reading [READING] with a composed, indifferent expression while [VEHICLE] sits behind them in https://t.co/jSPJ6wgTML
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17237_0.jpg" width="600" alt="Made With Gpt Image 2 Prompt: Surreal Editorial - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17237_1.jpg" width="600" alt="Made With Gpt Image 2 Prompt: Surreal Editorial - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Al-Shamus](https://x.com/im_shahid7)
+- **Kaynak:** [Twitter Post](https://x.com/im_shahid7/status/2084970917743177921)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17237&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 75: Nano Banana Pro Vs Gpt Image 2 Prompt
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Nano Banana Pro Vs GPT IMAGE 2
+
+Prompt:
+Ultra-realistic cinematic portrait of a woman based on the reference photo, preserving all facial features, natural skin texture, realistic strands of hair, and
+
+#### 📝 İstem
+
+```
+Ultra-realistic cinematic portrait of a woman based on the reference photo, preserving all facial features, natural skin texture, realistic strands of hair, and casual everyday clothing. The woman is holding a small 3D miniature version of https://t.co/Na0KaHTQKB
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17238_0.jpg" width="600" alt="Nano Banana Pro Vs Gpt Image 2 Prompt - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17238_1.jpg" width="600" alt="Nano Banana Pro Vs Gpt Image 2 Prompt - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Zunaira Saeed](https://x.com/ZunairaSaeedAi)
+- **Kaynak:** [Twitter Post](https://x.com/ZunairaSaeedAi/status/2084960203796320422)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17238&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 76: Every Morning Is A Chance To Reinvent Yourself
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Every morning is a chance to reinvent yourself.
+
+#### 📝 İstem
+
+```
+Style: Premium fashion editorial • Luxury commercial • Cinematic realism • Vogue-inspired • https://t.co/g0vq3WE9Cr
+```
+
+#### 📌 Detaylar
+
+- **Yazar:** [Melina Vale](https://x.com/MelinaVale14)
+- **Kaynak:** [Twitter Post](https://x.com/MelinaVale14/status/2084956081424302197)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17239&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 77: That Gpt Image 2 Prompt Is Cozy Personified
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+That GPT image 2 prompt is cozy personified — blonde girl in a chunky charcoal sweater holding a startled British Shorthair with cinematic soft light.
+
+#### 📝 İstem
+
+```
+@ajeebmizaj That GPT image 2 prompt is cozy personified — blonde girl in a chunky charcoal sweater holding a startled British Shorthair with cinematic soft light.
+```
+
+#### 📌 Detaylar
+
+- **Yazar:** [ÀBDŪLLÂH](https://x.com/itxabdullaa)
+- **Kaynak:** [Twitter Post](https://x.com/itxabdullaa/status/2084955807695913006)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17240&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 78: What If You Could Take A Viral Ad
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+What if you could take a viral ad structure—and rebuild it for your own product?
+
+#### 📝 İstem
+
+```
+What if you could take a viral ad structure—and rebuild it for your own product?
+Upload the reference ad.
+Add your product and avatar.
+Then recreate the scenes, pacing, and visual direction as a new brand-ready video. 🚀
+
+Workflow: GPT Image 2 + Seedance 2.0 + Ima Studio Canvas
+```
+
+#### 📌 Detaylar
+
+- **Yazar:** [Ima Studio](https://x.com/ImaStudio_ai)
+- **Kaynak:** [Twitter Post](https://x.com/ImaStudio_ai/status/2084955071385833478)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17241&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 79: Pov: Your Daily Just Became A Stylish Urban
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+POV: Your daily just became a stylish urban illustration.
+
+#### 📝 İstem
+
+```
+POV: Your daily just became a stylish urban illustration. 🛵✨
+
+Created using GPT Image 2 on HitPaw: 
+#HitPaw #GPTImage2 #Prompt
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17242_0.jpg" width="600" alt="Pov: Your Daily Just Became A Stylish Urban - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17242_1.jpg" width="600" alt="Pov: Your Daily Just Became A Stylish Urban - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [SmartToolsDaily](https://x.com/SmartToolsDaily)
+- **Kaynak:** [Twitter Post](https://x.com/SmartToolsDaily/status/2084954790581391715)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17242&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 80: Ancient Chinese Wuxia Style Gpt Image 2 Prompt
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Ancient Chinese Wuxia style
+
+GPT Image 2 PROMPT
+
+my AI influencer performing an elegant wuxia martial arts leap in mid-air beneath a glowing full moon, wearing flowing white Hanfu robes with transluce
+
+#### 📝 İstem
+
+```
+Ancient Chinese Wuxia style
+
+GPT Image 2 PROMPT
+
+my AI influencer performing an elegant wuxia martial arts leap in mid-air beneath a glowing full moon, wearing flowing white Hanfu robes with translucent mint-green silk ribbons wrapped around the waist and sleeves, long fabric
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17243_0.jpg" width="600" alt="Ancient Chinese Wuxia Style Gpt Image 2 Prompt - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Iniidara S🦋](https://x.com/AI_iniidara)
+- **Kaynak:** [Twitter Post](https://x.com/AI_iniidara/status/2084950974125269457)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17243&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 81: 🫎仿生工业设计最容易停在“像某种动物”。真正专业的做法，是把自然形态拆成一条可追溯的产品翻译链。 从海豚到 Gt，不是复制轮廓，而是把每个部位对应到一个车辆功能
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+🫎仿生工业设计最容易停在“像某种动物”。真正专业的做法，是把自然形态拆成一条可追溯的产品翻译链。
+
+#### 📝 İstem
+
+```
+🫎仿生工业设计最容易停在“像某种动物”。真正专业的做法，是把自然形态拆成一条可追溯的产品翻译链。
+从海豚到 GT，不是复制轮廓，而是把每个部位对应到一个车辆功能。
+★ Nature’s Inspiration → Sketch Process → Final Design
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17261_0.jpg" width="600" alt="🫎仿生工业设计最容易停在“像某种动物”。真正专业的做法，是把自然形态拆成一条可追溯的产品翻译链。 从海豚到 Gt，不是复制轮廓，而是把每个部位对应到一个车辆功能 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17261_1.jpg" width="600" alt="🫎仿生工业设计最容易停在“像某种动物”。真正专业的做法，是把自然形态拆成一条可追溯的产品翻译链。 从海豚到 Gt，不是复制轮廓，而是把每个部位对应到一个车辆功能 - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2084948465344487684)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17261&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 82: Gpt Image2 Prompt:⤵️ Full-Body Urban And Cyberpunk Fashion
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+GPT Image2
+
+Prompt:⤵️
+Full-body urban and cyberpunk fashion photograph of the attached model.
+
+#### 📝 İstem
+
+```
+⤵️
+Full-body urban and cyberpunk fashion photograph of the attached model. The background is a NYC cityscape with the Empire State Building on the left and a large concrete wall covered in dense neon graffiti with precise text including 'NYC', '199X STREET', https://t.co/2ITaLCOrYO
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17244_0.jpg" width="600" alt="Gpt Image2 Prompt:⤵️ Full-Body Urban And Cyberpunk Fashion - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17244_1.jpg" width="600" alt="Gpt Image2 Prompt:⤵️ Full-Body Urban And Cyberpunk Fashion - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [HER19845](https://x.com/her19845)
+- **Kaynak:** [Twitter Post](https://x.com/her19845/status/2084941733574713754)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17244&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 83: 夜宵品牌别把“热汤”和“烧烤”塞进同一张海报。把它们拆成一冷一热两页，反而能让同一个品牌覆盖两种深夜情绪。 左页安抚，右页点燃；用户会知道今晚想吃什么。 ★ C
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+夜宵品牌别把“热汤”和“烧烤”塞进同一张海报。把它们拆成一冷一热两页，反而能让同一个品牌覆盖两种深夜情绪。
+
+#### 📝 İstem
+
+```
+夜宵品牌别把“热汤”和“烧烤”塞进同一张海报。把它们拆成一冷一热两页，反而能让同一个品牌覆盖两种深夜情绪。
+左页安抚，右页点燃；用户会知道今晚想吃什么。
+★ Comfort Supper / Fire Grill
+先给两个子系列明确命名：一个卖“暖”，一个卖“火”。菜单再多，品牌结构也不会散。
+★ soft steam vs
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17262_0.jpg" width="600" alt="夜宵品牌别把“热汤”和“烧烤”塞进同一张海报。把它们拆成一冷一热两页，反而能让同一个品牌覆盖两种深夜情绪。 左页安抚，右页点燃；用户会知道今晚想吃什么。 ★ C - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2084939336949415976)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17262&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 84: Openart Is Now Inside Chatgpt. No More Tab
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+OpenArt is now inside ChatGPT.
+
+#### 📝 İstem
+
+```
+OpenArt is now inside ChatGPT.
+
+No more tab switching. No more losing your prompt halfway through typing it.
+
+Install the plugin, connect your OpenArt account, type @ OpenArt in the chat, describe what you want to create.
+
+Output shows up right in the chat and auto-saves to your
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17245_0.jpg" width="600" alt="Openart Is Now Inside Chatgpt. No More Tab - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [𝗔𝗿𝗲𝗳𝗶𝗻 🦍](https://x.com/RimonR23)
+- **Kaynak:** [Twitter Post](https://x.com/RimonR23/status/2084938811864424910)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17245&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 85: Fashion Editorial Portrait 🔥 Image By Gpt Image
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Fashion Editorial Portrait 🔥
+
+Image by GPT image 2 on ChatGPT.
+
+#### 📝 İstem
+
+```
+Full-body shot of a woman in a glossy red patent-leather trench coat, hands in pockets, hip-cocked power stance, sleek bun, statement earrings, solid coral-peach background, hard directional studio light https://t.co/2j5VJ6ctGc
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17246_0.jpg" width="600" alt="Fashion Editorial Portrait 🔥 Image By Gpt Image - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Ozair AI](https://x.com/Ozayrr_irl)
+- **Kaynak:** [Twitter Post](https://x.com/Ozayrr_irl/status/2084935568857976855)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17246&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 86: 🍡烤串海报的食欲感，不来自“堆很多肉”，而来自一只手把整把签子提起来的瞬间。 这个动作把火候、分量和香气全部集中到一条视觉路径上。 ★ Hand Grippin
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+🍡烤串海报的食欲感，不来自“堆很多肉”，而来自一只手把整把签子提起来的瞬间。
+
+#### 📝 İstem
+
+```
+🍡烤串海报的食欲感，不来自“堆很多肉”，而来自一只手把整把签子提起来的瞬间。
+这个动作把火候、分量和香气全部集中到一条视觉路径上。
+★ hand gripping multiple bamboo skewers
+手指要有真实受力：拇指压住、指节弯曲、竹签从掌心向下散开。握法成立，画面才像刚从炭火上提起。
+★ skewers fanning
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17263_0.jpg" width="600" alt="🍡烤串海报的食欲感，不来自“堆很多肉”，而来自一只手把整把签子提起来的瞬间。 这个动作把火候、分量和香气全部集中到一条视觉路径上。 ★ Hand Grippin - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2084933769564504365)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17263&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 87: Created This Storyboard With Gpt Image 2 Prompt
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Created this Storyboard with GPT image 2
+
+Prompt : 
+Create a high-fashion cinematic action sequence inspired by the storyboard.
+
+#### 📝 İstem
+
+```
+Create a high-fashion cinematic action sequence inspired by the storyboard. A confident blonde female model wearing a sharp white tailored power suit with a long flowing coat, black futuristic sunglasses, and minimal luxury https://t.co/Sl47ASNgz0
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17247_0.jpg" width="600" alt="Created This Storyboard With Gpt Image 2 Prompt - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [HeyAnuu](https://x.com/theanu_Sayss)
+- **Kaynak:** [Twitter Post](https://x.com/theanu_Sayss/status/2084933092448637372)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17247&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 88: ****Gpt Image 2 Prompt****** Use The Uploaded Face
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+****GPT image 2 prompt******
+USE THE UPLOADED FACE REFERENCE IMAGE AS THE ONLY SOURCE OF FACIAL IDENTITY.
+
+#### 📝 İstem
+
+```
+****GPT image 2 prompt******
+USE THE UPLOADED FACE REFERENCE IMAGE AS THE ONLY SOURCE OF FACIAL IDENTITY.
+STRICT FACE PRESERVATION MODE.
+Preserve the exact facial identity from the uploaded reference image with 95–100% accuracy. Copy the exact facial geometry before applying any
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17248_0.jpg" width="600" alt="****Gpt Image 2 Prompt****** Use The Uploaded Face - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17248_1.jpg" width="600" alt="****Gpt Image 2 Prompt****** Use The Uploaded Face - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Mahnoor Fatima](https://x.com/MahnoorAi12)
+- **Kaynak:** [Twitter Post](https://x.com/MahnoorAi12/status/2084931233575059491)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17248&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 89: 🍜四种米线做成系列，最关键的不是换四个汤底，而是让“提面”成为全系列共同的食欲符号。 同一个动作建立识别，不同的酱、汤、浇头负责让每碗有自己的性格。 ★ Dra
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+🍜四种米线做成系列，最关键的不是换四个汤底，而是让“提面”成为全系列共同的食欲符号。
+
+#### 📝 İstem
+
+```
+🍜四种米线做成系列，最关键的不是换四个汤底，而是让“提面”成为全系列共同的食欲符号。
+同一个动作建立识别，不同的酱、汤、浇头负责让每碗有自己的性格。
+★ dramatic rice-noodle lift
+每格都用筷子提起米线，竖向面条把视线从碗里拉出来；用户一眼先确认“这是米线系列”。
+★ noodle strands with
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17264_0.jpg" width="600" alt="🍜四种米线做成系列，最关键的不是换四个汤底，而是让“提面”成为全系列共同的食欲符号。 同一个动作建立识别，不同的酱、汤、浇头负责让每碗有自己的性格。 ★ Dra - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2084930658464633089)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17264&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 90: Travel Poster😍 I'Ll Give You A Prompt Below
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Travel Poster😍
+
+I'll give you a prompt below, and you show your work.
+
+#### 📝 İstem
+
+```
+Travel Poster😍
+
+I'll give you a prompt below, and you show your work.
+
+Made with GPT image 2
+Prompt👇
+Create a vertical 3:4 minimalist marker-pen travel poster of NEW YORK CITY on warm ivory paper.
+
+STYLE:
+Use a rough, imperfect editorial marker illustration style with a modern
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17249_0.jpg" width="600" alt="Travel Poster😍 I'Ll Give You A Prompt Below - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17249_1.jpg" width="600" alt="Travel Poster😍 I'Ll Give You A Prompt Below - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17249_2.jpg" width="600" alt="Travel Poster😍 I'Ll Give You A Prompt Below - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17249_3.jpg" width="600" alt="Travel Poster😍 I'Ll Give You A Prompt Below - Image 4">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [KreviX](https://x.com/KrevixAi)
+- **Kaynak:** [Twitter Post](https://x.com/KrevixAi/status/2084930073602257173)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17249&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 91: Gpt Image 2 On The Chatgpt Prompt 👇
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+GPT image 2 on the Chatgpt 
+
+Prompt 👇
+create an ultra-photorealistic luxury fashion editorial portrait with 100% identity preservation.
+
+#### 📝 İstem
+
+```
+GPT image 2 on the Chatgpt 
+
+Prompt 👇
+create an ultra-photorealistic luxury fashion editorial portrait with 100% identity preservation. Preserve the exact facial structure, hairstyle, beard, skin texture, facial proportions, expression, and pose. Replace the current glasses with
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17250_0.jpg" width="600" alt="Gpt Image 2 On The Chatgpt Prompt 👇 - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Aijaz](https://x.com/iamsofiaijaz)
+- **Kaynak:** [Twitter Post](https://x.com/iamsofiaijaz/status/2084926774992158925)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17250&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 92: Gpt Image 2 Prompt: Universal Logo Identity Master
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+GPT Image 2 
+
+Prompt:
+UNIVERSAL LOGO IDENTITY MASTER PROMPT 
+
+Use the uploaded logo EXACTLY as provided.
+
+#### 📝 İstem
+
+```
+UNIVERSAL LOGO IDENTITY MASTER PROMPT 
+
+Use the uploaded logo EXACTLY as provided. Do NOT redesign, redraw, recolor, crop, distort, recreate, or modify it in any way.
+
+ASPECT RATIO: 5:7 Vertical
+
+LOGO PRESENTATION
+
+Remove any supporting surface completely. https://t.co/WnOl1Ot38j
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17251_0.jpg" width="600" alt="Gpt Image 2 Prompt: Universal Logo Identity Master - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17251_1.jpg" width="600" alt="Gpt Image 2 Prompt: Universal Logo Identity Master - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17251_2.jpg" width="600" alt="Gpt Image 2 Prompt: Universal Logo Identity Master - Image 3">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Saul Goodman](https://x.com/Goodmanprotocol)
+- **Kaynak:** [Twitter Post](https://x.com/Goodmanprotocol/status/2084926339740766229)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17251&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 93: 🦦江湖感的“毛子” Gpt- Image 2 Prompt👇 Create A Same-Series
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+🦦江湖感的“毛子”
+
+GPT- image 2 prompt👇
+Create a same-series UE5 cinematic realism character portrait that preserves 100% of the original composition logic, camera distance, subject scale, pose structure, war
+
+#### 📝 İstem
+
+```
+🦦江湖感的“毛子”
+
+GPT- image 2 prompt👇
+Create a same-series UE5 cinematic realism character portrait that preserves 100% of the original composition logic, camera distance, subject scale, pose structure, wardrobe layering, and lighting hierarchy: a tight vertical studio-style
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17252_0.jpg" width="600" alt="🦦江湖感的“毛子” Gpt- Image 2 Prompt👇 Create A Same-Series - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2084924880697573612)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17252&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 94: 🏠画册多页提案页不是“把九张图拼起来”，而是把客户的决策路径排成一条可翻阅的故事线。 先让人认同生活方式，再证明规划，最后让他看见配置。 ★ Strategy 
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+🏠画册多页提案页不是“把九张图拼起来”，而是把客户的决策路径排成一条可翻阅的故事线。
+
+#### 📝 İstem
+
+```
+🏠画册多页提案页不是“把九张图拼起来”，而是把客户的决策路径排成一条可翻阅的故事线。
+先让人认同生活方式，再证明规划，最后让他看见配置。
+★ strategy → space → specification
+先放 Client Vision 建立情绪，再展示主空间与平面，最后交代灯光、家具、材料。页面顺序就是销售逻辑。
+★ two
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17265_0.jpg" width="600" alt="🏠画册多页提案页不是“把九张图拼起来”，而是把客户的决策路径排成一条可翻阅的故事线。 先让人认同生活方式，再证明规划，最后让他看见配置。 ★ Strategy  - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2084923234747642159)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17265&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 95: Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Cinematic
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+GPT IMAGE 2 on Chatgpt 
+
+Prompt:
+ Ultra-realistic cinematic studio portrait of a confident male subject in a fitted black crew-neck T-shirt, centered composition, direct eye contact, one hand resting 
+
+#### 📝 İstem
+
+```
+Ultra-realistic cinematic studio portrait of a confident male subject in a fitted black crew-neck T-shirt, centered composition, direct eye contact, one hand resting thoughtfully on the chin, wearing a luxury stainless-steel wristwatch. https://t.co/t5W6ISVbCB
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17253_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Cinematic - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17253_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Cinematic - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17253_2.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Cinematic - Image 3">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Taaruk](https://x.com/Taaruk_)
+- **Kaynak:** [Twitter Post](https://x.com/Taaruk_/status/2084923057429221500)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17253&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 96: Gpt Image 2生成东方剪纸艺术：我心寄明月。 提示词： 9:16竖版，现代东方女性梦境立体剪纸艺术，Modern Oriental Papercut A
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+GPT image 2生成东方剪纸艺术：我心寄明月。
+
+#### 📝 İstem
+
+```
+9:16竖版，现代东方女性梦境立体剪纸艺术，modern oriental papercut art，layered paper cut illustration，dimensional paper sculpture，intricate paper carving，paper diorama，layered shadow box，poetic female https://t.co/cLawaUhexO https://t.co/HNqZS4feSa
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17266_0.jpg" width="600" alt="Gpt Image 2生成东方剪纸艺术：我心寄明月。 提示词： 9:16竖版，现代东方女性梦境立体剪纸艺术，Modern Oriental Papercut A - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [李岳](https://x.com/liyue_ai)
+- **Kaynak:** [Twitter Post](https://x.com/liyue_ai/status/2084922279306424819)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17266&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 97: Amazing Prompt For Gpt Image 2
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Amazing prompt for GPT Image 2
+
+#### 📝 İstem
+
+```
+@Sairah_0 Amazing prompt for GPT Image 2
+```
+
+#### 📌 Detaylar
+
+- **Yazar:** [𝐌](https://x.com/Strength04_X)
+- **Kaynak:** [Twitter Post](https://x.com/Strength04_X/status/2084922141280215170)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17254&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 98: 🛋️系列页想显得像一个高端品牌，关键不是每页都做得漂亮，而是每页只承担一个明确角色。 单品页、场景页、主推页互相配合，用户自然完成从“喜欢”到“理解”的阅读。 
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+🛋️系列页想显得像一个高端品牌，关键不是每页都做得漂亮，而是每页只承担一个明确角色。
+
+#### 📝 İstem
+
+```
+🛋️系列页想显得像一个高端品牌，关键不是每页都做得漂亮，而是每页只承担一个明确角色。
+单品页、场景页、主推页互相配合，用户自然完成从“喜欢”到“理解”的阅读。
+★ four-page role system
+先规定每页身份：单椅主角、沙发主角、完整生活场景、标志性单椅。不要四页都在展示同一种内容。
+★ identical
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17267_0.jpg" width="600" alt="🛋️系列页想显得像一个高端品牌，关键不是每页都做得漂亮，而是每页只承担一个明确角色。 单品页、场景页、主推页互相配合，用户自然完成从“喜欢”到“理解”的阅读。  - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2084921973579317701)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17267&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 99: 👩医美四宫格别把同一张脸换四个角度就结束。最有效的分工，是让每格用不同镜头距离回答不同沟通问题。 ★ 2X2 Grid With Four Distinct F
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+👩医美四宫格别把同一张脸换四个角度就结束。最有效的分工，是让每格用不同镜头距离回答不同沟通问题。
+
+#### 📝 İstem
+
+```
+👩医美四宫格别把同一张脸换四个角度就结束。最有效的分工，是让每格用不同镜头距离回答不同沟通问题。
+★ 2x2 grid with four distinct focal distances
+半身侧脸讲整体比例，正面讲肤况感受，侧面局部讲规划逻辑，超近景讲唇部与皮肤细节；每格都有存在理由。
+★ one treatment identity per panel
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17268_0.jpg" width="600" alt="👩医美四宫格别把同一张脸换四个角度就结束。最有效的分工，是让每格用不同镜头距离回答不同沟通问题。 ★ 2X2 Grid With Four Distinct F - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2084915342783242705)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17268&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 100: Gpt Image 2 On Chatgpt Prompt: "A Beautiful
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Gpt image 2 on Chatgpt 
+
+Prompt:
+"A beautiful 22-year-old woman with long black hair, glowing fair skin, wearing a stylish white dress, standing in a field of flowers during golden hour, soft natural 
+
+#### 📝 İstem
+
+```
+"A beautiful 22-year-old woman with long black hair, glowing fair skin, wearing a stylish white dress, standing in a field of flowers during golden hour, soft natural lighting, cinematic composition, ultra-realistic, highly detailed face, 8K, DSLR https://t.co/xFJgIHtNhn
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17255_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: "A Beautiful - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Elisia](https://x.com/AiwithElisia)
+- **Kaynak:** [Twitter Post](https://x.com/AiwithElisia/status/2084913106883596723)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17255&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 101: 👩医美海报不必把所有项目塞进主视觉：一张安静肖像，加一条可阅读的护理路径，就足够同时传达信任和专业。 肖像负责情绪，左侧模块负责把复杂服务拆成清晰的沟通步骤。 
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+👩医美海报不必把所有项目塞进主视觉：一张安静肖像，加一条可阅读的护理路径，就足够同时传达信任和专业。
+
+#### 📝 İstem
+
+```
+👩医美海报不必把所有项目塞进主视觉：一张安静肖像，加一条可阅读的护理路径，就足够同时传达信任和专业。
+肖像负责情绪，左侧模块负责把复杂服务拆成清晰的沟通步骤。
+★ right-side hero portrait
+让人物占据大部分画面，保留真实皮肤纹理与留白；“自然、克制”的品牌气质先于项目名称被感知。
+★
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17269_0.jpg" width="600" alt="👩医美海报不必把所有项目塞进主视觉：一张安静肖像，加一条可阅读的护理路径，就足够同时传达信任和专业。 肖像负责情绪，左侧模块负责把复杂服务拆成清晰的沟通步骤。  - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2084911431435133265)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17269&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 102: 🚘汽车海报不必靠一台车撑全场：同一车型的前后双视角，能把“性能”与“身份”一次讲完。 前视卖攻击性，后视卖辨识度；两张车不是重复，而是分工。 ★ Rear Th
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+🚘汽车海报不必靠一台车撑全场：同一车型的前后双视角，能把“性能”与“身份”一次讲完。
+
+#### 📝 İstem
+
+```
+🚘汽车海报不必靠一台车撑全场：同一车型的前后双视角，能把“性能”与“身份”一次讲完。
+前视卖攻击性，后视卖辨识度；两张车不是重复，而是分工。
+★ rear three-quarter upper sculpture
+上半部用后 45° 视角强调尾灯、尾门、轮胎和宽体轮廓，先建立车型的力量感与品牌识别。
+★ front three-quarter
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17270_0.jpg" width="600" alt="🚘汽车海报不必靠一台车撑全场：同一车型的前后双视角，能把“性能”与“身份”一次讲完。 前视卖攻击性，后视卖辨识度；两张车不是重复，而是分工。 ★ Rear Th - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17270_1.jpg" width="600" alt="🚘汽车海报不必靠一台车撑全场：同一车型的前后双视角，能把“性能”与“身份”一次讲完。 前视卖攻击性，后视卖辨识度；两张车不是重复，而是分工。 ★ Rear Th - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Loriel.AI](https://x.com/ou_zhen599)
+- **Kaynak:** [Twitter Post](https://x.com/ou_zhen599/status/2084909727289647414)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17270&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 103: Gpt Image 2 Prompt: Generate A High-Detail, Hyper-Realistic
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Gpt image 2
+
+Prompt:
+            Generate A high-detail, hyper-realistic portrait photograph of a young woman with long, cascading blonde hair and piercing light blue eyes, softly gazing into the came
+
+#### 📝 İstem
+
+```
+Generate A high-detail, hyper-realistic portrait photograph of a young woman with long, cascading blonde hair and piercing light blue eyes, softly gazing into the camera lens. She is wearing a cozy, dark charcoal gray oversized knit sweater with a https://t.co/UrbLyKvCVN
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17256_0.jpg" width="600" alt="Gpt Image 2 Prompt: Generate A High-Detail, Hyper-Realistic - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Iman](https://x.com/ajeebmizaj)
+- **Kaynak:** [Twitter Post](https://x.com/ajeebmizaj/status/2084906554638123126)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17256&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 104: Gpt Image 2 On Chatgpt Prompt: Do Not
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+GPT Image 2 On ChatGpt
+
+Prompt:
+
+Do not change the facial features, proportions, eye shape, nose, lips, jawline, hair color, or skin tone.
+
+#### 📝 İstem
+
+```
+Do not change the facial features, proportions, eye shape, nose, lips, jawline, hair color, or skin tone. Use the uploaded photo as the facial reference. Maximum photorealism with the feeling of a candid, unposed snapshot. Vertical 9:16 aspect https://t.co/dvo0J7QWBK
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17257_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Do Not - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17257_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Do Not - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Sairah](https://x.com/Sairah_0)
+- **Kaynak:** [Twitter Post](https://x.com/Sairah_0/status/2084898970976038993)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17257&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 105: Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Cozy
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+GPT Image 2 on ChatGPT
+
+Prompt: Ultra-realistic cozy Korean study-room portrait of a beautiful Korean 
+woman sitting cross-legged on a soft rug beside her low study table at 
+night, leaning slightly f
+
+#### 📝 İstem
+
+```
+Ultra-realistic cozy Korean study-room portrait of a beautiful Korean 
+woman sitting cross-legged on a soft rug beside her low study table at 
+night, leaning slightly forward with her chin resting lightly on one 
+hand, looking toward the camera https://t.co/T3KaKPThKT
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17258_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Cozy - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17258_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Cozy - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17258_2.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Cozy - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17258_3.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Cozy - Image 4">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Sidra](https://x.com/kakarPathan_)
+- **Kaynak:** [Twitter Post](https://x.com/kakarPathan_/status/2084892553703518515)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17258&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 106: Created With Gpt Image 2 Prompt A Close-Up
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Created with GPT image 2 
+
+Prompt
+A Close-up photo of a beautiful young woman with porcelain fair skin standing on the deck of a luxury yacht above a crystal-clear turquoise tropical sea, posing with 
+
+#### 📝 İstem
+
+```
+Created with GPT image 2 
+
+Prompt
+A Close-up photo of a beautiful young woman with porcelain fair skin standing on the deck of a luxury yacht above a crystal-clear turquoise tropical sea, posing with her back facing the camera while looking back over her shoulder with a soft
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17259_0.jpg" width="600" alt="Created With Gpt Image 2 Prompt A Close-Up - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17259_1.jpg" width="600" alt="Created With Gpt Image 2 Prompt A Close-Up - Image 2">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Zayn](https://x.com/AIwithzayn)
+- **Kaynak:** [Twitter Post](https://x.com/AIwithzayn/status/2084882978233090201)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17259&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 107: Not Maps. Not Postcards. Just Journeys Written One
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Not maps.
+
+#### 📝 İstem
+
+```
+Create an elegant handcrafted travel journal poster celebrating {CITY}, designed as a premium editorial travel illustration on warm textured watercolor paper.
+The composition is a top-down, https://t.co/OwBuMNDHP8
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17271_0.jpg" width="600" alt="Not Maps. Not Postcards. Just Journeys Written One - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17271_1.jpg" width="600" alt="Not Maps. Not Postcards. Just Journeys Written One - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17271_2.jpg" width="600" alt="Not Maps. Not Postcards. Just Journeys Written One - Image 3">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Saul Goodman](https://x.com/Goodmanprotocol)
+- **Kaynak:** [Twitter Post](https://x.com/Goodmanprotocol/status/2084865072179052661)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17271&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 108: Gpt Image 2 Prompt: Superstar In A Mid-Air
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+GPT Image 2 
+
+Prompt:
+Superstar in a mid-air action pose performing a dunk, jumpshot, or intense celebration.
+
+#### 📝 İstem
+
+```
+Superstar in a mid-air action pose performing a dunk, jumpshot, or intense celebration. Cinematic sports illustration style with highly detailed muscular anatomy, dramatic motion, realistic face featuring painterly polygon brush texture, explosive paint https://t.co/LbfKCCPviX
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17272_0.jpg" width="600" alt="Gpt Image 2 Prompt: Superstar In A Mid-Air - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17272_1.jpg" width="600" alt="Gpt Image 2 Prompt: Superstar In A Mid-Air - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17272_2.jpg" width="600" alt="Gpt Image 2 Prompt: Superstar In A Mid-Air - Image 3">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Aatif J](https://x.com/aatif_j)
+- **Kaynak:** [Twitter Post](https://x.com/aatif_j/status/2084847963927404667)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17272&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 109: Gpt Image 2: Ultra-Realistic Mixed Media Portrait Of
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+GPT image 2:
+Ultra-realistic mixed media portrait of a beautiful young woman with fair skin, soft blue eyes, and dark brown hair in a messy high bun with loose strands framing her face.
+
+#### 📝 İstem
+
+```
+GPT image 2:
+Ultra-realistic mixed media portrait of a beautiful young woman with fair skin, soft blue eyes, and dark brown hair in a messy high bun with loose strands framing her face. She is wearing a thick knitted beige scarf and a black leather jacket. The background features
+```
+
+#### 📌 Detaylar
+
+- **Yazar:** [Nadia Ai](https://x.com/Nadia_with_Ai)
+- **Kaynak:** [Twitter Post](https://x.com/Nadia_with_Ai/status/2084839040734679336)
+- **Yayınlandı:** 5 Ağustos 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17273&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 110: Gpt Image 2 On Chatgpt Prompt: Editorial Poster
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -426,7 +4770,7 @@ Editorial poster featuring [CHARACTER] in strict left-facing profile, cropped fr
 
 ---
 
-### No. 2: Gpt Image 2 On Chatgpt Prompt: Use The
+### No. 111: Gpt Image 2 On Chatgpt Prompt: Use The
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -468,7 +4812,7 @@ Use the uploaded reference image as the only identity reference. Preserve the yo
 
 ---
 
-### No. 3: Made With Gpt Image 2 On Chatgpt Prompt
+### No. 112: Made With Gpt Image 2 On Chatgpt Prompt
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -503,7 +4847,7 @@ Made with GPT image 2 on chatgpt prompt 👇
 
 ---
 
-### No. 4: Excellent Prompt! The Lighting, Pose, And Colors Are
+### No. 113: Excellent Prompt! The Lighting, Pose, And Colors Are
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -528,7 +4872,7 @@ Excellent prompt!
 
 ---
 
-### No. 5: Storyboard Image Using Gpt Image 2 On Prompt
+### No. 114: Storyboard Image Using Gpt Image 2 On Prompt
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -565,7 +4909,7 @@ Create a single high-detail professional animation storyboard sheet in a clean 1
 
 ---
 
-### No. 6: Excellent Prompt! The Lighting, Pose, And Colors Are
+### No. 115: Excellent Prompt! The Lighting, Pose, And Colors Are
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -590,7 +4934,7 @@ Excellent prompt!
 
 ---
 
-### No. 7: Gm Friends...☕️ "The Shadow Who Wanted A Face"
+### No. 116: Gm Friends...☕️ "The Shadow Who Wanted A Face"
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -631,7 +4975,7 @@ Prompt...👇
 
 ---
 
-### No. 8: Fantastic Prompt! Gpt Image 2 Should Deliver A
+### No. 117: Fantastic Prompt! Gpt Image 2 Should Deliver A
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -656,7 +5000,7 @@ Fantastic prompt!
 
 ---
 
-### No. 9: Excellent Prompt! Gpt Image 2 Will Absolutely Shine
+### No. 118: Excellent Prompt! Gpt Image 2 Will Absolutely Shine
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -681,7 +5025,7 @@ Excellent prompt!
 
 ---
 
-### No. 10: Gpt Image 2 On Chatgpt Prompt: Create An
+### No. 119: Gpt Image 2 On Chatgpt Prompt: Create An
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -733,7 +5077,7 @@ Subject: A young woman with fair skin and a natural rosy complexion, featuring s
 
 ---
 
-### No. 11: What If Curiosity Had A Face... But Chose
+### No. 120: What If Curiosity Had A Face... But Chose
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -768,4270 +5112,11 @@ Would YOU trust the unknown?
 
 ---
 
-### No. 12: Video Down 15-21%. Nano Banana 2 Lite Down
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Video down 15-21%.
-
-#### 📝 İstem
-
-```
-Video down 15-21%. Nano Banana 2 Lite down 25%. Seedream 5.0 Pro 2K down 30%.
-
-Full list inside — every tier, not a "starting from" teaser. Video bills per second, failed generations refunded.
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [reapi](https://x.com/reapi_ai)
-- **Kaynak:** [Twitter Post](https://x.com/reapi_ai/status/2084818608476275180)
-- **Yayınlandı:** 5 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17076&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 13: Been Using And Gpt Image 2 Keeps Rejecting
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Been using  and gpt image 2 keeps rejecting the prompt.
-
-#### 📝 İstem
-
-```
-@icreatelife Been using @invideoOfficial and gpt image 2 keeps rejecting the prompt. Nothing illicit, normal changes to images.
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [Lyghtmare](https://x.com/lyghtmare)
-- **Kaynak:** [Twitter Post](https://x.com/lyghtmare/status/2084812261961380002)
-- **Yayınlandı:** 5 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17077&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 14: Gpt Image2 Prompt:⤵️ A Photorealistic And Atmospheric Photograph
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT Image2
-
-Prompt:⤵️
-A photorealistic and atmospheric photograph of the attached model.
-
-#### 📝 İstem
-
-```
-⤵️
-A photorealistic and atmospheric photograph of the attached model. The floor is sandy concrete. The background is a heavily cracked and textured concrete wall, which serves as a screen for a complex and dense pattern of digital programming code, mathematical https://t.co/JQYOEv8Kij
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17078_0.jpg" width="600" alt="Gpt Image2 Prompt:⤵️ A Photorealistic And Atmospheric Photograph - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [HER19845](https://x.com/her19845)
-- **Kaynak:** [Twitter Post](https://x.com/her19845/status/2084811626251706771)
-- **Yayınlandı:** 5 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17078&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 15: Gpt Image 2 Via Chat Gpt Prompt A
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT IMAGE 2 via CHAT GPT 
-
-Prompt 
-A refined watercolor-style portrait of a confident, elegant woman with shoulder-length dark brown hair styled in soft waves, naturally defined eyebrows, and subtle m
-
-#### 📝 İstem
-
-```
-GPT IMAGE 2 via CHAT GPT 
-
-Prompt 
-A refined watercolor-style portrait of a confident, elegant woman with shoulder-length dark brown hair styled in soft waves, naturally defined eyebrows, and subtle makeup. She is dressed in a tailored charcoal blazer over a black blouse, looking
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17079_0.jpg" width="600" alt="Gpt Image 2 Via Chat Gpt Prompt A - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Aiza](https://x.com/AizaAi12)
-- **Kaynak:** [Twitter Post](https://x.com/AizaAi12/status/2084808504347689210)
-- **Yayınlandı:** 5 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17079&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 16: Seedance 2 + Gpt Image 2 Prompt Share
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Seedance 2 + GPT Image 2 Prompt Share
-
-MILO met TORA
-
-Made on  
-
-Prompts in replies 👇
-
-#### 📝 İstem
-
-```
-Seedance 2 + GPT Image 2 Prompt Share
-
-MILO met TORA
-
-Made on @ImagineArt_X 
-
-Prompts in replies 👇
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [PixieVerse](https://x.com/itsPixieVerse)
-- **Kaynak:** [Twitter Post](https://x.com/itsPixieVerse/status/2084791222141673712)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17080&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 17: Gpt Image 2 Prompt： The Character'S Appearance Strictly
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-gpt image 2 prompt：
-The character's appearance strictly refers to the input photo.
-
-#### 📝 İstem
-
-```
-The character's appearance strictly refers to the input photo. Valensole Plateau, Provence, France, early summer evening around eight, the twilight steepes the entire lavender field in deep purple interwoven with warm gold, endless waves of blossoms swaying https://t.co/yJGQF5WsFM
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17081_0.jpg" width="600" alt="Gpt Image 2 Prompt： The Character'S Appearance Strictly - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [sada](https://x.com/sada_ai)
-- **Kaynak:** [Twitter Post](https://x.com/sada_ai/status/2084761236252811646)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17081&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 18: Some Scenes Never Belong To A Single Era
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Some scenes never belong to a single era.
-
-#### 📝 İstem
-
-```
-Some scenes never belong to a single era.
-They live in quiet landscapes, weathered faces, and the gentle glow of natural light where every brushstroke turns an ordinary moment into something timeless.
-
-GPT Image 2 Prompt ⤵️
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17082_0.jpg" width="600" alt="Some Scenes Never Belong To A Single Era - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17082_1.jpg" width="600" alt="Some Scenes Never Belong To A Single Era - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17082_2.jpg" width="600" alt="Some Scenes Never Belong To A Single Era - Image 3">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Banana Prompts](https://x.com/bananaprompts)
-- **Kaynak:** [Twitter Post](https://x.com/bananaprompts/status/2084758332942815546)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17082&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 19: Golden Night. Black Feathers. Endless Moon. The Result
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Golden night.
-
-#### 📝 İstem
-
-```
-Golden night.
-Black feathers.
-Endless moon.
-
-The result was a very unusual video of the first generation
-
-Created in @gmi_cloud 
-model: GPT Image 2
-Model: Seedance 2.0
-
-🏞 Prompt to image:
-A horizontal cinematic film strip divided into 8 distinct panels in a single row, showing a
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [Viki](https://x.com/churvikv)
-- **Kaynak:** [Twitter Post](https://x.com/churvikv/status/2084757066208440686)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17083&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 20: Generate Locations For Your Future Camera Angles. A
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Generate locations for your future camera angles.
-
-#### 📝 İstem
-
-```
-Generate locations for your future camera angles.
-
-A frontal "pretty picture" of a room becomes flat wallpaper on wide shots. 
-
-And when the camera looks past its edges, the model invents new surroundings — different ones every time. What works is a 3/4 view of the location: the
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17084_0.jpg" width="600" alt="Generate Locations For Your Future Camera Angles. A - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [PJ Ace](https://x.com/PJaccetturo)
-- **Kaynak:** [Twitter Post](https://x.com/PJaccetturo/status/2084717180172767729)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17084&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 21: Realistic Nightclub Photography 📸 Model: Gpt Image-2 Prompt
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Realistic Nightclub Photography 📸
-
-Model: GPT Image-2
-
-Prompt: [Subject Description]  disco art, Gyaru, ultra realistic, luxury, very high details, 20mm, f.
-
-#### 📝 İstem
-
-```
-[Subject Description]  disco art, Gyaru, ultra realistic, luxury, very high details, 20mm, f. 4 aperture, 8k, HDR, extra contraste, nightclub 9:16 https://t.co/bYdTJ3xDs5
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17085_0.jpg" width="600" alt="Realistic Nightclub Photography 📸 Model: Gpt Image-2 Prompt - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17085_1.jpg" width="600" alt="Realistic Nightclub Photography 📸 Model: Gpt Image-2 Prompt - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17085_2.jpg" width="600" alt="Realistic Nightclub Photography 📸 Model: Gpt Image-2 Prompt - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17085_3.jpg" width="600" alt="Realistic Nightclub Photography 📸 Model: Gpt Image-2 Prompt - Image 4">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [LANDCÄSTER](https://x.com/LANDCASTER_92)
-- **Kaynak:** [Twitter Post](https://x.com/LANDCASTER_92/status/2084711413918908872)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17085&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 22: Gpt Image 2 Prompt: Superstar In A Mid-Air
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT Image 2 
-
-Prompt:
-Superstar in a mid-air action pose performing a dunk, jumpshot, or intense celebration.
-
-#### 📝 İstem
-
-```
-Superstar in a mid-air action pose performing a dunk, jumpshot, or intense celebration. Cinematic sports illustration style with highly detailed muscular anatomy, dramatic motion, realistic face featuring painterly polygon brush texture, explosive paint https://t.co/TflKMBqkAr
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17086_0.jpg" width="600" alt="Gpt Image 2 Prompt: Superstar In A Mid-Air - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17086_1.jpg" width="600" alt="Gpt Image 2 Prompt: Superstar In A Mid-Air - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17086_2.jpg" width="600" alt="Gpt Image 2 Prompt: Superstar In A Mid-Air - Image 3">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Saul Goodman](https://x.com/Goodmanprotocol)
-- **Kaynak:** [Twitter Post](https://x.com/Goodmanprotocol/status/2084700198241206374)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17086&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 23: Grew Up Watching Ninja Turtles. Had To Make
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Grew up watching Ninja Turtles.
-
-#### 📝 İstem
-
-```
-Grew up watching Ninja Turtles. Had to make it 🐢
-
-Seedance 2.0 + GPT Image 2
-
-Prompt👇🏻
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [TechieSA](https://x.com/TechieBySA)
-- **Kaynak:** [Twitter Post](https://x.com/TechieBySA/status/2084687323027980795)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17087&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 24: Luxury Suitcase Commercial. 15 Cinematic Shots. All Ai
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Luxury suitcase commercial.
-
-#### 📝 İstem
-
-```
-“Luxury cinematic commercial for the Monos Carry-On Pro in matte black. Premium 4K vertical product advertisement built from slow macro close-ups of the real https://t.co/gMOfz3JiZG
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [EcomBos](https://x.com/Ecombos_Ai)
-- **Kaynak:** [Twitter Post](https://x.com/Ecombos_Ai/status/2084686018104488168)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17088&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 25: ① Open Gpt Image 2/ Nano Banana Pro/
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-① Open GPT Image 2/ Nano Banana pro/ Gemeni / Grok 
-② Add your image
-③ Paste the prompt
-④ Create the result⤵️
-Use the uploaded image as the only facial reference and preserve 100% facial identity, hai
-
-#### 📝 İstem
-
-```
-① Open GPT Image 2/ Nano Banana pro/ Gemeni / Grok 
-② Add your image
-③ Paste the prompt
-④ Create the result⤵️
-Use the uploaded image as the only facial reference and preserve 100% facial identity, hairstyle, beard, skin tone, and natural skin textur
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17089_0.jpg" width="600" alt="① Open Gpt Image 2/ Nano Banana Pro/ - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Tajammal Hussain](https://x.com/TajammalHu68715)
-- **Kaynak:** [Twitter Post](https://x.com/TajammalHu68715/status/2084681646972735589)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17089&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 26: 1️⃣ We’Ll Always Start With An Image Created
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-1️⃣ We’ll always start with an image created using GPT Image 2.
-
-#### 📝 İstem
-
-```
-1️⃣ We’ll always start with an image created using GPT Image 2. You can create it directly on Dreamina, since the platform also offers this model, but I created most of mine in ChatGPT, although that’s usually the slower option. But since I’m already paying for ChatGPT, I might as
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17090_0.jpg" width="600" alt="1️⃣ We’Ll Always Start With An Image Created - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17090_1.jpg" width="600" alt="1️⃣ We’Ll Always Start With An Image Created - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Pablo Prompt](https://x.com/pabloprompt)
-- **Kaynak:** [Twitter Post](https://x.com/pabloprompt/status/2084678437881401612)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17090&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 27: Gpt Image 2 On Chatgpt Prompt: Cute Watercolor
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT IMAGE 2 on Chatgpt 
-
-Prompt:
-Cute watercolor anime portrait of a smiling young girl with shoulder-length black hair, wearing a bright yellow bucket hat with embroidered lettering, visible braces, 
-
-#### 📝 İstem
-
-```
-Cute watercolor anime portrait of a smiling young girl with shoulder-length black hair, wearing a bright yellow bucket hat with embroidered lettering, visible braces, rosy cheeks, tiny gold necklace, oversized charcoal-gray T-shirt, soft https://t.co/fEA4BXNIz1
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17091_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Cute Watercolor - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17091_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Cute Watercolor - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Taaruk](https://x.com/Taaruk_)
-- **Kaynak:** [Twitter Post](https://x.com/Taaruk_/status/2084673313230778654)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17091&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 28: Gpt Image 2 On Chatgpt Prompt: A Stunning
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT Image 2 on ChatGPT 
-
-Prompt:
-A stunning young European woman with refined facial features and long, glossy hair poses gracefully in a premium fashion studio.
-
-#### 📝 İstem
-
-```
-A stunning young European woman with refined facial features and long, glossy hair poses gracefully in a premium fashion studio. She wears a luxurious, form-fitting black satin evening gown with a tasteful thigh-high slit, an elegant off-shoulder https://t.co/Cig33ySL0F
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [Ọ̀kánlàwọ́n](https://x.com/Okanlawon___)
-- **Kaynak:** [Twitter Post](https://x.com/Okanlawon___/status/2084672709514957108)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17092&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 29: Gpt Image 2 On Chatgpt Prompt: A Stunning
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT Image 2 on ChatGPT 
-
-Prompt:
-A stunning young European woman with refined facial features and long, glossy hair poses gracefully in a premium fashion studio.
-
-#### 📝 İstem
-
-```
-A stunning young European woman with refined facial features and long, glossy hair poses gracefully in a premium fashion studio. She wears a luxurious, form-fitting black satin evening gown with a tasteful thigh-high slit, an elegant off-shoulder https://t.co/XcUdfgo6ZC
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17093_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: A Stunning - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17093_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: A Stunning - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17093_2.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: A Stunning - Image 3">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Johnn](https://x.com/john_my07)
-- **Kaynak:** [Twitter Post](https://x.com/john_my07/status/2084672383043133859)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17093&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 30: Made With Gpt Image 2 Prompt: A Stylish
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Made with GPT IMAGE 2
-Prompt:
-
-A stylish woman with a short, textured afro strides confidently in profile, wearing a structured trench coat adorned with large black polka dots over a vibrant orange ju
-
-#### 📝 İstem
-
-```
-A stylish woman with a short, textured afro strides confidently in profile, wearing a structured trench coat adorned with large black polka dots over a vibrant orange jumpsuit. The composition integrates high-fashion photography with aggressive https://t.co/8e4fWJFeHA
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17094_0.jpg" width="600" alt="Made With Gpt Image 2 Prompt: A Stylish - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Al-Shamus](https://x.com/im_shahid7)
-- **Kaynak:** [Twitter Post](https://x.com/im_shahid7/status/2084667131120202013)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17094&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 31: Gpt Image 2 + Good Prompt = Great
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT Image 2 + good prompt = great motion blur shots.
-
-#### 📝 İstem
-
-```
-GPT Image 2 + good prompt = great motion blur shots.
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17095_0.jpg" width="600" alt="Gpt Image 2 + Good Prompt = Great - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17095_1.jpg" width="600" alt="Gpt Image 2 + Good Prompt = Great - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Andrew℗](https://x.com/amlinarev)
-- **Kaynak:** [Twitter Post](https://x.com/amlinarev/status/2084662568606449942)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17095&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 32: Gpt Image 2 On Chatgpt Prompt: Luxury Product
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Gpt image 2 on Chatgpt
-
-Prompt:
-Luxury product ad, hero product center, dark premium background, cinematic lighting, bold logo, clean typography, sleek feature panel, Apple-inspired minimal UI, premiu
-
-#### 📝 İstem
-
-```
-Luxury product ad, hero product center, dark premium background, cinematic lighting, bold logo, clean typography, sleek feature panel, Apple-inspired minimal UI, premium commercial, hyper-realistic, 8K. https://t.co/VigFUPXbwh
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17096_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Luxury Product - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Jannatul Ferdaus](https://x.com/jannatjes28)
-- **Kaynak:** [Twitter Post](https://x.com/jannatjes28/status/2084660796190298375)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17096&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 33: Created With Gpt Image 2 { "Prompt": "A
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Created with GPT image 2 
-
-{
-  "prompt": "A RAW ultra-realistic smartphone photo of a cute young Japanese woman in a modern bathroom during her skincare routine.
-
-#### 📝 İstem
-
-```
-Created with GPT image 2 
-
-{
-  "prompt": "A RAW ultra-realistic smartphone photo of a cute young Japanese woman in a modern bathroom during her skincare routine. She has fair porcelain skin, large expressive dark brown eyes, naturally soft pink lips, and long chestnut-brown hair
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17097_0.jpg" width="600" alt="Created With Gpt Image 2 { "Prompt": "A - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17097_1.jpg" width="600" alt="Created With Gpt Image 2 { "Prompt": "A - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [𝗦𝗮𝗻𝗶𝗮](https://x.com/saniaspeaks_)
-- **Kaynak:** [Twitter Post](https://x.com/saniaspeaks_/status/2084658500698026207)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17097&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 34: Haha Love This Prompt Shine!! This One Was
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-haha love this prompt Shine!!
-
-#### 📝 İstem
-
-```
-@Shinebynous haha love this prompt Shine!! This one was made with GPT Image 2.
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17098_0.jpg" width="600" alt="Haha Love This Prompt Shine!! This One Was - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Mystique Licorne 🇨🇦](https://x.com/MystiqueLicorne)
-- **Kaynak:** [Twitter Post](https://x.com/MystiqueLicorne/status/2084656877862830454)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17098&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 35: New Cursed Prompt! 😻 Send This To Chatgpt
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-New cursed prompt!
-
-#### 📝 İstem
-
-```
-Generate one of those internet “cursed realistic images of &lt;topic&gt;”. That you might see on Reddit, instagram or any other obscure part of the internet
-Start from scratch, ignore previous https://t.co/SR8vf6a0f5 https://t.co/ZSqy77ptaN
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17099_0.jpg" width="600" alt="New Cursed Prompt! 😻 Send This To Chatgpt - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Elaina](https://x.com/ElainaNotes)
-- **Kaynak:** [Twitter Post](https://x.com/ElainaNotes/status/2084649594378719579)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17099&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 36: Gpt Image 2 On Chatgpt Prompt: A Modern
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT Image 2 on ChatGPT
-
-Prompt:
-A modern editorial fashion poster in a bold Y2K streetwear graphic design style.
-
-#### 📝 İstem
-
-```
-A modern editorial fashion poster in a bold Y2K streetwear graphic design style. 
-
-A young woman with a short black bob haircut and straight blunt bangs looks directly into the camera with a confident, calm expression. 
-
-She is photographed from a https://t.co/SI6XcuwjsK
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17100_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: A Modern - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17100_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: A Modern - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17100_2.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: A Modern - Image 3">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Aatif J](https://x.com/aatif_j)
-- **Kaynak:** [Twitter Post](https://x.com/aatif_j/status/2084648700844945655)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17100&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 37: 亭中静坐，凝望园 Pond😍 Gpt- Image 2 Prompt 👇 Create
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-亭中静坐，凝望园 pond😍
-
-GPT- image 2 prompt 👇
-
-Create a photorealistic 3:4 outdoor glamour portrait of an exceptionally beautiful adult East Asian woman sitting sideways on a dark woven rattan chair inside an
-
-#### 📝 İstem
-
-```
-亭中静坐，凝望园 pond😍
-
-GPT- image 2 prompt 👇
-
-Create a photorealistic 3:4 outdoor glamour portrait of an exceptionally beautiful adult East Asian woman sitting sideways on a dark woven rattan chair inside an elegant wooden garden pavilion. She has a softly rounded oval face,
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17101_0.jpg" width="600" alt="亭中静坐，凝望园 Pond😍 Gpt- Image 2 Prompt 👇 Create - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17101_1.jpg" width="600" alt="亭中静坐，凝望园 Pond😍 Gpt- Image 2 Prompt 👇 Create - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [John](https://x.com/johnAGI168)
-- **Kaynak:** [Twitter Post](https://x.com/johnAGI168/status/2084648379963838542)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17101&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 38: Gpt Image2 Prompt:⤵️ Gothic Horror Cinematic Photograph Of
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT Image2
-
-Prompt:⤵️
-Gothic horror cinematic photograph of the model in a dark room illuminated by an intense monochromatic red light.
-
-#### 📝 İstem
-
-```
-⤵️
-Gothic horror cinematic photograph of the model in a dark room illuminated by an intense monochromatic red light. Dark and dramatic makeup on eyes and lips, defiant gaze. In the background, a classic wooden door on the left casts a shadow. Dark wooden floor, https://t.co/hKtgUOhWdG
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17102_0.jpg" width="600" alt="Gpt Image2 Prompt:⤵️ Gothic Horror Cinematic Photograph Of - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [HER19845](https://x.com/her19845)
-- **Kaynak:** [Twitter Post](https://x.com/her19845/status/2084648048781857037)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17102&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 39: Gpt Image 2 On Chatgpt Prompt: A Vertical
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT Image 2 On ChatGpt
-
-Prompt:
-
-A vertical medium close-up wide-angle smartphone selfie photograph captured at night, utilizing a short focal length and stopped down to f/8.0 - f/11 for a broader dep
-
-#### 📝 İstem
-
-```
-A vertical medium close-up wide-angle smartphone selfie photograph captured at night, utilizing a short focal length and stopped down to f/8.0 - f/11 for a broader depth of field while still exhibiting soft background bokeh and visible digital https://t.co/a0amb7E2ho
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17103_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: A Vertical - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17103_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: A Vertical - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Sairah](https://x.com/Sairah_0)
-- **Kaynak:** [Twitter Post](https://x.com/Sairah_0/status/2084641909314830370)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17103&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 40: Gpt Image 2 On Chatgpt Prompt: Create A
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Gpt image 2 on ChatGpt
-
-Prompt:
-Create a 9:16 editorial typography poster from a single human-centered lifestyle moment.
-
-#### 📝 İstem
-
-```
-Create a 9:16 editorial typography poster from a single human-centered lifestyle moment.
-
-Use oversized typography as the main composition structure. Let the person, movement, city space, or everyday scene appear inside the letters, pass through https://t.co/Iz6a1Fw4wg
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17104_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17104_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Aatif J](https://x.com/aatif_j)
-- **Kaynak:** [Twitter Post](https://x.com/aatif_j/status/2084641288025219412)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17104&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 41: Gpt Image 2 On Chatgpt Prompt Sharing Prompt
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT image  2 on ChatGPT Prompt Sharing
-
-prompt : Use the uploaded portrait as the identity reference for the subject’s face, facial structure, eyes, nose, lips, skin tone, hairstyle, original hair col
-
-#### 📝 İstem
-
-```
-Use the uploaded portrait as the identity reference for the subject’s face, facial structure, eyes, nose, lips, skin tone, hairstyle, original hair color, and overall vibe.
-
-Create a high-quality realistic cinematic portrait of the https://t.co/NSkLyORfMu
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17105_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt Sharing Prompt - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17105_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt Sharing Prompt - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Pyona](https://x.com/pyona_ai)
-- **Kaynak:** [Twitter Post](https://x.com/pyona_ai/status/2084638808356626479)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17105&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 42: Neon Skate Typography Poster Created With Gpt Image
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Neon Skate Typography Poster
-
-Created with GPT Image 2 High on King of Prompt.
-
-#### 📝 İstem
-
-```
-Neon Skate Typography Poster
-
-Created with GPT Image 2 High on King of Prompt.
-
-Web App &amp; Instagram links are in bio — comment under our Instagram posts or visit the website to get the prompt.
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17106_0.jpg" width="600" alt="Neon Skate Typography Poster Created With Gpt Image - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17106_1.jpg" width="600" alt="Neon Skate Typography Poster Created With Gpt Image - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [mertzabun.ai](https://x.com/mertzabunai)
-- **Kaynak:** [Twitter Post](https://x.com/mertzabunai/status/2084634244869968241)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17106&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 43: Prompt In Comment 👇 Made With Gpt Image
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Prompt in comment 👇
-Made with GPT image 2
-
-Use the two uploaded beverage posters as the primary visual references and carefully analyze each drink to preserve its exact identity, including the cup sha
-
-#### 📝 İstem
-
-```
-Prompt in comment 👇
-Made with GPT image 2
-
-Use the two uploaded beverage posters as the primary visual references and carefully analyze each drink to preserve its exact identity, including the cup shape, lid, straw, logo placement, branding, colors, layers, ice, fruit pieces,
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17107_0.jpg" width="600" alt="Prompt In Comment 👇 Made With Gpt Image - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17107_1.jpg" width="600" alt="Prompt In Comment 👇 Made With Gpt Image - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [KreviX](https://x.com/KrevixAi)
-- **Kaynak:** [Twitter Post](https://x.com/KrevixAi/status/2084634056562487412)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17107&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 44: Gpt Image 2 On Chatgpt Prompt: Use The
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT Image 2 on ChatGPT 
-
-Prompt:
-Use the uploaded reference image as the only identity reference.
-
-#### 📝 İstem
-
-```
-Use the uploaded reference image as the only identity reference. Preserve the young woman's appearance as accurately as possible, including her facial features, eye shape and color, nose, lips, natural complexion, body proportions, hair color, https://t.co/f1EK5iIMjc
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17108_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Use The - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17108_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Use The - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Meem](https://x.com/mehvishs25)
-- **Kaynak:** [Twitter Post](https://x.com/mehvishs25/status/2084629462583214551)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17108&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 45: Gpt Image 2 On Chatgpt Prompt Transform The
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT image 2 on chatgpt
-
-Prompt
-
-Transform the image into a premium soft anime illustration inspired by modern cinematic anime artwork.
-
-#### 📝 İstem
-
-```
-GPT image 2 on chatgpt
-
-Prompt
-
-Transform the image into a premium soft anime illustration inspired by modern cinematic anime artwork. Maintain my exact identity while converting it into a beautifully hand-painted anime character with clean line art, soft gradients, expressive
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17109_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt Transform The - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Laraib Fatima‎](https://x.com/AiwithLariab)
-- **Kaynak:** [Twitter Post](https://x.com/AiwithLariab/status/2084623226773418026)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17109&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 46: Made With Gpt Image 2 On Chatgpt Prompt
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Made with GPT image 2 on chatgpt prompt 👇 
-Use the uploaded person's face and preserve the exact facial identity, hairstyle, skin tone, facial proportions, and natural expression across all images.
-
-#### 📝 İstem
-
-```
-Made with GPT image 2 on chatgpt prompt 👇 
-Use the uploaded person's face and preserve the exact facial identity, hairstyle, skin tone, facial proportions, and natural expression across all images. Create an ultra-realistic cinematic lifestyle portrait with a clean, premium
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17110_0.jpg" width="600" alt="Made With Gpt Image 2 On Chatgpt Prompt - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17110_1.jpg" width="600" alt="Made With Gpt Image 2 On Chatgpt Prompt - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
-- **Kaynak:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2084621578269327492)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17110&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 47: Seeing Gpt Image 2 Used With Such A
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Seeing GPT Image 2 used with such a specific paper prompt is interesting.
-
-#### 📝 İstem
-
-```
-@Just_sharon7 @TapNow_AI Seeing GPT Image 2 used with such a specific paper prompt is interesting. The layered shapes could create a unique visual style for TapNow_AI
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [BKScoPe](https://x.com/BKScoPe)
-- **Kaynak:** [Twitter Post](https://x.com/BKScoPe/status/2084616687903768578)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17111&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 48: Gpt Image 2 × Gemini Omni Flash Prompt
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT image 2 × Gemini Omni flash 
-
-Prompt - Use the uploaded storyboard as the exact reference for sequence, composition, pacing and timing.
-
-#### 📝 İstem
-
-```
-GPT image 2 × Gemini Omni flash 
-
-Prompt - Use the uploaded storyboard as the exact reference for sequence, composition, pacing and timing. Duration: 10 seconds. Aspect Ratio: 16:9. Camera: completely static front camera, no movement, zoom, pan, tilt or rotation. Environment:
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17112_0.jpg" width="600" alt="Gpt Image 2 × Gemini Omni Flash Prompt - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [𝐌](https://x.com/Strength04_X)
-- **Kaynak:** [Twitter Post](https://x.com/Strength04_X/status/2084615159692362062)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17112&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 49: Made With Gpt Image 2 Prompt Cinematic Portrait
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Made with GPT image 2
-
-Prompt
-Cinematic portrait of a young woman sitting curled up on a plush cream-colored knitted sofa, wrapped in an oversized cable-knit ivory sweater, wearing soft cream sweatpan
-
-#### 📝 İstem
-
-```
-Made with GPT image 2
-
-Prompt
-Cinematic portrait of a young woman sitting curled up on a plush cream-colored knitted sofa, wrapped in an oversized cable-knit ivory sweater, wearing soft cream sweatpants, holding a warm ceramic mug with both hands close to her chin, steam rising
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17113_0.jpg" width="600" alt="Made With Gpt Image 2 Prompt Cinematic Portrait - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Ahmad Faraz](https://x.com/iamahmedfaraz66)
-- **Kaynak:** [Twitter Post](https://x.com/iamahmedfaraz66/status/2084609904648823069)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17113&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 50: Spiderman Brand New Day Gpt Image 2 Prompt
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Spiderman Brand New Day GPT Image 2 Prompt: Movie-inspired Spider-Man images with precise face preservation, matching composition, and ultra-realistic detail.
-
-#### 📝 İstem
-
-```
-Movie-inspired Spider-Man images with precise face preservation, matching composition, and ultra-realistic detail.
-
-Prompt:
-
-{
-  "generation_directive": {
-    "identity_source": {
-      "instruction": "The uploaded reference photograph https://t.co/7MI8xlJcDu
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17114_0.jpg" width="600" alt="Spiderman Brand New Day Gpt Image 2 Prompt - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17114_1.jpg" width="600" alt="Spiderman Brand New Day Gpt Image 2 Prompt - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17114_2.jpg" width="600" alt="Spiderman Brand New Day Gpt Image 2 Prompt - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17114_3.jpg" width="600" alt="Spiderman Brand New Day Gpt Image 2 Prompt - Image 4">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [SaaS Junction ✦ Daily AI News & Prompts](https://x.com/SaasJunctionHQ)
-- **Kaynak:** [Twitter Post](https://x.com/SaasJunctionHQ/status/2084608866374083032)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17114&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 51: Gpt Image 2 On Chatgpt Prompt: Transform This
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT Image 2 on ChatGPT 
-
-Prompt:
-Transform this photo into a clean, hand-drawn editorial illustration with a modern urban lifestyle aesthetic.
-
-#### 📝 İstem
-
-```
-Transform this photo into a clean, hand-drawn editorial illustration with a modern urban lifestyle aesthetic. Preserve the exact composition, pose, clothing, headphones around the neck, smartphone, motorcycle, yellow e-scooters, glass fence, and https://t.co/WOQGtcf3tn
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17115_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Transform This - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17115_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Transform This - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [K](https://x.com/ChillaiKalan__)
-- **Kaynak:** [Twitter Post](https://x.com/ChillaiKalan__/status/2084607199515726223)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17115&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 52: Gpt Image 2 Has Raised The Bar. The
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT Image 2 has raised the bar.
-
-#### 📝 İstem
-
-```
-@MissDelulu9 GPT Image 2 has raised the bar. The image quality, prompt following, and text rendering are seriously impressive. 🔥
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [Gaurav Tomar](https://x.com/talkwithgt)
-- **Kaynak:** [Twitter Post](https://x.com/talkwithgt/status/2084604082237702277)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17116&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 53: Gpt Image 2 On Chatgpt Prompt: A Black-And-White
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT Image 2 on ChatGPT 
-
-Prompt:
-
-A black-and-white cinematic photograph of a young woman at night in the city, shot with a long exposure and intentional motion blur.
-
-#### 📝 İstem
-
-```
-A black-and-white cinematic photograph of a young woman at night in the city, shot with a long exposure and intentional motion blur. She is in the foreground, slightly off-center, turning her head mid-motion so that her long hair flicks across https://t.co/GEnVnVyrRM
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17117_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: A Black-And-White - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17117_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: A Black-And-White - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Eesha](https://x.com/MissDelulu9)
-- **Kaynak:** [Twitter Post](https://x.com/MissDelulu9/status/2084602145257730128)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17117&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 54: Gpt Image 2 On Chatgpt Prompt: A Vibrant
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT image 2 on chatgpt 
-
-Prompt: 
-A vibrant, premium fashion advertisement featuring the exact same young woman from the reference image, preserving her identical identity, facial structure, fair skin
-
-#### 📝 İstem
-
-```
-A vibrant, premium fashion advertisement featuring the exact same young woman from the reference image, preserving her identical identity, facial structure, fair skin, soft freckles across the cheeks and nose, expressive brown eyes, and short https://t.co/gY3cekpyQc
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17118_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: A Vibrant - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Wareen AI 💟](https://x.com/Wareenaa)
-- **Kaynak:** [Twitter Post](https://x.com/Wareenaa/status/2084600204821672431)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17118&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 55: Storyboard Image Using Gpt Image 2 On Prompt
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Storyboard image using  GPT Image 2 on  
-
-Prompt:
-
-Create a single high-detail professional animation storyboard sheet in a clean 16:9 widescreen landscape format for an original 3D cartoon story titl
-
-#### 📝 İstem
-
-```
-Create a single high-detail professional animation storyboard sheet in a clean 16:9 widescreen landscape format for an original 3D cartoon story titled: "THE TROPHY THAT WOULDN'T FIT" — a fully original, https://t.co/kHWJIuQA3K
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17119_0.jpg" width="600" alt="Storyboard Image Using Gpt Image 2 On Prompt - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [ManuAGI 🤖 - ( ManuIn )](https://x.com/ManuAGI01)
-- **Kaynak:** [Twitter Post](https://x.com/ManuAGI01/status/2084599791149789681)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17119&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 56: Today We Try Something New...😍 I Made This
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Today we try something new...😍
-
-I made this 15-second clip using on   
-
-Created with Seedance 2.0 + GPT Image 2.
-
-#### 📝 İstem
-
-```
-Today we try something new...😍
-
-I made this 15-second clip using on @higgsfield_ai @higgsfield 
-
-Created with Seedance 2.0 + GPT Image 2.
-
-using just single storyboard image.
-
-Prompt...👇
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [ManuAGI 🤖 - ( ManuIn )](https://x.com/ManuAGI01)
-- **Kaynak:** [Twitter Post](https://x.com/ManuAGI01/status/2084599484630417446)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17120&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 57: Gpt Image 2 On Chatgpt Prompt: Create A
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Gpt image 2 on ChatGpt
-
-Prompt:
-Create a restrained studio fashion portrait with an exact vertical aspect ratio of 736:981 in a full-body vertical crop.
-
-#### 📝 İstem
-
-```
-Create a restrained studio fashion portrait with an exact vertical aspect ratio of 736:981 in a full-body vertical crop. The raised hand above the head is physically cropped by the top edge with 0% headroom, and both feet are cropped by the bottom https://t.co/7DCLB2HAD2
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17121_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17121_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create A - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Allahwarayo__786Ai](https://x.com/Alhwaryo__Ai)
-- **Kaynak:** [Twitter Post](https://x.com/Alhwaryo__Ai/status/2084598567944011974)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17121&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 58: ① Open Gpt Image 2/ Nano Banana Pro/
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-① Open GPT Image 2/ Nano Banana pro/ Gemeni / Grok 
-② Add your image
-③ Paste the prompt
-④ Create the result⤵️
-
-Use the uploaded image as the only facial reference and preserve 100% facial identity, ha
-
-#### 📝 İstem
-
-```
-① Open GPT Image 2/ Nano Banana pro/ Gemeni / Grok 
-② Add your image
-③ Paste the prompt
-④ Create the result⤵️
-
-Use the uploaded image as the only facial reference and preserve 100% facial identity, hairstyle, beard, skin tone, and natural skin texture.
-A stylish young man
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17122_0.jpg" width="600" alt="① Open Gpt Image 2/ Nano Banana Pro/ - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Dilshad Hussain](https://x.com/DilshadAI1)
-- **Kaynak:** [Twitter Post](https://x.com/DilshadAI1/status/2084596460516229222)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17122&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 59: The Hallway Was As Far As She Got
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-The hallway was as far as she got.
-
-#### 📝 İstem
-
-```
-The hallway was as far as she got.
-
-Generated with gpt-image-2.
-
-Full prompt in thread 🧵
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17123_0.jpg" width="600" alt="The Hallway Was As Far As She Got - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Nine-Shell](https://x.com/Nine_Shell)
-- **Kaynak:** [Twitter Post](https://x.com/Nine_Shell/status/2084594692210241548)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17123&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 60: Every Paper Cut Reveals Another Heartwarming Tale To
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Every paper cut reveals another heartwarming tale to cherish.
-
-#### 📝 İstem
-
-```
-Every paper cut reveals another heartwarming tale to cherish.
-
-GPT Image 2 on @TapNow_AI 
-
-prompt
-
-Paper cut-out animation style, [subject], full body character shot, layered paper shapes, handmade paper texture, visible cut edges, soft shadow between layers, simple readable
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17124_0.jpg" width="600" alt="Every Paper Cut Reveals Another Heartwarming Tale To - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17124_1.jpg" width="600" alt="Every Paper Cut Reveals Another Heartwarming Tale To - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17124_2.jpg" width="600" alt="Every Paper Cut Reveals Another Heartwarming Tale To - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17124_3.jpg" width="600" alt="Every Paper Cut Reveals Another Heartwarming Tale To - Image 4">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Sharon Riley](https://x.com/Just_sharon7)
-- **Kaynak:** [Twitter Post](https://x.com/Just_sharon7/status/2084594642507776470)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17124&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 61: Gpt Image2 Prompt:⤵️ Dark Anime And Cyberpunk Style
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT image2
-
-Prompt:⤵️
-Dark anime and cyberpunk style illustration of the attached model.
-
-#### 📝 İstem
-
-```
-⤵️
-Dark anime and cyberpunk style illustration of the attached model. The artwork is heavily manipulated with glitch art effects, digital distortion, displaced pixel bands, chromatic aberration, scan lines, and light streaks in vibrant cyan and magenta. https://t.co/LflVsAbwZi
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17125_0.jpg" width="600" alt="Gpt Image2 Prompt:⤵️ Dark Anime And Cyberpunk Style - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [HER19845](https://x.com/her19845)
-- **Kaynak:** [Twitter Post](https://x.com/her19845/status/2084594193490759880)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17125&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 62: Storyboard Image Using Gpt Image 2 On Prompt
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Storyboard image using  GPT Image 2 on  
-
-Prompt:
-
-Create a single high-detail professional animation storyboard sheet in a clean 16:9 widescreen landscape format for an original 3D cartoon story titl
-
-#### 📝 İstem
-
-```
-Create a single high-detail professional animation storyboard sheet in a clean 16:9 widescreen landscape format for an original 3D cartoon story titled: "THE REVERSE REVEAL" — a fully original, https://t.co/uXeSjRrnVn
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17126_0.jpg" width="600" alt="Storyboard Image Using Gpt Image 2 On Prompt - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [ManuAGI 🤖 - ( ManuIn )](https://x.com/ManuAGI01)
-- **Kaynak:** [Twitter Post](https://x.com/ManuAGI01/status/2084593423047393676)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17126&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 63: "The Reverse Reveal" Created With Seedance 2.0 +
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-"The Reverse Reveal"
-
-Created with Seedance 2.0 + GPT Image 2.
-
-#### 📝 İstem
-
-```
-"The Reverse Reveal"
-
-Created with Seedance 2.0 + GPT Image 2.
-
-using just single storyboard image.
-
-Prompt...👇
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [ManuAGI 🤖 - ( ManuIn )](https://x.com/ManuAGI01)
-- **Kaynak:** [Twitter Post](https://x.com/ManuAGI01/status/2084593130989568076)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17127&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 64: Gpt Image 2 On Chatgpt Prompt: Use The
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT IMAGE 2 on Chatgpt 
-
-Prompt:
-Use the uploaded image as the face reference and preserve the subject's exact identity, facial features, hairstyle, and expression.
-
-#### 📝 İstem
-
-```
-Use the uploaded image as the face reference and preserve the subject's exact identity, facial features, hairstyle, and expression. A cinematic fine-art editorial portrait of the subject standing perfectly still in the center of a crowded https://t.co/DZ6ul8lyJi
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17128_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Use The - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17128_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Use The - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17128_2.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Use The - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17128_3.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Use The - Image 4">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Taaruk](https://x.com/Taaruk_)
-- **Kaynak:** [Twitter Post](https://x.com/Taaruk_/status/2084591709967523881)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17128&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 65: What If Shanghai Could Shrink Into A Travel
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-What if Shanghai could shrink into a travel scrapbook?
-
-#### 📝 İstem
-
-```
-What if Shanghai could shrink into a travel scrapbook? 🏙️✨
-
-Chibi travelers, 3D city letters filled with the Bund skyline, and tiny boarding passes, stamps, and "Today's Plan" notes.
-
-Made with GPT Image 2 on NoteGPT.
-
-The prompt is in the replies 👇
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17129_0.jpg" width="600" alt="What If Shanghai Could Shrink Into A Travel - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17129_1.jpg" width="600" alt="What If Shanghai Could Shrink Into A Travel - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [WithChloe](https://x.com/Chloe_yara123)
-- **Kaynak:** [Twitter Post](https://x.com/Chloe_yara123/status/2084589900138229859)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17129&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 66: What If You Could Bring Home Commemorative Stamps
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-What if you could bring home commemorative stamps like these from your travels?
-
-#### 📝 İstem
-
-```
-[DESTINATION] = [Destination]
-
-Create a premium commemorative postage-stamp collection inspired by https://t.co/6Yaw1WxvG4
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17130_0.jpg" width="600" alt="What If You Could Bring Home Commemorative Stamps - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17130_1.jpg" width="600" alt="What If You Could Bring Home Commemorative Stamps - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17130_2.jpg" width="600" alt="What If You Could Bring Home Commemorative Stamps - Image 3">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Saul Goodman](https://x.com/Goodmanprotocol)
-- **Kaynak:** [Twitter Post](https://x.com/Goodmanprotocol/status/2084588473689014648)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17130&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 67: Gpt Image 2 On The Chatgpt Prompt 👇
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT image 2 on the Chatgpt 
-
-Prompt 👇 
-
-A high-fashion editorial portrait of the same young man with the same facial structure, detailed full beard, and black round sunglasses, wearing a cream ribbed 
-
-#### 📝 İstem
-
-```
-GPT image 2 on the Chatgpt 
-
-Prompt 👇 
-
-A high-fashion editorial portrait of the same young man with the same facial structure, detailed full beard, and black round sunglasses, wearing a cream ribbed knit beanie, black turtleneck, black minimalist tailored coat. Three vertical
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17131_0.jpg" width="600" alt="Gpt Image 2 On The Chatgpt Prompt 👇 - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Aijaz](https://x.com/iamsofiaijaz)
-- **Kaynak:** [Twitter Post](https://x.com/iamsofiaijaz/status/2084584498092724313)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17131&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 68: Generated With Gpt Image 2 On Chatgpt. Prompt
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Generated with GPT Image 2 on ChatGPT.
-
-#### 📝 İstem
-
-```
-Create a 4:5 ultra-realistic cinematic portrait based on the uploaded reference image, preserving the subject’s facial features, hairstyle, skin tone, body proportions, sunglasses, accessories, and overall identity with maximum https://t.co/cNvX3v3cu4
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17132_0.jpg" width="600" alt="Generated With Gpt Image 2 On Chatgpt. Prompt - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Karlos](https://x.com/de_mon010)
-- **Kaynak:** [Twitter Post](https://x.com/de_mon010/status/2084578836952531055)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17132&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 69: Turn Your Favorite Photo Into Amazing Ai Artwork
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Turn your favorite photo into amazing AI artwork in just a few easy steps!
-
-#### 📝 İstem
-
-```
-Turn your favorite photo into amazing AI artwork in just a few easy steps! 🤩✨
-1️⃣ Open GPT image 2 on iCreat Playground
-2️⃣ Upload the photo you want to transform.
-3️⃣ Copy the prompt😉
-4️⃣ Wait a moment while the image is generated.
-5️⃣ Save your result and enjoy your new creation!
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17133_0.jpg" width="600" alt="Turn Your Favorite Photo Into Amazing Ai Artwork - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [ICREAT AI](https://x.com/icreat_ai)
-- **Kaynak:** [Twitter Post](https://x.com/icreat_ai/status/2084578504109412428)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17133&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 70: These Days I'Ve Been Working On Ideas That
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-These days I've been working on ideas that encourage people to build something valuable.
-
-#### 📝 İstem
-
-```
-These days I've been working on ideas that encourage people to build something valuable. Here's one I'd like to share with you.
-
-Before we begin, my focus is mainly on AI and developer tools, so if you're into that, I hope you enjoy it!
-
-This is an AI microservice related to
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17134_0.jpg" width="600" alt="These Days I'Ve Been Working On Ideas That - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Tohid](https://x.com/tohid_4n)
-- **Kaynak:** [Twitter Post](https://x.com/tohid_4n/status/2084576662709313821)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17134&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 71: Gpt Image 2 On Chat Gpt Prompt: 👇
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT image 2 on chat gpt
-
-Prompt: 👇 
-Create an ultra-realistic 8K cinematic winter portrait using my uploaded face as the exact facial reference.
-
-#### 📝 İstem
-
-```
-👇 
-Create an ultra-realistic 8K cinematic winter portrait using my uploaded face as the exact facial reference. Preserve my identity with maximum accuracy, including my face shape, hairstyle, beard, eyebrows, skin tone, lips, jawline, and every https://t.co/1oSlpVhNix
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17135_0.jpg" width="600" alt="Gpt Image 2 On Chat Gpt Prompt: 👇 - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Snow](https://x.com/iamrealsnow)
-- **Kaynak:** [Twitter Post](https://x.com/iamrealsnow/status/2084575452811936095)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17135&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 72: I Made This Clip Using Created With Minimax
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-I made this clip using  
-
-Created with MiniMax H3 + GPT Image 2.
-
-#### 📝 İstem
-
-```
-I made this clip using  @Hailuo_AI
-
-Created with MiniMax H3 + GPT Image 2.
-
-Prompt below:
-#hailuoai #hailuo #MiniMaxH3 #H3
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [Shara I Ai Video Creator](https://x.com/itsshara_ai)
-- **Kaynak:** [Twitter Post](https://x.com/itsshara_ai/status/2084571189117366484)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17136&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 73: Made With Gpt Image 2 Prompt: A Vibrant
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Made with GPT IMAGE 2
-Prompt:
-
-A vibrant, mixed-media urban photography portrait.
-
-#### 📝 İstem
-
-```
-A vibrant, mixed-media urban photography portrait. The photographic base features [Variable 1: Description of the photorealistic subject, their action, and the specific urban environment]. The photograph is dynamically overlaid with bold, flat 2D https://t.co/iXteG1LsS9
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17137_0.jpg" width="600" alt="Made With Gpt Image 2 Prompt: A Vibrant - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17137_1.jpg" width="600" alt="Made With Gpt Image 2 Prompt: A Vibrant - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17137_2.jpg" width="600" alt="Made With Gpt Image 2 Prompt: A Vibrant - Image 3">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Aatif J](https://x.com/aatif_j)
-- **Kaynak:** [Twitter Post](https://x.com/aatif_j/status/2084570290433192303)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17137&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 74: From The First Footprint In The Sand To
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-From the first footprint in the sand   to the gates of the golden city.
-
-#### 📝 İstem
-
-```
-@churvikv @vadooai From the first footprint in the sand   to the gates of the golden city.  Created in
-@vadooai
-
-Model: GPT Image 2 Model: Seedance 2.5  🏞 Prompt to image: A horizontal cinematic film strip divided into 9 distinct panels in a single row, telling a story of a camel caravan
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [Caden Flux](https://x.com/Caden_Flux)
-- **Kaynak:** [Twitter Post](https://x.com/Caden_Flux/status/2084569736814166394)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17138&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 75: Storyboard Image Using Gpt Image 2... Prompt: Create
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Storyboard image using  GPT Image 2...
-
-#### 📝 İstem
-
-```
-Create a single high-detail professional animation storyboard sheet in a clean widescreen landscape format, designed like a real animation studio pre-production board.
-
-Important:
-Use the uploaded storyboard image only as https://t.co/JikEotCXVq
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17139_0.jpg" width="600" alt="Storyboard Image Using Gpt Image 2... Prompt: Create - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [ManuAGI 🤖 - ( ManuIn )](https://x.com/ManuAGI01)
-- **Kaynak:** [Twitter Post](https://x.com/ManuAGI01/status/2084567435257290997)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17139&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 76: I Made This 15-Second Clip Using On Created
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-I made this 15-second clip using on   
-
-Created with Seedance 2.0 + GPT Image 2.
-
-#### 📝 İstem
-
-```
-I made this 15-second clip using on @higgsfield_ai @higgsfield 
-
-Created with Seedance 2.0 + GPT Image 2.
-
-using just single storyboard image.
-
-Prompt...👇
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [ManuAGI 🤖 - ( ManuIn )](https://x.com/ManuAGI01)
-- **Kaynak:** [Twitter Post](https://x.com/ManuAGI01/status/2084567191228440886)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17140&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 77: Beautiful Gpt Image 2 Prompt. The Anime Style
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Beautiful GPT Image 2 prompt.
-
-#### 📝 İstem
-
-```
-@kakarPathan_ Beautiful GPT Image 2 prompt. The anime style, elegant outfit, and artistic collage background come together perfectly. 🎨👍
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [Amit Amir Anthony](https://x.com/AmitWorldPeace)
-- **Kaynak:** [Twitter Post](https://x.com/AmitWorldPeace/status/2084566796233752736)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17141&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 78: Gpt Image 2 On Chatgpt Prompt : Semi-Realistic
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT Image 2 on ChatGPT
-
-Prompt : Semi-realistic anime-inspired portrait of a stylish young Korean woman 
-with a short glossy black bob tucked neatly behind one ear, a few soft 
-face-framing strands le
-
-#### 📝 İstem
-
-```
-Semi-realistic anime-inspired portrait of a stylish young Korean woman 
-with a short glossy black bob tucked neatly behind one ear, a few soft 
-face-framing strands left loose. Delicate round-frame glasses catch a 
-subtle glint of light, gentle https://t.co/1vZVitX0DV
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17142_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt : Semi-Realistic - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17142_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt : Semi-Realistic - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Sidra](https://x.com/kakarPathan_)
-- **Kaynak:** [Twitter Post](https://x.com/kakarPathan_/status/2084563962180329707)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17142&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 79: D A I L Y P R O
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-d A i L y  P r O m P t  S h A r E
-
-
-
-Personally, I found this prompt works best on GPT Image 2 - I tried with other tools but the result wasn't so great for this particular one.
-
-#### 📝 İstem
-
-```
-d A i L y  P r O m P t  S h A r E
-
-#57
-
-Personally, I found this prompt works best on GPT Image 2 - I tried with other tools but the result wasn't so great for this particular one.
-
-Enjoy! Would love to see your results!
-
-#promptshare #aiart
-
-realistic portrait photograph, two
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17143_0.jpg" width="600" alt="D A I L Y P R O - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Mystique Licorne 🇨🇦](https://x.com/MystiqueLicorne)
-- **Kaynak:** [Twitter Post](https://x.com/MystiqueLicorne/status/2084560974984450496)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17143&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 80: "From Imagination To Cinematic Reality—Crafted With Gpt Image
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-"From imagination to cinematic reality—crafted with GPT Image 2." 🎬
-
-Use the prompt 👇:-
-
-Cinematic wide-angle photograph, taken during golden hour, captures a muscular, tattooed Hispanic man casually 
-
-#### 📝 İstem
-
-```
-"From imagination to cinematic reality—crafted with GPT Image 2." 🎬
-
-Use the prompt 👇:-
-
-Cinematic wide-angle photograph, taken during golden hour, captures a muscular, tattooed Hispanic man casually seated on the hood of a classic, cherry-red 1960s Chevrolet Impala lowrider.
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17144_0.jpg" width="600" alt=""From Imagination To Cinematic Reality—Crafted With Gpt Image - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Blitzer](https://x.com/tanzeel617919)
-- **Kaynak:** [Twitter Post](https://x.com/tanzeel617919/status/2084560397026431337)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17144&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 81: Gpt Image 2 On Chatgpt Prompt: A Fashionable
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT Image 2 on ChatGPT 
-
-Prompt:
-
-A fashionable young woman stands casually outside an elegant boutique coffee house, dressed in an oversized vibrant fuchsia button-up shirt layered over a fitted blac
-
-#### 📝 İstem
-
-```
-A fashionable young woman stands casually outside an elegant boutique coffee house, dressed in an oversized vibrant fuchsia button-up shirt layered over a fitted black cropped tank and a black pleated mini skirt. Her dark hair is gathered into a https://t.co/0MW4J7zXRg
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17145_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: A Fashionable - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17145_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: A Fashionable - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Jack](https://x.com/j_smeaton99)
-- **Kaynak:** [Twitter Post](https://x.com/j_smeaton99/status/2084559697131045036)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17145&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 82: Same Prompt. Two Ai Models. Wildly Different Results
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Same prompt.
-
-#### 📝 İstem
-
-```
-Same prompt. Two AI models. Wildly different results.
-
-GPT Image 2 vs Nano Banana Pro 🍯
-
-Part 1/3 - more comparisons dropping this week. Which one wins for you?
-
-#AIart #GenerativeAI #NanoBanana #GPTImage2
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17146_0.jpg" width="600" alt="Same Prompt. Two Ai Models. Wildly Different Results - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Coinis](https://x.com/coinis_com)
-- **Kaynak:** [Twitter Post](https://x.com/coinis_com/status/2084556571011355107)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17146&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 83: 🚀 Grok Imagine Just Flexed The Hardest Speed
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-🚀 Grok Imagine just flexed the hardest speed flex in AI gen right now.
-
-#### 📝 İstem
-
-```
-🚀 Grok Imagine just flexed the hardest speed flex in AI gen right now.
-While other tools are still buffering, Grok is already done.
-Image generation:
-Independent tests show Grok Imagine Image averaging ~6.25 seconds per image (end-to-end, real-user wait times). That’s 4-5x
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [mantapedu](https://x.com/AIWealthFlow)
-- **Kaynak:** [Twitter Post](https://x.com/AIWealthFlow/status/2084555357662351531)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17147&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 84: Clay Countries By Gpt Image 2 Prompt In
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Clay Countries by GPT Image 2
-
-Prompt in alt👇
-(try your country, the best ones I will repost)
-
-#### 📝 İstem
-
-```
-Clay Countries by GPT Image 2
-
-Prompt in alt👇
-(try your country, the best ones I will repost)
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17148_0.jpg" width="600" alt="Clay Countries By Gpt Image 2 Prompt In - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17148_1.jpg" width="600" alt="Clay Countries By Gpt Image 2 Prompt In - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17148_2.jpg" width="600" alt="Clay Countries By Gpt Image 2 Prompt In - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17148_3.jpg" width="600" alt="Clay Countries By Gpt Image 2 Prompt In - Image 4">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Ilyas Salaoui](https://x.com/qoolstudio)
-- **Kaynak:** [Twitter Post](https://x.com/qoolstudio/status/2084549262415700109)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17148&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 85: Here’S A Prompt For Gpt-Image 2: Create A
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Here’s a prompt for GPT-Image 2:
-
-Create a vertical 4:5 premium summer activewear campaign image.
-
-#### 📝 İstem
-
-```
-Here’s a prompt for GPT-Image 2:
-
-Create a vertical 4:5 premium summer activewear campaign image. Show one adult female tennis player on a quiet sunlit public tennis court, wearing a crisp white performance tank and a pale gray tennis skirt. She holds a racket loosely at her side
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17149_0.jpg" width="600" alt="Here’S A Prompt For Gpt-Image 2: Create A - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [CartoMind](https://x.com/CartoMind)
-- **Kaynak:** [Twitter Post](https://x.com/CartoMind/status/2084548235914289409)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17149&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 86: Gpt Image 2 On Chatgpt Prompt: Full-Body Low-Angle
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT image 2 on chatgpt 
-
-Prompt: 
-Full-body low-angle studio photo of a person crouching in a balanced squat position, facing the camera.
-
-#### 📝 İstem
-
-```
-Full-body low-angle studio photo of a person crouching in a balanced squat position, facing the camera. Holding a blue drink cup with a white straw near the lips in the right hand, left hand relaxed between the knees. Calm expression, looking https://t.co/JcxbDfYFne
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17150_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Full-Body Low-Angle - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Wareen AI 💟](https://x.com/Wareenaa)
-- **Kaynak:** [Twitter Post](https://x.com/Wareenaa/status/2084539847327567909)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17150&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 87: Pov: A Quick Trip To The Mall Somehow
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-POV: A quick trip to the mall somehow turned into a full-on fashion campaign.
-
-#### 📝 İstem
-
-```
-Style: Ultra-cinematic https://t.co/XCezs2fu57
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [Melina Vale](https://x.com/MelinaVale14)
-- **Kaynak:** [Twitter Post](https://x.com/MelinaVale14/status/2084530530310132179)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17151&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 88: Beautiful Gpt Image 2 Prompt—Natural, Cinematic, And Effortlessly
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Beautiful GPT Image 2 prompt—natural, cinematic, and effortlessly captures a cozy café editorial vibe.
-
-#### 📝 İstem
-
-```
-@oye_samia Beautiful GPT Image 2 prompt—natural, cinematic, and effortlessly captures a cozy café editorial vibe. ☕
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [Amit Amir Anthony](https://x.com/AmitWorldPeace)
-- **Kaynak:** [Twitter Post](https://x.com/AmitWorldPeace/status/2084529951546671162)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17152&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 89: Stunning Gpt Image 2 Prompt—Elegant, Cinematic, And Perfectly
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Stunning GPT Image 2 prompt—elegant, cinematic, and perfectly captures a luxury Vogue-style editorial aesthetic.
-
-#### 📝 İstem
-
-```
-@AmeliaAi12 Stunning GPT Image 2 prompt—elegant, cinematic, and perfectly captures a luxury Vogue-style editorial aesthetic. 📸🙌
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [Amit Amir Anthony](https://x.com/AmitWorldPeace)
-- **Kaynak:** [Twitter Post](https://x.com/AmitWorldPeace/status/2084525901937836423)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17153&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 90: Beautiful Gpt Image 2 Prompt—Premium Cinematic Lighting, Elegant
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Beautiful GPT Image 2 prompt—premium cinematic lighting, elegant motion, and luxury skincare aesthetics make it look like a high-end beauty commercial.
-
-#### 📝 İstem
-
-```
-@soaima70480 Beautiful GPT Image 2 prompt—premium cinematic lighting, elegant motion, and luxury skincare aesthetics make it look like a high-end beauty commercial. 🧴
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [Amit Amir Anthony](https://x.com/AmitWorldPeace)
-- **Kaynak:** [Twitter Post](https://x.com/AmitWorldPeace/status/2084525746807066661)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17154&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 91: Excellent Gpt Image 2 Prompt—Highly Detailed, Cinematic, And
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Excellent GPT Image 2 prompt—highly detailed, cinematic, and great for preserving facial identity with realistic editorial-quality results.
-
-#### 📝 İstem
-
-```
-@MahnoorAi12 Excellent GPT Image 2 prompt—highly detailed, cinematic, and great for preserving facial identity with realistic editorial-quality results. 📸👍
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [Amit Amir Anthony](https://x.com/AmitWorldPeace)
-- **Kaynak:** [Twitter Post](https://x.com/AmitWorldPeace/status/2084524450087928314)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17155&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 92: Just Me ,My Thoughts And The Mirror Gpt
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-just me ,my thoughts and the mirror 
-
-GPT image 2 on chatGPT
-
-prompt:
-
-Use my uploaded photo as the facial reference.
-
-#### 📝 İstem
-
-```
-Use my uploaded photo as the facial reference.
-
-Shot on an iPhone.
-
-A staged mirror selfie in a minimalist, bright room. A young woman sits casually in a low black chair with her legs comfortably spread apart https://t.co/IK9Ak6sFwG
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17156_0.jpg" width="600" alt="Just Me ,My Thoughts And The Mirror Gpt - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [simeon-sanai](https://x.com/Naiknelofar788)
-- **Kaynak:** [Twitter Post](https://x.com/Naiknelofar788/status/2084522293636792804)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17156&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 93: *********Gpt Image 2 Prompt****** Use The Uploaded Face
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-*********GPT image 2 prompt******
-Use the uploaded face reference image only for facial identity.
-
-#### 📝 İstem
-
-```
-*********GPT image 2 prompt******
-Use the uploaded face reference image only for facial identity. Preserve the exact facial identity from the uploaded image with 95–100% accuracy. Copy the exact facial geometry before applying any styling. Preserve exactly the same eyes, eyelids,
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17157_0.jpg" width="600" alt="*********Gpt Image 2 Prompt****** Use The Uploaded Face - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Mahnoor Fatima](https://x.com/MahnoorAi12)
-- **Kaynak:** [Twitter Post](https://x.com/MahnoorAi12/status/2084521215906251134)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17157&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 94: [Gpt Image 2 Prompt] | Ar 9:16 4K
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-[GPT Image 2 Prompt] | ar 9:16 4K
-Created on   
-
-Woman Eat Bakso Bakar
-
-A photorealistic portrait of a young East Asian woman with shoulder-length silky black hair and soft side-swept bangs, sitting c
-
-#### 📝 İstem
-
-```
-[GPT Image 2 Prompt] | ar 9:16 4K
-Created on @TopviewAIhq @topviewaijp #Topview
-
-Woman Eat Bakso Bakar
-
-A photorealistic portrait of a young East Asian woman with shoulder-length silky black hair and soft side-swept bangs, sitting casually on a low gray stone ledge beside a calm
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17158_0.jpg" width="600" alt="[Gpt Image 2 Prompt] | Ar 9:16 4K - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17158_1.jpg" width="600" alt="[Gpt Image 2 Prompt] | Ar 9:16 4K - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17158_2.jpg" width="600" alt="[Gpt Image 2 Prompt] | Ar 9:16 4K - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17158_3.jpg" width="600" alt="[Gpt Image 2 Prompt] | Ar 9:16 4K - Image 4">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Feyber | AI Creator](https://x.com/woleswoosh)
-- **Kaynak:** [Twitter Post](https://x.com/woleswoosh/status/2084519707428966767)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17158&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 95: Gpt Image 2 On Chatgpt Prompt:- Role: You
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT Image 2 on ChatGPT
-
- Prompt:-
-
-Role:
-You are an AI Creative Director powered by a multi-skill workflow for premium commercial food advertising.
-
-#### 📝 İstem
-
-```
--
-
-Role:
-You are an AI Creative Director powered by a multi-skill workflow for premium commercial food advertising.
-
-Objective:
-Generate a high-end food advertising poster without relying on a manually crafted design prompt.
-
-Skill 1 – Design
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [Lucia Ai](https://x.com/alizagori1)
-- **Kaynak:** [Twitter Post](https://x.com/alizagori1/status/2084516104265777359)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17159&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 96: Hopping Between Sites For Every Model Is A
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Hopping between sites for every model is a time sink in AI work.
-
-#### 📝 İstem
-
-```
-Hopping between sites for every model is a time sink in AI work.
-PixVerse keeps it all in one place.
-
-High-quality models, ready to use.
-Image: Seedream 5.0 Pro / GPT Image 2 / Nano Banana Pro
-Video: MiniMax H3 / Seedance 2.0 / Kling 3.0
-
-Build a character sheet, then animate it.
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17160_0.jpg" width="600" alt="Hopping Between Sites For Every Model Is A - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [TSUBAKI](https://x.com/AI__TSUBAKI)
-- **Kaynak:** [Twitter Post](https://x.com/AI__TSUBAKI/status/2084515695530807467)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17160&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 97: Gpt Image 2 On Chatgpt Prompt: Use The
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT IMAGE 2 on Chatgpt 
-
-Prompt:
-Use the uploaded image as the face reference and preserve the subject's exact facial features and identity.
-
-#### 📝 İstem
-
-```
-Use the uploaded image as the face reference and preserve the subject's exact facial features and identity. A cinematic editorial portrait of the subject standing alone in a vast field of tall golden reeds and scattered crimson wildflowers during https://t.co/cHFwRdFp9l
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17161_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Use The - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17161_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Use The - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17161_2.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Use The - Image 3">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Aatif J](https://x.com/aatif_j)
-- **Kaynak:** [Twitter Post](https://x.com/aatif_j/status/2084512738647421244)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17161&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 98: New York Cute Travel Illustration Gpt Image 2
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-New York cute travel illustration 
-
-GPT Image 2 
-
-Prompt:
-A minimalist hand-drawn doodle illustration of [ICONIC LANDMARK] rising tall and slightly crooked in the center, a tiny doodle [LOCAL TRANSPOR
-
-#### 📝 İstem
-
-```
-A minimalist hand-drawn doodle illustration of [ICONIC LANDMARK] rising tall and slightly crooked in the center, a tiny doodle [LOCAL TRANSPORT ELEMENT] looping around the top, two small round tourists at the base pointing https://t.co/zqoPvz2Eot
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17162_0.jpg" width="600" alt="New York Cute Travel Illustration Gpt Image 2 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17162_1.jpg" width="600" alt="New York Cute Travel Illustration Gpt Image 2 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17162_2.jpg" width="600" alt="New York Cute Travel Illustration Gpt Image 2 - Image 3">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Saul Goodman](https://x.com/Goodmanprotocol)
-- **Kaynak:** [Twitter Post](https://x.com/Goodmanprotocol/status/2084509150386721178)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17162&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 99: Gpt Image 2 On Chatgpt Prompt: A Modern
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT Image 2 on ChatGPT
-
-Prompt:
-A modern editorial fashion poster in a bold Y2K streetwear graphic design style.
-
-#### 📝 İstem
-
-```
-A modern editorial fashion poster in a bold Y2K streetwear graphic design style. 
-
-A young woman with a short black bob haircut and straight blunt bangs looks directly into the camera with a confident, calm expression. 
-
-She is photographed from a https://t.co/jETnB3UfDx
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17163_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: A Modern - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17163_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: A Modern - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17163_2.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: A Modern - Image 3">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Harboris](https://x.com/harboriis)
-- **Kaynak:** [Twitter Post](https://x.com/harboriis/status/2084508871607865723)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17163&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 100: Gpt Image 2 With Chatgpt Prompt: &Gt; Ultra-Realistic
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Gpt image 2 with ChatGPT 
-
-Prompt:
-
-&gt; Ultra-realistic cinematic forced-perspective miniature fantasy photography featuring the same adorable tiny man (large expressive head, realistic body proporti
-
-#### 📝 İstem
-
-```
-&gt; Ultra-realistic cinematic forced-perspective miniature fantasy photography featuring the same adorable tiny man (large expressive head, realistic body proportions, cheerful facial expressions) enjoying six different adventures with a gigantic https://t.co/BcZjsvOZ9s
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/17164_0.jpg" width="600" alt="Gpt Image 2 With Chatgpt Prompt: &Gt; Ultra-Realistic - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Harry Potter](https://x.com/mon010_de)
-- **Kaynak:** [Twitter Post](https://x.com/mon010_de/status/2084506792667775033)
-- **Yayınlandı:** 4 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=17164&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 101: Created With Gpt Image 2 { "Prompt": "Raw
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Created with GPT image 2
-
-{
-  "prompt": "RAW ultra-realistic smartphone photo of a cute young Japanese woman standing outside a trendy clothing boutique.
-
-#### 📝 İstem
-
-```
-Created with GPT image 2
-
-{
-  "prompt": "RAW ultra-realistic smartphone photo of a cute young Japanese woman standing outside a trendy clothing boutique. She has fair porcelain skin, large dark brown eyes, a small nose, soft pink lips, and shoulder-length straight black hair with
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16966_0.jpg" width="600" alt="Created With Gpt Image 2 { "Prompt": "Raw - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16966_1.jpg" width="600" alt="Created With Gpt Image 2 { "Prompt": "Raw - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [𝗦𝗮𝗻𝗶𝗮](https://x.com/saniaspeaks_)
-- **Kaynak:** [Twitter Post](https://x.com/saniaspeaks_/status/2084115793134895489)
-- **Yayınlandı:** 3 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16966&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 102: Who Said Travel Outfits Can'T Steal The Spotlight?
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Who said travel outfits can't steal the spotlight?
-
-#### 📝 İstem
-
-```
-Style: Fast-paced, cinematic, luxury fashion, IMAX-quality visuals, dramatic lighting, premium color grading, energetic editing, no dialogue, powerful https://t.co/OHrInBzYqF
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [Sophia](https://x.com/sophiaparkerr_)
-- **Kaynak:** [Twitter Post](https://x.com/sophiaparkerr_/status/2084113223633248321)
-- **Yayınlandı:** 3 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16967&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 103: My Experience With Starbucks 🧋 Using Seedance With
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-My experience with Starbucks 🧋
-
-Using Seedance with GPT Image 2 for Storyboard reference 
-
-Prompt 👇 
-
-Use the uploaded storyboard as the exact visual reference.
-
-#### 📝 İstem
-
-```
-My experience with Starbucks 🧋
-
-Using Seedance with GPT Image 2 for Storyboard reference 
-
-Prompt 👇 
-
-Use the uploaded storyboard as the exact visual reference. Preserve the same young woman throughout every scene with identical facial features, hairstyle, outfit, accessories,
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [Smiling Khan](https://x.com/AIwithkhan)
-- **Kaynak:** [Twitter Post](https://x.com/AIwithkhan/status/2084110948646932966)
-- **Yayınlandı:** 3 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16968&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 104: Made With Gpt Image 2 On Chatgpt Prompt
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Made with GPT image 2 on chatgpt prompt 👇 
-A cozy anime-inspired living room meets a peaceful nature-filled world in these beautiful images.
-
-#### 📝 İstem
-
-```
-Made with GPT image 2 on chatgpt prompt 👇 
-A cozy anime-inspired living room meets a peaceful nature-filled world in these beautiful images. The young woman appears surrounded by beloved anime characters in a warm, stylish home, while also enjoying quiet moments among lush
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16969_0.jpg" width="600" alt="Made With Gpt Image 2 On Chatgpt Prompt - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16969_1.jpg" width="600" alt="Made With Gpt Image 2 On Chatgpt Prompt - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Zarnab Ai](https://x.com/Zarnab_with_Ai)
-- **Kaynak:** [Twitter Post](https://x.com/Zarnab_with_Ai/status/2084110486879297943)
-- **Yayınlandı:** 3 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16969&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 105: Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Cinematic
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT Image 2 On ChatGpt
-
-Prompt:
-
-Ultra-realistic cinematic portrait of a confident man in perfect side profile with eyes closed, wearing a premium black leather jacket with a high collar.
-
-#### 📝 İstem
-
-```
-Ultra-realistic cinematic portrait of a confident man in perfect side profile with eyes closed, wearing a premium black leather jacket with a high collar. Thick, voluminous clouds of colored smoke swirl dramatically around and behind him, blending https://t.co/Qe50laFSYE
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16970_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Cinematic - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16970_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Ultra-Realistic Cinematic - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Sairah](https://x.com/Sairah_0)
-- **Kaynak:** [Twitter Post](https://x.com/Sairah_0/status/2084108242792407154)
-- **Yayınlandı:** 3 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16970&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 106: Monday Calling ☎️ Seedance 2.0 And Gpt Image
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Monday calling ☎️
-
-Seedance 2.0 and GPT Image 2
-
-Prompt :
-
-Use the uploaded reference image as the exact character reference.
-
-#### 📝 İstem
-
-```
-Use the uploaded reference image as the exact character reference. Preserve her facial identity, hairstyle, eye color, makeup, skin tone, body proportions, and facial consistency throughout every shot. Maintain the same https://t.co/Tm3QyA73yd
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [Synthia](https://x.com/AIwithSynthia)
-- **Kaynak:** [Twitter Post](https://x.com/AIwithSynthia/status/2084107248910152167)
-- **Yayınlandı:** 3 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16971&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 107: Gpt Image 2 On Chatgpt Prompt: Create An
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT Image 2 on ChatGPT 
-
-Prompt:
-Create an ultra-photorealistic fashion editorial portrait of a young woman standing in a lush meadow filled with delicate blue and white wildflowers.
-
-#### 📝 İstem
-
-```
-Create an ultra-photorealistic fashion editorial portrait of a young woman standing in a lush meadow filled with delicate blue and white wildflowers. Capture her from a slightly low perspective in a flattering three-quarter composition as she https://t.co/RGxFjDkgAk
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16972_0.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create An - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16972_1.jpg" width="600" alt="Gpt Image 2 On Chatgpt Prompt: Create An - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Meem](https://x.com/mehvishs25)
-- **Kaynak:** [Twitter Post](https://x.com/mehvishs25/status/2084106074731511875)
-- **Yayınlandı:** 3 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16972&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 108: Gpt Image 2 On Chat Gpt Prompt: Young
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-Gpt IMAGE 2 on chat gpt 
-
-Prompt:
-young woman with the exact facial features, eye shape, skin tone, and identity from the reference image.
-
-#### 📝 İstem
-
-```
-young woman with the exact facial features, eye shape, skin tone, and identity from the reference image. She is sitting comfortably on a modern sofa in a bright, cozy living room with a soft blurred background and indoor plants. She wears an https://t.co/vbarHBsgHq
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16973_0.jpg" width="600" alt="Gpt Image 2 On Chat Gpt Prompt: Young - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Anaya Ai](https://x.com/Anaya_Ai12)
-- **Kaynak:** [Twitter Post](https://x.com/Anaya_Ai12/status/2084103255689191925)
-- **Yayınlandı:** 3 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16973&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 109: Gpt Image2 Prompt:⤵️ A Graphic Collage-Style Portrait Of
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT Image2
-
-Prompt:⤵️
-A graphic collage-style portrait of the attached model.
-
-#### 📝 İstem
-
-```
-⤵️
-A graphic collage-style portrait of the attached model. The background is textured cream paper overlaid with a complex, Japanese constructivist-style graphic design in vibrant black and red. The left side features a dense collage of Japanese text (e.g., https://t.co/sdRP4rdH6m
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16974_0.jpg" width="600" alt="Gpt Image2 Prompt:⤵️ A Graphic Collage-Style Portrait Of - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16974_1.jpg" width="600" alt="Gpt Image2 Prompt:⤵️ A Graphic Collage-Style Portrait Of - Image 2">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [HER19845](https://x.com/her19845)
-- **Kaynak:** [Twitter Post](https://x.com/her19845/status/2084095658680561740)
-- **Yayınlandı:** 3 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16974&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 110: Gpt Image 2 On Higgesfield Prompt: &Gt; Create
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT IMAGE 2 on higgesfield 
-
-Prompt:
-&gt; Create a vibrant loose pen-and-watercolor fashion sketch illustration in the same expressive ink linework and colorful abstract watercolor wash style as the r
-
-#### 📝 İstem
-
-```
-&gt; Create a vibrant loose pen-and-watercolor fashion sketch illustration in the same expressive ink linework and colorful abstract watercolor wash style as the reference. A young woman wears an orange bandana tied around her head, black-framed https://t.co/DKwzXTjnre
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16975_0.jpg" width="600" alt="Gpt Image 2 On Higgesfield Prompt: &Gt; Create - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Hania Ai](https://x.com/HaniaAi12)
-- **Kaynak:** [Twitter Post](https://x.com/HaniaAi12/status/2084095515390808284)
-- **Yayınlandı:** 3 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16975&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 111: 🎨 Level Up Your Creative Workflow With Gpt-Image-2
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-🎨 Level up your creative workflow with GPT-Image-2 by  !
-
-#### 📝 İstem
-
-```
-🎨 Level up your creative workflow with GPT-Image-2 by @ChatGPT !
-
-Now available on Lobster Studio. Perfect for concept art, digital design, and high-res assets with zero hassle.
-
-1️⃣ Input prompt
-2️⃣ Generate in seconds
-3️⃣ Export in high quality
-
-Start creating 👇
-🔗
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16976_0.jpg" width="600" alt="🎨 Level Up Your Creative Workflow With Gpt-Image-2 - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Project Lobster](https://x.com/lobsternft_lol)
-- **Kaynak:** [Twitter Post](https://x.com/lobsternft_lol/status/2084092267355365428)
-- **Yayınlandı:** 3 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16976&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 112: Gpt Image 2 Prompt： Theme: Kenya Masai Mara
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-gpt image 2 prompt：
-
-
-Theme: Kenya Masai Mara · Hot Air Balloon Safari Over the Great Migration (Early Morning)
-
-In the frame is an Asian female traveler around 25 years old.
-
-#### 📝 İstem
-
-```
-https://t.co/pED5yBLQ6C
-
-Theme: Kenya Masai Mara · Hot Air Balloon Safari Over the Great Migration (Early Morning)
-
-In the frame is an Asian female traveler around 25 years old. Facial features refer to the image you provided (e.g., a smooth forehead, soft https://t.co/KLFVi1v8gX
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16977_0.jpg" width="600" alt="Gpt Image 2 Prompt： Theme: Kenya Masai Mara - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [sada](https://x.com/sada_ai)
-- **Kaynak:** [Twitter Post](https://x.com/sada_ai/status/2084090832936915006)
-- **Yayınlandı:** 3 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16977&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 113: ① Open Gpt Image 2/ Nano Banana Pro/
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-① Open GPT Image 2/ Nano Banana pro/ Gemeni / Grok 
-② Add your image
-③ Paste the prompt
-④ Create the result
-
-Use the uploaded image as the only facial reference and preserve 100% facial identity, hair
-
-#### 📝 İstem
-
-```
-① Open GPT Image 2/ Nano Banana pro/ Gemeni / Grok 
-② Add your image
-③ Paste the prompt
-④ Create the result
-
-Use the uploaded image as the only facial reference and preserve 100% facial identity, hairstyle, beard, skin tone, and natural skin texture.
-A stylish man with light
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16978_0.jpg" width="600" alt="① Open Gpt Image 2/ Nano Banana Pro/ - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Dilshad Hussain](https://x.com/DilshadAI1)
-- **Kaynak:** [Twitter Post](https://x.com/DilshadAI1/status/2084086986437255456)
-- **Yayınlandı:** 3 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16978&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 114: I'M At This Stage Rn. The Best Workflow
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-I'm at this stage rn.
-
-#### 📝 İstem
-
-```
-@gidian83427 @metatransformr I'm at this stage rn. the best workflow i've come up with up to this point is creating 2d plots within a unity grid preview tool i made(read from json files). from there; agent can easily translate into a readable 3d blockout via mcp.
-
-its pretty basic at this stage; so I take it
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [Daniel Montenegro](https://x.com/monodeemono)
-- **Kaynak:** [Twitter Post](https://x.com/monodeemono/status/2084086842987626614)
-- **Yayınlandı:** 3 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16979&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 115: Gpt Image 2 | Nano Banana 2| Grok|
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-GPT IMAGE 2 | Nano banana 2| Grok| Gemini app|
-
-Prompt :
-Based on the uploaded image, generate an ultra-realistic 8K native camera photograph with cinematic lighting, a first-person POV selfie perspec
-
-#### 📝 İstem
-
-```
-Based on the uploaded image, generate an ultra-realistic 8K native camera photograph with cinematic lighting, a first-person POV selfie perspective, and a dramatic forced-perspective composition where a giant iPhone screen https://t.co/HlK6SuEIa2
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16980_0.jpg" width="600" alt="Gpt Image 2 | Nano Banana 2| Grok| - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Aiza](https://x.com/AizaAi12)
-- **Kaynak:** [Twitter Post](https://x.com/AizaAi12/status/2084082847879659687)
-- **Yayınlandı:** 3 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16980&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 116: 📸Prompt: Gpt Image 2/Chatgpt Create A Photorealistic Vertical
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-📸Prompt:
-
-GPT Image 2/ChatGpt
-
-Create a photorealistic vertical close-range smartphone portrait of one clearly adult woman photographed in extremely low light under one dominant saturated red-orange l
-
-#### 📝 İstem
-
-```
-GPT Image 2/ChatGpt
-
-Create a photorealistic vertical close-range smartphone portrait of one clearly adult woman photographed in extremely low light under one dominant saturated red-orange light source. Position the camera at very close arm’s-length distance using a https://t.co/0yCethEGok
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16981_0.jpg" width="600" alt="📸Prompt: Gpt Image 2/Chatgpt Create A Photorealistic Vertical - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16981_1.jpg" width="600" alt="📸Prompt: Gpt Image 2/Chatgpt Create A Photorealistic Vertical - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16981_2.jpg" width="600" alt="📸Prompt: Gpt Image 2/Chatgpt Create A Photorealistic Vertical - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16981_3.jpg" width="600" alt="📸Prompt: Gpt Image 2/Chatgpt Create A Photorealistic Vertical - Image 4">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Rouge Halo Productions](https://x.com/RougeHalo_AI)
-- **Kaynak:** [Twitter Post](https://x.com/RougeHalo_AI/status/2084072684061684125)
-- **Yayınlandı:** 3 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16981&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 117: She Trained In Silence. She Strikes Without Warning
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-She trained in silence.
-
-#### 📝 İstem
-
-```
-She trained in silence. She strikes without warning.
-
-One girl. Light blue robes. Zero mercy.
-
-Watch her turn a wooden dummy into splinters, then walk straight into a 3-on-1 ambush and make it look effortless.
-
-Made with GPT Image 2 and Seedance 2.0 on @thankyouai_hq
-
-🎁 Want to
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [Jessica Collins](https://x.com/AIwithJessica)
-- **Kaynak:** [Twitter Post](https://x.com/AIwithJessica/status/2084071763630293465)
-- **Yayınlandı:** 3 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16982&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 118: One Song. One Destination. One Unforgettable Memory... Gpt
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-One song.
-
-#### 📝 İstem
-
-```
-Create a premium Instagram-ready aspect ratio 4:5 vertical handcrafted travel illustration inspired by {LOCATION}. Blend adorable 3D chibi characters, soft matte plasticine clay, miniature diorama https://t.co/wVPZ2MKUzr
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16983_0.jpg" width="600" alt="One Song. One Destination. One Unforgettable Memory... Gpt - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16983_1.jpg" width="600" alt="One Song. One Destination. One Unforgettable Memory... Gpt - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16983_2.jpg" width="600" alt="One Song. One Destination. One Unforgettable Memory... Gpt - Image 3">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Saul Goodman](https://x.com/Goodmanprotocol)
-- **Kaynak:** [Twitter Post](https://x.com/Goodmanprotocol/status/2084069723516658032)
-- **Yayınlandı:** 3 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16983&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 119: The Pipeline: → Stills: Gpt Image 2 Via
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-the pipeline:
-
-→ stills: GPT Image 2 via  - one reusable prompt skeleton so every artwork shares the same painting style
-→ motion: seedance 2 turns the stills into slow films
-→ build: claude code runn
-
-#### 📝 İstem
-
-```
-the pipeline:
-
-→ stills: GPT Image 2 via @higgsfield - one reusable prompt skeleton so every artwork shares the same painting style
-→ motion: seedance 2 turns the stills into slow films
-→ build: claude code running fable 5, straight to production. no figma file exists
-
-the
-```
-
-#### 📌 Detaylar
-
-- **Yazar:** [Pear](https://x.com/peardotno)
-- **Kaynak:** [Twitter Post](https://x.com/peardotno/status/2084063983225499688)
-- **Yayınlandı:** 2 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16984&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 120: Gpt Image 2 Prompt： Vertical Outdoor Selfie, ~20Yo
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-gpt image 2 prompt：
-
-
-Vertical outdoor selfie, ~20yo woman, fair textured skin, oval face, narrow jaw, small nose, full pink pouty lips.
-
-#### 📝 İstem
-
-```
-https://t.co/Z8RTapXV9t
-
-Vertical outdoor selfie, ~20yo woman, fair textured skin, oval face, narrow jaw, small nose, full pink pouty lips. Gray-brown eyes, long lashes, warm pink shadow, fine liner, tiny moles. Chestnut hair with copper highlights, center https://t.co/DJbraT0rBG
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/16985_0.jpg" width="600" alt="Gpt Image 2 Prompt： Vertical Outdoor Selfie, ~20Yo - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [sada](https://x.com/sada_ai)
-- **Kaynak:** [Twitter Post](https://x.com/sada_ai/status/2084057307143602484)
-- **Yayınlandı:** 2 Ağustos 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=16985&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
 ## 📚 Daha fazla istem mevcut
 
 <div align="center">
 
-### 🎯 3465 burada gösterilmeyen daha fazla istem
+### 🎯 3574 burada gösterilmeyen daha fazla istem
 
 GitHub icerik uzunlugu siniri nedeniyle bu README yalnizca ilk 120 normal promptu gosterir.
 
@@ -5106,6 +5191,6 @@ Detaylı yönergeler için [CONTRIBUTING.md](docs/CONTRIBUTING.md) dosyasına ba
 **[📝 Bir İstem Gönder](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Bu depoya yıldız verin](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Bu README otomatik olarak oluşturulmuştur. Son güncelleme: 2026-08-05T07:08:37.593Z</sub>
+<sub>🤖 Bu README otomatik olarak oluşturulmuştur. Son güncelleme: 2026-08-06T06:22:51.121Z</sub>
 
 </div>
