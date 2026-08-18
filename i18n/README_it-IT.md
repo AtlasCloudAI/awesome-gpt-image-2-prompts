@@ -148,9 +148,9 @@ Quando usato in Raycast, puoi sostituire dinamicamente gli argomenti per iterazi
 
 | Metrica | Conteggio |
 |--------|-------|
-| 📝 Totale prompt | **1610** |
+| 📝 Totale prompt | **1630** |
 | ⭐ In evidenza | **6** |
-| 🔄 Ultimo aggiornamento | **lunedì 17 agosto 2026 alle ore 11:25:24 UTC** |
+| 🔄 Ultimo aggiornamento | **martedì 18 agosto 2026 alle ore 11:47:53 UTC** |
 
 </div>
 
@@ -372,7 +372,819 @@ Un poster di riferimento verticale che mostra la stessa frase cinese resa in cin
 
 > 📝 Ordinato per data di pubblicazione (più recente prima)
 
-### No. 1: Selfie allo Specchio Vintage di Donna Adulta
+### No. 1: Illustrazione Digitale di Modella in Kimono Stampiato
+
+![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
+
+#### 📖 Descrizione
+
+Un'illustrazione digitale ad alta precisione di una modella in un kimono tradizionale decorato con fiori di crisantemo, ventagli e motivi geometrici.
+
+#### 📝 Prompt
+
+```
+High-precision digital illustration of the attached model, modifying her traditional kimono and adding intricately decorated dense graphic patterns of chrysanthemum flowers, fans, and geometric shapes in vibrant colors (red, blue, orange, white)
+```
+
+#### 🖼️ Immagini generate
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22785_0.jpg" width="600" alt="Illustrazione Digitale di Modella in Kimono Stampiato - Image 1">
+</div>
+
+#### 📌 Dettagli
+
+- **Autore:** [HER19845](https://x.com/her19845)
+- **Fonte:** [Twitter Post](https://x.com/her19845/status/2089542801251778569)
+- **Pubblicato:** 18 agosto 2026
+- **Lingue:** IT-IT
+
+**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22785&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 2: Miniatura Fabbrica di Cibo con Operai Minuscoli
+
+![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
+
+#### 📖 Descrizione
+
+Un prompt per generare una scena cinematografica di piccoli operai edili che guidano muletto intorno a giganteschi puri soffiati.
+
+#### 📝 Prompt
+
+```
+Create a cinematic, ultra-realistic miniature food factory scene based on the reference image. Tiny construction workers wearing green safety helmets and orange reflective vests operate small yellow forklifts around giant golden-brown puffed puris.
+```
+
+#### 🖼️ Immagini generate
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22786_0.jpg" width="600" alt="Miniatura Fabbrica di Cibo con Operai Minuscoli - Image 1">
+</div>
+
+#### 📌 Dettagli
+
+- **Autore:** [Seerat Fatima](https://x.com/SeeratFatima112)
+- **Fonte:** [Twitter Post](https://x.com/SeeratFatima112/status/2089532155160633442)
+- **Pubblicato:** 18 agosto 2026
+- **Lingue:** IT-IT
+
+**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22786&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 3: Spot Cinematografico Verticale per Fanta Arancia
+
+![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
+
+#### 📖 Descrizione
+
+Un prompt per creare uno spot verticale di 15 secondi per Fanta Arancia con otto scene collegate basate su uno storyboard.
+
+#### 📝 Prompt
+
+```
+Create a 15-second vertical 9:16 cinematic Fanta Orange commercial with 8 connected scenes. Use the uploaded storyboard as the visual reference and maintain the same Fanta Orange bottle, label, colors, proportions, and premium advertising
+```
+
+#### 🖼️ Immagini generate
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22788_0.jpg" width="600" alt="Spot Cinematografico Verticale per Fanta Arancia - Image 1">
+</div>
+
+#### 📌 Dettagli
+
+- **Autore:** [Dua Fatima](https://x.com/DuaFatimaAi)
+- **Fonte:** [Twitter Post](https://x.com/DuaFatimaAi/status/2089507786904482136)
+- **Pubblicato:** 18 agosto 2026
+- **Lingue:** IT-IT
+
+**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22788&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 4: Vaporetto in Miniatura Fotorealistico in Tazza da Tè
+
+![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
+
+#### 📖 Descrizione
+
+Un'immagine fotorealistica di un vaporetto in miniatura che galleggia in una tazza da tè, con illuminazione calda e increspature.
+
+#### 📝 Prompt
+
+```
+A tiny steamship floats in the cup of tea, and the surface ripples when the cup is lifted. 1. Photo: Photorealistic photography of a tiny steamship floating in a porcelain teacup, warm golden-hour light casting long shadows across a rustic
+```
+
+#### 🖼️ Immagini generate
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22789_0.jpg" width="600" alt="Vaporetto in Miniatura Fotorealistico in Tazza da Tè - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22789_1.jpg" width="600" alt="Vaporetto in Miniatura Fotorealistico in Tazza da Tè - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22789_2.jpg" width="600" alt="Vaporetto in Miniatura Fotorealistico in Tazza da Tè - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22789_3.jpg" width="600" alt="Vaporetto in Miniatura Fotorealistico in Tazza da Tè - Image 4">
+</div>
+
+#### 📌 Dettagli
+
+- **Autore:** [AlexAImaginator](https://x.com/TraffAlex)
+- **Fonte:** [Twitter Post](https://x.com/TraffAlex/status/2089451940807667923)
+- **Pubblicato:** 17 agosto 2026
+- **Lingue:** IT-IT
+
+**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22789&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 5: Opera d'Arte di Mani che Sorreggono una Metropoli
+
+![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
+
+#### 📖 Descrizione
+
+Un'immagine di due enormi mani che sorreggono una metropoli luminosa nei loro palmi, raffigurata come un'illustrazione di belle arti.
+
+#### 📝 Prompt
+
+```
+Two enormous hands hold an entire metropolis in their palms, the city lights reflecting across their fingers. Fine art illustration of two colossal hands cradling a sprawling metropolis, their palms cupped like a living basin.
+```
+
+#### 🖼️ Immagini generate
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22790_0.jpg" width="600" alt="Opera d'Arte di Mani che Sorreggono una Metropoli - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22790_1.jpg" width="600" alt="Opera d'Arte di Mani che Sorreggono una Metropoli - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22790_2.jpg" width="600" alt="Opera d'Arte di Mani che Sorreggono una Metropoli - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22790_3.jpg" width="600" alt="Opera d'Arte di Mani che Sorreggono una Metropoli - Image 4">
+</div>
+
+#### 📌 Dettagli
+
+- **Autore:** [AlexAImaginator](https://x.com/TraffAlex)
+- **Fonte:** [Twitter Post](https://x.com/TraffAlex/status/2089430155668131953)
+- **Pubblicato:** 17 agosto 2026
+- **Lingue:** IT-IT
+
+**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22790&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 6: Poster di Viaggio Vintage per una Città
+
+![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
+
+#### 📖 Descrizione
+
+Un prompt per generare una serie coerente di poster di viaggio vintage di alta qualità per qualsiasi città e paese.
+
+#### 📝 Prompt
+
+```
+Create a premium 4:5 vertical vintage travel poster for [CITY], [COUNTRY]. Follow the same visual structure, composition, proportions, and artistic treatment in every generation. The result must feel like part of one consistent collectible poster series.
+```
+
+#### 🖼️ Immagini generate
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22791_0.jpg" width="600" alt="Poster di Viaggio Vintage per una Città - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22791_1.jpg" width="600" alt="Poster di Viaggio Vintage per una Città - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22791_2.jpg" width="600" alt="Poster di Viaggio Vintage per una Città - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22791_3.jpg" width="600" alt="Poster di Viaggio Vintage per una Città - Image 4">
+</div>
+
+#### 📌 Dettagli
+
+- **Autore:** [Saul Goodman](https://x.com/Goodmanprotocol)
+- **Fonte:** [Twitter Post](https://x.com/Goodmanprotocol/status/2089424438089707949)
+- **Pubblicato:** 17 agosto 2026
+- **Lingue:** IT-IT
+
+**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22791&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 7: Ritratto Cinematografico con Capelli Mossi dal Vento
+
+![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
+
+#### 📖 Descrizione
+
+Un prompt per un ritratto fotografico drammatico con illuminazione calda e uno sfondo naturale sfocato.
+
+#### 📝 Prompt
+
+```
+A cinematic photographic portrait of the attached model with her hair tousled and blown in the wind. The lighting is dramatic and warm (directional golden light from the left), creating a chiaroscuro effect against a blurred nature background (bokeh)
+```
+
+#### 🖼️ Immagini generate
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22793_0.jpg" width="600" alt="Ritratto Cinematografico con Capelli Mossi dal Vento - Image 1">
+</div>
+
+#### 📌 Dettagli
+
+- **Autore:** [HER19845](https://x.com/her19845)
+- **Fonte:** [Twitter Post](https://x.com/her19845/status/2089387528420032537)
+- **Pubblicato:** 17 agosto 2026
+- **Lingue:** IT-IT
+
+**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22793&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 8: Poster Descrittivo di Prodotto in Stile Fumetto
+
+![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
+
+#### 📖 Descrizione
+
+Un prompt per generare un poster in stile fumetto classico per una bevanda energetica, con contorni marcati e colori saturi.
+
+#### 📝 Prompt
+
+```
+[PRODUCT DESCRIPTION], classic comic-book poster style, bold black ink outlines, saturated CMYK primary colors, dynamic action, offset-print texture, crisp cel-shaded coloring, high-contrast shadows
+```
+
+#### 🖼️ Immagini generate
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22795_0.jpg" width="600" alt="Poster Descrittivo di Prodotto in Stile Fumetto - Image 1">
+</div>
+
+#### 📌 Dettagli
+
+- **Autore:** [LANDCÄSTER.EXE](https://x.com/LANDCASTER_92)
+- **Fonte:** [Twitter Post](https://x.com/LANDCASTER_92/status/2089374214646055046)
+- **Pubblicato:** 17 agosto 2026
+- **Lingue:** IT-IT
+
+**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22795&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 9: Squali che Volano su Times Square
+
+![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
+
+#### 📖 Descrizione
+
+Una scena surreale di grandi squali bianchi che nuotano nell'aria sopra Times Square a New York.
+
+#### 📝 Prompt
+
+```
+Massive great white sharks swimming gracefully through the air above Times Square, New York City, weaving naturally between towering skyscrapers and giant LED billboards as if flying through
+```
+
+#### 🖼️ Immagini generate
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22800_0.jpg" width="600" alt="Squali che Volano su Times Square - Image 1">
+</div>
+
+#### 📌 Dettagli
+
+- **Autore:** [Compound Learning - Tech | Science](https://x.com/SheBuildsAI_)
+- **Fonte:** [Twitter Post](https://x.com/SheBuildsAI_/status/2089306502322667933)
+- **Pubblicato:** 17 agosto 2026
+- **Lingue:** IT-IT
+
+**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22800&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 10: Schizzo di Poster di Viaggio Vintage
+
+![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
+
+#### 📖 Descrizione
+
+Un prompt per generare poster di viaggio in stile vintage con uno stile di schizzo libero ad acquerello e inchiostro.
+
+#### 📝 Prompt
+
+```
+VINTAGE CITY TRAVEL POSTER - [CITY, COUNTRY] (3:4)
+
+A loose, hand-painted watercolor-and-ink travel sketch of [CITY], with fast broken lines, uneven washes, generous bare paper,
+```
+
+#### 🖼️ Immagini generate
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22801_0.jpg" width="600" alt="Schizzo di Poster di Viaggio Vintage - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22801_1.jpg" width="600" alt="Schizzo di Poster di Viaggio Vintage - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22801_2.jpg" width="600" alt="Schizzo di Poster di Viaggio Vintage - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22801_3.jpg" width="600" alt="Schizzo di Poster di Viaggio Vintage - Image 4">
+</div>
+
+#### 📌 Dettagli
+
+- **Autore:** [Saul Goodman](https://x.com/Goodmanprotocol)
+- **Fonte:** [Twitter Post](https://x.com/Goodmanprotocol/status/2089301517052317980)
+- **Pubblicato:** 17 agosto 2026
+- **Lingue:** IT-IT
+
+**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22801&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 11: Poster Cinematografico Premium per Lattina di Sprite
+
+![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
+
+#### 📖 Descrizione
+
+Un poster ultra-realistico e cinematografico che presenta una lattina di Sprite fredda e condensa su ghiaccio.
+
+#### 📝 Prompt
+
+```
+Create a premium, ultra-realistic Sprite advertising poster in a high-energy cinematic style. Feature a chilled green Sprite can standing prominently in the center-right, covered in realistic condensation droplets, surrounded by sparkling ice
+```
+
+#### 🖼️ Immagini generate
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22802_0.jpg" width="600" alt="Poster Cinematografico Premium per Lattina di Sprite - Image 1">
+</div>
+
+#### 📌 Dettagli
+
+- **Autore:** [Dua Fatima](https://x.com/DuaFatimaAi)
+- **Fonte:** [Twitter Post](https://x.com/DuaFatimaAi/status/2089298760417550573)
+- **Pubblicato:** 17 agosto 2026
+- **Lingue:** IT-IT
+
+**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22802&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 12: Primo Piano Ritratto di Donna con Occhi Verdi
+
+![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
+
+#### 📖 Descrizione
+
+Un prompt per un ritratto realistico di una donna adulta con occhi verde chiaro e lunghi capelli scuri.
+
+#### 📝 Prompt
+
+```
+A clearly adult woman in a high-angle close-up, framed from forehead to collarbone. Long dark center-parted hair softly frames her face. Light green eyes are the main focus, with natural lashes, brows and catchlights. Realistic light skin shows
+```
+
+#### 🖼️ Immagini generate
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22803_0.jpg" width="600" alt="Primo Piano Ritratto di Donna con Occhi Verdi - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22803_1.jpg" width="600" alt="Primo Piano Ritratto di Donna con Occhi Verdi - Image 2">
+</div>
+
+#### 📌 Dettagli
+
+- **Autore:** [Eesha](https://x.com/MissDelulu9)
+- **Fonte:** [Twitter Post](https://x.com/MissDelulu9/status/2089270305294573690)
+- **Pubblicato:** 17 agosto 2026
+- **Lingue:** IT-IT
+
+**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22803&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 13: Collezione di Ritratti per Brand Personale da Immagine di Riferimento
+
+![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
+
+#### 📖 Descrizione
+
+Un prompt per creare una collezione di ritratti che preservi l'esatta identità facciale di una persona da un'immagine di riferimento.
+
+#### 📝 Prompt
+
+```
+Create an exceptional Personal Brand Portrait Collection using the uploaded reference image as the exact facial identity source. Preserve the person’s identity with maximum fidelity: exact facial structure, eye shape and color, nose, lips, jawline
+```
+
+#### 🖼️ Immagini generate
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22805_0.jpg" width="600" alt="Collezione di Ritratti per Brand Personale da Immagine di Riferimento - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22805_1.jpg" width="600" alt="Collezione di Ritratti per Brand Personale da Immagine di Riferimento - Image 2">
+</div>
+
+#### 📌 Dettagli
+
+- **Autore:** [Mr Das](https://x.com/MrDasOnX)
+- **Fonte:** [Twitter Post](https://x.com/MrDasOnX/status/2089262675268395177)
+- **Pubblicato:** 17 agosto 2026
+- **Lingue:** IT-IT
+
+**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22805&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 14: Poster di Viaggio Vintage 'Disimballare la Città'
+
+![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
+
+#### 📖 Descrizione
+
+Un prompt per creare un poster di viaggio in stile vintage con un baule o una scatola aperta al centro.
+
+#### 📝 Prompt
+
+```
+Create a premium 4:5 vertical artistic travel poster for [CITY], [COUNTRY], based on the concept “UNPACKING THE CITY.” Show a beautifully designed vintage travel trunk or open cardboard travel box placed in the center of the composition. The box is open, and
+```
+
+#### 🖼️ Immagini generate
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22808_0.jpg" width="600" alt="Poster di Viaggio Vintage 'Disimballare la Città' - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22808_1.jpg" width="600" alt="Poster di Viaggio Vintage 'Disimballare la Città' - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22808_2.jpg" width="600" alt="Poster di Viaggio Vintage 'Disimballare la Città' - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22808_3.jpg" width="600" alt="Poster di Viaggio Vintage 'Disimballare la Città' - Image 4">
+</div>
+
+#### 📌 Dettagli
+
+- **Autore:** [simeon-sanai](https://x.com/Naiknelofar788)
+- **Fonte:** [Twitter Post](https://x.com/Naiknelofar788/status/2089239757826200041)
+- **Pubblicato:** 17 agosto 2026
+- **Lingue:** IT-IT
+
+**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22808&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 15: Primo Piano in Auto di Notte di Donna dell'Asia Orientale
+
+![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
+
+#### 📖 Descrizione
+
+Un prompt per un ritratto fotorealistico in primo piano di una giovane donna dell'Asia orientale in auto di notte.
+
+#### 📝 Prompt
+
+```
+A cinematic, photorealistic close-up portrait of a young East Asian woman sitting in the back seat of a car at night. She has long, naturally straight, glossy black hair with a few loose strands falling softly across
+```
+
+#### 🖼️ Immagini generate
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22809_0.jpg" width="600" alt="Primo Piano in Auto di Notte di Donna dell'Asia Orientale - Image 1">
+</div>
+
+#### 📌 Dettagli
+
+- **Autore:** [Elisia](https://x.com/AiwithElisia)
+- **Fonte:** [Twitter Post](https://x.com/AiwithElisia/status/2089221808436531381)
+- **Pubblicato:** 17 agosto 2026
+- **Lingue:** IT-IT
+
+**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22809&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 16: Servizio Fotografico in Studio di Lusso di una Donna Portoghese
+
+![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
+
+#### 📖 Descrizione
+
+Una richiesta per un servizio fotografico in studio di lusso, fotorealistico, di una donna portoghese adulta e stilista.
+
+#### 📝 Prompt
+
+```
+Create a highly photorealistic luxury studio photoshoot of a clearly adult Portuguese woman with a naturally beautiful European appearance, dressed in an attractive, stylish, contemporary outfit that feels confident and effortlessly fashionable
+```
+
+#### 🖼️ Immagini generate
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22810_0.jpg" width="600" alt="Servizio Fotografico in Studio di Lusso di una Donna Portoghese - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22810_1.jpg" width="600" alt="Servizio Fotografico in Studio di Lusso di una Donna Portoghese - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22810_2.jpg" width="600" alt="Servizio Fotografico in Studio di Lusso di una Donna Portoghese - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22810_3.jpg" width="600" alt="Servizio Fotografico in Studio di Lusso di una Donna Portoghese - Image 4">
+</div>
+
+#### 📌 Dettagli
+
+- **Autore:** [Johnn](https://x.com/john_my07)
+- **Fonte:** [Twitter Post](https://x.com/john_my07/status/2089218367819219376)
+- **Pubblicato:** 17 agosto 2026
+- **Lingue:** IT-IT
+
+**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22810&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 17: Poster di Viaggio Verticale in Stile Risograph
+
+![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
+
+#### 📖 Descrizione
+
+Una richiesta per creare un poster di viaggio verticale in stile risograph artigianale e collage di carta ritagliata, scansionato da carta fisica.
+
+#### 📝 Prompt
+
+```
+FORMAT. 3:4 vertical travel poster - handmade risograph screenprint and cut-paper collage, scanned from physical paper. PRINT. Warm cream fiber paper (#F1E7D6), visible paper tooth and one subtle fold crease.
+```
+
+#### 🖼️ Immagini generate
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22814_0.jpg" width="600" alt="Poster di Viaggio Verticale in Stile Risograph - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22814_1.jpg" width="600" alt="Poster di Viaggio Verticale in Stile Risograph - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22814_2.jpg" width="600" alt="Poster di Viaggio Verticale in Stile Risograph - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22814_3.jpg" width="600" alt="Poster di Viaggio Verticale in Stile Risograph - Image 4">
+</div>
+
+#### 📌 Dettagli
+
+- **Autore:** [Saul Goodman](https://x.com/Goodmanprotocol)
+- **Fonte:** [Twitter Post](https://x.com/Goodmanprotocol/status/2089209732011831531)
+- **Pubblicato:** 17 agosto 2026
+- **Lingue:** IT-IT
+
+**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22814&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 18: Ritratto Horror di un Demone a Volto Diviso
+
+![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
+
+#### 📖 Descrizione
+
+Un ritratto estremo in primo piano di una giovane donna con una metà umana e una metà mostruosa demoniaca.
+
+#### 📝 Prompt
+
+```
+Extreme close-up split-face horror portrait, young woman's face on left half pale and human with sharp dark eyes and blunt bangs, right half transforming into monstrous demon jaw with rows of jagged fangs, torn skin revealing black void mouth
+```
+
+#### 🖼️ Immagini generate
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22815_0.jpg" width="600" alt="Ritratto Horror di un Demone a Volto Diviso - Image 1">
+</div>
+
+#### 📌 Dettagli
+
+- **Autore:** [Shahid Wani](https://x.com/meng_dagg695)
+- **Fonte:** [Twitter Post](https://x.com/meng_dagg695/status/2089206526967746652)
+- **Pubblicato:** 17 agosto 2026
+- **Lingue:** IT-IT
+
+**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22815&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 19: Foto di Donna in un Ruscello di Montagna
+
+![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
+
+#### 📖 Descrizione
+
+Una fotografia candid ultra-realistica di una giovane donna seduta in un ruscello di montagna limpido in una giornata estiva.
+
+#### 📝 Prompt
+
+```
+Ultra-realistic candid outdoor photograph of a young adult East Asian woman sitting in a clear shallow mountain stream on a bright summer day. She has straight dark brown-black hair that is naturally wet and slightly clinging to her face
+```
+
+#### 🖼️ Immagini generate
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22817_0.jpg" width="600" alt="Foto di Donna in un Ruscello di Montagna - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22817_1.jpg" width="600" alt="Foto di Donna in un Ruscello di Montagna - Image 2">
+</div>
+
+#### 📌 Dettagli
+
+- **Autore:** [𝗦𝗮𝗻𝗶𝗮](https://x.com/saniaspeaks_)
+- **Fonte:** [Twitter Post](https://x.com/saniaspeaks_/status/2089204706434572791)
+- **Pubblicato:** 17 agosto 2026
+- **Lingue:** IT-IT
+
+**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22817&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 20: Ritratto in Studio di un Uomo Sudasiatico
+
+![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
+
+#### 📖 Descrizione
+
+Una richiesta per creare un ritratto in studio cinematografico di un giovane uomo sudasiatico in una maglietta bianca.
+
+#### 📝 Prompt
+
+```
+Create an ultra-photorealistic cinematic studio portrait based on the reference image. Young South Asian man, centered in a 9:16 vertical frame, wearing an oversized plain white T-shirt, natural masculine face, realistic skin texture, detailed
+```
+
+#### 🖼️ Immagini generate
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22819_0.jpg" width="600" alt="Ritratto in Studio di un Uomo Sudasiatico - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22819_1.jpg" width="600" alt="Ritratto in Studio di un Uomo Sudasiatico - Image 2">
+</div>
+
+#### 📌 Dettagli
+
+- **Autore:** [Duet | AI](https://x.com/Sheldon056)
+- **Fonte:** [Twitter Post](https://x.com/Sheldon056/status/2089196233885667685)
+- **Pubblicato:** 17 agosto 2026
+- **Lingue:** IT-IT
+
+**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22819&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 21: Selfie allo Specchio Vintage di Donna Adulta
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -411,7 +1223,7 @@ Create an ultra-realistic dreamy vintage digital-camera mirror selfie of the sam
 
 ---
 
-### No. 2: Concept di Poster di Viaggio con Nastro Neon
+### No. 22: Concept di Poster di Viaggio con Nastro Neon
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -464,7 +1276,7 @@ Use a deep matte-black background with dramatic empty negative space. Build the 
 
 ---
 
-### No. 3: Donna in Sari Verde, Mezzo Busto
+### No. 23: Donna in Sari Verde, Mezzo Busto
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -497,7 +1309,7 @@ Generate an ultra-realistic medium shot of the uploaded beautiful woman with lon
 
 ---
 
-### No. 4: Strada Notturna di Tokyo con Adesivi
+### No. 24: Strada Notturna di Tokyo con Adesivi
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -530,7 +1342,7 @@ A photograph of the attached model, without altering her face, expression, or cl
 
 ---
 
-### No. 5: Ritratto d'Avventura Ultra Fotorealistico
+### No. 25: Ritratto d'Avventura Ultra Fotorealistico
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -563,7 +1375,7 @@ Ultra photorealistic cinematic live-action adventure portrait photography, verti
 
 ---
 
-### No. 6: Spot Pubblicitario per Energy Drink ad Alta Tensione
+### No. 26: Spot Pubblicitario per Energy Drink ad Alta Tensione
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -596,7 +1408,7 @@ Create a 15-second, ultra-realistic cinematic high-octane energy drink commercia
 
 ---
 
-### No. 7: Ritratto Ravvicinato e Morbido di Donna dell'Asia Orientale
+### No. 27: Ritratto Ravvicinato e Morbido di Donna dell'Asia Orientale
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -635,7 +1447,7 @@ A soft, intimate close-up portrait of a young East Asian woman with long straigh
 
 ---
 
-### No. 8: Ritratto all'Ora d'Oro di Uomo al Tramonto Cittadino
+### No. 28: Ritratto all'Ora d'Oro di Uomo al Tramonto Cittadino
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -668,7 +1480,7 @@ Photorealistic cinematic golden-hour portrait of a young man with naturally mess
 
 ---
 
-### No. 9: Coppia che Dorme in Camera da Letto Accogliente all'Alba
+### No. 29: Coppia che Dorme in Camera da Letto Accogliente all'Alba
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -701,7 +1513,7 @@ A young adult couple peacefully sleeping together in a cozy, softly lit bedroom,
 
 ---
 
-### No. 10: Donna Robotica in Pubblicità per Reattore Domestico
+### No. 30: Donna Robotica in Pubblicità per Reattore Domestico
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -754,7 +1566,7 @@ A robotic woman makes an advertisement for a small nuclear reactor for home use
 
 ---
 
-### No. 11: Poster di Viaggio Verticale ad Acquerello
+### No. 31: Poster di Viaggio Verticale ad Acquerello
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -793,7 +1605,7 @@ Create a premium vertical 4:5 watercolor travel poster illustrating [CITY], [COU
 
 ---
 
-### No. 12: Poster di Viaggio ad Acquerello di una Città
+### No. 32: Poster di Viaggio ad Acquerello di una Città
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -848,7 +1660,7 @@ IDENTITY LOCK — drawn clearly AND painted, never bare outline:
 
 ---
 
-### No. 13: Truccatrici da Fiaba su un Occhio Gigante
+### No. 33: Truccatrici da Fiaba su un Occhio Gigante
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -881,7 +1693,7 @@ A fantastic fairy-tale beauty world where tiny female makeup artists create eye 
 
 ---
 
-### No. 14: Ritratto in Studio Fotorealistico di Donna Coreana
+### No. 34: Ritratto in Studio Fotorealistico di Donna Coreana
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -932,7 +1744,7 @@ Create a highly photorealistic luxury studio photoshoot of a clearly adult Korea
 
 ---
 
-### No. 15: Scheda Concettuale del Personaggio Ultra Fotorealistica
+### No. 35: Scheda Concettuale del Personaggio Ultra Fotorealistica
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -965,7 +1777,7 @@ Style: Ultra-photorealistic live-action character concept sheet, premium Hollywo
 
 ---
 
-### No. 16: Ritratto Cinematografico da Caffè con Maglione Pastello
+### No. 36: Ritratto Cinematografico da Caffè con Maglione Pastello
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -1004,7 +1816,7 @@ Photorealistic cinematic café portrait of a beautiful adult woman with long, na
 
 ---
 
-### No. 17: Poster di Personaggi con Ritratti a Mezzitoni
+### No. 37: Poster di Personaggi con Ritratti a Mezzitoni
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -1055,7 +1867,7 @@ Halftone portraits + color scan windows can make character posters feel instantl
 
 ---
 
-### No. 18: Spot Cinematografico di Moda in Ristorante Asiatico
+### No. 38: Spot Cinematografico di Moda in Ristorante Asiatico
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -1088,7 +1900,7 @@ Create a highly realistic cinematic fashion-commercial scene featuring one adult
 
 ---
 
-### No. 19: Collage di Moda Motivazionale su Taccuino da Schizzi
+### No. 39: Collage di Moda Motivazionale su Taccuino da Schizzi
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -1121,7 +1933,7 @@ Create a high-resolution cinematic motivational fashion collage on a clean white
 
 ---
 
-### No. 20: Collage Cinematografico a Sei Pannelli con Riferimento
+### No. 40: Collage Cinematografico a Sei Pannelli con Riferimento
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -1154,7 +1966,7 @@ Create a 6-panel ultra-realistic cinematic collage using the uploaded reference 
 
 ---
 
-### No. 21: Scena di Rilassamento in Bagno Estivo
+### No. 41: Scena di Rilassamento in Bagno Estivo
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -1199,7 +2011,7 @@ A bright, clean everyday summer bathroom moment. An adult woman relaxes quietly 
 
 ---
 
-### No. 22: Ritratto Editoriale Sognante in Pastello
+### No. 42: Ritratto Editoriale Sognante in Pastello
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -1238,7 +2050,7 @@ Create a dreamy pastel editorial portrait of a young woman in side profile, faci
 
 ---
 
-### No. 23: Cottura Cinematografica al Mercato Notturno Asiatico
+### No. 43: Cottura Cinematografica al Mercato Notturno Asiatico
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -1271,7 +2083,7 @@ Create a cinematic, ultra-realistic street-food cooking video at a lively Asian 
 
 ---
 
-### No. 24: Ritratto Chiaroscurale in Accappatoio di Seta
+### No. 44: Ritratto Chiaroscurale in Accappatoio di Seta
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -1304,7 +2116,7 @@ Cinematic chiaroscuro portrait of a man use image for face reference in a dark s
 
 ---
 
-### No. 25: Poster di Viaggio Vintage per una Città
+### No. 45: Poster di Viaggio Vintage per una Città
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -1357,7 +2169,7 @@ Build a completely original composition that captures the
 
 ---
 
-### No. 26: Foto Notturna Fish-eye dell'Ingresso di un Santuario Shinto
+### No. 46: Foto Notturna Fish-eye dell'Ingresso di un Santuario Shinto
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -1392,7 +2204,7 @@ Nighttime forced-perspective (fisheye) photograph of the entrance to a Japanese 
 
 ---
 
-### No. 27: Colonna Verticale Scultorea di Noodles dalla Ciotola
+### No. 47: Colonna Verticale Scultorea di Noodles dalla Ciotola
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -1425,7 +2237,7 @@ a single vertical noodle column rising from the bowl to the chopsticks, sculptur
 
 ---
 
-### No. 28: Vortice Continuo di Crema alla Vaniglia dalla Tazza
+### No. 48: Vortice Continuo di Crema alla Vaniglia dalla Tazza
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -1464,7 +2276,7 @@ one continuous vanilla cream vortex rising from the cup opening, centered axis, 
 
 ---
 
-### No. 29: Spot Cinematografico per la Friggitrice ad Aria Trasparente Meco
+### No. 49: Spot Cinematografico per la Friggitrice ad Aria Trasparente Meco
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -1501,7 +2313,7 @@ Scene 2
 
 ---
 
-### No. 30: Spot TikTok Premium per la Cuociriso Advance
+### No. 50: Spot TikTok Premium per la Cuociriso Advance
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -1534,7 +2346,7 @@ Create a 10-second vertical 9:16 premium TikTok-style affiliate product commerci
 
 ---
 
-### No. 31: Mattina Romantica del Fine Settimana per Coppia e Bagno
+### No. 51: Mattina Romantica del Fine Settimana per Coppia e Bagno
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -1567,7 +2379,7 @@ A beautiful young adult couple enjoys a slow, romantic weekend together. They wa
 
 ---
 
-### No. 32: Ritratto Cinematografico di un Uomo con gli Occhiali
+### No. 52: Ritratto Cinematografico di un Uomo con gli Occhiali
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -1606,7 +2418,7 @@ Ultra-realistic cinematic close-up portrait of a handsome young man with thick, 
 
 ---
 
-### No. 33: Selfie allo Specchio di una Donna in Bagno
+### No. 53: Selfie allo Specchio di una Donna in Bagno
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -1645,7 +2457,7 @@ Create a highly photorealistic 9:16 vertical mirror-selfie photograph of an exce
 
 ---
 
-### No. 34: Poster di Viaggio in Linoleografia di una Città
+### No. 54: Poster di Viaggio in Linoleografia di una Città
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -1700,7 +2512,7 @@ Choose five instantly recognizable symbols of {CITY},
 
 ---
 
-### No. 35: Selfie Vintage con Decorazione per Capelli a Farfalla
+### No. 55: Selfie Vintage con Decorazione per Capelli a Farfalla
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -1739,7 +2551,7 @@ Ultra-realistic dreamy vintage digital-camera mirror selfie of a young East Asia
 
 ---
 
-### No. 36: Uomo che Entra in un Gigantesco Dipinto a Olio
+### No. 56: Uomo che Entra in un Gigantesco Dipinto a Olio
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -1772,7 +2584,7 @@ Ultra-realistic cinematic surreal photography of a young South Asian man physica
 
 ---
 
-### No. 37: Dettagliato Schizzo a Matita di Giovane Donna Pensierosa
+### No. 57: Dettagliato Schizzo a Matita di Giovane Donna Pensierosa
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -1805,7 +2617,7 @@ highly detailed pencil sketch on textured paper, featuring a young woman with a 
 
 ---
 
-### No. 38: Orologio da Parete Surreale Realistico a Forma di Uovo su Intonaco
+### No. 58: Orologio da Parete Surreale Realistico a Forma di Uovo su Intonaco
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -1838,7 +2650,7 @@ Create a highly realistic surreal decorative wall clock shaped like a cracked eg
 
 ---
 
-### No. 39: Opera d'Arte in Stile William Morris al Neon di una Donna
+### No. 59: Opera d'Arte in Stile William Morris al Neon di una Donna
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -1871,7 +2683,7 @@ A stunning piece of artwork featuring neon-colored scene inspired by the style o
 
 ---
 
-### No. 40: Copertina Editoriale di Rivista con Donna in Abito di Alta Moda
+### No. 60: Copertina Editoriale di Rivista con Donna in Abito di Alta Moda
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -1904,7 +2716,7 @@ SUBJECT: A graceful young woman wearing an architectural ivory couture gown, wit
 
 ---
 
-### No. 41: Ritratto Gotico Iperrealistico in Laboratorio
+### No. 61: Ritratto Gotico Iperrealistico in Laboratorio
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -1937,7 +2749,7 @@ A hyperrealistic, high-contrast, grayscale photograph of the attached model, sty
 
 ---
 
-### No. 42: Scena di Giardino in Miniatura in Cartone Animato 3D
+### No. 62: Scena di Giardino in Miniatura in Cartone Animato 3D
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -1970,7 +2782,7 @@ Create a high-quality 3D cartoon-style cinematic scene in a miniature garden. A 
 
 ---
 
-### No. 43: Clown Cibernetico in un Carnevale Futuristico
+### No. 63: Clown Cibernetico in un Carnevale Futuristico
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -2003,7 +2815,7 @@ A striking female clown cyborg with an elegant yet unsettling presence, standing
 
 ---
 
-### No. 44: Bunker su Pianeta Vulcanico in Stile McQuarrie
+### No. 64: Bunker su Pianeta Vulcanico in Stile McQuarrie
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -2036,7 +2848,7 @@ A cinematic Ralph McQuarrie–inspired scene on the storm-lashed ridges of a vol
 
 ---
 
-### No. 45: Bagnino Gatto Fotorealistico sulla Spiaggia
+### No. 65: Bagnino Gatto Fotorealistico sulla Spiaggia
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -2089,7 +2901,7 @@ cat as a beach lifeguard
 
 ---
 
-### No. 46: Ritratto Cinematografico in Bianco e Nero su Poltrona
+### No. 66: Ritratto Cinematografico in Bianco e Nero su Poltrona
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -2128,7 +2940,7 @@ Ultra-realistic cinematic black-and-white portrait of a handsome young man with 
 
 ---
 
-### No. 47: Riferimento Identità Viso per Generazione di Immagini
+### No. 67: Riferimento Identità Viso per Generazione di Immagini
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -2161,7 +2973,7 @@ Use my uploaded face image as the primary facial identity reference with the hig
 
 ---
 
-### No. 48: Ratti in Divisa da Poliziotti Combattono una Gigante Capsula Covid
+### No. 68: Ratti in Divisa da Poliziotti Combattono una Gigante Capsula Covid
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -2214,7 +3026,7 @@ Rats in police uniforms fight against an evil giant capsule full of covid19
 
 ---
 
-### No. 49: Ritratto Atmosferico di una Donna Sud-Asiatica alla Luce di Candela
+### No. 69: Ritratto Atmosferico di una Donna Sud-Asiatica alla Luce di Candela
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -2247,7 +3059,7 @@ A cinematic and moody portrait of a graceful South Asian woman with expressive d
 
 ---
 
-### No. 50: Foto di Stile di Vita Realistica che Preserva l'Identità di una Ragazza Adulta
+### No. 70: Foto di Stile di Vita Realistica che Preserva l'Identità di una Ragazza Adulta
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -2286,7 +3098,7 @@ Create a highly realistic lifestyle photograph of the same clearly adult girl fr
 
 ---
 
-### No. 51: Skyline Urbano con Composizione Gerarchica di Punti di Riferimento
+### No. 71: Skyline Urbano con Composizione Gerarchica di Punti di Riferimento
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -2338,7 +3150,7 @@ Create image {CITY} — uppercase English city name
 
 ---
 
-### No. 52: Ritratto di Moda Iperrealistico con Riferimento Identitario
+### No. 72: Ritratto di Moda Iperrealistico con Riferimento Identitario
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -2389,7 +3201,7 @@ Create a hyper-realistic premium fashion editorial portrait using my uploaded fa
 
 ---
 
-### No. 53: Video di Mini Operai che Costruiscono un Rotolo di Sushi Gigante
+### No. 73: Video di Mini Operai che Costruiscono un Rotolo di Sushi Gigante
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -2422,7 +3234,7 @@ Create a 10-second ultra-realistic cinematic miniature-world video showing tiny 
 
 ---
 
-### No. 54: Ritratti di Calze con Flash a Bassa Angolazione
+### No. 74: Ritratti di Calze con Flash a Bassa Angolazione
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -2473,7 +3285,7 @@ Low-angle flash makes hosiery portraits hit different! Crouched poses, direct fl
 
 ---
 
-### No. 55: Poster di Viaggio Vintage per una Città
+### No. 75: Poster di Viaggio Vintage per una Città
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -2524,7 +3336,7 @@ Create a premium 4:5 vertical vintage travel poster for [CITY], [COUNTRY], desig
 
 ---
 
-### No. 56: Mascotte Antropomorfa di Arachidi Accanto a un Vasetto
+### No. 76: Mascotte Antropomorfa di Arachidi Accanto a un Vasetto
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -2563,7 +3375,7 @@ small anthropomorphic peanut mascot leaning against the jar, one arm hugging the
 
 ---
 
-### No. 57: Bottiglie di Prodotto su un'Altra di Legno
+### No. 77: Bottiglie di Prodotto su un'Altra di Legno
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -2602,7 +3414,7 @@ photoreal product bottles on a wooden swing, readable labels, realistic liquid t
 
 ---
 
-### No. 58: Ritratto di Donna Davanti allo Skyline di Dubai
+### No. 78: Ritratto di Donna Davanti allo Skyline di Dubai
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -2635,7 +3447,7 @@ Create a photorealistic cinematic portrait of a young woman standing in front of
 
 ---
 
-### No. 59: Velocista Femminile in Partenza dai Blocchi
+### No. 79: Velocista Femminile in Partenza dai Blocchi
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -2680,7 +3492,7 @@ Editorial sports photograph of a female sprinter exploding out of the starting b
 
 ---
 
-### No. 60: Scatti di Moda Piovosi con Movimento
+### No. 80: Scatti di Moda Piovosi con Movimento
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -2731,7 +3543,7 @@ Rain makes candid fashion shots feel so much more alive! Low angles and long str
 
 ---
 
-### No. 61: Atomizzatore di Profumo Gigante in un Grande Magazzino
+### No. 81: Atomizzatore di Profumo Gigante in un Grande Magazzino
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -2770,7 +3582,7 @@ An impossible fashion moment unfolds inside a gigantic sunlit vintage department
 
 ---
 
-### No. 62: Gatto su Campo di Calcio Piovoso di Notte
+### No. 82: Gatto su Campo di Calcio Piovoso di Notte
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -2803,7 +3615,7 @@ Ultra-realistic cinematic sports photography of a lonely orange tabby cat sittin
 
 ---
 
-### No. 63: Vasetto di Miele Fotorealistico con Api
+### No. 83: Vasetto di Miele Fotorealistico con Api
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -2842,7 +3654,7 @@ photoreal glass jar, thick amber honey stream, translucent honeycomb cells, real
 
 ---
 
-### No. 64: Poster di Viaggio Vintage a Collage per Città
+### No. 84: Poster di Viaggio Vintage a Collage per Città
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -2895,7 +3707,7 @@ Use a warm aged ivory paper background with subtle fibers, soft grain, slightly 
 
 ---
 
-### No. 65: Lemure che Raggiunge un Medaglione Luminoso
+### No. 85: Lemure che Raggiunge un Medaglione Luminoso
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -2928,7 +3740,7 @@ hero lemur leaning forward, fingertips almost touching the glowing medallion, ov
 
 ---
 
-### No. 66: Ritratto di Moda Fotorealistico con T-Shirt Grafica
+### No. 86: Ritratto di Moda Fotorealistico con T-Shirt Grafica
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -2967,7 +3779,7 @@ A photorealistic fashion portrait of a young woman standing confidently in a stu
 
 ---
 
-### No. 67: Ritratto Realistico di Donna in Interno Minimalista
+### No. 87: Ritratto Realistico di Donna in Interno Minimalista
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -3018,7 +3830,7 @@ Create an insanely lifelike, scroll-stopping portrait of a beautiful young adult
 
 ---
 
-### No. 68: Stile Rivista Anni '80 con Colori Specifici
+### No. 88: Stile Rivista Anni '80 con Colori Specifici
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -3051,7 +3863,7 @@ Una richiesta per creare un'estetica da rivista anni '80 con una specifica palet
 
 ---
 
-### No. 69: Effetto Flusso d'Aria Gelido da una Presa d'Aria
+### No. 89: Effetto Flusso d'Aria Gelido da una Presa d'Aria
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -3090,7 +3902,7 @@ fan-shaped icy airflow starting dense at the vent, widening diagonally downward,
 
 ---
 
-### No. 70: Foto Cinematografica di Stile di Vita al Caffè Europeo
+### No. 90: Foto Cinematografica di Stile di Vita al Caffè Europeo
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -3123,7 +3935,7 @@ A high-end, cinematic lifestyle photograph of a graceful young woman with long, 
 
 ---
 
-### No. 71: Poster di Viaggio Fluorescente per una Città
+### No. 91: Poster di Viaggio Fluorescente per una Città
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -3180,7 +3992,7 @@ ONE hero landmark — large and dominant
 
 ---
 
-### No. 72: Ritratto in Studio Cinematografico di Donna dell'Asia Orientale
+### No. 92: Ritratto in Studio Cinematografico di Donna dell'Asia Orientale
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -3213,7 +4025,7 @@ Cinematic studio portrait of a young East Asian woman with luminous warm-toned s
 
 ---
 
-### No. 73: Fotografia Nostalgica di Giocattolo del 1995
+### No. 93: Fotografia Nostalgica di Giocattolo del 1995
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -3264,7 +4076,7 @@ A nostalgic 1995-style toy photograph featuring [HUMAN] toy standing beside [ANI
 
 ---
 
-### No. 74: Foto Spontanea di Donna Accanto a un Muro di Cemento
+### No. 94: Foto Spontanea di Donna Accanto a un Muro di Cemento
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -3303,7 +4115,7 @@ Ultra-realistic candid outdoor smartphone photograph of a young East Asian woman
 
 ---
 
-### No. 75: Stile da Strada Editoriale a Parigi
+### No. 95: Stile da Strada Editoriale a Parigi
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -3336,7 +4148,7 @@ A sophisticated editorial street-style fashion photograph of a young woman stand
 
 ---
 
-### No. 76: Ritratto Alta Moda Retro, Glamour Anni '70
+### No. 96: Ritratto Alta Moda Retro, Glamour Anni '70
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -3375,7 +4187,7 @@ A high-fashion retro portrait shot against a deep black backdrop, evoking the ci
 
 ---
 
-### No. 77: Ritratto Urbano Cinematografico in Ascensore
+### No. 97: Ritratto Urbano Cinematografico in Ascensore
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -3408,7 +4220,7 @@ Create a cinematic urban realism portrait of a young man standing inside a steri
 
 ---
 
-### No. 78: Poster di Viaggio Cinematografico per una Città
+### No. 98: Poster di Viaggio Cinematografico per una Città
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -3459,7 +4271,7 @@ Create a premium 4:5 vertical cinematic travel poster for [CITY], [COUNTRY], usi
 
 ---
 
-### No. 79: Ritratto Fantasy Surreale con Coerenza del Volto
+### No. 99: Ritratto Fantasy Surreale con Coerenza del Volto
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -3498,7 +4310,7 @@ Ultra-realistic IMAX-level Netflix-style cinematic surreal fantasy portrait, 9:1
 
 ---
 
-### No. 80: Ritratto di Moda su Scala Industriale
+### No. 100: Ritratto di Moda su Scala Industriale
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -3537,7 +4349,7 @@ Create a highly photorealistic 3:4 vertical fashion portrait of an exceptionally
 
 ---
 
-### No. 81: Selfie allo Specchio in Ascensore Contemporaneo
+### No. 101: Selfie allo Specchio in Ascensore Contemporaneo
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -3576,7 +4388,7 @@ Create a hyper-realistic full-length mirror selfie of a clearly adult woman, mai
 
 ---
 
-### No. 82: Ritratto di Moda Stilizzato con Pelle Nera
+### No. 102: Ritratto di Moda Stilizzato con Pelle Nera
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -3609,7 +4421,7 @@ A stylized studio fashion portrait of a confident young woman with messy dark ha
 
 ---
 
-### No. 83: Ritratto per Copertina di Rivista Editoriale
+### No. 103: Ritratto per Copertina di Rivista Editoriale
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -3642,7 +4454,7 @@ SUBJECT: A striking young woman with long glossy black hair, elegant features, a
 
 ---
 
-### No. 84: Paesaggio Planetario Vulcanico Cinematografico al Crepuscolo
+### No. 104: Paesaggio Planetario Vulcanico Cinematografico al Crepuscolo
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -3675,7 +4487,7 @@ A cinematic, photorealistic digital painting of a rain-slicked, volcanic planets
 
 ---
 
-### No. 85: Primo Piano di Donna di Notte
+### No. 105: Primo Piano di Donna di Notte
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -3708,7 +4520,7 @@ A close-up portrait photograph of a young woman standing on a city street at nig
 
 ---
 
-### No. 86: Foto in Studio Cinematografica con Drago Neon
+### No. 106: Foto in Studio Cinematografica con Drago Neon
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -3741,7 +4553,7 @@ Cinematic, high-contrast studio photograph of the attached model. Directly behin
 
 ---
 
-### No. 87: Il Titanic Emerge nel Porto Moderno di New York
+### No. 107: Il Titanic Emerge nel Porto Moderno di New York
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -3774,7 +4586,7 @@ Un prompt per un'immagine dell'RMS Titanic che emerge dalla nebbia nel porto di 
 
 ---
 
-### No. 88: Collage di Tre Selfie di una Ragazza
+### No. 108: Collage di Tre Selfie di una Ragazza
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -3807,7 +4619,7 @@ Do not change the facial features or hair color. 100% likeness. Create a realist
 
 ---
 
-### No. 89: Ritratto Selfie Raw da Smartphone
+### No. 109: Ritratto Selfie Raw da Smartphone
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -3840,7 +4652,7 @@ RAW 8K smartphone photograph with an authentic, unretouched front-camera look. P
 
 ---
 
-### No. 90: Occhio di Drago nella Caverna con Piccolo Esploratore
+### No. 110: Occhio di Drago nella Caverna con Piccolo Esploratore
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -3873,7 +4685,7 @@ giant dragon eye half-hidden in the right cave wall, crisp pupil highlight, expl
 
 ---
 
-### No. 91: Foto Horror Cinematografica di Umanoide Mummificato
+### No. 111: Foto Horror Cinematografica di Umanoide Mummificato
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -3906,7 +4718,7 @@ Create an extremely cinematic, ultra-photorealistic dark horror photograph of an
 
 ---
 
-### No. 92: Onda Murale che Si Divide Intorno all'Etichetta della Bottiglia
+### No. 112: Onda Murale che Si Divide Intorno all'Etichetta della Bottiglia
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -3945,7 +4757,7 @@ tall wave wall rising behind the bottle, split into left and right side bursts, 
 
 ---
 
-### No. 93: Campagna Surreale di Cura della Pelle di Lusso
+### No. 113: Campagna Surreale di Cura della Pelle di Lusso
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -3984,7 +4796,7 @@ Create a premium, hyper-realistic skincare campaign in the same surreal luxury e
 
 ---
 
-### No. 94: Ritratto di Moda di Lusso Cinematografico
+### No. 114: Ritratto di Moda di Lusso Cinematografico
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -4017,7 +4829,7 @@ Create an ultra-premium, photorealistic, cinematic luxury fashion portrait of a 
 
 ---
 
-### No. 95: Ritratto Pubblicitario per Stile di Vita e Cibo
+### No. 115: Ritratto Pubblicitario per Stile di Vita e Cibo
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -4062,7 +4874,7 @@ Vertical 9:16 photorealistic lifestyle food advertising portrait of a stylish yo
 
 ---
 
-### No. 96: Briglia e Borsetta con Cinghie Marrone Sella Abbinati
+### No. 116: Briglia e Borsetta con Cinghie Marrone Sella Abbinati
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -4095,7 +4907,7 @@ saddle-tan bridle and reins with cool silver rings, matching the handbag’s tan
 
 ---
 
-### No. 97: Mano che Tiene un Bouquet Sopra la Chiusura della Borsa
+### No. 117: Mano che Tiene un Bouquet Sopra la Chiusura della Borsa
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -4128,7 +4940,7 @@ one elegant hand entering from the upper-right, holding a small pale bouquet tha
 
 ---
 
-### No. 98: Ritratto di Bellezza Realistico di Alta Gamma
+### No. 118: Ritratto di Bellezza Realistico di Alta Gamma
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -4161,7 +4973,7 @@ Create a high-end realistic beauty portrait of a young woman with long, smooth, 
 
 ---
 
-### No. 99: Guscio di Particelle Oro Champagne sulla Bottiglia
+### No. 119: Guscio di Particelle Oro Champagne sulla Bottiglia
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -4194,7 +5006,7 @@ champagne-gold particle shell hugging the shoulders and neck, thinning around th
 
 ---
 
-### No. 100: Copertina Surreale di Carosello della Moda in Macro
+### No. 120: Copertina Surreale di Carosello della Moda in Macro
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
@@ -4233,731 +5045,11 @@ Creative fashion carousel cover, vertical 3:4, surreal scale illusion, ultra pho
 
 ---
 
-### No. 101: Cristallo e Ghiaccio con Luce Ambrato-Ramata
-
-![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
-
-#### 📖 Descrizione
-
-Un prompt per generare un'immagine di whisky in un bicchiere, focalizzandosi sui riflessi freddi e sulla luce interna calda.
-
-#### 📝 Prompt
-
-```
-cold silver-white highlights on crystal facets, ice edges, and splash rims; deep amber-copper light contained inside the whiskey
-```
-
-#### 🖼️ Immagini generate
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22659_0.jpg" width="600" alt="Cristallo e Ghiaccio con Luce Ambrato-Ramata - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22659_1.jpg" width="600" alt="Cristallo e Ghiaccio con Luce Ambrato-Ramata - Image 2">
-</div>
-
-#### 📌 Dettagli
-
-- **Autore:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Fonte:** [Twitter Post](https://x.com/ou_zhen599/status/2088255892299096279)
-- **Pubblicato:** 14 agosto 2026
-- **Lingue:** IT-IT
-
-**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22659&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 102: Bottiglia in Trinaccia di Neve-Ghiaccio con Alone
-
-![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
-
-#### 📖 Descrizione
-
-Un'immagine di una singola bottiglia incastonata diagonalmente in una trincea scavata nella neve-ghiaccio, con ghiaccio rotto che forma un alone.
-
-#### 📝 Prompt
-
-```
-single bottle embedded diagonally in a carved snow-ice trench, broken ice forming a loose halo around the silhouette
-```
-
-#### 🖼️ Immagini generate
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22660_0.jpg" width="600" alt="Bottiglia in Trinaccia di Neve-Ghiaccio con Alone - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22660_1.jpg" width="600" alt="Bottiglia in Trinaccia di Neve-Ghiaccio con Alone - Image 2">
-</div>
-
-#### 📌 Dettagli
-
-- **Autore:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Fonte:** [Twitter Post](https://x.com/ou_zhen599/status/2088253938638455217)
-- **Pubblicato:** 14 agosto 2026
-- **Lingue:** IT-IT
-
-**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22660&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 103: Donna sulla Spiaggia all'Ora d'Oro
-
-![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
-
-#### 📖 Descrizione
-
-Un prompt per generare una scena cinematografica fotorealistica di una donna su una spiaggia al tramonto.
-
-#### 📝 Prompt
-
-```
-Create an ultra-photorealistic cinematic scene using the reference image as the visual inspiration. A beautiful young woman stands barefoot on a quiet beach during golden-hour evening, facing the ocean with her back slightly turned
-```
-
-#### 🖼️ Immagini generate
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22611_0.jpg" width="600" alt="Donna sulla Spiaggia all'Ora d'Oro - Image 1">
-</div>
-
-#### 📌 Dettagli
-
-- **Autore:** [Sarah AIverse 💫](https://x.com/Rk5530)
-- **Fonte:** [Twitter Post](https://x.com/Rk5530/status/2088244036373246186)
-- **Pubblicato:** 14 agosto 2026
-- **Lingue:** IT-IT
-
-**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22611&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 104: Ritratto Chiaroscuro in Luce Drammatica
-
-![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
-
-#### 📖 Descrizione
-
-Un prompt per un drammatico ritratto chiaroscuro di una giovane donna illuminata da una forte sorgente luminosa puntiforme.
-
-#### 📝 Prompt
-
-```
-A cinematic chiaroscuro portrait of a young woman seated in darkness. The lighting comes dramatically from a harsh point source to the left, intensely illuminating only the left side of her face, her shoulder, and her knees, while the rest of her body and
-```
-
-#### 🖼️ Immagini generate
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22612_0.jpg" width="600" alt="Ritratto Chiaroscuro in Luce Drammatica - Image 1">
-</div>
-
-#### 📌 Dettagli
-
-- **Autore:** [HER19845](https://x.com/her19845)
-- **Fonte:** [Twitter Post](https://x.com/her19845/status/2088237701782974692)
-- **Pubblicato:** 14 agosto 2026
-- **Lingue:** IT-IT
-
-**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22612&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 105: Poster di Viaggio Vintage per un Paese
-
-![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
-
-#### 📖 Descrizione
-
-Un prompt per generare un poster di viaggio vintage verticale in stile europeo di metà secolo, con un'illustrazione piatta di una città o regione.
-
-#### 📝 Prompt
-
-```
-Create a 4:5 vertical vintage travel poster for [COUNTRY], inspired by classic mid-century European tourism posters and elegant modern flat illustration. Show a beautiful stylized panoramic scene of [CITY / REGION],
-```
-
-#### 🖼️ Immagini generate
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22613_0.jpg" width="600" alt="Poster di Viaggio Vintage per un Paese - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22613_1.jpg" width="600" alt="Poster di Viaggio Vintage per un Paese - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22613_2.jpg" width="600" alt="Poster di Viaggio Vintage per un Paese - Image 3">
-</div>
-
-#### 📌 Dettagli
-
-- **Autore:** [simeon-sanai](https://x.com/Naiknelofar788)
-- **Fonte:** [Twitter Post](https://x.com/Naiknelofar788/status/2088227040260669619)
-- **Pubblicato:** 14 agosto 2026
-- **Lingue:** IT-IT
-
-**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22613&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 106: Opera d'Arte del Guerriero Panda Cyber Meccanico
-
-![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
-
-#### 📖 Descrizione
-
-Un prompt per generare un'intensa opera d'arte 3D di un guerriero panda cibernetico meccanico con occhi luminosi.
-
-#### 📝 Prompt
-
-```
-intense epic 3d artwork, a mech cyber panda warrior character clenching her fist, pink, white, and black colors, neon glowing eyes, kinetic
-```
-
-#### 🖼️ Immagini generate
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22614_0.jpg" width="600" alt="Opera d'Arte del Guerriero Panda Cyber Meccanico - Image 1">
-</div>
-
-#### 📌 Dettagli
-
-- **Autore:** [Mystique Licorne 🇨🇦](https://x.com/MystiqueLicorne)
-- **Fonte:** [Twitter Post](https://x.com/MystiqueLicorne/status/2088222602372280345)
-- **Pubblicato:** 14 agosto 2026
-- **Lingue:** IT-IT
-
-**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22614&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 107: Donna con Fiori sulla Spiaggia al Tramonto
-
-![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
-
-#### 📖 Descrizione
-
-Una foto di lifestyle professionale di una donna sorridente che tiene fiori su una spiaggia durante il tramonto.
-
-#### 📝 Prompt
-
-```
-A professional lifestyle photography style shot of a smiling young woman holding a bouquet of flowers while sitting on a sandy beach at sunset. She is captured from the front-side, resting
-```
-
-#### 🖼️ Immagini generate
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22615_0.jpg" width="600" alt="Donna con Fiori sulla Spiaggia al Tramonto - Image 1">
-</div>
-
-#### 📌 Dettagli
-
-- **Autore:** [Iman](https://x.com/Imanmaryyam)
-- **Fonte:** [Twitter Post](https://x.com/Imanmaryyam/status/2088213184406515722)
-- **Pubblicato:** 14 agosto 2026
-- **Lingue:** IT-IT
-
-**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22615&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 108: Donna su una Strada Tradizionale a Hoi An
-
-![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
-
-#### 📖 Descrizione
-
-Un ritratto fotorealistico a figura intera di una giovane donna dell'Asia orientale su una strada tradizionale a Hoi An, Vietnam.
-
-#### 📝 Prompt
-
-```
-A photorealistic full-body portrait of a young East Asian woman standing on a bustling traditional street in Hoi An, Vietnam at daytime. She has fair skin, long black hair styled in a half-updo with soft bangs, two white ribbon bows on either
-```
-
-#### 🖼️ Immagini generate
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22616_0.jpg" width="600" alt="Donna su una Strada Tradizionale a Hoi An - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22616_1.jpg" width="600" alt="Donna su una Strada Tradizionale a Hoi An - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22616_2.jpg" width="600" alt="Donna su una Strada Tradizionale a Hoi An - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22616_3.jpg" width="600" alt="Donna su una Strada Tradizionale a Hoi An - Image 4">
-</div>
-
-#### 📌 Dettagli
-
-- **Autore:** [Feyber | AI Creator](https://x.com/woleswoosh)
-- **Fonte:** [Twitter Post](https://x.com/woleswoosh/status/2088203987560599977)
-- **Pubblicato:** 14 agosto 2026
-- **Lingue:** IT-IT
-
-**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22616&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 109: Creatura Alien in un Laboratorio Futuristico
-
-![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
-
-#### 📖 Descrizione
-
-Un prompt per un primo piano cinematografico di un grottesco alieno umanoide in un laboratorio futuristico.
-
-#### 📝 Prompt
-
-```
-Create a hyperrealistic cinematic close-up portrait of a grotesque humanoid alien creature inside a dark futuristic containment laboratory. The creature has an oversized asymmetrical head, pale pink fleshy
-```
-
-#### 🖼️ Immagini generate
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22617_0.jpg" width="600" alt="Creatura Alien in un Laboratorio Futuristico - Image 1">
-</div>
-
-#### 📌 Dettagli
-
-- **Autore:** [Shahid Wani](https://x.com/meng_dagg695)
-- **Fonte:** [Twitter Post](https://x.com/meng_dagg695/status/2088190317568897471)
-- **Pubblicato:** 14 agosto 2026
-- **Lingue:** IT-IT
-
-**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22617&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 110: Poster Turistico con Strada Panoramica
-
-![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
-
-#### 📖 Descrizione
-
-Un prompt per creare un poster turistico verticale che presenta una strada panoramica che conduce a un punto di riferimento.
-
-#### 📝 Prompt
-
-```
-Create a premium tourism campaign poster for {LOCATION} in a strong vertical composition, viewed from an elevated aerial or scenic viewpoint. A long sweeping road should dominate the foreground and curve naturally toward the destination’s most recognizable
-```
-
-#### 🖼️ Immagini generate
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22618_0.jpg" width="600" alt="Poster Turistico con Strada Panoramica - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22618_1.jpg" width="600" alt="Poster Turistico con Strada Panoramica - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22618_2.jpg" width="600" alt="Poster Turistico con Strada Panoramica - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22618_3.jpg" width="600" alt="Poster Turistico con Strada Panoramica - Image 4">
-</div>
-
-#### 📌 Dettagli
-
-- **Autore:** [Saul Goodman](https://x.com/Goodmanprotocol)
-- **Fonte:** [Twitter Post](https://x.com/Goodmanprotocol/status/2088188778938872305)
-- **Pubblicato:** 14 agosto 2026
-- **Lingue:** IT-IT
-
-**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22618&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 111: Ritratto Cinematografico in Luce Drammatica
-
-![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
-
-#### 📖 Descrizione
-
-Un prompt per un ritratto cinematografico con luce solare direzionale e drammatica che crea un forte effetto chiaroscuro sul viso e sulle mani del soggetto.
-
-#### 📝 Prompt
-
-```
-A cinematic portrait of the attached model. The lighting is extremely dramatic and directional, an intense beam of sunlight piercing the darkness, falling only on a portion of her face and hands, creating a profound chiaroscuro effect. The background
-```
-
-#### 🖼️ Immagini generate
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22619_0.jpg" width="600" alt="Ritratto Cinematografico in Luce Drammatica - Image 1">
-</div>
-
-#### 📌 Dettagli
-
-- **Autore:** [HER19845](https://x.com/her19845)
-- **Fonte:** [Twitter Post](https://x.com/her19845/status/2088188124719698404)
-- **Pubblicato:** 14 agosto 2026
-- **Lingue:** IT-IT
-
-**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22619&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 112: Foglio Storyboard Commerciale Premium
-
-![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
-
-#### 📖 Descrizione
-
-Un prompt per creare uno storyboard di una pubblicità di 20 secondi con un layout bloccato a 6 pannelli.
-
-#### 📝 Prompt
-
-```
-Create a premium professional 20-second commercial storyboard sheet in 3:4 landscape, designed like a real advertising-agency production storyboard. LAYOUT — LOCKED - Exactly 6 panels, 2×3 grid - Each panel = 3–4 seconds
-```
-
-#### 🖼️ Immagini generate
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22620_0.jpg" width="600" alt="Foglio Storyboard Commerciale Premium - Image 1">
-</div>
-
-#### 📌 Dettagli
-
-- **Autore:** [ÀBDŪLLÂH](https://x.com/itxabdullaa)
-- **Fonte:** [Twitter Post](https://x.com/itxabdullaa/status/2088184132962509159)
-- **Pubblicato:** 14 agosto 2026
-- **Lingue:** IT-IT
-
-**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22620&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 113: Schizzo Architettonico ad Acquerello Sciolto
-
-![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
-
-#### 📖 Descrizione
-
-Un prompt per generare uno schizzo sciolto ad acquerello e penna di un interno architettonico con specifici elementi compositivi.
-
-#### 📝 Prompt
-
-```
-Loose watercolor and pen sketch inside {LOCATION / SUBJECT}, seen from {VIEWPOINT} toward {ARCHITECTURAL FOCAL POINT}, {CENTRAL FEATURE} at center, {OVERHEAD ARCHITECTURAL FEATURE} overhead. Ink line drawn
-```
-
-#### 🖼️ Immagini generate
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22622_0.jpg" width="600" alt="Schizzo Architettonico ad Acquerello Sciolto - Image 1">
-</div>
-
-#### 📌 Dettagli
-
-- **Autore:** [lovimg_com](https://x.com/lovimg_com)
-- **Fonte:** [Twitter Post](https://x.com/lovimg_com/status/2088168632329425030)
-- **Pubblicato:** 14 agosto 2026
-- **Lingue:** IT-IT
-
-**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22622&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 114: Poster Pubblicitario Cinematografico di Birra - Vista Aerea
-
-![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
-
-#### 📖 Descrizione
-
-Un prompt per creare un poster pubblicitario premium per birra, con una drammatica vista aerea dall'alto di un incrocio cittadino moderno e piovoso di notte.
-
-#### 📝 Prompt
-
-```
-Create an ultra-premium cinematic beer advertising poster with a dramatic top-down aerial view of a dense modern city intersection at night, surrounded by towering glass skyscrapers, rain-slick rooftops
-```
-
-#### 🖼️ Immagini generate
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22623_0.jpg" width="600" alt="Poster Pubblicitario Cinematografico di Birra - Vista Aerea - Image 1">
-</div>
-
-#### 📌 Dettagli
-
-- **Autore:** [lovimg_com](https://x.com/lovimg_com)
-- **Fonte:** [Twitter Post](https://x.com/lovimg_com/status/2088168559465877898)
-- **Pubblicato:** 14 agosto 2026
-- **Lingue:** IT-IT
-
-**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22623&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 115: Schizzo Concettuale Disegnato a Mano
-
-![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
-
-#### 📖 Descrizione
-
-Un prompt per generare uno schizzo concettuale in scala di grigi disegnato a mano, nello stile del taccuino di un designer industriale.
-
-#### 📝 Prompt
-
-```
-Hand-drawn concept sketch of [subject], rough construction lines, dynamic perspective, grayscale pencil rendering, industrial designer sketchbook style, creative brainstorming aesthetic
-```
-
-#### 🖼️ Immagini generate
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22625_0.jpg" width="600" alt="Schizzo Concettuale Disegnato a Mano - Image 1">
-</div>
-
-#### 📌 Dettagli
-
-- **Autore:** [lovimg_com](https://x.com/lovimg_com)
-- **Fonte:** [Twitter Post](https://x.com/lovimg_com/status/2088168330389836054)
-- **Pubblicato:** 14 agosto 2026
-- **Lingue:** IT-IT
-
-**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22625&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 116: Illustrazione Botanica Disegnata a Mano
-
-![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
-
-#### 📖 Descrizione
-
-Un prompt per generare uno schizzo botanico dettagliato in stile scientifico, con contorni a inchiostro e sfumature a matita.
-
-#### 📝 Prompt
-
-```
-Hand-drawn botanical illustration of [plant/flower], delicate ink outlines, fine pencil shading, scientific sketchbook aesthetic, natural imperfections, textured paper background, elegant composition
-```
-
-#### 🖼️ Immagini generate
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22626_0.jpg" width="600" alt="Illustrazione Botanica Disegnata a Mano - Image 1">
-</div>
-
-#### 📌 Dettagli
-
-- **Autore:** [lovimg_com](https://x.com/lovimg_com)
-- **Fonte:** [Twitter Post](https://x.com/lovimg_com/status/2088168254858784950)
-- **Pubblicato:** 14 agosto 2026
-- **Lingue:** IT-IT
-
-**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22626&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 117: Collage di Moda Capriccioso in Stile Editoriale
-
-![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
-
-#### 📖 Descrizione
-
-Un prompt per generare un collage 3x3 che preserva l'identità di una donna, in stile editoriale di moda.
-
-#### 📝 Prompt
-
-```
-Create a whimsical 3×3 nine-panel fashion editorial collage featuring the woman from the uploaded reference photo. Preserve her facial identity, facial features, skin tone, hairstyle, and natural appearance
-```
-
-#### 🖼️ Immagini generate
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22628_0.jpg" width="600" alt="Collage di Moda Capriccioso in Stile Editoriale - Image 1">
-</div>
-
-#### 📌 Dettagli
-
-- **Autore:** [lovimg_com](https://x.com/lovimg_com)
-- **Fonte:** [Twitter Post](https://x.com/lovimg_com/status/2088167954596966807)
-- **Pubblicato:** 14 agosto 2026
-- **Lingue:** IT-IT
-
-**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22628&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 118: Pubblicità Fotorealistica di Crema Viso di Lusso
-
-![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
-
-#### 📖 Descrizione
-
-Un prompt per creare una pubblicità commerciale di alto livello e fotorealistica per un prodotto di skincare di lusso.
-
-#### 📝 Prompt
-
-```
-Create a premium photorealistic commercial advertisement for a luxury face cream called “LUMÉA GLOW”. Vertical 4:5 composition, ultra-realistic 8K beauty product photography, high-end skincare campaign
-```
-
-#### 🖼️ Immagini generate
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22630_0.jpg" width="600" alt="Pubblicità Fotorealistica di Crema Viso di Lusso - Image 1">
-</div>
-
-#### 📌 Dettagli
-
-- **Autore:** [lovimg_com](https://x.com/lovimg_com)
-- **Fonte:** [Twitter Post](https://x.com/lovimg_com/status/2088167801190224315)
-- **Pubblicato:** 14 agosto 2026
-- **Lingue:** IT-IT
-
-**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22630&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 119: Schizzi ad Alta Velocità di Frutta in un Liquido
-
-![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
-
-#### 📖 Descrizione
-
-Un prompt per una foto dinamica di fette di frutta che si schiantano in un liquido, congelando lo schizzo a mezz'aria.
-
-#### 📝 Prompt
-
-```
-A high-speed action photograph of [NUMBER] thick [FRUIT] slices/pieces crashing into [LIQUID], creating a dramatic, dynamic splash with [SPLASH DETAILS] frozen in mid-air. The [FRUIT] shows its natural
-```
-
-#### 🖼️ Immagini generate
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22632_0.jpg" width="600" alt="Schizzi ad Alta Velocità di Frutta in un Liquido - Image 1">
-</div>
-
-#### 📌 Dettagli
-
-- **Autore:** [lovimg_com](https://x.com/lovimg_com)
-- **Fonte:** [Twitter Post](https://x.com/lovimg_com/status/2088167650698666185)
-- **Pubblicato:** 14 agosto 2026
-- **Lingue:** IT-IT
-
-**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22632&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 120: Ritratto Pittorico a Olio di una Donna Elegante
-
-![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
-
-#### 📖 Descrizione
-
-Un ritratto a olio di una donna elegante con pennellate materiche in stile classico-impressionista, che indossa un cappello a tesa larga blu.
-
-#### 📝 Prompt
-
-```
-An exquisite oil painting portrait of an elegant woman featuring visible, textured brushstrokes that give the artwork a classic, classical-impressionist feel. She wears a wide-brimmed deep blue hat adorned
-```
-
-#### 🖼️ Immagini generate
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22634_0.jpg" width="600" alt="Ritratto Pittorico a Olio di una Donna Elegante - Image 1">
-</div>
-
-#### 📌 Dettagli
-
-- **Autore:** [lovimg_com](https://x.com/lovimg_com)
-- **Fonte:** [Twitter Post](https://x.com/lovimg_com/status/2088167372192612396)
-- **Pubblicato:** 14 agosto 2026
-- **Lingue:** IT-IT
-
-**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22634&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
 ## 📚 Altri prompt disponibili
 
 <div align="center">
 
-### 🎯 1484 altri prompt non mostrati qui
+### 🎯 1504 altri prompt non mostrati qui
 
 A causa dei limiti di lunghezza dei contenuti di GitHub, questo README mostra solo i primi 120 prompt regolari.
 
@@ -5032,6 +5124,6 @@ Concesso in licenza sotto [CC BY 4.0](https://creativecommons.org/licenses/by/4.
 **[📝 Invia un prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Metti una stella a questo repository](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Questo README è generato automaticamente. Ultimo aggiornamento: 2026-08-17T11:25:24.786Z</sub>
+<sub>🤖 Questo README è generato automaticamente. Ultimo aggiornamento: 2026-08-18T11:47:53.900Z</sub>
 
 </div>
