@@ -150,7 +150,7 @@ by {argument name="author" default="Steve Jobs"}
 |--------|-------|
 | 📝 提示词总数 | **1665** |
 | ⭐ 精选 | **6** |
-| 🔄 最后更新 | **2026年8月23日星期日 UTC 08:19:35** |
+| 🔄 最后更新 | **2026年8月24日星期一 UTC 08:48:27** |
 
 </div>
 
@@ -5156,6 +5156,6 @@ hero lemur leaning forward, fingertips almost touching the glowing medallion, ov
 **[📝 提交提示词](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ 给仓库点星](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 此 README 自动生成。最后更新： 2026-08-23T08:19:35.842Z</sub>
+<sub>🤖 此 README 自动生成。最后更新： 2026-08-24T08:48:27.485Z</sub>
 
 </div>
