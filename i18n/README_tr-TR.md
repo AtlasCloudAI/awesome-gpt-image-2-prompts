@@ -150,7 +150,7 @@ Raycast'te kullanıldığında, hızlı yinelemeler için argümanları dinamik 
 |--------|-------|
 | 📝 Toplam İstem | **1784** |
 | ⭐ Öne Çıkan | **6** |
-| 🔄 Son Güncelleme | **30 Ağustos 2026 Pazar 08:05:17 UTC** |
+| 🔄 Son Güncelleme | **31 Ağustos 2026 Pazartesi 09:32:56 UTC** |
 
 </div>
 
@@ -5078,6 +5078,6 @@ Detaylı yönergeler için [CONTRIBUTING.md](docs/CONTRIBUTING.md) dosyasına ba
 **[📝 Bir İstem Gönder](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Bu depoya yıldız verin](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Bu README otomatik olarak oluşturulmuştur. Son güncelleme: 2026-08-30T08:05:17.954Z</sub>
+<sub>🤖 Bu README otomatik olarak oluşturulmuştur. Son güncelleme: 2026-08-31T09:32:56.786Z</sub>
 
 </div>
