@@ -150,7 +150,7 @@ by {argument name="author" default="Steve Jobs"}
 |--------|-------|
 | 📝 提示詞總數 | **1784** |
 | ⭐ 精選 | **6** |
-| 🔄 最後更新 | **2026年8月31日 星期一 上午9:32:55 [UTC]** |
+| 🔄 最後更新 | **2026年9月1日 星期二 上午9:27:37 [UTC]** |
 
 </div>
 
@@ -5078,6 +5078,6 @@ A stunning ultra-realistic high-fashion studio portrait of a beautiful young wom
 **[📝 提交提示詞](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ 給倉庫點星](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 此 README 自動生成。最後更新： 2026-08-31T09:32:55.720Z</sub>
+<sub>🤖 此 README 自動生成。最後更新： 2026-09-01T09:27:37.404Z</sub>
 
 </div>
