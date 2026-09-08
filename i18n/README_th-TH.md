@@ -150,7 +150,7 @@ by {argument name="author" default="Steve Jobs"}
 |--------|-------|
 | 📝 คำสั่งทั้งหมด | **1784** |
 | ⭐ แนะนำ | **6** |
-| 🔄 อัปเดตล่าสุด | **วันจันทร์ที่ 7 กันยายน พ.ศ. 2569 เวลา 9 นาฬิกา 31 นาที 28 วินาที UTC** |
+| 🔄 อัปเดตล่าสุด | **วันอังคารที่ 8 กันยายน พ.ศ. 2569 เวลา 10 นาฬิกา 12 นาที 34 วินาที UTC** |
 
 </div>
 
@@ -5078,6 +5078,6 @@ A stunning ultra-realistic high-fashion studio portrait of a beautiful young wom
 **[📝 ส่งคำสั่ง](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ ให้ดาวกับที่เก็บนี้](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 README นี้ถูกสร้างขึ้นโดยอัตโนมัติ อัปเดตล่าสุด: 2026-09-07T09:31:28.023Z</sub>
+<sub>🤖 README นี้ถูกสร้างขึ้นโดยอัตโนมัติ อัปเดตล่าสุด: 2026-09-08T10:12:34.069Z</sub>
 
 </div>
