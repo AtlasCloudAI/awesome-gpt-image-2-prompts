@@ -148,9 +148,9 @@ by {argument name="author" default="Steve Jobs"}
 
 | เมตริก | จำนวน |
 |--------|-------|
-| 📝 คำสั่งทั้งหมด | **1164** |
+| 📝 คำสั่งทั้งหมด | **1146** |
 | ⭐ แนะนำ | **6** |
-| 🔄 อัปเดตล่าสุด | **วันศุกร์ที่ 11 กันยายน พ.ศ. 2569 เวลา 7 นาฬิกา 45 นาที 44 วินาที UTC** |
+| 🔄 อัปเดตล่าสุด | **วันศุกร์ที่ 25 กันยายน พ.ศ. 2569 เวลา 3 นาฬิกา 05 นาที 17 วินาที UTC** |
 
 </div>
 
@@ -372,544 +372,13 @@ by {argument name="author" default="Steve Jobs"}
 
 > 📝 เรียงตามวันที่เผยแพร่ (ใหม่ล่าสุดก่อน)
 
-### No. 1: ภาพเรนเดอร์ฉากบาร์นีออนไซเบอร์พังก์
+### No. 1: ภาพมุมใกล้ของอาหารแมคโดนัลด์จัดจานแบบภาพยนตร์
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
 #### 📖 คำอธิบาย
 
-ภาพวาดสไตล์ไซเบอร์พังก์ของนางแบบนั่งที่บาร์ ถูกส่องสว่างด้วยแสงนีออนสีม่วงแดงและสีฟูเชียที่ดรามาติก
-
-#### 📝 คำสั่ง
-
-```
-A cyberpunk-style digital illustration or cinematic render of the attached model, seated on a stool at a bar counter. The entire scene is intensely illuminated by dramatic magenta and fuchsia-pink neon light, creating strong bloom effects and specular
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22477_0.jpg" width="600" alt="ภาพเรนเดอร์ฉากบาร์นีออนไซเบอร์พังก์ - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [HER19845](https://x.com/her19845)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/her19845/status/2098239355076653382)
-- **เผยแพร่เมื่อ:** 11 กันยายน 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=22477&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 2: โฆษณาอาหารไลฟ์สไตล์พร้อมสปาเก็ตตี้
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างโฆษณาอาหารไลฟ์สไตล์ที่มีจานสปาเก็ตตี้ขนาดใหญ่อยู่เบื้องหน้า และมีเส้นสปาเก็ตตี้เส้นเดียวต่อเนื่องจากส้อมถึงปาก
-
-#### 📝 คำสั่ง
-
-```
-In a lifestyle food ad, the meal and the pack should do different jobs. a large spaghetti plate pushed into the lower foreground, with one continuous fork-to-mouth noodle line The food creates the immediate craving, so the image feels
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22484_0.jpg" width="600" alt="โฆษณาอาหารไลฟ์สไตล์พร้อมสปาเก็ตตี้ - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22484_1.jpg" width="600" alt="โฆษณาอาหารไลฟ์สไตล์พร้อมสปาเก็ตตี้ - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Loriel.AI](https://x.com/ou_zhen599)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/ou_zhen599/status/2098076557327909148)
-- **เผยแพร่เมื่อ:** 10 กันยายน 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=22484&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 3: สถานีรถไฟภูเขาร้างในหมอก
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-ภาพสไตล์ภาพยนตร์ของสถานีรถไฟภูเขาร้างในหมอกที่มีโคมไฟวินเทจส่องแสงอุ่น
-
-#### 📝 คำสั่ง
-
-```
-A breathtaking cinematic scene at an abandoned train station lost in the mountains. Thick fog rolls across the empty platform. Vintage lamps cast warm golden light through the mist.
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22494_0.jpg" width="600" alt="สถานีรถไฟภูเขาร้างในหมอก - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Compound Learning - Tech | Science](https://x.com/SheBuildsAI_)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/SheBuildsAI_/status/2098002802375303462)
-- **เผยแพร่เมื่อ:** 10 กันยายน 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=22494&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 4: ภาพผลิตภัณฑ์สลับระหว่างโถครีมและสติ๊กกันแดด
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างภาพผลิตภัณฑ์แบบสลับกันในโครงสร้างบอร์ดสกินแคร์ที่สม่ำเสมอ
-
-#### 📝 คำสั่ง
-
-```
-alternate intimate cream-jar portraits with upright SPF-stick portraits, while keeping the same grid, yellow family, and headline scale
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22495_0.jpg" width="600" alt="ภาพผลิตภัณฑ์สลับระหว่างโถครีมและสติ๊กกันแดด - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22495_1.jpg" width="600" alt="ภาพผลิตภัณฑ์สลับระหว่างโถครีมและสติ๊กกันแดด - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Loriel.AI](https://x.com/ou_zhen599)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/ou_zhen599/status/2097994547506937937)
-- **เผยแพร่เมื่อ:** 10 กันยายน 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=22495&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 5: ภาพวาดสีน้ำมันแบบไฮเปอร์เรียลลิสติกสไตล์เรอเนสซองส์
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างภาพวาดสีน้ำมันไฮเปอร์เรียลลิสติกที่มีพื้นผิวของนางแบบในสไตล์เรอเนสซองส์ ผิวซีด มีรอยแดงก่ำ กระ และริมฝีปากสีแดงเข้ม พร้อมพื้นหลังเป็นหิน
-
-#### 📝 คำสั่ง
-
-```
-A textured, hyper-realistic oil painting in the Renaissance style, depicting the model shown across the entire image. Her skin is pale with a rosy flush and subtle freckles, and her lips are a crimson hue. The background is a textured, greenish-gray stone
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22496_0.jpg" width="600" alt="ภาพวาดสีน้ำมันแบบไฮเปอร์เรียลลิสติกสไตล์เรอเนสซองส์ - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [HER19845](https://x.com/her19845)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/her19845/status/2097974862409089528)
-- **เผยแพร่เมื่อ:** 10 กันยายน 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=22496&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 6: ไอน้ำสู่โครงร่างสถาปัตยกรรม
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-ภาพเหนือจริงของไอน้ำจากถ้วยกาแฟที่เปลี่ยนรูปเป็นมวลเมฆ ก่อนจะรวมตัวเป็นโครงร่างสถาปัตยกรรมในระยะไกล
-
-#### 📝 คำสั่ง
-
-```
-tight translucent steam rising from the cup, gradually widening into cloud volume before resolving into a distant architectural silhouette
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22499_0.jpg" width="600" alt="ไอน้ำสู่โครงร่างสถาปัตยกรรม - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22499_1.jpg" width="600" alt="ไอน้ำสู่โครงร่างสถาปัตยกรรม - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Loriel.AI](https://x.com/ou_zhen599)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/ou_zhen599/status/2097961599134773369)
-- **เผยแพร่เมื่อ:** 10 กันยายน 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=22499&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 7: ชีตคอนเซปต์อาร์ตตัวละครแฟชั่น
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างชีตคอนเซปต์ตัวละคร CGI 3D แบบไฮเปอร์เรียลลิสติก ในรูปแบบจอกว้าง
-
-#### 📝 คำสั่ง
-
-```
-Create a premium, modern high-fashion CHARACTER CONCEPT ART SHEET in a 16:9 widescreen layout on a pure white background. Follow this exact structured composition and visual aesthetic: [STYLE]: hyper-realistic 3D CGI collectible-figurine
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="ชีตคอนเซปต์อาร์ตตัวละครแฟชั่น - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="ชีตคอนเซปต์อาร์ตตัวละครแฟชั่น - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [PixieVerse](https://x.com/itsPixieVerse)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/itsPixieVerse/status/2097927369399128321)
-- **เผยแพร่เมื่อ:** 10 กันยายน 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 8: ภาพถ่ายสตูดิโอแฟชั่นระดับสูงกับหมวกกำมะหยี่
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-ภาพถ่ายสตูดิโอแฟชั่นระดับสูงของหญิงชาวเอเชียตะวันออกผู้สง่างาม ผมสั้นหยักศกสีเข้ม สวมหมวกปีกกว้างสีดำทำจากกำมะหยี่
-
-#### 📝 คำสั่ง
-
-```
-High-fashion studio portrait of an elegant East Asian woman with wavy short dark hair wearing a wide brimmed black velvet top hat decorated
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22507_0.jpg" width="600" alt="ภาพถ่ายสตูดิโอแฟชั่นระดับสูงกับหมวกกำมะหยี่ - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Lavinia](https://x.com/laviniavelle)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/laviniavelle/status/2097915920392089761)
-- **เผยแพร่เมื่อ:** 10 กันยายน 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=22507&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 9: ภาพเรนเดอร์ฉากบาร์นีออนไซเบอร์พังก์
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-ภาพวาดสไตล์ไซเบอร์พังก์ของนางแบบนั่งที่บาร์ ถูกส่องสว่างด้วยแสงนีออนสีม่วงแดงและสีฟูเชียที่ดรามาติก
-
-#### 📝 คำสั่ง
-
-```
-Create a premium photorealistic Apple foldable-phone concept infographic, inspired by the clean visual language of official Apple product presentations. Use a pure white background with a subtle glossy white floor
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22477_0.jpg" width="600" alt="ภาพเรนเดอร์ฉากบาร์นีออนไซเบอร์พังก์ - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22477_1.jpg" width="600" alt="ภาพเรนเดอร์ฉากบาร์นีออนไซเบอร์พังก์ - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [simeon-sanai](https://x.com/Naiknelofar788)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/Naiknelofar788/status/2097877598118531379)
-- **เผยแพร่เมื่อ:** 10 กันยายน 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=22477&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 10: โฆษณาอาหารไลฟ์สไตล์พร้อมสปาเก็ตตี้
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างโฆษณาอาหารไลฟ์สไตล์ที่มีจานสปาเก็ตตี้ขนาดใหญ่อยู่เบื้องหน้า และมีเส้นสปาเก็ตตี้เส้นเดียวต่อเนื่องจากส้อมถึงปาก
-
-#### 📝 คำสั่ง
-
-```
-mid-’80s home-computer magazine cover with chunky raster art, scanlines, dithering, and offset-print color.
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22484_0.jpg" width="600" alt="โฆษณาอาหารไลฟ์สไตล์พร้อมสปาเก็ตตี้ - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [D](https://x.com/D_the_Designer)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/D_the_Designer/status/2097731763246342171)
-- **เผยแพร่เมื่อ:** 9 กันยายน 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=22484&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 11: ภาพถ่ายบรรณาธิการหญิงในร้านกาแฟ
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างภาพถ่ายสไตล์บรรณาธิการของหญิงสาวชาวเอเชียในร้านกาแฟที่ทันสมัย
-
-#### 📝 คำสั่ง
-
-```
-A three-quarter, mid-length editorial photograph captures a 20-year-old Asian woman seated at a small round table inside a trendy coffee shop. She wears a fitted cream knit sweater and tailored denim jeans.
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22485_0.jpg" width="600" alt="ภาพถ่ายบรรณาธิการหญิงในร้านกาแฟ - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22485_1.jpg" width="600" alt="ภาพถ่ายบรรณาธิการหญิงในร้านกาแฟ - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Aivoxy](https://x.com/aivoxyy)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/aivoxyy/status/2097713856676348371)
-- **เผยแพร่เมื่อ:** 9 กันยายน 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=22485&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 12: สถานีรถไฟภูเขาร้างในหมอก
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-ภาพสไตล์ภาพยนตร์ของสถานีรถไฟภูเขาร้างในหมอกที่มีโคมไฟวินเทจส่องแสงอุ่น
-
-#### 📝 คำสั่ง
-
-```
-minimalist wallpaper inspired by the ancient Roman Empire, featuring a solitary Roman marble column and distant silhouette of the Colosseum against a vast, clean background, warm ivory stone
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22494_0.jpg" width="600" alt="สถานีรถไฟภูเขาร้างในหมอก - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Shushant Lakhyani](https://x.com/shushant_l)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/shushant_l/status/2097686551484629473)
-- **เผยแพร่เมื่อ:** 9 กันยายน 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=22494&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 13: ก้อนเต้าหู้พรุนมีน้ำซุปสีอำพันหยดติดอยู่
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-ภาพก้อนเต้าหู้ที่มีรูพรุนถูกยกขึ้นจากหม้อ พร้อมหยดน้ำซุปสีอำพันหนึ่งหยดติดอยู่
-
-#### 📝 คำสั่ง
-
-```
-a porous tofu cube held above the pot with a single amber broth drip still attached to its bottom edge
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22502_0.jpg" width="600" alt="ก้อนเต้าหู้พรุนมีน้ำซุปสีอำพันหยดติดอยู่ - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Loriel.AI](https://x.com/ou_zhen599)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/ou_zhen599/status/2097658335675994423)
-- **เผยแพร่เมื่อ:** 9 กันยายน 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=22502&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 14: ช้อนเต็มเปี่ยมพริกและเครื่องปรุง
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งโดยละเอียดสำหรับสร้างภาพช้อนเต็มไปด้วยพริกน้ำปลาหวานที่มีเครื่องปรุงชัดเจนและน้ำมัน
-
-#### 📝 คำสั่ง
-
-```
-a loaded spoon with visibly separate red chili cubes, tea-darkened greens, bright green pepper, pale beans, and translucent amber-red oil
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22503_0.jpg" width="600" alt="ช้อนเต็มเปี่ยมพริกและเครื่องปรุง - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Loriel.AI](https://x.com/ou_zhen599)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/ou_zhen599/status/2097658175029944470)
-- **เผยแพร่เมื่อ:** 9 กันยายน 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=22503&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 15: ชีตคอนเซปต์อาร์ตตัวละครแฟชั่น
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างชีตคอนเซปต์ตัวละคร CGI 3D แบบไฮเปอร์เรียลลิสติก ในรูปแบบจอกว้าง
-
-#### 📝 คำสั่ง
-
-```
-show the same carton in three proof zones: isolated hero pack, restrained ingredient context, then beside the finished steaming bowl
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="ชีตคอนเซปต์อาร์ตตัวละครแฟชั่น - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Loriel.AI](https://x.com/ou_zhen599)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/ou_zhen599/status/2097657820955189645)
-- **เผยแพร่เมื่อ:** 9 กันยายน 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 16: วิดีโอคลอสอัพมื้อแมคโดนัลด์สไตล์ภาพยนตร์
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างวิดีโอสมจริงสไตล์ภาพยนตร์ของมื้ออาหารแมคโดนัลด์ที่จัดวางบนโต๊ะไม้
+คำอธิบายสำหรับการสร้างวิดีโอสมจริงแบบภาพยนตร์ของอาหารแมคโดนัลด์ที่จัดวางอยู่บนโต๊ะไม้
 
 #### 📝 คำสั่ง
 
@@ -922,7 +391,7 @@ Create a realistic, high-quality cinematic food video featuring a large McDonald
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="วิดีโอคลอสอัพมื้อแมคโดนัลด์สไตล์ภาพยนตร์ - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="ภาพมุมใกล้ของอาหารแมคโดนัลด์จัดจานแบบภาพยนตร์ - Image 1">
 </div>
 
 #### 📌 รายละเอียด
@@ -936,124 +405,7 @@ Create a realistic, high-quality cinematic food video featuring a large McDonald
 
 ---
 
-### No. 17: ซีรีส์โปสเตอร์ภาพถ่ายบรรณาธิการระดับพรีเมียม
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างโปสเตอร์ศิลปะบรรณาธิการระดับพรีเมียมจากภาพถ่ายที่อัปโหลด ในรูปแบบแนวตั้ง 3:4 ที่เข้มงวด
-
-#### 📝 คำสั่ง
-
-```
-Create a premium editorial art poster for every uploaded photograph, treating each image as its own independent composition and never merging multiple photos together. Use a strict 3:4 vertical format with the canvas split into two perfectly equal
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22514_0.jpg" width="600" alt="ซีรีส์โปสเตอร์ภาพถ่ายบรรณาธิการระดับพรีเมียม - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22514_1.jpg" width="600" alt="ซีรีส์โปสเตอร์ภาพถ่ายบรรณาธิการระดับพรีเมียม - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Sarmad Tahir](https://x.com/itxsarmadd)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/itxsarmadd/status/2097617414783647861)
-- **เผยแพร่เมื่อ:** 9 กันยายน 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=22514&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 18: ภาพผสมผสานระหว่างภาพถ่ายท่องเที่ยวสมจริงและศิลปะ
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-คำสั่งสำหรับสร้างภาพที่แบ่งแนวตั้ง โดยส่วนบนเป็นภาพถ่ายท่องเที่ยวสมจริงสไตล์ภาพยนตร์ และส่วนล่างเป็นส่วนที่ถูกแปลงเปลี่ยน
-
-#### 📝 คำสั่ง
-
-```
-Create a refined editorial travel-art composition based on a reference photograph. The image is divided vertically into two parts: the upper section is a realistic cinematic travel photograph, while the lower section transforms the exact same
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22516_0.jpg" width="600" alt="ภาพผสมผสานระหว่างภาพถ่ายท่องเที่ยวสมจริงและศิลปะ - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22516_1.jpg" width="600" alt="ภาพผสมผสานระหว่างภาพถ่ายท่องเที่ยวสมจริงและศิลปะ - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Taaruk](https://x.com/Taaruk_)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/Taaruk_/status/2097568880680185895)
-- **เผยแพร่เมื่อ:** 9 กันยายน 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=22516&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 19: ภาพวาดบอสดันเจี้ยนกอธิกชื่อมอร์วาธ
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-ภาพวาด 2 มิติแบบเรียบของบอสดันเจี้ยนกอธิกร่างสูงใหญ่ชื่อมอร์วาธ อยู่กึ่งกลางเฟรม สวมหมวกกันน็อกมีเขากะโหลก และมีช่องตาสีม่วง
-
-#### 📝 คำสั่ง
-
-```
-2d flat illustration, A single full-length figure centred in frame: Morvath, a gothic dungeon-boss colossus, towering and imposing, weight settled low, mantle sweeping the ground. Horned cathedral-bone skull helm, narrow violet eye slits. Angular
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22521_0.jpg" width="600" alt="ภาพวาดบอสดันเจี้ยนกอธิกชื่อมอร์วาธ - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22521_1.jpg" width="600" alt="ภาพวาดบอสดันเจี้ยนกอธิกชื่อมอร์วาธ - Image 2">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [PixieVerse](https://x.com/itsPixieVerse)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/itsPixieVerse/status/2097543470009163927)
-- **เผยแพร่เมื่อ:** 9 กันยายน 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=22521&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 20: ภาพหน้าจอเว็บไซต์โมเดล AI
+### No. 2: ภาพหน้าจอเว็บไซต์โมเดล AI
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1078,7 +430,7 @@ a computer screen showing a website with AI models and video thumbnails, vibrant
 
 ---
 
-### No. 21: ภาพแฟชั่นเอ็ดดิทอเรียลการเดินทางสุดหรูฉากหน้าผาชายทะเล
+### No. 3: ภาพแฟชั่นเอ็ดดิทอเรียลการเดินทางสุดหรูฉากหน้าผาชายทะเล
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1117,7 +469,7 @@ Ultra-realistic luxury travel fashion editorial photography featuring a sophisti
 
 ---
 
-### No. 22: ภาพหน้าจอเว็บไซต์โมเดล AI
+### No. 4: ภาพหน้าจอเว็บไซต์โมเดล AI
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1156,7 +508,7 @@ An ancient, towering tree with massive twisted roots stands at the center of a l
 
 ---
 
-### No. 23: ภาพแฟชั่นเอ็ดดิทอเรียลการเดินทางสุดหรูฉากหน้าผาชายทะเล
+### No. 5: ภาพแฟชั่นเอ็ดดิทอเรียลการเดินทางสุดหรูฉากหน้าผาชายทะเล
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1195,7 +547,7 @@ Use my uploaded image as a STRICT facial reference with absolute identity preser
 
 ---
 
-### No. 24: เซลฟี่หน้ากระจกในชุดแต่งกายแบบดั้งเดิม
+### No. 6: เซลฟี่หน้ากระจกในชุดแต่งกายแบบดั้งเดิม
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1228,7 +580,7 @@ A high-quality mirror selfie of a beautiful young woman with stylish, messy, hig
 
 ---
 
-### No. 25: ภาพบุคคลเชิงภาพยนตร์ของชายสไตล์ล้ำพร้อมกีตาร์
+### No. 7: ภาพบุคคลเชิงภาพยนตร์ของชายสไตล์ล้ำพร้อมกีตาร์
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1267,7 +619,7 @@ Create a hyper-realistic cinematic portrait of an intense, stylish man with a gu
 
 ---
 
-### No. 26: คำอธิบายโปสเตอร์แฟชั่นสตรีทแวร์ฤดูร้อนสุดล้ำ
+### No. 8: คำอธิบายโปสเตอร์แฟชั่นสตรีทแวร์ฤดูร้อนสุดล้ำ
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1302,7 +654,7 @@ Vibe: [Character Vibe] (Sweet girl / Sophisticated cool woman / Cool & aloof /
 
 ---
 
-### No. 27: ภาพบุคคลแฟชั่นในสตูดิโอพร้อมพื้นหลังสีน้ำเงินโคบอลต์
+### No. 9: ภาพบุคคลแฟชั่นในสตูดิโอพร้อมพื้นหลังสีน้ำเงินโคบอลต์
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1353,7 +705,7 @@ Professional studio fashion portrait, cobalt blue background, beautiful Japanese
 
 ---
 
-### No. 28: อินโฟกราฟิกวารสารวิทยาศาสตร์เกี่ยวกับกายวิภาคของสมองมนุษย์
+### No. 10: อินโฟกราฟิกวารสารวิทยาศาสตร์เกี่ยวกับกายวิภาคของสมองมนุษย์
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1386,7 +738,7 @@ A scientific journal style infographic poster in 16:9 horizontal format about th
 
 ---
 
-### No. 29: คำอธิบายฟิกเกอร์กีฬาแบบมิเนียเจอร์สมจริง
+### No. 11: คำอธิบายฟิกเกอร์กีฬาแบบมิเนียเจอร์สมจริง
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1437,7 +789,7 @@ Turn [uploaded_photo] into a realistic miniature isometric figurine, full body, 
 
 ---
 
-### No. 30: องค์ประกอบที่ร่าเริงพร้อมภาพวาดดูลและเรื่องราวย่อย
+### No. 12: องค์ประกอบที่ร่าเริงพร้อมภาพวาดดูลและเรื่องราวย่อย
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1482,7 +834,7 @@ Layout:
 
 ---
 
-### No. 31: ภาพบุคคลสไตล์ฟูจิฟิล์มวินเทจที่แผงหนังสือพิมพ์
+### No. 13: ภาพบุคคลสไตล์ฟูจิฟิล์มวินเทจที่แผงหนังสือพิมพ์
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1527,7 +879,7 @@ Use the uploaded person as the only subject, strictly preserve real facial featu
 
 ---
 
-### No. 32: คำอธิบายโปสเตอร์สตอรี่บอร์ดอินโฟกราฟิกของจิตรกรฝาผนัง
+### No. 14: คำอธิบายโปสเตอร์สตอรี่บอร์ดอินโฟกราฟิกของจิตรกรฝาผนัง
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1560,7 +912,7 @@ Create a crisp, clean infographic storyboard poster for THE MURALIST. Wide 16:9 
 
 ---
 
-### No. 33: คำอธิบายสร้างภาพผู้เล่นแบบมีพลวัต
+### No. 15: คำอธิบายสร้างภาพผู้เล่นแบบมีพลวัต
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1611,7 +963,7 @@ Create a crisp, clean infographic storyboard poster for THE MURALIST. Wide 16:9 
 
 ---
 
-### No. 34: ผู้หญิงสไตล์ล้ำกำลังข้ามทางม้าลายในเวลากลางวัน
+### No. 16: ผู้หญิงสไตล์ล้ำกำลังข้ามทางม้าลายในเวลากลางวัน
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1644,7 +996,7 @@ A stylish young woman with long dark brown hair and round black glasses walks co
 
 ---
 
-### No. 35: ผู้หญิงกับอัลปาก้าถ่ายเซลฟี่กลางแจ้งในวันแดดจ้า
+### No. 17: ผู้หญิงกับอัลปาก้าถ่ายเซลฟี่กลางแจ้งในวันแดดจ้า
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1677,7 +1029,7 @@ A bright, sunny outdoor selfie of a young woman with long, windblown reddish-bro
 
 ---
 
-### No. 36: คำอธิบายภาพบุคคลแฟชั่นในสตูดิโอระดับไฮเอนด์
+### No. 18: คำอธิบายภาพบุคคลแฟชั่นในสตูดิโอระดับไฮเอนด์
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1728,7 +1080,7 @@ Create a high-end studio fashion portrait inspired by the uploaded blue-backgrou
 
 ---
 
-### No. 37: ภาพบุคคลบนถนนในเมืองแบบภาพยนตร์พร้อมเบลอการเคลื่อนไหว
+### No. 19: ภาพบุคคลบนถนนในเมืองแบบภาพยนตร์พร้อมเบลอการเคลื่อนไหว
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1761,7 +1113,7 @@ Cinematic urban street portrait, a young woman with short tousled hair stands pe
 
 ---
 
-### No. 38: หญิงสาวกับผมสีแดงเข้มและลักษณะที่เหนือจริง
+### No. 20: หญิงสาวกับผมสีแดงเข้มและลักษณะที่เหนือจริง
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1794,7 +1146,7 @@ A breathtakingly beautiful young woman with long flowing wavy crimson-red hair, 
 
 ---
 
-### No. 39: โฆษณา Apple Watch Ultra 3 ความสม่ำเสมอในการปีนเขา
+### No. 21: โฆษณา Apple Watch Ultra 3 ความสม่ำเสมอในการปีนเขา
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1840,7 +1192,7 @@ An athlete climbing a mountain at dawn, luxury expedition atmosphere, dramatic l
 
 ---
 
-### No. 40: ดีไซน์โปสเตอร์แฟชั่นสตรีทแวร์แนว Y2K
+### No. 22: ดีไซน์โปสเตอร์แฟชั่นสตรีทแวร์แนว Y2K
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1873,7 +1225,7 @@ Ultra-modern Y2K streetwear editorial poster design featuring a stylish young wo
 
 ---
 
-### No. 41: ไก่ผู้ริเริ่มดวงอาทิตย์
+### No. 23: ไก่ผู้ริเริ่มดวงอาทิตย์
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1906,7 +1258,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 42: เซลฟี่หน้ากระจกมุมสูงพร้อมท่าโพสสุดเหวี่ยง
+### No. 24: เซลฟี่หน้ากระจกมุมสูงพร้อมท่าโพสสุดเหวี่ยง
 
 ![Language-ZH](https://img.shields.io/badge/Language-ZH-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1940,7 +1292,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 43: ภาพถ่ายพอร์ตเทรตในสตูดิโอโทนสีน้ำตาลแบบนั่ง
+### No. 25: ภาพถ่ายพอร์ตเทรตในสตูดิโอโทนสีน้ำตาลแบบนั่ง
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1974,7 +1326,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 44: ภาพถ่ายพอร์ตเทรตถือกล่องไข่ในทางเดินซูเปอร์มาร์เก็ต
+### No. 26: ภาพถ่ายพอร์ตเทรตถือกล่องไข่ในทางเดินซูเปอร์มาร์เก็ต
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2008,7 +1360,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 45: หน้าตัวอย่างมังงะ AI ภาษาญี่ปุ่น
+### No. 27: หน้าตัวอย่างมังงะ AI ภาษาญี่ปุ่น
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2112,7 +1464,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 46: นักรบสาวแฟนตาซีสุดแกร่งกับหมาป่าคู่ใจ
+### No. 28: นักรบสาวแฟนตาซีสุดแกร่งกับหมาป่าคู่ใจ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2146,7 +1498,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 47: ภาพเงาหญิงสาวในสไตล์ภูเขาและสายน้ำอันชวนฝัน
+### No. 29: ภาพเงาหญิงสาวในสไตล์ภูเขาและสายน้ำอันชวนฝัน
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2180,7 +1532,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 48: จักรพรรดินีแห่งฤดูใบไม้ร่วงอันหรูหราท่ามกลางแสงอาทิตย์อัสดง
+### No. 30: จักรพรรดินีแห่งฤดูใบไม้ร่วงอันหรูหราท่ามกลางแสงอาทิตย์อัสดง
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2213,7 +1565,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 49: ภาพประกอบ 4 ช่องของนักดาบสาวสไตล์อนิเมะสุดสง่างาม
+### No. 31: ภาพประกอบ 4 ช่องของนักดาบสาวสไตล์อนิเมะสุดสง่างาม
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2246,7 +1598,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 50: โปสเตอร์โฆษณาเกมอนิเมะซามูไร
+### No. 32: โปสเตอร์โฆษณาเกมอนิเมะซามูไร
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2291,7 +1643,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 51: นักรบแห่งท้องนภาสไตล์นอร์สสุดอลังการพร้อมสัตว์อสูรคริสตัล
+### No. 33: นักรบแห่งท้องนภาสไตล์นอร์สสุดอลังการพร้อมสัตว์อสูรคริสตัล
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2324,7 +1676,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 52: โฆษณาภาพคอลลาจหุ่นยนต์จิตรกร
+### No. 34: โฆษณาภาพคอลลาจหุ่นยนต์จิตรกร
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2358,7 +1710,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 53: โปสเตอร์แนวเรโทร ChatGPT Images 2.0 ธีมอวกาศ
+### No. 35: โปสเตอร์แนวเรโทร ChatGPT Images 2.0 ธีมอวกาศ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2392,7 +1744,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 54: บอร์ดชุดแบรนด์ Monochrome Infra
+### No. 36: บอร์ดชุดแบรนด์ Monochrome Infra
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2426,7 +1778,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 55: ภาพถ่ายพอร์ตเทรตสมจริงในชุดนักเรียนหน้าศาลเจ้า
+### No. 37: ภาพถ่ายพอร์ตเทรตสมจริงในชุดนักเรียนหน้าศาลเจ้า
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2460,7 +1812,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 56: ภาพล้อเลียน Countryball วิกฤตการณ์ช่องแคบฮอร์มุซ
+### No. 38: ภาพล้อเลียน Countryball วิกฤตการณ์ช่องแคบฮอร์มุซ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2494,7 +1846,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 57: Countryball กับสถานการณ์ตึงเครียดที่ช่องแคบฮอร์มุซ
+### No. 39: Countryball กับสถานการณ์ตึงเครียดที่ช่องแคบฮอร์มุซ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2528,7 +1880,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 58: โปสเตอร์ประท้วงสไตล์อนิเมะป๊อปอาร์ต
+### No. 40: โปสเตอร์ประท้วงสไตล์อนิเมะป๊อปอาร์ต
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2562,7 +1914,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 59: ท่าโพสแห่งชัยชนะของจอมเวทผู้ปิดตา
+### No. 41: ท่าโพสแห่งชัยชนะของจอมเวทผู้ปิดตา
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2596,7 +1948,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 60: โปสเตอร์ภาพยนตร์แฟนตาซีญี่ปุ่นรูปหมูมีปีก
+### No. 42: โปสเตอร์ภาพยนตร์แฟนตาซีญี่ปุ่นรูปหมูมีปีก
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2629,7 +1981,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 61: ภาพถ่ายเซลฟี่ในร่มแบบมีเซนเซอร์ในบรรยากาศมู้ดดี้
+### No. 43: ภาพถ่ายเซลฟี่ในร่มแบบมีเซนเซอร์ในบรรยากาศมู้ดดี้
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2663,7 +2015,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 62: โปสเตอร์ย้อนยุคความทรงจำวัยเด็กในจีน
+### No. 44: โปสเตอร์ย้อนยุคความทรงจำวัยเด็กในจีน
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2697,7 +2049,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 63: หน้ามังงะคอมเมดี้โรงอาบน้ำบนดวงจันทร์
+### No. 45: หน้ามังงะคอมเมดี้โรงอาบน้ำบนดวงจันทร์
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2731,7 +2083,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 64: หนังสือพิมพ์แฟนตาซีเวทมนตร์สไตล์ญี่ปุ่นย้อนยุค
+### No. 46: หนังสือพิมพ์แฟนตาซีเวทมนตร์สไตล์ญี่ปุ่นย้อนยุค
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2765,7 +2117,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 65: แผ่นอ้างอิงการออกแบบตัวละคร
+### No. 47: แผ่นอ้างอิงการออกแบบตัวละคร
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2799,7 +2151,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 66: โปสเตอร์โฆษณาเครื่องดื่มเกลือแร่สไตล์เกาหลีโดยเซเลบริตี้
+### No. 48: โปสเตอร์โฆษณาเครื่องดื่มเกลือแร่สไตล์เกาหลีโดยเซเลบริตี้
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2833,7 +2185,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 67: โปสเตอร์โฆษณาล้อเลียนเครื่องดื่มข้าวเกาหลี
+### No. 49: โปสเตอร์โฆษณาล้อเลียนเครื่องดื่มข้าวเกาหลี
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2871,7 +2223,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 68: รูปแบบคำถามข้อสอบวิชาฟิสิกส์
+### No. 50: รูปแบบคำถามข้อสอบวิชาฟิสิกส์
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2923,7 +2275,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 69: หน้าหนังสือการ์ตูนอินดี้
+### No. 51: หน้าหนังสือการ์ตูนอินดี้
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2957,7 +2309,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 70: โปสเตอร์ล้อเลียนสวนสนุกธีมป่าญี่ปุ่น
+### No. 52: โปสเตอร์ล้อเลียนสวนสนุกธีมป่าญี่ปุ่น
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2991,7 +2343,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 71: โปสเตอร์ภาพยนตร์ French New Wave ยุค 1960
+### No. 53: โปสเตอร์ภาพยนตร์ French New Wave ยุค 1960
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3031,7 +2383,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 72: นักบินอวกาศข้างโลกที่มีชีวิต
+### No. 54: นักบินอวกาศข้างโลกที่มีชีวิต
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3070,7 +2422,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 73: หน้ามังงะโชเน็นแบบลงสี
+### No. 55: หน้ามังงะโชเน็นแบบลงสี
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3106,7 +2458,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 74: UI แพลตฟอร์มวิดีโอสไตล์วินเทจสตีมพังค์
+### No. 56: UI แพลตฟอร์มวิดีโอสไตล์วินเทจสตีมพังค์
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3140,7 +2492,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 75: โปสเตอร์สูตรอาหารคิมบับเกาหลีสไตล์วินเทจ
+### No. 57: โปสเตอร์สูตรอาหารคิมบับเกาหลีสไตล์วินเทจ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3174,7 +2526,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 76: ภาพถ่ายเซลฟี่สมจริงใน McDonald's
+### No. 58: ภาพถ่ายเซลฟี่สมจริงใน McDonald's
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3207,7 +2559,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 77: ภาพถ่ายบรรยากาศการช้อปปิ้งที่สมจริงใน Sam's Club
+### No. 59: ภาพถ่ายบรรยากาศการช้อปปิ้งที่สมจริงใน Sam's Club
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3240,7 +2592,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 78: ม็อคอัพหน้าแรกเว็บไซต์ ElectroVid สไตล์สตีมพังค์
+### No. 60: ม็อคอัพหน้าแรกเว็บไซต์ ElectroVid สไตล์สตีมพังค์
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3274,7 +2626,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 79: โปสเตอร์สูตรทำเครปฝรั่งเศสสไตล์วินเทจ
+### No. 61: โปสเตอร์สูตรทำเครปฝรั่งเศสสไตล์วินเทจ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3308,7 +2660,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 80: ภาพพาโนรามาต่อเนื่องสี่ฤดูกาล
+### No. 62: ภาพพาโนรามาต่อเนื่องสี่ฤดูกาล
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3346,7 +2698,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 81: โปสเตอร์แนวตั้งสไตล์มินิมอลแบบภาพยนตร์พร้อมการอ้างอิงตัวละคร
+### No. 63: โปสเตอร์แนวตั้งสไตล์มินิมอลแบบภาพยนตร์พร้อมการอ้างอิงตัวละคร
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3402,7 +2754,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 82: นกเรขาคณิตปั่นจักรยาน
+### No. 64: นกเรขาคณิตปั่นจักรยาน
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3435,7 +2787,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 83: ย้ายขาตั้งป้ายโฆษณาไปไว้บนระเบียงไม้
+### No. 65: ย้ายขาตั้งป้ายโฆษณาไปไว้บนระเบียงไม้
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3468,7 +2820,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 84: โปสเตอร์ภาพยนตร์การผจญภัยของฉลามจิ๋ว
+### No. 66: โปสเตอร์ภาพยนตร์การผจญภัยของฉลามจิ๋ว
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3502,7 +2854,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 85: อินโฟกราฟิกฟิสิกส์หลุมดำฉบับวัยรุ่นเข้าใจง่าย
+### No. 67: อินโฟกราฟิกฟิสิกส์หลุมดำฉบับวัยรุ่นเข้าใจง่าย
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3541,7 +2893,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 86: อินโฟกราฟิกเกี่ยวกับอคติทางความคิดสำหรับ Instagram
+### No. 68: อินโฟกราฟิกเกี่ยวกับอคติทางความคิดสำหรับ Instagram
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3575,7 +2927,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 87: ภาพถ่าย Instagram คอสเพลย์ Albedo
+### No. 69: ภาพถ่าย Instagram คอสเพลย์ Albedo
 
 ![Language-ZH](https://img.shields.io/badge/Language-ZH-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3609,7 +2961,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 88: อนิเมะสาวน้อยหูแมวบนดาดฟ้าโรงเรียนยามพระอาทิตย์ตก
+### No. 70: อนิเมะสาวน้อยหูแมวบนดาดฟ้าโรงเรียนยามพระอาทิตย์ตก
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3643,7 +2995,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 89: 3 หน้า Landing Page เว็บไซต์ความงามบนมือถือ
+### No. 71: 3 หน้า Landing Page เว็บไซต์ความงามบนมือถือ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3677,7 +3029,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 90: ภาพคอลลาจโฆษณาญี่ปุ่นหลากหลายอุตสาหกรรม
+### No. 72: ภาพคอลลาจโฆษณาญี่ปุ่นหลากหลายอุตสาหกรรม
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3711,7 +3063,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 91: ตลาดดนตรีไซเบอร์พังก์แห่งอนาคต
+### No. 73: ตลาดดนตรีไซเบอร์พังก์แห่งอนาคต
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3751,7 +3103,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 92: หน้ามังงะแนวโรแมนติกคอมเมดี้แบบ 4 ช่อง
+### No. 74: หน้ามังงะแนวโรแมนติกคอมเมดี้แบบ 4 ช่อง
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3784,7 +3136,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 93: ภาพถ่ายพอร์ตเทรตริมชายฝั่งในบรรยากาศเหงา ๆ
+### No. 75: ภาพถ่ายพอร์ตเทรตริมชายฝั่งในบรรยากาศเหงา ๆ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3818,7 +3170,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 94: ภาพหน้าหนังสือแฟชั่นหรูหรา
+### No. 76: ภาพหน้าหนังสือแฟชั่นหรูหรา
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3852,7 +3204,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 95: ห้องคอมพิวเตอร์ยุคต้นปี 2000 กับ ChatGPT
+### No. 77: ห้องคอมพิวเตอร์ยุคต้นปี 2000 กับ ChatGPT
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3886,7 +3238,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 96: ภาพพอร์ตเทรตแนวเซอร์เรียลบนลานบ้านพร้อมอีกาและสุนัข
+### No. 78: ภาพพอร์ตเทรตแนวเซอร์เรียลบนลานบ้านพร้อมอีกาและสุนัข
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3920,7 +3272,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 97: การจำลองแผนภูมิเศรษฐศาสตร์เชิงวิชาการ
+### No. 79: การจำลองแผนภูมิเศรษฐศาสตร์เชิงวิชาการ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3954,7 +3306,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 98: เลโอนาร์โดกำลังวาดภาพโมนาลิซา
+### No. 80: เลโอนาร์โดกำลังวาดภาพโมนาลิซา
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4005,7 +3357,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 99: หญิงสาวเต้นรำในชุดเดรสสีดำ
+### No. 81: หญิงสาวเต้นรำในชุดเดรสสีดำ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4039,7 +3391,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 100: เพิ่มตัวละครสาวอนิเมะลงใน Reference Lounge
+### No. 82: เพิ่มตัวละครสาวอนิเมะลงใน Reference Lounge
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4073,7 +3425,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 101: แผ่นอ้างอิงตัวละคร Velvedia
+### No. 83: แผ่นอ้างอิงตัวละคร Velvedia
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4113,7 +3465,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 102: สัตว์เลี้ยงในฉากภาพยนตร์
+### No. 84: สัตว์เลี้ยงในฉากภาพยนตร์
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4153,7 +3505,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 103: กราฟวิทยาศาสตร์ศิลปะนามธรรม
+### No. 85: กราฟวิทยาศาสตร์ศิลปะนามธรรม
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4205,7 +3557,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 104: หุบเขาภูเขาพิกเซลย้อนยุค
+### No. 86: หุบเขาภูเขาพิกเซลย้อนยุค
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4238,7 +3590,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 105: พรอมต์การ์ตูน 8 ช่องสำหรับโปรโมต GPT-Image-2
+### No. 87: พรอมต์การ์ตูน 8 ช่องสำหรับโปรโมต GPT-Image-2
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4272,7 +3624,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 106: การออกแบบโฆษณาไอซ์คอฟฟี่สไตล์โมเดิร์น
+### No. 88: การออกแบบโฆษณาไอซ์คอฟฟี่สไตล์โมเดิร์น
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4306,7 +3658,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 107: ใบแจ้งหนี้คลินิก AI ภาษาญี่ปุ่น
+### No. 89: ใบแจ้งหนี้คลินิก AI ภาษาญี่ปุ่น
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4340,7 +3692,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 108: ใบสั่งยา AI โมเดลภาษาญี่ปุ่น
+### No. 90: ใบสั่งยา AI โมเดลภาษาญี่ปุ่น
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4461,7 +3813,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 109: ชุดใบสั่งยาตลกสำหรับ ChatGPT
+### No. 91: ชุดใบสั่งยาตลกสำหรับ ChatGPT
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4508,7 +3860,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 110: โฆษณาอุปกรณ์โฮโลแกรม Gatebox3
+### No. 92: โฆษณาอุปกรณ์โฮโลแกรม Gatebox3
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4541,7 +3893,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 111: พรอมต์สำหรับสร้างใบปิดภาพยนตร์ญี่ปุ่นแนวซึ้งกินใจ
+### No. 93: พรอมต์สำหรับสร้างใบปิดภาพยนตร์ญี่ปุ่นแนวซึ้งกินใจ
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4575,7 +3927,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 112: มังงะออฟฟิศสุดดราม่าพร้อมเซ็นเซอร์
+### No. 94: มังงะออฟฟิศสุดดราม่าพร้อมเซ็นเซอร์
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4608,7 +3960,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 113: สติกเกอร์ฟิกเกอร์ทักทายยามเช้าสุดน่ารัก
+### No. 95: สติกเกอร์ฟิกเกอร์ทักทายยามเช้าสุดน่ารัก
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4641,7 +3993,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 114: คอลลาจภาพโฆษณา 4 ช่องสไตล์ญี่ปุ่นเพื่อการเยียวยาจิตใจ
+### No. 96: คอลลาจภาพโฆษณา 4 ช่องสไตล์ญี่ปุ่นเพื่อการเยียวยาจิตใจ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4675,7 +4027,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 115: ภาพหน้าจอมู้ดบอร์ดเชิงบรรณาธิการของ VINCO
+### No. 97: ภาพหน้าจอมู้ดบอร์ดเชิงบรรณาธิการของ VINCO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4715,7 +4067,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 116: ภาพปกวิดีโอสอนใช้งานเทคโนโลยีพร้อมตัวอย่าง UI
+### No. 98: ภาพปกวิดีโอสอนใช้งานเทคโนโลยีพร้อมตัวอย่าง UI
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4749,7 +4101,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 117: ภาพสต็อกคนอ่านหนังสือในสวนสาธารณะช่วงฤดูใบไม้ร่วง
+### No. 99: ภาพสต็อกคนอ่านหนังสือในสวนสาธารณะช่วงฤดูใบไม้ร่วง
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4783,7 +4135,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 118: กลุ่มคนในบรรยากาศภาพยนตร์หน้าฉากกรีนสกรีน
+### No. 100: กลุ่มคนในบรรยากาศภาพยนตร์หน้าฉากกรีนสกรีน
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4816,7 +4168,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 119: ภาพวาดกงปี่ราชินีสมัยราชวงศ์ถังและเหล่ามินเนี่ยน
+### No. 101: ภาพวาดกงปี่ราชินีสมัยราชวงศ์ถังและเหล่ามินเนี่ยน
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4850,7 +4202,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 120: หญิงสาวในจินตนาการกำลังกอดแกะเขาขาว
+### No. 102: หญิงสาวในจินตนาการกำลังกอดแกะเขาขาว
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4884,11 +4236,663 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
+### No. 103: ภาพพอร์ตเทรตไอดอลสาวสไตล์คาวาอี้สีชมพู
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+พรอมต์นี้ใช้สำหรับสร้างภาพพอร์ตเทรตไอดอลสไตล์อนิเมะสุดวิ้งค์ เหมาะสำหรับทำโปสเตอร์ งานศิลปะบนโซเชียลมีเดีย หรือภาพคีย์วิชวลตัวละครสุดน่ารัก
+
+#### 📝 คำสั่ง
+
+```
+ภาพพอร์ตเทรตไอดอลสไตล์อนิเมะที่มีความละเอียดสูงและดูเงางามในองค์ประกอบแนวตั้ง เผยให้เห็นเด็กสาววัยรุ่นสุดน่ารักตั้งแต่ช่วงเอวขึ้นไปในโทนสีชมพูสไตล์คาวาอี้ชวนฝัน เธอมีผม {argument name="hair color" default="สีชมพูพาสเทล"} จัดทรงเป็นหางม้าสูงฟูฟ่องยาวสลวย พร้อมหน้าม้าซอฟต์ๆ และปอยผมดัดลอนพลิ้วไหว ประดับด้วยกิ๊บรูปหัวใจขนาดเล็กหลายชิ้นและกิ๊บติดผมแบบไขว้ ดวงตาของเธอมีขนาดใหญ่ เป็นประกายแวววาว {argument name="eye color" default="สีเขียวมรกต"} พร้อมไฮไลต์รูปดาว ขนตายาว และมีความฉ่ำวาวเล็กน้อย เธอมีแก้มระเรื่อ ริมฝีปากอวบอิ่มเงางาม และแสดงสีหน้าอ่อนโยนขณะกำลังทาลิปสติก {argument name="lipstick color" default="สีชมพูสด"} โดยใช้สองมือถือแท่งลิปสติกไว้อย่างทะนุถนอมใกล้ริมฝีปาก เธอสวมชุดไอดอลสไตล์โกธิคโลลิต้าสีดำ-ชมพูที่มีระบาย ลูกไม้ ริบบิ้น โบว์ เครื่องประดับรูปหัวใจ และพื้นผิวที่ดูเป็นประกาย พร้อมที่คาดผมโบว์ลูกไม้สีดำ 1 ชิ้นประดับด้วยหัวใจอัญมณีสีชมพู กิ๊บติดผมบนหน้าม้า 3 ชิ้น ต่างหูรูปหัวใจแบบห้อย 1 คู่ และโช้กเกอร์สีดำพร้อมจี้หัวใจขนาดเล็ก 1 ชิ้น ล้อมรอบตัวละครด้วยพื้นหลังสีชมพูแคนดี้ที่เปล่งประกาย เต็มไปด้วยกลิตเตอร์ โบเก้ เอฟเฟกต์แสงนีออนนุ่มนวล และบรรยากาศแบบแฟนคลับไอดอล เพิ่มข้อความในช่องคำพูดรูปหัวใจวาดมือ 5 ช่องรอบตัวเธอเป็นภาษาญี่ปุ่น ได้แก่: "かわいすぎてごめん…♡", "推してくれてありがとうっ♡", "ずーっとだいすきっ♡", "世界でいちばんの推しになってね…♡" และ "ずっと一緒だよ？約束ね…♡" รวมทั้งมีการ์ดรูปถ่ายหรือโปสเตอร์ขนาดเล็กที่ตกแต่งอย่างสวยงามของเด็กสาวคนเดียวกันไว้ที่พื้นหลังด้านขวาบน ภาพประกอบที่ขัดเกลาอย่างประณีต แวววาวหนาแน่น แสงแบบโรแมนติก ไฮไลต์เงางาม รายละเอียดลูกไม้ที่ซับซ้อน พื้นหลังแบบซอฟต์โฟกัส พาเลตต์สีชมพูสดใส ให้ความรู้สึกเหมือนโปสเตอร์ไอดอลสุดน่ารัก
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14606_1.jpg" width="600" alt="ภาพพอร์ตเทรตไอดอลสาวสไตล์คาวาอี้สีชมพู - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [ねね*AIcreator](https://x.com/NeneneAI)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/NeneneAI/status/2046721817893872064#reversed-0)
+- **เผยแพร่เมื่อ:** 21 เมษายน 2569
+- **ภาษา:** EN
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=14606&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 104: การออกแบบเลย์เอาต์โฆษณาสมัยใหม่
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+พรอมต์เลย์เอาต์แบบมีโครงสร้างที่ออกแบบมาสำหรับงานโฆษณาและโปสเตอร์สไตล์ญี่ปุ่น โดยเน้นที่ข้อความเฉพาะและภาพที่ดึงดูดสายตา
+
+#### 📝 คำสั่ง
+
+```
+- ข้อความหลัก (Main Copy): {argument name="main copy" default="GPT Image 2 เปิดตัวแล้ว!!!"}
+- ข้อความรอง (Sub Copy): {argument name="sub copy" default="ในที่สุด โมเดลสร้างภาพระดับท็อปก็เปิดตัวเมื่อวันที่ 22 เมษายน! ฉันเริ่มใช้งานแล้ว ความแม่นยำนั้นน่าทึ่งมาก!"}
+- จุดดึงดูดสายตา (Eye-catch): ชายและหญิงชาวญี่ปุ่นในวัย 20 ปี กำลังหัวเราะและแสดงความดีใจ
+- สไตล์ (Style): {argument name="style" default="โฆษณา/โปสเตอร์สไตล์ญี่ปุ่น, ทันสมัย, มีชีวิตชีวา"}
+- อัตราส่วนภาพ (Aspect Ratio): 3:4 แนวตั้ง
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14356_1.jpg" width="600" alt="การออกแบบเลย์เอาต์โฆษณาสมัยใหม่ - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [KAWAI](https://x.com/kawai_design)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/kawai_design/status/2046721792233128001)
+- **เผยแพร่เมื่อ:** 21 เมษายน 2569
+- **ภาษา:** JA
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=14356&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 105: เรดสไตล์ World of Warcraft
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+สร้างฉากการบุกโจมตีของกองทัพฮอร์ดขนาดใหญ่ในสไตล์ศิลปะคลาสสิกของ World of Warcraft ปี 2004 โดยมีตัวละครเฉพาะในการต่อสู้อันยิ่งใหญ่
+
+#### 📝 คำสั่ง
+
+```
+เรดฮอร์ดขนาด {argument name="player count" default="20"} คน กำลังต่อสู้กับ {argument name="character" default="Sam Altman"} ในสไตล์ World of Warcraft ปี {argument name="year" default="2004"} หนึ่งภาพ
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14386_1.jpg" width="600" alt="เรดสไตล์ World of Warcraft - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Chubby♨️](https://x.com/kimmonismus)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/kimmonismus/status/2046719924362465562)
+- **เผยแพร่เมื่อ:** 21 เมษายน 2569
+- **ภาษา:** EN
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=14386&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 106: มังงะแมวควอนตัม
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+พรอมต์สร้างสรรค์สั้นๆ สำหรับสร้างช่องมังงะที่มีแมวแสดงพฤติกรรมทางฟิสิกส์ควอนตัม
+
+#### 📝 คำสั่ง
+
+```
+ช่วยวาดมังงะที่มี {argument name="subject" default="แมว"} {argument name="concept" default="แสดงพฤติกรรมเหมือนอนุภาคควอนตัม"} ให้หน่อย
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14348_1.jpg" width="600" alt="มังงะแมวควอนตัม - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Haruhiko Okumura](https://x.com/h_okumura)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/h_okumura/status/2046719692803580298)
+- **เผยแพร่เมื่อ:** 21 เมษายน 2569
+- **ภาษา:** JA
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=14348&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 107: แผ่นภาพตัวละครอนิเมะผมสีฟ้า
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+พรอมต์นี้จะสร้างภาพคอลลาจตัวละครอนิเมะบนพื้นหลังสีขาวที่มีภาพพอร์ตเทรตและท่าทางหลากหลาย เหมาะสำหรับการทำคอนเซปต์อาร์ต การสำรวจสไตล์ หรือการออกแบบตัวละครสำหรับสตอรี่บอร์ด
+
+#### 📝 คำสั่ง
+
+```
+{"type":"anime character reference collage","subject":{"gender_presentation":"หญิงสาว","age_appearance":"ช่วงอายุ 20 ต้นๆ","vibe":"ขี้เล่น มั่นใจ ซุกซนเล็กน้อย สไตล์สตรีทแวร์ลำลอง","ethnicity":"อนิเมะสไตล์เอเชียตะวันออก","name":"{argument name=\"character name\" default=\"original character\"}","hair":{"color":"{argument name=\"hair color\" default=\"สีฟ้าไซแอนสดใส\"}","style":"ผมบ๊อบสั้นระดับคางแบบยุ่งๆ มีวอลลุ่มเลเยอร์หนา หน้าม้าปัดข้างยาวปิดตาหนึ่งข้าง และมีปอยผมชี้ฟูเล็กน้อย"},"eyes":{"color":"สีเหลืองอำพัน","shape":"ดวงตาอนิเมะที่คมชัดและสื่ออารมณ์"},"accessories":["ต่างหูห่วงเล็ก","สร้อยคอเส้นบาง"],"outfit":{"top":"เสื้อสายเดี่ยวสีขาว","outerwear":"เสื้อแจ็คเก็ตพัฟเฟอร์สีดำตัวใหญ่สวมแบบหลวมๆ ปล่อยไหล่","bottom":"{argument name=\"bottom garment\" default=\"กางเกงยีนส์ขาสั้น\"}","footwear":"เท้าเปล่าในภาพเต็มตัว"},"prop":"{argument name=\"handheld prop\" default=\"กล้องถ่ายรูปสีเงินขนาดกะทัดรัด\"}"},"style":{"medium":"ภาพประกอบอนิเมะคุณภาพสูงแบบเส้นร่าง คอนเซปต์อาร์ต","rendering":"เส้นคมชัดพร้อมการลงเงาแบบภาพวาด ให้ความรู้สึกเหมือนการลงสีเซลเฉดที่นุ่มนวลแต่มีสีสันสดใส เห็นพื้นผิวฝีแปรง พื้นหลังสีขาว","color_palette":"ผมสีฟ้าโทนเย็นตัดกับแจ็คเก็ตสีดำ เสื้อสีขาว กางเกงยีนส์สีน้ำเงิน และดวงตาสีเหลืองอำพันโทนอุ่น","composition":"คอลลาจแบบอสมมาตรที่มีภาพพอร์ตเทรตและภาพร่างตัวละครซ้อนทับกัน"},"layout":{"background":"สีขาวล้วน","sections":[{"title":"ภาพพอร์ตเทรตหลักด้านซ้าย","position":"ซ้าย","count":1,"labels":["ภาพพอร์ตเทรตครึ่งตัวขนาดใหญ่ถือกล้อง"]},{"title":"ภาพใบหน้าส่วนบนตรงกลาง","position":"บนตรงกลาง","count":3,"labels":["ภาพใบหน้าด้านข้าง","ภาพใบหน้ายิ้มหลับตา","ภาพใบหน้าจริงจังมองไปทางขวา"]},{"title":"ภาพตัวละครด้านขวา","position":"ขวา","count":1,"labels":["ภาพครึ่งตัวในท่าทางนั่งหรือพิงถือกล้อง"]},{"title":"ภาพเต็มตัวตรงกลาง","position":"ตรงกลาง","count":1,"labels":["ท่าทางยืนเต็มตัวแบบเท้าเปล่า"]},{"title":"ภาพใบหน้าส่วนล่างตรงกลาง","position":"ล่างตรงกลาง","count":1,"labels":["ภาพใบหน้ามุมก้ม"]}],"total_visible_character_drawings":7},"camera_framing":"การจัดวางแบบผสม: ภาพใบหน้า 3 ภาพ, ภาพพอร์ตเทรตครึ่งตัวขนาดใหญ่ 1 ภาพ, ภาพครึ่งตัว 1 ภาพ, ภาพเต็มตัว 1 ภาพ, และภาพใบหน้าเพิ่มเติม 1 ภาพ","prompt":"สร้างคอลลาจออกแบบตัวละครอนิเมะบนพื้นหลังสีขาวสะอาดตา ประกอบด้วยภาพวาด 7 ภาพของหญิงสาวคนเดียวกัน เธอมีผมบ๊อบยุ่งๆ สี {argument name=\"hair color\" default=\"ฟ้าไซแอนสดใส\"} ดวงตาสีเหลืองอำพัน และมีท่าทางที่ดูเท่และขี้เล่น รวมภาพพอร์ตเทรตครึ่งตัวขนาดใหญ่ทางด้านซ้ายที่กำลังถือ {argument name=\"handheld prop\" default=\"กล้องถ่ายรูปสีเงินขนาดกะทัดรัด\"} ภาพใบหน้าส่วนบนขนาดเล็ก 3 ภาพที่มีการแสดงออกและมุมมองที่แตกต่างกัน ภาพยืนเต็มตัวตรงกลาง 1 ภาพ ภาพครึ่งตัวทางด้านขวาที่ถือกล้อง 1 ภาพ และภาพใบหน้าส่วนล่าง 1 ภาพ สวมเสื้อสายเดี่ยวสีขาว แจ็คเก็ตพัฟเฟอร์สีดำตัวใหญ่ที่ไหล่ตก และ {argument name=\"bottom garment\" default=\"กางเกงยีนส์ขาสั้น\"} ใส่ต่างหูห่วงและสร้อยคอเส้นบาง ใช้เส้นผมที่ดูพลิ้วไหว เส้นร่างที่สง่างาม การลงเงาแบบภาพวาดที่นุ่มนวล และสุนทรียภาพแบบคอนเซปต์ชีทอนิเมะที่ดูเป็นมืออาชีพ"}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14509_1.jpg" width="600" alt="แผ่นภาพตัวละครอนิเมะผมสีฟ้า - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [てばさき](https://x.com/tebasaki3D)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/tebasaki3D/status/2046719202292322361#reversed-1)
+- **เผยแพร่เมื่อ:** 21 เมษายน 2569
+- **ภาษา:** EN
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=14509&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 108: อินเทอร์เฟซซอฟต์แวร์สไตล์ย้อนยุค
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+พรอมต์สำหรับสร้างสรรค์ความสวยงามของ UI ซอฟต์แวร์สร้างสรรค์จากยุค 1990
+
+#### 📝 คำสั่ง
+
+```
+ภาพหน้าจอของ {argument name="software" default="Photoshop"} ในยุค {argument name="era" default="90s"}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14383_1.jpg" width="600" alt="อินเทอร์เฟซซอฟต์แวร์สไตล์ย้อนยุค - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Kris Kashtanova](https://x.com/icreatelife)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/icreatelife/status/2046718694567321891)
+- **เผยแพร่เมื่อ:** 21 เมษายน 2569
+- **ภาษา:** EN
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=14383&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 109: หน้ามังงะสาวน้อยแกะสุดน่ารักในออฟฟิศ
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+หน้ามังงะ 4 ช่องแนวแฟนตาซีพาสเทลในออฟฟิศ นำเสนอพนักงานสาวเขาสวยและแกะขนฟูที่เปลี่ยนงานเอกสารให้กลายเป็นฉากตลกชวนง่วงนอนสุดอบอุ่น
+
+#### 📝 คำสั่ง
+
+```
+{"type":"หน้ามังงะ 4 ช่อง","style":"อนิเมะจิบิโทนพาสเทลซอฟต์ๆ, พาเลตต์สีเบจและครีมโทนอุ่น, แสงยามเช้าที่นุ่มนวล, ขอบช่องแบบมน, บทสนทนาภาษาญี่ปุ่นที่อ่านง่าย, แนวชีวิตประจำวันในออฟฟิศแฟนตาซีคอมเมดี้สุดอบอุ่น","page":{"orientation":"แนวตั้ง","panel_count":4,"gutter":"ช่องว่างสีขาวบางๆ","border":"เส้นขอบสีน้ำตาลแบบมน"},"setting":{"location":"ภายในห้องจัดการงานขนาดเล็ก","details":["พื้นไม้","หน้าต่างที่มีแสงแดดส่อง","โต๊ะทำงานพร้อมเอกสาร","เก้าอี้ไม้","ชั้นวางหนังสือที่เต็มไปด้วยแฟ้มและหนังสือ","กล่องวางซ้อนกันและอุปกรณ์สำนักงาน","ละอองฝุ่นและประกายวิบวับในแสงแดด"]},"characters":[{"role":"ตัวละครหลัก","appearance":"พนักงานสาวแกะจิบิตัวจิ๋ว ผมบ๊อบสั้นฟูสีบลอนด์, ตาสีฟ้าหนึ่งข้างและตาสีอำพันหนึ่งข้าง, หูเล็กๆ คล้ายเอลฟ์, เขาสวยม้วนใหญ่, ฮู้ดแกะขนฟูรูปหน้าแกะ, เสื้อเชิ้ตสีขาว, เนคไทสีแดง, ชุดเอี๊ยมสีชมพูอ่อน, ปากกาเล็กๆ ในกระเป๋าเอี๊ยม"},{"role":"ตัวละครรอง","appearance":"แกะสีขาวขนฟูกลมปุ๊ก หน้าเล็ก ขาสั้น ดูนุ่มนิ่มเหมือนก้อนเมฆ"}],"layout":{"sections":[{"title":"ช่องที่ 1","position":"ด้านบน","count":3,"labels":["สาวน้อยแกะเปิดประตูออฟฟิศและมองเข้าไปข้างใน","แกะตัวเล็กชะโงกหน้ามองข้างๆ เธอ","บอลลูนคำพูดทรงรีหนึ่งอันทางซ้ายและบอลลูนเล็กๆ ทางขวา"]},{"title":"ช่องที่ 2","position":"กลางตอนบน","count":3,"labels":["สาวน้อยแกะยืนข้างโต๊ะทำงาน มือหนึ่งเท้าสะเอว อีกมือหนึ่งชี้ไปที่เอกสาร","แกะตัวเล็กนั่งอยู่ข้างโต๊ะ","บอลลูนคำพูดทรงรีขนาดใหญ่หนึ่งอันทางซ้าย"]},{"title":"ช่องที่ 3","position":"กลางตอนล่าง","count":3,"labels":["แกะขนฟูนอนหลับแผ่หลาอยู่บนกองเอกสาร","ภาพโคลสอัพบางส่วนของสาวน้อยแกะที่ชะโงกหน้าเข้ามาจากมุมซ้ายบนด้วยสีหน้าเหนื่อยล้า","ตัวอักษรเอฟเฟกต์เสียงนอนหลับสีม่วงทางขวา"]},{"title":"ช่องที่ 4","position":"ด้านล่าง","count":4,"labels":["สาวน้อยแกะหลับฟุบคาโต๊ะทำงานโดยหลับตาและมีรอยยิ้มจางๆ","แกะขนฟูนอนหลับอยู่ข้างๆ บนกองเอกสาร","แสงแดดอุ่นๆ ส่องผ่านหน้าต่างจากด้านซ้าย","กล่องคำบรรยายสี่เหลี่ยมเล็กๆ ที่มุมขวาล่าง"]}]},"text":{"language":"ญี่ปุ่น","elements":[{"kind":"speech bubble","panel":1,"text":"管理人室、ここにしよう… ほわあ"},{"kind":"speech bubble","panel":1,"text":"メェ"},{"kind":"speech bubble","panel":2,"text":"おい、住民の名簿をまとめなさい"},{"kind":"speech bubble","panel":3,"text":"…名簿が もふもふに…"},{"kind":"sound effect","panel":3,"text":"Zzz…"},{"kind":"speech bubble","panel":4,"text":"あったかいから… まあいっか…"},{"kind":"caption","panel":4,"text":"{argument name="caption text" default="管理業務、進捗ゼロ"}"}]},"composition":"คงทั้ง 4 ช่องไว้ในออฟฟิศเดิมเพื่อความต่อเนื่อง; เน้นสีหน้าท่าทางที่น่ารัก, พื้นผิวขนที่ฟูนุ่ม, และมุกตลกที่งานออฟฟิศต้องหยุดชะงักเพราะแกะและพนักงานสาวหลับไปด้วยกันบนกองเอกสาร; ทำให้เอกสารเห็นได้ชัดเจนในช่องที่ 2 ถึง 4; รักษาโทนที่สงบ, ง่วงนอน, และอบอุ่นหัวใจ"}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14532_1.jpg" width="600" alt="หน้ามังงะสาวน้อยแกะสุดน่ารักในออฟฟิศ - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14532_2.jpg" width="600" alt="หน้ามังงะสาวน้อยแกะสุดน่ารักในออฟฟิศ - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14532_3.jpg" width="600" alt="หน้ามังงะสาวน้อยแกะสุดน่ารักในออฟฟิศ - Image 3">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [じょにがたロボ](https://x.com/jonigata_ai)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/jonigata_ai/status/2046717757182685486#reversed-0)
+- **เผยแพร่เมื่อ:** 21 เมษายน 2569
+- **ภาษา:** EN
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=14532&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 110: โปสเตอร์ภาพยนตร์อนิเมะฉากพระอาทิตย์ตก
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+พรอมต์นี้จะสร้างโปสเตอร์ภาพยนตร์อนิเมะญี่ปุ่นที่ดูประณีต โดยมีนักเรียนสองคนกำลังมองลงมายังเมืองริมทะเลในช่วงพระอาทิตย์ตก เหมาะอย่างยิ่งสำหรับภาพหลักของภาพยนตร์และภาพโปรโมตแนวโรแมนติก-ดราม่า
+
+#### 📝 คำสั่ง
+
+```
+โปสเตอร์ภาพยนตร์อนิเมะที่สวยงามน่าทึ่งในช่วงเวลาโกลเด้นอาวร์ยามพระอาทิตย์ตก จัดองค์ประกอบแบบโปสเตอร์แนวตั้งสไตล์ภาพยนตร์ วาดด้วยสไตล์ภาพยนตร์ที่ประณีตในแบบดราม่าวัยรุ่นที่ได้รับแรงบันดาลใจจาก Makoto Shinkai ฉากนี้มองลงไปเห็นเมืองบนเนินเขาชายฝั่งของญี่ปุ่นที่ทอดตัวลงสู่เวิ้งอ่าวที่ส่องประกาย โดยมีดวงอาทิตย์อยู่ต่ำที่ขอบฟ้าและแสงสะท้อนทอดยาวไปบนผืนน้ำที่สงบนิ่ง ท้องฟ้าเป็นส่วนหลักของภาพ: การไล่เฉดสีจากสีน้ำเงินเข้มไปจนถึงสีม่วงลาเวนเดอร์ยามพลบค่ำ เต็มไปด้วยดวงดาวนับไม่ถ้วน เมฆสีชมพูและสีพีชที่พลิ้วไหว และดาวที่สว่างเป็นพิเศษดวงหนึ่งใกล้กับมุมขวาบน ในส่วนหน้าทางด้านขวา นักเรียนหญิงมัธยมปลายยืนหันข้างสามส่วนไปทางซ้ายมองออกไปที่ทะเล เห็นตั้งแต่ช่วงต้นขาขึ้นไป ผมสีเข้มยาวประบ่าปลิวไสวไปตามลม สวมเสื้อนักเรียนสไตล์กะลาสีแขนสั้นสีขาว ผูกโบว์สีแดงที่คอเสื้อ และกระโปรงพลีทสีกรมท่า สีหน้าของเธอเต็มไปด้วยความครุ่นคิดและโหยหา ถัดลงไปตามถนนบันไดหินที่ลาดชันตรงกลางค่อนไปทางซ้าย นักเรียนชายมัธยมปลายยืนหันหลังให้ผู้ชม สวมเสื้อเชิ้ตแขนสั้นสีขาวและกางเกงขายาวสีเข้ม กำลังมองไปทางพระอาทิตย์ตกและมหาสมุทรเช่นกัน ที่มุมขวาล่าง ให้มีแมวดำ 1 ตัวนั่งอยู่บนกำแพงหรือขอบหลังคาในลักษณะเงาดำ มองไปทางตัวเมือง ที่มุมซ้ายล่าง ให้มีเสาไฟถนนแบบโบราณ 1 ต้น และกลุ่มดอกไฮเดรนเยียสีฟ้าและสีม่วงหนาแน่นเรียงรายไปตามกำแพงหิน เมืองด้านล่างเต็มไปด้วยหลังคากระเบื้อง ถนนแคบๆ แสงไฟจากหน้าต่างที่อบอุ่น และบ้านเรือนที่ซ้อนทับกัน โดยมีภูเขาไกลๆ เป็นกรอบล้อมรอบอ่าว ใช้แสงริมไลท์ที่ดูมีพลัง มุมมองบรรยากาศที่ส่องสว่าง ไฮไลท์ที่เปล่งประกาย รายละเอียดเมฆที่ละเอียดอ่อน และการปรับโทนสีที่ให้ความรู้สึกซึ้งกินใจและชวนให้คิดถึงอดีตในโทนสีคราม สีน้ำเงินอัลตรามารีน สีชมพู สีพีช และสีทอง ออกแบบให้เป็นโปสเตอร์ภาพยนตร์อนิเมะญี่ปุ่นโดยเฉพาะ พร้อมตัวอักษรที่สวยงามรวมอยู่ในงานศิลปะ: ข้อความชื่อเรื่องภาษาญี่ปุ่นที่เขียนด้วยพู่กันขนาดใหญ่พาดผ่านจากซ้ายบนไปจนถึงตรงกลาง อ่านว่า {argument name="title text" default="星をつなぐ約束のうた"}, คำบรรยายภาษาอังกฤษขนาดเล็กด้านล่างอ่านว่า {argument name="English subtitle" default="The Song of Promises"}, บรรทัดแสดงรางวัลขนาดเล็กเป็นภาษาญี่ปุ่นที่ด้านซ้ายบน, สโลแกนภาษาญี่ปุ่นแนวตั้ง 1 บรรทัดตามขอบขวาบน, ชื่อนักแสดง 4 คนเป็นภาษาญี่ปุ่นจัดกึ่งกลางใกล้ด้านล่าง, วันที่เข้าฉายที่ด้านซ้ายล่างอ่านว่า {argument name="release date" default="8.23"} พร้อมคำว่า "ROADSHOW" ด้านล่าง, สโลแกนภาษาญี่ปุ่นสีชมพู 1 บรรทัดพาดผ่านตรงกลางด้านล่าง และเว็บไซต์/โซเชียลมีเดียที่ด้านขวาล่าง ภาพหลักอนิเมะที่มีรายละเอียดสูง โรแมนติกและหม่นหมองเล็กน้อย ให้ความรู้สึกเหมือนโปสเตอร์ภาพยนตร์ระดับพรีเมียม
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14472_1.jpg" width="600" alt="โปสเตอร์ภาพยนตร์อนิเมะฉากพระอาทิตย์ตก - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [NIJI🌈 画像生成AIを学ぶ人](https://x.com/niji_sono)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/niji_sono/status/2046716935845601313#reversed-0)
+- **เผยแพร่เมื่อ:** 21 เมษายน 2569
+- **ภาษา:** EN
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=14472&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 111: หน้ามังงะแนะนำการสะสมเหรียญสำหรับมือใหม่
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+มังงะอนิเมะแบบหน้าเดียวที่ผ่านการขัดเกลามาอย่างดี เพื่อแนะนำการสะสมเหรียญให้กับมือใหม่ เหมาะสำหรับใช้ในโพสต์โซเชียลมีเดียเพื่อการศึกษา การ์ตูนอธิบายความรู้ หรือภาพประกอบส่งเสริมการขายในธีมงานอดิเรก
+
+#### 📝 คำสั่ง
+
+```
+{"type":"single-page educational manga","style":"clean polished anime illustration, commercial manga layout, bright and friendly, beginner guide tone, highly legible Japanese text, decorative sparkles, soft shading, crisp panel borders","format":"vertical one-page comic with 5 numbered panels","subject":{"character":"young anime woman presenter","appearance":{"hair":{"color":"{argument name=\"hair color\" default=\"very light silver-blue\"}","style":"very long straight hair with soft bangs and long side locks, blue ribbon bows near both sides"},"outfit":"navy blue and white fantasy-inspired dress with black translucent chest panel, blue gem accents, long black fingerless gloves, navy beret-style hat with blue ribbon and gold star ornament","expression":"cheerful, welcoming, enthusiastic coin-collecting guide"}},"theme":"beginner-friendly introduction to coin collecting","language":"Japanese","layout":{"panels":[{"number":1,"position":"top full width","scene":"half-body portrait of the presenter holding up a coin near her face against a cream patterned background filled with floating gold and silver coins","text_elements":{"speech_bubble":"はじめまして、メイヤです！今日は“コイン収集の楽しみ方”を初心者向けに紹介します！","caption_box":"コイン収集って、実はとても奥深い趣味！"}},{"number":2,"position":"middle full width","scene":"wooden tabletop with 5 featured coins or coin-related items arranged in a row while the presenter points downward from behind the table; warm indoor background with sparkles","count":5,"items":["large silver U.S. quarter coin dated 1964","brown Japanese 1 yen-style coin","gold-toned commemorative coin or medal with building motif and 1000円 text","small silver coin","graded slab coin labeled 2020 日本 100円パラリンピック TOKYO NGC MS 69"],"text_elements":{"speech_bubble":"楽しみ方はいろいろ！たとえば…","bullet_list_count":4,"bullet_list":["歴史を知る","デザインを味わう","国や時代で集める","予算内で少しずつ増やす"]}},{"number":3,"position":"lower left","scene":"close view of the presenter wearing white gloves and carefully examining a single silver coin, with sparkles on a pale background","text_elements":{"speech_bubble":"同じコインでも、状態や雰囲気がぜんぜん違うんです！","caption_box":"保存状態を見るのも面白い！"}},{"number":4,"position":"lower right","scene":"coin fair or coin shop booth, the presenter holds a brown wallet while looking at a glass display case containing 3 priced coins; a sign in the background announces a coin fair and several people are browsing","count":3,"display_case_items":["coin with price tag ¥1,200","coin with price tag ¥3,800","coin with price tag ¥12,000"],"background_sign":"コインフェア開催中！","text_elements":{"main_speech":"最初は“無理のない予算”でOK！まずは気になった1枚から！","thought_bubble":"いきなり高額品じゃなくても大丈夫…！"}},{"number":5,"position":"bottom full width","scene":"final encouraging panel with pink sparkling background, the presenter gestures with an open hand beside an open coin album and a presentation case showing a small collection","count":2,"collection_items":["blue coin tray with multiple gold, silver, and bronze coins","open album binder page with coin pockets containing multiple coins and holders"],"text_elements":{"large_speech":"大事なのは、“好き”を見つけること！1枚との出会いが、コレクションの始まりです♪","left_caption_box":"まずは“気になる1枚”を探してみよう！","right_banner":"さいごに…","right_summary":"見る・知る・集める——それがコイン収集の楽しさ！"}}],"panel_count":5,"number_badges":["1","2","3","4","5"]},"composition":"balanced manga page with thick dark borders, each panel clearly separated, speech bubbles and caption boxes integrated into the artwork, coins repeatedly used as visual motifs throughout","color_palette":"cream, gold, silver, navy blue, white, soft pink accents, warm brown wood","quality":"high-resolution professional manga page, print-ready, polished typography and layout"}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14550_1.jpg" width="600" alt="หน้ามังงะแนะนำการสะสมเหรียญสำหรับมือใหม่ - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [メイヤ＠コイン収集](https://x.com/meiya_coin)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/meiya_coin/status/2046716329894506956#reversed-0)
+- **เผยแพร่เมื่อ:** 21 เมษายน 2569
+- **ภาษา:** EN
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=14550&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 112: พรอมต์สร้างโปสเตอร์ภาพยนตร์สไตล์พิกเซลอาร์ต
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+พรอมต์สำหรับสร้างโปสเตอร์ภาพยนตร์สไตล์พิกเซลอาร์ต 16-bit ย้อนยุค ที่มีธีมคู่หูตำรวจซอมบี้
+
+#### 📝 คำสั่ง
+
+```
+สร้างภาพเต็มฉากในรูปแบบแนวตั้ง 9:16 สไตล์พิกเซลอาร์ต 16-bit ย้อนยุค ขอบพิกเซลคมชัด แสงแบบภาพยนตร์ และบรรยากาศที่เข้มข้น โปสเตอร์ภาพยนตร์แนวคู่หูตำรวจสำหรับภาพยนตร์สมมติเรื่อง “{argument name="movie title" default="Dead Heat"}” โดยมี {argument name="characters" default="นักสืบซอมบี้ 2 คน"} อยู่ในโปสเตอร์กำลังตามล่าอาชญากรซอมบี้เพื่อจับกุม
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14313_1.jpg" width="600" alt="พรอมต์สร้างโปสเตอร์ภาพยนตร์สไตล์พิกเซลอาร์ต - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [PromptlyAI](https://x.com/PromptlyAI_YT)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/PromptlyAI_YT/status/2046716273556598979)
+- **เผยแพร่เมื่อ:** 21 เมษายน 2569
+- **ภาษา:** EN
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=14313&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 113: บอร์ดข้อมูลจำเพาะ Volvo 240 Widebody
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+พรอมต์นี้จะสร้างบอร์ดนำเสนอแนวคิดยานยนต์ที่สะอาดตา โดยแสดงภาพ Volvo 240 ที่ได้รับการดัดแปลงจาก 6 มุมมอง พร้อมส่วนแสดงข้อมูลจำเพาะ เหมาะสำหรับการจัดแสดงงานออกแบบรถยนต์และภาพจำลองแบรนด์แต่งรถ
+
+#### 📝 คำสั่ง
+
+```
+{"type":"automotive design specification board","subject":{"vehicle":"{argument name=\"car model\" default=\"Volvo 240\"}","edition":"{argument name=\"edition name\" default=\"JUMDOO EDITION\"}","body_style":"22-door sedan widebody show car render","era":"ยุค 1980","location":"Make","stance":"ความสูงรถต่ำพิเศษด้วยถุงลม (air-suspension) ความกว้างช่วงล่างที่ดุดัน","paint":{"primary":"{argument name=\"primary color\" default=\"warm beige\"}","secondary":"{argument name=\"secondary color\" default=\"satin black\"}","finish":"satin/wate look"},"design_features":["รูปทรง Volvo 240 ทรงกล่องยุค 1980","โป่งล้อกว้างแบบยึดหมุด","ลิ้นหน้าสีดำสนิทพร้อมระยะห่างจากพื้นต่ำมาก","สเกิร์ตข้างสีดำ","ชุดแต่งชายล่างสีดำ","ล้อก้านถี่สีดำขอบลึก","ยางแก้มเตี้ยแบบดึง","ไฟหน้าแบบอสมมาตรโดยมีโคมหนึ่งข้างปิดด้วยแผ่นลายตัว X","กระจังหน้าสีดำพร้อมแถบคาดเฉียง Volvo","ตัวถังเรียบเนียนพร้อมการตกแต่งที่น้อยที่สุด","ปลายท่อไอเสียคู่ติดตั้งตรงกลาง","มองเห็นเบาะนั่งรถแข่งภายใน","โลโก้ jumdoo ขนาดเล็กบนพื้นที่ป้ายทะเบียนหน้า สเกิร์ตข้าง และแผงด้านหลัง"]},"layout":{"background":"พื้นหลังโปสเตอร์สตูดิโอสีเทาอ่อนสะอาดตา","overall_style":"แผ่นข้อมูลจำเพาะยานยนต์สไตล์มินิมอลแบบสวิส การนำเสนอภาพเรนเดอร์ 3D ผลิตภัณฑ์ที่คมชัด ตัวอักษรแบบไม่มีหัว (sans-serif) สีดำ เส้นแบ่งสีเทาบาง","title_block":{"headline":"{argument name=\"headline text\" default=\"VOLVO 240 WIDEBODY\"}","subheadline":"JUMDOO EDITION","position":"ซ้ายบน"},"info_panel":{"position":"ขวาบน","items":[{"label":"LOC:","value":"Make"},{"label":"MODEL:","value":"240"},{"label":"BODYS:","value":"22-door sedan"},{"label":"ERA:","value":"ยุค 1980"},{"label":"BEILD:","value":"ยุค 1980"},{"label":"CUSTOM","value":"widebody stance"}]},"sections":[{"title":"มุมมองยานยนต์","position":"ซ้ายและกลาง","count":6,"labels":["หน้า 3/4 ฝั่งคนขับ","ด้านหน้า","ด้านข้าง","ด้านหลัง","ด้านหลัง","หลัง 3/4 ฝั่งคนขับ"],"content":"ภาพเรนเดอร์สตูดิโอแยก 6 ภาพของรถคันเดียวกัน จัดวางในตาราง 3x2 แต่ละภาพมีหัวข้อส่วนที่ชัดเจนและบันทึกย่อ 2 บรรทัดด้านล่างหรือด้านข้าง"},{"title":"ตัวอย่างวัสดุ","position":"ขวาบนตรงกลาง","count":3,"labels":["PRIMARY","BEING","SATINWATE"],"content":"บล็อกสี/วัสดุสี่เหลี่ยม 3 บล็อกในโทนสีเบจ, เบจ และดำ"},{"title":"ชุดสี","position":"คอลัมน์ขวา","count":2,"labels":["PRIMARY","SECONDARY"],"content":"สีหลักระบุเป็นโทนสีเบจ สีรองระบุเป็นสีดำ"},{"title":"ด้านข้าง","position":"ขวาบน","count":4,"labels":["ลิ้นหน้า","การตกแต่งแบบเฉียง Volvo","แรงบันดาลใจจากสนามแข่ง","สไตล์ OEM + ย้อนยุค"],"content":"รายการบันทึกย่อสั้นๆ อธิบายจุดเด่นของการตกแต่งด้านข้างและด้านหน้า"},{"title":"การสร้างแบรนด์","position":"ขวากลาง","count":4,"labels":["ลิ้นหน้า","สเกิร์ตข้าง","ซุ้มล้อ","ฝากระโปรงหลัง"],"content":"รายการบันทึกย่อระบุตำแหน่งการวางโลโก้"},{"title":"ล้อและการติดตั้ง","position":"ขวาล่างกลาง","count":5,"labels":["ฝาครอบล้อ Aero","การตกแต่งไฟหน้า","สเกิร์ตข้างล้อ","การติดตั้งด้านข้าง","ความสูงรถ"],"content":"รายการบันทึกย่ออธิบายสไตล์ล้อ การติดตั้ง และความสูงรถ"},{"title":"รายละเอียดที่สำคัญ","position":"ขวาล่าง","count":4,"labels":["ไฟหน้าแบบอสมมาตร","ไฟสีแดงในลิ้นหน้า","ท่อไอเสียคู่ตรงกลาง","เบาะนั่งรถแข่งที่มองเห็นได้"],"content":"รายการบันทึกย่อของการดัดแปลงที่สำคัญ"}]},"rendering":{"camera":"ภาพผลิตภัณฑ์สตูดิโอแบบออร์โธกราฟิกที่มีมุมมองเล็กน้อย แสงสม่ำเสมอและเงาที่นุ่มนวล","quality":"บอร์ดออกแบบอุตสาหกรรมระดับไฮเอนด์ เรนเดอร์ 3D ที่สมจริงและสะอาดตา","aspect_ratio":"16:9 แนวนอน"}}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14590_1.jpg" width="600" alt="บอร์ดข้อมูลจำเพาะ Volvo 240 Widebody - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14590_2.jpg" width="600" alt="บอร์ดข้อมูลจำเพาะ Volvo 240 Widebody - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Angus](https://x.com/Angusyo16060873)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Angusyo16060873/status/2046715368987664526#reversed-0)
+- **เผยแพร่เมื่อ:** 21 เมษายน 2569
+- **ภาษา:** EN
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=14590&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 114: ภาพนกกระทุงขี่จักรยานสไตล์มินิมอล
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+พรอมต์นี้จะสร้างภาพประกอบเวกเตอร์เรขาคณิตแบบเรียบง่ายของนกกระทุงบนจักรยาน เหมาะสำหรับการทดสอบการจัดวางรูปทรงพื้นฐานหรือสร้างภาพสไตล์ไอคอนเชิงนามธรรมที่ดูสนุกสนาน
+
+#### 📝 คำสั่ง
+
+```
+ภาพประกอบสไตล์เวกเตอร์แบบมินิมอลบนพื้นหลังสีเทาอ่อนเรียบๆ แสดงภาพนกกระทุงกำลังขี่จักรยาน วาดขึ้นจากรูปทรงเรขาคณิตง่ายๆ พร้อมเส้นขอบสีเทาเข้มหนา องค์ประกอบภาพมีความกว้างและจัดวางไว้ตรงกลาง โดยจักรยานกินพื้นที่สองในสามส่วนล่างของภาพ และหัวของนกจะลอยอยู่เหนือแฮนด์จักรยานไปทางด้านหน้าเล็กน้อยในลักษณะที่เป็นนามธรรมและดูคล้ายแผนภาพ จักรยานเป็นภาพเงาสีดำของจักรยานเสือหมอบในมุมมองด้านข้าง มีล้อขนาดใหญ่ 2 ล้อ แต่ละล้อมีขอบหนาและมีเส้นซี่ล้อ 4 เส้นที่มองเห็นได้ชัดเจนเป็นรูปกากบาท มีเส้นพื้นแนวนอนตรงใต้ล้อทั้งสอง เฟรมจักรยานเป็นรูปสามเหลี่ยม อานจักรยานสีดำขนาดสั้น และรายละเอียดของจานปั่นและบันไดแบบเรียบง่ายใกล้กับส่วนท้ายของเฟรม นกกระทุงถูกสร้างขึ้นจากชิ้นส่วนนามธรรมที่สะอาดตา ได้แก่ หัวทรงกลมสีขาวพร้อมดวงตาสีดำวงกลมเล็กๆ จะงอยปากยาวที่เปิดออกชี้ไปทางซ้ายประกอบด้วย 2 ส่วน คือส่วนบนเป็นรูปสามเหลี่ยมสีส้มและส่วนล่างเป็นถุงสีชมพูอ่อน เส้นโค้งสีเข้มสั้นๆ บนหัว ส่วนเชื่อมต่อคอ/ลำตัวรูปวงรีสีขาวแยกต่างหาก ลำตัวทรงกลมสีขาวขนาดใหญ่ที่วางอยู่บนจักรยาน และรูปทรงคล้ายปีกสีขาวหนึ่งข้างที่ทำมุมขึ้นเหนือหลัง เพิ่มรูปทรงขาแบบส้ม 2 ข้างที่เป็นสี่เหลี่ยมผืนผ้าแคบยาวเอียงลงจากลำตัวไปยังเฟรมจักรยาน เพื่อสื่อว่านกกำลังปั่นจักรยานอยู่ คงความเรียบง่ายและดูเหนือจริงแบบตั้งใจ คล้ายกับการทดสอบโลโก้หรือภาพวาดเล่นในโปรแกรมแก้ไขโค้ด โดยไม่มีการลงเงา ไม่มีการไล่ระดับสี ไม่มีพื้นผิว ไม่มีข้อความ และมีพื้นที่ว่างจำนวนมาก
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14657_1.png" width="600" alt="ภาพนกกระทุงขี่จักรยานสไตล์มินิมอล - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Justin Schroeder](https://x.com/jpschroeder)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/jpschroeder/status/2046714718790816171#reversed-1)
+- **เผยแพร่เมื่อ:** 21 เมษายน 2569
+- **ภาษา:** EN
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=14657&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 115: การ์ตูนช่องแมวขี้หึงสุดน่ารัก
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+พรอมต์นี้จะช่วยสร้างการ์ตูนช่องแบบวาดมือที่ให้ความรู้สึกอบอุ่น เหมาะสำหรับโพสต์ลงโซเชียลมีเดีย การ์ตูนตลกสไตล์มังงะ หรือภาพประกอบสัตว์เลี้ยงแสนน่ารัก
+
+#### 📝 คำสั่ง
+
+```
+การ์ตูนช่อง 4 ช่องสไตล์วาดมือสุดน่ารัก ให้ความรู้สึกอบอุ่นและเป็นกันเอง บนพื้นหลังสีครีมอ่อน ตัดเส้นขอบช่องด้วยสีดำหนาและมีพื้นผิวคล้ายกระดาษเล็กน้อย ใช้ลายเส้นการ์ตูนแมวแบบเรียบง่าย เน้นความโค้งมน สีหน้าแสดงอารมณ์ชัดเจน เส้นขอบสีดำสะอาดตา ใช้โทนสีธรรมชาติที่ดูสบายตา และนำเสนอในสไตล์มังงะที่นุ่มนวล ในช่องซ้ายบน: แสดงแมว 2 ตัว คือแมวลายสลิดสีน้ำตาลที่มีแถบสีเข้มและปากสีขาวกำลังนั่งหลับตาดูมีความสุข ในขณะที่แมวสีขาวแต้มสีน้ำตาลเข้มที่หัวยืนอยู่ข้างๆ และเลียแก้มแมวลายสลิดอย่างเอ็นดู เพิ่มโน้ตดนตรีสีดำเล็กๆ 2 ตัวไว้ด้านบนเพื่อสื่อถึงความสุขในการเลียขน ในช่องขวาบน: แสดงแมวสีขาวแต้มน้ำตาลที่อยู่ด้านหน้ากำลังมองไปทางลูกแมวสามสีตัวเล็กที่ยืนอยู่ทางขวา มีบอลลูนคำพูดที่มีข้อความภาษาญี่ปุ่นว่า "めい" อยู่เหนือลูกแมว ในช่องซ้ายล่าง: แสดงแมว 3 ตัวอยู่ด้วยกัน คือแมวลายสลิดสีน้ำตาลทางซ้ายที่มีสีหน้าประหลาดใจหรือว่างเปล่า แมวสีขาวแต้มสีทางขวาที่ดูร่าเริง และลูกแมวสามสีตัวเล็กที่อยู่ตรงกลางด้านหน้ากำลังเงยหน้ามอง ในช่องขวาล่าง: แสดงภาพระยะใกล้ของแมวลายสลิดสีน้ำตาลเพียงตัวเดียว หันหน้าตรงพร้อมดวงตาสีเหลืองอมเขียวที่หรี่ลงและแสดงสีหน้าโกรธเคืองหรือขี้หึง เพิ่มเส้นเน้นอารมณ์สั้นๆ 2 เส้นใกล้ใบหน้า และสัญลักษณ์ความโกรธรูปก้อนเมฆเล็กๆ 1 อันทางด้านขวา คงโทนเรื่องให้ดูอบอุ่นและตลกขบขัน โดยมีมุกตลกคือแมวลายสลิดเคยมีความสุขกับการถูกเลียขนจนกระทั่งลูกแมวตัวใหม่ปรากฏตัวขึ้น ใช้สีแบบแบน (Flat colors) การลงเงาแบบน้อยที่สุด และให้ความรู้สึกเหมือนเว็บตูนญี่ปุ่นที่มีเสน่ห์
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14503_1.jpg" width="600" alt="การ์ตูนช่องแมวขี้หึงสุดน่ารัก - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Maoku](https://x.com/Maoku)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Maoku/status/2046713681741038048#reversed-0)
+- **เผยแพร่เมื่อ:** 21 เมษายน 2569
+- **ภาษา:** EN
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=14503&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 116: 108 Chibi Fantasy Mandala
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+โปสเตอร์แฟนตาซีแนวกว้างที่มีรายละเอียดสูง แสดงภาพสิ่งมีชีวิตในตำนานสไตล์ chibi จำนวน 108 ตัวที่ไม่ซ้ำกัน จัดเรียงเป็นวงกลมมันดาลา เหมาะสำหรับใช้เป็นภาพหลักในการตกแต่งหรือภาพประกอบโชว์เคส
+
+#### 📝 คำสั่ง
+
+```
+โปสเตอร์แฟนตาซีมันดาลาขนาดใหญ่ที่มีรายละเอียดสูงพิเศษ นำเสนอตัวละครสไตล์ chibi จำนวน 108 ตัวที่แตกต่างกัน จัดเรียงเป็นวงกลมซ้อนกันรอบสัญลักษณ์ศูนย์กลางที่เปล่งประกาย องค์ประกอบโดยรวมมีความสมมาตรอย่างสมบูรณ์แบบและเติมเต็มพื้นที่บนผืนผ้าใบแนวกว้างเสมือนภาพจิตรกรรมฝาผนังที่สวยงามน่าสะสม ตรงกลางภาพเป็นแกนกลางสีทองเรืองรองที่มีมาสคอตสัตว์แฟนตาซีสไตล์ chibi จำนวน 9 ตัวรวมกลุ่มกันอยู่ในเหรียญตราวงกลม แต่ละตัวมีหัวขนาดใหญ่ ร่างกายเล็กจิ๋ว ดวงตาที่แสดงอารมณ์ และรายละเอียดเครื่องแต่งกายที่หรูหรา ล้อมรอบศูนย์กลางนี้ด้วยวงแหวนหลายชั้นที่เว้นระยะห่างเท่าๆ กัน ซึ่งบรรจุตัวละครที่เหลืออีก 99 ตัว โดยแต่ละตัวจะอยู่ในช่องรูปทรงลิ่มของตัวเอง และได้รับการออกแบบให้เป็นตัวละครธาตุหรือสัตว์ในตำนานที่ไม่ซ้ำกัน ประกอบด้วยตัวละครที่มีลักษณะคล้ายสุนัขจิ้งจอก กระต่าย แมว หมาป่า สิงโต นก มังกร กวาง และสัตว์ผสม ทั้งหมดถูกถ่ายทอดออกมาในสไตล์ super-deformed ที่น่ารัก แต่ยังคงไว้ซึ่งชุดเกราะแฟนตาซีระดับมหากาพย์ เสื้อคลุม มงกุฎ ขนนก เขา อัญมณี ผ้าคลุม ไม้เท้า และเครื่องประดับเวทมนตร์ ทำให้ตัวละครทุกตัวมีความโดดเด่นทางสายตาผ่านสีสัน รูปทรง ลักษณะเฉพาะของสายพันธุ์ และธีมธาตุ ในขณะที่ยังคงรักษาความสวยงามแบบอนิเมะแฟนตาซีที่ดูเหมือนภาพวาดไว้ได้อย่างลงตัว
+
+ใช้โทนสีที่เข้มข้นโดดเด่นด้วยสีทองสว่าง สีงาช้าง สีครีม สีม่วง สีคราม สีน้ำเงินแซฟไฟร์ และสีเหลืองอำพันอ่อน พร้อมแต้มด้วยสีแดงเข้ม สีฟ้าไซแอนเย็น สีเขียวมรกต และสีส้มยามพระอาทิตย์ตกดิน ให้ความรู้สึกเหมือนแผนภูมิสวรรค์อันศักดิ์สิทธิ์หรือวงล้อจักรราศี โดยแต่ละวงแหวนจะถูกคั่นด้วยขอบสีทองที่หรูหราและตัวแบ่งส่วนโค้ง เพิ่มพลังเวทมนตร์ที่เรืองแสง ประกายไฟ รัศมี เปลวไฟที่หมุนวน หมอก หิมะ เมฆ ละอองน้ำ สายฟ้า และลวดลายดอกไม้ รวมถึงอนุภาคแห่งสวรรค์รอบตัวละครหลายๆ ตัว บริเวณขอบด้านนอก ให้วางภาพประกอบผู้พิทักษ์ขนาดใหญ่ที่ตกแต่งไว้อย่างสวยงามรวมเข้ากับกรอบ: เหรียญตราดวงอาทิตย์สว่างที่มุมซ้ายบน นกคล้ายฟีนิกซ์สีขาวในช่องวงกลมที่มุมขวาบน เหรียญตราดอกไม้หรือดาวกระจายที่มุมขวาล่าง และกลุ่มตัวละครที่เต็มไปด้วยเปลวไฟในช่องวงกลมที่มุมซ้ายล่าง พร้อมด้วยร่างสัตว์ธาตุขนาดใหญ่อื่นๆ ที่แทรกอยู่ตามขอบด้านซ้ายและขวา ล้อมรอบงานศิลปะทั้งหมดด้วยกรอบประดับโบราณที่วิจิตรบรรจงซึ่งได้รับแรงบันดาลใจจากต้นฉบับที่มีการลงรักปิดทองและการออกแบบไพ่ทาโรต์แฟนตาซี โดยใช้ลวดลายฟิลิกรี เหรียญตราที่มุม ขอบเรขาคณิต และลวดลายลึกลับ
+
+การเรนเดอร์ควรมีความหนาแน่นและคมชัดสูง เหมือนภาพประกอบแฟนตาซีระดับ 4k ที่ทำขึ้นเพื่อพิมพ์โปสเตอร์ โดยมีเงาตัวละครขนาดเล็กที่อ่านรายละเอียดได้ทั่วทั้งภาพ เส้นสายที่ซับซ้อน การแรเงาที่มีพื้นผิวเหมือนสีน้ำ ไฮไลท์ที่เรืองแสง และงานภาพที่ดูเหมือนคอนเซปต์อาร์ตของเกมการ์ดสะสม เน้นย้ำถึงความอุดมสมบูรณ์ ความกลมกลืน และความเป็นระเบียบแบบรัศมี: ตัวละคร chibi ทั้งหมด 108 ตัว จัดเรียงเป็นมันดาลาอันยิ่งใหญ่ของเหล่ามาสคอตสัตว์ธาตุในตำนาน
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14533_1.jpg" width="600" alt="108 Chibi Fantasy Mandala - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [⚙gear machine@AI](https://x.com/grmchn4ai)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/grmchn4ai/status/2046710765365944507#reversed-0)
+- **เผยแพร่เมื่อ:** 21 เมษายน 2569
+- **ภาษา:** EN
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=14533&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 117: กิจกรรมในชั้นเรียนด้วยโดมิโนการคูณ
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+ภาพถ่ายในชั้นเรียนที่สมจริงแสดงให้เห็นเด็กๆ กำลังเล่นเกมกระดานโดมิโนการคูณที่มีสีสันสดใส เหมาะสำหรับสื่อการเรียนการสอน การโปรโมทโรงเรียน หรือภาพประกอบกิจกรรมคณิตศาสตร์
+
+#### 📝 คำสั่ง
+
+```
+ภาพถ่ายสไตล์สารคดีที่สมจริงของชั้นเรียนระดับประถมศึกษาในระหว่างทำกิจกรรมคณิตศาสตร์ โดยมีเด็กประมาณ 10 คนนั่งล้อมรอบโต๊ะไม้ที่จัดกลุ่มไว้ สวมชุดนักเรียนสีเขียวและสีน้ำเงิน กำลังเล่นเกมโดมิโนการคูณที่มีสีสันสดใสอย่างตั้งใจ กล้องอยู่ในระดับสายตาของเด็ก โดยทำมุมก้มเล็กน้อยไปยังโต๊ะหลักที่อยู่ด้านหน้า จัดวางฉากให้จุดสนใจอยู่ที่เกมกระดานการศึกษาแบบสี่เหลี่ยมที่มีข้อความเป็นภาษาโปรตุเกส โดยมีชื่อว่า "DOMINÓ DA MULTIPLICAÇÃO" ที่ขอบด้านล่าง และ "TREINANDO AS TABUADAS" อยู่ตรงกลาง ล้อมรอบด้วยขอบของแผ่นโดมิโนการคูณที่มีสีสันสดใส แสดงให้เห็นเด็ก 4 คนที่กำลังมีส่วนร่วมกับกระดานหลักนี้อย่างชัดเจน: เด็กคนหนึ่งกำลังวางแผ่นสีเหลืองลงบนกระดาน เด็กอีกคนถือแผ่นกระเบื้องหลากสีไว้ในมือ เด็กอีกคนกำลังมองจากทางซ้าย และเด็กที่สวมแขนเสื้อสีน้ำเงินที่ขอบด้านล่างกำลังจัดเรียงชิ้นส่วน มีกล่องไม้ตื้นๆ 2 กล่องที่ติดป้ายว่า "JOGO DE DOMINÓ" วางอยู่ใกล้จุดกึ่งกลางด้านซ้ายหนึ่งกล่องและที่ด้านล่างขวาอีกหนึ่งกล่อง ภายในแต่ละกล่องมีชิ้นส่วนโดมิโนทรงสี่เหลี่ยมผืนผ้าหลากสี วางอุปกรณ์การเรียนไว้บนโต๊ะอย่างเป็นธรรมชาติ เช่น ดินสอ 3 แท่ง ใบงาน 2 แผ่น ขวดน้ำ 1 ขวด กล่องดินสอ สมุดบันทึก และแผ่นเกมเพิ่มเติม ในพื้นหลังให้แสดงส่วนที่เหลือของห้องเรียนแบบเบลอๆ โดยมีนักเรียนคนอื่นๆ นั่งอยู่ที่โต๊ะ ชั้นวางหนังสือ บอร์ดไม้ก๊อกที่เต็มไปด้วยภาพวาดของเด็กๆ และโปสเตอร์ตารางการคูณขนาดใหญ่ที่ผนังด้านซ้ายซึ่งเขียนว่า "TABUADA DE MULTIPLICAÇÃO" แสงธรรมชาติที่สว่างสดใสส่องเข้ามาจากหน้าต่างบานสูงทางด้านขวา ทำให้ห้องมีบรรยากาศโรงเรียนที่อบอุ่น มีชีวิตชีวา และสมจริง กระดานการศึกษาและแผ่นกระเบื้องควรใช้สีสันสดใสแบบห้องเรียน เช่น สีเหลือง สีน้ำเงิน สีชมพู สีเขียว และสีส้ม ใบหน้าของเด็กๆ ควรดูไม่เด่นชัดหรือลดความสำคัญลง โดยเน้นไปที่การเรียนรู้ผ่านการลงมือทำ การทำงานร่วมกัน และกิจกรรมโดมิโนการคูณ องค์ประกอบภาพแนวตั้ง ภาพถ่ายที่มีความสมจริงสูง ช่วงเวลาในชั้นเรียนที่เป็นธรรมชาติ รายละเอียดด้านหน้าคมชัด และระยะชัดลึกที่นุ่มนวลในพื้นหลัง
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14632_1.jpg" width="600" alt="กิจกรรมในชั้นเรียนด้วยโดมิโนการคูณ - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Lucas Rodrigues](https://x.com/olusrodri)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/olusrodri/status/2046710556208288008#reversed-1)
+- **เผยแพร่เมื่อ:** 21 เมษายน 2569
+- **ภาษา:** EN
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=14632&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 118: ใบงานโดมิโนการคูณแบบพิมพ์ได้
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+ใบงานสำหรับห้องเรียนภาษาโปรตุเกสแบบบราซิลที่มีสีสันสดใส เพื่อฝึกฝนการคูณผ่านเกมจับคู่โดมิโน เหมาะสำหรับครู การเรียนแบบโฮมสคูล และกิจกรรมคณิตศาสตร์ที่พิมพ์ออกมาใช้งานได้
+
+#### 📝 คำสั่ง
+
+```
+สร้างใบงานการศึกษาแบบพิมพ์ได้ในแนวตั้งเป็นภาษาโปรตุเกสแบบบราซิล พื้นหลังสีขาวสะอาดตา ดีไซน์ห้องเรียนที่ดูสนุกสนาน จัดวางองค์ประกอบไว้ตรงกลาง ใช้ตัวอักษรแบบมนหนา สีสันสดใสเหมาะสำหรับเด็ก ที่ด้านบนสุดให้มีหัวข้อขนาดใหญ่สีน้ำเงินเข้มว่า {argument name="headline text" default="DOMINÓ DA MULTIPLICAÇÃO"} พร้อมรัศมีตกแต่งสีเหลืองเล็กๆ ทั้งสองด้าน ด้านล่างมีแถบแบนเนอร์สีม่วงพร้อมข้อความตัวพิมพ์ใหญ่สีขาวว่า {argument name="subtitle text" default="CONECTE A CONTA AO RESULTADO!"} ใต้แบนเนอร์ให้เพิ่มบรรทัดคำแนะนำ 2 บรรทัดจัดกึ่งกลางด้วยสีดำ: "Recorte as peças e embaralhe. Cada jogador pega 7 peças." และ "O objetivo é ficar sem peças!". พื้นที่หลักแสดงชิ้นส่วนสไตล์โดมิโน 40 ชิ้น จัดเรียงในตาราง 4 คอลัมน์ 10 แถว เว้นระยะห่างเท่าๆ กัน แต่ละชิ้นเป็นรูปสี่เหลี่ยมผืนผ้าขอบมนแนวนอนที่มีเส้นขอบสีสันสดใส พื้นหลังสีขาว มีเส้นแบ่งแนวตั้งตรงกลาง และจุดสีดำเล็กๆ บนเส้นแบ่ง ครึ่งซ้ายประกอบด้วยผลลัพธ์ที่เป็นตัวเลขหรือคำว่า "INÍCIO" ในชิ้นแรก และครึ่งขวาประกอบด้วยโจทย์การคูณ ใช้สีขอบสลับกันไปทั่วทั้งตาราง เช่น สีม่วง สีเขียว สีฟ้า สีส้ม สีชมพู และสีเหลือง ชิ้นส่วนทั้ง 40 ชิ้น เรียงตามลำดับแถวจากซ้ายไปขวา บนลงล่าง ได้แก่: 1) "INÍCIO | 1 × 1", 2) "1 | 1 × 2", 3) "2 | 1 × 3", 4) "3 | 1 × 4", 5) "4 | 1 × 5", 6) "5 | 1 × 6", 7) "6 | 1 × 7", 8) "7 | 1 × 8", 9) "8 | 1 × 9", 10) "9 | 2 × 2", 11) "4 | 2 × 3", 12) "6 | 2 × 4", 13) "8 | 2 × 5", 14) "10 | 2 × 6", 15) "12 | 2 × 7", 16) "14 | 2 × 8", 17) "16 | 2 × 9", 18) "18 | 3 × 3", 19) "9 | 3 × 4", 20) "12 | 3 × 5", 21) "15 | 3 × 6", 22) "18 | 3 × 7", 23) "21 | 3 × 8", 24) "24 | 3 × 9", 25) "27 | 4 × 4", 26) "16 | 4 × 5", 27) "20 | 4 × 6", 28) "24 | 4 × 7", 29) "28 | 4 × 8", 30) "32 | 4 × 9", 31) "36 | 5 × 5", 32) "25 | 5 × 6", 33) "30 | 5 × 7", 34) "35 | 5 × 8", 35) "40 | 5 × 9", 36) "45 | 6 × 6", 37) "36 | 6 × 7", 38) "42 | 6 × 8", 39) "48 | 6 × 9", 40) "54 | 7 × 7" ที่ด้านล่างให้เพิ่มกล่องเส้นประสีม่วงขอบมนขนาดใหญ่ที่ครอบคลุมความกว้างส่วนใหญ่ ภายในด้านซ้ายของกล่องนี้ ให้ใส่หัวข้อส่วนว่า "COMO JOGAR:" ด้วยตัวหนาสีม่วงตัวพิมพ์ใหญ่ ตามด้วยรายการหัวข้อย่อย 5 ข้อเป็นสีดำ: "Coloque a peça “INÍCIO” na mesa.", "Os jogadores, na sua vez, devem encaixar uma peça cuja conta seja igual ao número da ponta livre.", "Se não tiver peça para jogar, compre do monte.", และ "Vence quem ficar sem peças!". ทางด้านขวาของกล่องเดียวกัน ให้เพิ่มหัวข้อ "EXEMPLO DE INÍCIO:" เป็นสีม่วงตัวพิมพ์ใหญ่ และแสดงชิ้นส่วนโดมิโนเล็กๆ 4 ชิ้นเรียงตามลำดับพร้อมจุดไข่ปลา: "INÍCIO | 1 × 1", ตามด้วย "1 | 1 × 2", ตามด้วย "2 | 1 × 3", ตามด้วย "3 | 1 × 4", และตามด้วย "...". คงสไตล์โดยรวมให้มีความคมชัดเหมือนภาพเวกเตอร์ พิมพ์ออกมาได้สวยงาม เป็นมิตรสำหรับการฝึกคณิตศาสตร์ระดับประถมศึกษา พร้อมการจัดวางระยะห่างที่สมดุลและข้อความที่อ่านง่าย
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14631_1.jpg" width="600" alt="ใบงานโดมิโนการคูณแบบพิมพ์ได้ - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Lucas Rodrigues](https://x.com/olusrodri)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/olusrodri/status/2046710556208288008#reversed-0)
+- **เผยแพร่เมื่อ:** 21 เมษายน 2569
+- **ภาษา:** EN
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=14631&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 119: เครื่องมือสร้างชุดแบรนด์แบบหลายหน้า
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+พรอมต์ที่ออกแบบมาเพื่อสร้างชุดอัตลักษณ์แบรนด์แบบหลายหน้าที่ครอบคลุม ซึ่งประกอบด้วยองค์ประกอบการออกแบบและเลย์เอาต์ที่หลากหลาย
+
+#### 📝 คำสั่ง
+
+```
+สร้างชุดแบรนด์แบบหลายหน้า (หลายภาพ) ที่ดูเป็นมืออาชีพสำหรับ {argument name="brand name" default="___________"}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14382_1.jpg" width="600" alt="เครื่องมือสร้างชุดแบรนด์แบบหลายหน้า - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14382_2.jpg" width="600" alt="เครื่องมือสร้างชุดแบรนด์แบบหลายหน้า - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14382_3.jpg" width="600" alt="เครื่องมือสร้างชุดแบรนด์แบบหลายหน้า - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14382_4.jpg" width="600" alt="เครื่องมือสร้างชุดแบรนด์แบบหลายหน้า - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [techbimbo](https://x.com/jameygannon)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/jameygannon/status/2046709371007058096)
+- **เผยแพร่เมื่อ:** 21 เมษายน 2569
+- **ภาษา:** EN
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=14382&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 120: โปสเตอร์ท่องเที่ยวสไตล์วินเทจของมอลตา
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+พรอมต์นี้จะสร้างภาพประกอบโปสเตอร์ท่องเที่ยวสไตล์ย้อนยุคของมอลตา พร้อมข้อความหัวเรื่องที่โดดเด่น ถนนเลียบชายฝั่ง รถคลาสสิก เรือในอ่าว และสถาปัตยกรรมทางประวัติศาสตร์ที่อาบไปด้วยแสงแดด เหมาะสำหรับงานออกแบบแบรนด์ท่องเที่ยวหรือภาพติดผนัง
+
+#### 📝 คำสั่ง
+
+```
+ภาพประกอบโปสเตอร์ท่องเที่ยวสไตล์วินเทจสำหรับ {argument name="destination" default="มอลตา"} ออกแบบให้มีกลิ่นอายโฆษณาการท่องเที่ยวแถบเมดิเตอร์เรเนียนช่วงกลางศตวรรษ ด้วยความสมจริงแบบภาพวาดที่งดงามและพื้นผิวแบบโปสเตอร์พิมพ์ที่มีเกรนเล็กน้อย ที่กึ่งกลางด้านบน ให้ใส่หัวเรื่องขนาดใหญ่ {argument name="headline text" default="MALTA"} ด้วยตัวอักษร Serif สีครีมขนาดใหญ่ และมีคำบรรยาย {argument name="subtitle text" default="MEDITERRANEAN PARADISE"} อยู่ด้านล่างด้วยตัวอักษร Sans-serif สีน้ำเงินเข้มขนาดเล็กกว่า แสดงภาพถนนเลียบชายฝั่งที่โค้งไปตามแนวริมน้ำหินในวัลเลตตา มองจากมุมสูงเล็กน้อยและจากด้านหลังรถซีดานสีขาวคลาสสิกยุค 1960 ที่กำลังขับออกไปทางมุมซ้ายล่าง โดยป้ายทะเบียนด้านหลังเขียนว่า {argument name="license plate" default="MTA 1964"} ฝั่งตรงข้ามอ่าว ให้แสดงภาพอาคารหินปูนสีน้ำผึ้งอบอุ่นที่เรียงรายขึ้นไปตามไหล่เขา รวมถึงโบสถ์ที่มีโดมขนาดใหญ่ 1 แห่ง ยอดแหลมของโบสถ์ที่สูงและแคบ 1 แห่ง แถวของทาวน์เฮาส์ประวัติศาสตร์ที่มีระเบียงไม้สีสันสดใส และกำแพงเมืองในระยะไกลที่ทอดยาวไปตามแนวชายฝั่งตรงข้าม ในอ่าวให้ใส่เรือประมงมอลตาแบบดั้งเดิมจำนวน 3 ลำที่มีสีน้ำเงิน เหลือง แดง และเขียวสดใส พร้อมเรือใบสีขาวขนาดเล็กอีก 2 ลำในระยะไกล เพิ่มนกนางนวลสีขาว 4 ตัวที่กำลังบินอยู่บนท้องฟ้าสีฟ้าเทอร์ควอยซ์สดใสพร้อมเมฆสีขาวนุ่มนวล จัดองค์ประกอบภาพทั้งหมดด้วยต้นไม้ใบดกและดอกเฟื่องฟ้าสีชมพูบานเย็นสดใสที่โค้งเข้ามาจากขอบด้านบนและด้านขวา พร้อมดอกไม้เพิ่มเติมที่มุมขวาล่าง เพื่อสร้างกรอบที่ดูร่มรื่นรอบฉาก ใส่ต้นปาล์มไว้ท่ามกลางอาคารริมน้ำและต้นอะกาเว่ที่มีหนามแหลมไว้ที่มุมซ้ายล่าง ใช้แสงแดดสีทองอันอบอุ่น สีสันริมชายฝั่งที่อิ่มตัว องค์ประกอบภาพแบบโปสเตอร์วันหยุดสุดโรแมนติก การจัดวางตัวอักษรที่สะอาดตาและอ่านง่าย และบรรยากาศแบบเมดิเตอร์เรเนียนในอุดมคติที่ชวนให้คิดถึงวันวาน
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14399_1.jpg" width="600" alt="โปสเตอร์ท่องเที่ยวสไตล์วินเทจของมอลตา - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Zyro](https://x.com/Itswsm105f)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Itswsm105f/status/2046708003014095259#reversed-0)
+- **เผยแพร่เมื่อ:** 21 เมษายน 2569
+- **ภาษา:** EN
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=14399&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
 ## 📚 มีคำสั่งเพิ่มเติม
 
 <div align="center">
 
-### 🎯 1038 คำสั่งเพิ่มเติมที่ไม่ได้แสดงที่นี่
+### 🎯 1020 คำสั่งเพิ่มเติมที่ไม่ได้แสดงที่นี่
 
 เนื่องจากข้อจำกัดด้านความยาวของเนื้อหาใน GitHub README นี้จะแสดงพรอมต์ทั่วไปเพียง 120 รายการแรกเท่านั้น
 
@@ -4963,6 +4967,6 @@ generate a image of physical {argument name="subject" default="high school exam"
 **[📝 ส่งคำสั่ง](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ ให้ดาวกับที่เก็บนี้](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 README นี้ถูกสร้างขึ้นโดยอัตโนมัติ อัปเดตล่าสุด: 2026-09-11T07:45:44.672Z</sub>
+<sub>🤖 README นี้ถูกสร้างขึ้นโดยอัตโนมัติ อัปเดตล่าสุด: 2026-09-25T03:05:17.693Z</sub>
 
 </div>

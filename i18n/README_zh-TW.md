@@ -148,9 +148,9 @@ by {argument name="author" default="Steve Jobs"}
 
 | 指標 | 數量 |
 |--------|-------|
-| 📝 提示詞總數 | **1164** |
+| 📝 提示詞總數 | **1146** |
 | ⭐ 精選 | **6** |
-| 🔄 最後更新 | **2026年9月11日 星期五 清晨7:45:44 [UTC]** |
+| 🔄 最後更新 | **2026年9月25日 星期五 凌晨3:05:17 [UTC]** |
 
 </div>
 
@@ -372,544 +372,13 @@ by {argument name="author" default="Steve Jobs"}
 
 > 📝 按發布日期排序（最新優先）
 
-### No. 1: 賽博龐克霓虹酒吧場景渲染
+### No. 1: 電影感麥當勞餐點特寫
 
 ![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
 
 #### 📖 描述
 
-一幅賽博龐克風格插畫，描繪一位模特坐在酒吧中，戲劇性的洋紅色與紫紅色霓虹燈光映照其身。
-
-#### 📝 提示詞
-
-```
-A cyberpunk-style digital illustration or cinematic render of the attached model, seated on a stool at a bar counter. The entire scene is intensely illuminated by dramatic magenta and fuchsia-pink neon light, creating strong bloom effects and specular
-```
-
-#### 🖼️ 生成圖片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22477_0.jpg" width="600" alt="賽博龐克霓虹酒吧場景渲染 - Image 1">
-</div>
-
-#### 📌 詳情
-
-- **作者:** [HER19845](https://x.com/her19845)
-- **來源:** [Twitter Post](https://x.com/her19845/status/2098239355076653382)
-- **發布時間:** 2026年9月11日
-- **多語言:** ZH-TW
-
-**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=22477&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 2: 義大利麵生活風格食品廣告
-
-![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
-
-#### 📖 描述
-
-一個用於生成生活風格食品廣告的提示，前景為一大盤義大利麵，並有一條連續的麵條從叉子延伸到口中。
-
-#### 📝 提示詞
-
-```
-In a lifestyle food ad, the meal and the pack should do different jobs. a large spaghetti plate pushed into the lower foreground, with one continuous fork-to-mouth noodle line The food creates the immediate craving, so the image feels
-```
-
-#### 🖼️ 生成圖片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22484_0.jpg" width="600" alt="義大利麵生活風格食品廣告 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22484_1.jpg" width="600" alt="義大利麵生活風格食品廣告 - Image 2">
-</div>
-
-#### 📌 詳情
-
-- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
-- **來源:** [Twitter Post](https://x.com/ou_zhen599/status/2098076557327909148)
-- **發布時間:** 2026年9月10日
-- **多語言:** ZH-TW
-
-**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=22484&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 3: 霧中廢棄山區火車站
-
-![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
-
-#### 📖 描述
-
-一幅電影感圖像，描繪霧氣瀰漫的廢棄山區火車站，復古燈具投射出溫暖光芒。
-
-#### 📝 提示詞
-
-```
-A breathtaking cinematic scene at an abandoned train station lost in the mountains. Thick fog rolls across the empty platform. Vintage lamps cast warm golden light through the mist.
-```
-
-#### 🖼️ 生成圖片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22494_0.jpg" width="600" alt="霧中廢棄山區火車站 - Image 1">
-</div>
-
-#### 📌 詳情
-
-- **作者:** [Compound Learning - Tech | Science](https://x.com/SheBuildsAI_)
-- **來源:** [Twitter Post](https://x.com/SheBuildsAI_/status/2098002802375303462)
-- **發布時間:** 2026年9月10日
-- **多語言:** ZH-TW
-
-**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=22494&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 4: 交替呈現的乳霜罐與防曬棒肖像
-
-![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
-
-#### 📖 描述
-
-一個用於在一致的護膚品展示版面中，交替呈現產品肖像的提示。
-
-#### 📝 提示詞
-
-```
-alternate intimate cream-jar portraits with upright SPF-stick portraits, while keeping the same grid, yellow family, and headline scale
-```
-
-#### 🖼️ 生成圖片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22495_0.jpg" width="600" alt="交替呈現的乳霜罐與防曬棒肖像 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22495_1.jpg" width="600" alt="交替呈現的乳霜罐與防曬棒肖像 - Image 2">
-</div>
-
-#### 📌 詳情
-
-- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
-- **來源:** [Twitter Post](https://x.com/ou_zhen599/status/2097994547506937937)
-- **發布時間:** 2026年9月10日
-- **多語言:** ZH-TW
-
-**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=22495&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 5: 文藝復興風格超寫實油畫
-
-![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
-
-#### 📖 描述
-
-一個用於生成文藝復興風格、質感豐富的超寫實油畫提示，描繪一位模特，擁有蒼白肌膚、玫瑰色紅暈、雀斑與深紅唇色，背景為石牆。
-
-#### 📝 提示詞
-
-```
-A textured, hyper-realistic oil painting in the Renaissance style, depicting the model shown across the entire image. Her skin is pale with a rosy flush and subtle freckles, and her lips are a crimson hue. The background is a textured, greenish-gray stone
-```
-
-#### 🖼️ 生成圖片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22496_0.jpg" width="600" alt="文藝復興風格超寫實油畫 - Image 1">
-</div>
-
-#### 📌 詳情
-
-- **作者:** [HER19845](https://x.com/her19845)
-- **來源:** [Twitter Post](https://x.com/her19845/status/2097974862409089528)
-- **發布時間:** 2026年9月10日
-- **多語言:** ZH-TW
-
-**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=22496&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 6: 蒸氣幻化為建築剪影
-
-![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
-
-#### 📖 描述
-
-一幅超現實圖像，描繪杯中升起的蒸氣轉化為雲霧體積，最終凝聚成遠方的建築輪廓剪影。
-
-#### 📝 提示詞
-
-```
-tight translucent steam rising from the cup, gradually widening into cloud volume before resolving into a distant architectural silhouette
-```
-
-#### 🖼️ 生成圖片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22499_0.jpg" width="600" alt="蒸氣幻化為建築剪影 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22499_1.jpg" width="600" alt="蒸氣幻化為建築剪影 - Image 2">
-</div>
-
-#### 📌 詳情
-
-- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
-- **來源:** [Twitter Post](https://x.com/ou_zhen599/status/2097961599134773369)
-- **發布時間:** 2026年9月10日
-- **多語言:** ZH-TW
-
-**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=22499&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 7: 時尚角色概念設計圖
-
-![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
-
-#### 📖 描述
-
-一個用於創作超寫實3D CGI角色概念設計圖的提示，採用寬螢幕格式呈現。
-
-#### 📝 提示詞
-
-```
-Create a premium, modern high-fashion CHARACTER CONCEPT ART SHEET in a 16:9 widescreen layout on a pure white background. Follow this exact structured composition and visual aesthetic: [STYLE]: hyper-realistic 3D CGI collectible-figurine
-```
-
-#### 🖼️ 生成圖片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="時尚角色概念設計圖 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="時尚角色概念設計圖 - Image 2">
-</div>
-
-#### 📌 詳情
-
-- **作者:** [PixieVerse](https://x.com/itsPixieVerse)
-- **來源:** [Twitter Post](https://x.com/itsPixieVerse/status/2097927369399128321)
-- **發布時間:** 2026年9月10日
-- **多語言:** ZH-TW
-
-**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 8: 高級時尚工作室肖像：天鵝絨寬簷帽
-
-![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
-
-#### 📖 描述
-
-一幅高級時尚工作室肖像，主角是一位優雅的東亞女性，留著波浪短黑髮，戴著一頂寬簷黑色天鵝絨禮帽。
-
-#### 📝 提示詞
-
-```
-High-fashion studio portrait of an elegant East Asian woman with wavy short dark hair wearing a wide brimmed black velvet top hat decorated
-```
-
-#### 🖼️ 生成圖片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22507_0.jpg" width="600" alt="高級時尚工作室肖像：天鵝絨寬簷帽 - Image 1">
-</div>
-
-#### 📌 詳情
-
-- **作者:** [Lavinia](https://x.com/laviniavelle)
-- **來源:** [Twitter Post](https://x.com/laviniavelle/status/2097915920392089761)
-- **發布時間:** 2026年9月10日
-- **多語言:** ZH-TW
-
-**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=22507&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 9: 賽博龐克霓虹酒吧場景渲染
-
-![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
-
-#### 📖 描述
-
-一幅賽博龐克風格插畫，描繪一位模特坐在酒吧中，戲劇性的洋紅色與紫紅色霓虹燈光映照其身。
-
-#### 📝 提示詞
-
-```
-Create a premium photorealistic Apple foldable-phone concept infographic, inspired by the clean visual language of official Apple product presentations. Use a pure white background with a subtle glossy white floor
-```
-
-#### 🖼️ 生成圖片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22477_0.jpg" width="600" alt="賽博龐克霓虹酒吧場景渲染 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22477_1.jpg" width="600" alt="賽博龐克霓虹酒吧場景渲染 - Image 2">
-</div>
-
-#### 📌 詳情
-
-- **作者:** [simeon-sanai](https://x.com/Naiknelofar788)
-- **來源:** [Twitter Post](https://x.com/Naiknelofar788/status/2097877598118531379)
-- **發布時間:** 2026年9月10日
-- **多語言:** ZH-TW
-
-**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=22477&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 10: 義大利麵生活風格食品廣告
-
-![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
-
-#### 📖 描述
-
-一個用於生成生活風格食品廣告的提示，前景為一大盤義大利麵，並有一條連續的麵條從叉子延伸到口中。
-
-#### 📝 提示詞
-
-```
-mid-’80s home-computer magazine cover with chunky raster art, scanlines, dithering, and offset-print color.
-```
-
-#### 🖼️ 生成圖片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22484_0.jpg" width="600" alt="義大利麵生活風格食品廣告 - Image 1">
-</div>
-
-#### 📌 詳情
-
-- **作者:** [D](https://x.com/D_the_Designer)
-- **來源:** [Twitter Post](https://x.com/D_the_Designer/status/2097731763246342171)
-- **發布時間:** 2026年9月9日
-- **多語言:** ZH-TW
-
-**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=22484&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 11: 咖啡館女性編輯風照片
-
-![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
-
-#### 📖 描述
-
-一個用於生成編輯風照片的提示，內容為一位年輕亞洲女性在時尚咖啡館內。
-
-#### 📝 提示詞
-
-```
-A three-quarter, mid-length editorial photograph captures a 20-year-old Asian woman seated at a small round table inside a trendy coffee shop. She wears a fitted cream knit sweater and tailored denim jeans.
-```
-
-#### 🖼️ 生成圖片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22485_0.jpg" width="600" alt="咖啡館女性編輯風照片 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22485_1.jpg" width="600" alt="咖啡館女性編輯風照片 - Image 2">
-</div>
-
-#### 📌 詳情
-
-- **作者:** [Aivoxy](https://x.com/aivoxyy)
-- **來源:** [Twitter Post](https://x.com/aivoxyy/status/2097713856676348371)
-- **發布時間:** 2026年9月9日
-- **多語言:** ZH-TW
-
-**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=22485&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 12: 霧中廢棄山區火車站
-
-![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
-
-#### 📖 描述
-
-一幅電影感圖像，描繪霧氣瀰漫的廢棄山區火車站，復古燈具投射出溫暖光芒。
-
-#### 📝 提示詞
-
-```
-minimalist wallpaper inspired by the ancient Roman Empire, featuring a solitary Roman marble column and distant silhouette of the Colosseum against a vast, clean background, warm ivory stone
-```
-
-#### 🖼️ 生成圖片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22494_0.jpg" width="600" alt="霧中廢棄山區火車站 - Image 1">
-</div>
-
-#### 📌 詳情
-
-- **作者:** [Shushant Lakhyani](https://x.com/shushant_l)
-- **來源:** [Twitter Post](https://x.com/shushant_l/status/2097686551484629473)
-- **發布時間:** 2026年9月9日
-- **多語言:** ZH-TW
-
-**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=22494&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 13: 帶有湯汁滴落的孔隙豆腐塊
-
-![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
-
-#### 📖 描述
-
-一幅圖像，描繪一塊從鍋中提起的孔隙豆腐，附著一滴琥珀色的湯汁。
-
-#### 📝 提示詞
-
-```
-a porous tofu cube held above the pot with a single amber broth drip still attached to its bottom edge
-```
-
-#### 🖼️ 生成圖片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22502_0.jpg" width="600" alt="帶有湯汁滴落的孔隙豆腐塊 - Image 1">
-</div>
-
-#### 📌 詳情
-
-- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
-- **來源:** [Twitter Post](https://x.com/ou_zhen599/status/2097658335675994423)
-- **發布時間:** 2026年9月9日
-- **多語言:** ZH-TW
-
-**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=22502&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 14: 盛滿辣椒與食材的湯匙
-
-![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
-
-#### 📖 描述
-
-一個詳細的提示，用於生成一幅圖像，內容為一匙辣椒醬，其中食材清晰可見並帶有油光。
-
-#### 📝 提示詞
-
-```
-a loaded spoon with visibly separate red chili cubes, tea-darkened greens, bright green pepper, pale beans, and translucent amber-red oil
-```
-
-#### 🖼️ 生成圖片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22503_0.jpg" width="600" alt="盛滿辣椒與食材的湯匙 - Image 1">
-</div>
-
-#### 📌 詳情
-
-- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
-- **來源:** [Twitter Post](https://x.com/ou_zhen599/status/2097658175029944470)
-- **發布時間:** 2026年9月9日
-- **多語言:** ZH-TW
-
-**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=22503&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 15: 時尚角色概念設計圖
-
-![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
-
-#### 📖 描述
-
-一個用於創作超寫實3D CGI角色概念設計圖的提示，採用寬螢幕格式呈現。
-
-#### 📝 提示詞
-
-```
-show the same carton in three proof zones: isolated hero pack, restrained ingredient context, then beside the finished steaming bowl
-```
-
-#### 🖼️ 生成圖片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="時尚角色概念設計圖 - Image 1">
-</div>
-
-#### 📌 詳情
-
-- **作者:** [Loriel.AI](https://x.com/ou_zhen599)
-- **來源:** [Twitter Post](https://x.com/ou_zhen599/status/2097657820955189645)
-- **發布時間:** 2026年9月9日
-- **多語言:** ZH-TW
-
-**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 16: 電影感麥當勞餐點特寫影片
-
-![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
-
-#### 📖 描述
-
-一個用於創作寫實、具電影感影片的提示，內容為麥當勞餐點擺放在木桌上的畫面。
+一個用於創作逼真、具電影感影片的提示，內容是麥當勞餐點擺放在木桌上的場景。
 
 #### 📝 提示詞
 
@@ -922,7 +391,7 @@ Create a realistic, high-quality cinematic food video featuring a large McDonald
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="電影感麥當勞餐點特寫影片 - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="電影感麥當勞餐點特寫 - Image 1">
 </div>
 
 #### 📌 詳情
@@ -936,124 +405,7 @@ Create a realistic, high-quality cinematic food video featuring a large McDonald
 
 ---
 
-### No. 17: 高級編輯風海報系列
-
-![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
-
-#### 📖 描述
-
-一個用於從上傳的照片中創作高級編輯藝術海報的提示，嚴格採用3:4垂直格式。
-
-#### 📝 提示詞
-
-```
-Create a premium editorial art poster for every uploaded photograph, treating each image as its own independent composition and never merging multiple photos together. Use a strict 3:4 vertical format with the canvas split into two perfectly equal
-```
-
-#### 🖼️ 生成圖片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22514_0.jpg" width="600" alt="高級編輯風海報系列 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22514_1.jpg" width="600" alt="高級編輯風海報系列 - Image 2">
-</div>
-
-#### 📌 詳情
-
-- **作者:** [Sarmad Tahir](https://x.com/itxsarmadd)
-- **來源:** [Twitter Post](https://x.com/itxsarmadd/status/2097617414783647861)
-- **發布時間:** 2026年9月9日
-- **多語言:** ZH-TW
-
-**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=22514&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 18: 分割寫實與藝術旅行構圖
-
-![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
-
-#### 📖 描述
-
-一個用於生成垂直分割圖像的提示，上半部為寫實電影感旅行照片，下半部為轉化效果區域。
-
-#### 📝 提示詞
-
-```
-Create a refined editorial travel-art composition based on a reference photograph. The image is divided vertically into two parts: the upper section is a realistic cinematic travel photograph, while the lower section transforms the exact same
-```
-
-#### 🖼️ 生成圖片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22516_0.jpg" width="600" alt="分割寫實與藝術旅行構圖 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22516_1.jpg" width="600" alt="分割寫實與藝術旅行構圖 - Image 2">
-</div>
-
-#### 📌 詳情
-
-- **作者:** [Taaruk](https://x.com/Taaruk_)
-- **來源:** [Twitter Post](https://x.com/Taaruk_/status/2097568880680185895)
-- **發布時間:** 2026年9月9日
-- **多語言:** ZH-TW
-
-**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=22516&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 19: 哥德式地城首領莫瓦思插畫
-
-![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
-
-#### 📖 描述
-
-一幅2D平面插畫，描繪名為莫瓦思的高聳哥德式地城首領，居中構圖，頭戴角骨頭盔，眼縫透出紫光。
-
-#### 📝 提示詞
-
-```
-2d flat illustration, A single full-length figure centred in frame: Morvath, a gothic dungeon-boss colossus, towering and imposing, weight settled low, mantle sweeping the ground. Horned cathedral-bone skull helm, narrow violet eye slits. Angular
-```
-
-#### 🖼️ 生成圖片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22521_0.jpg" width="600" alt="哥德式地城首領莫瓦思插畫 - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22521_1.jpg" width="600" alt="哥德式地城首領莫瓦思插畫 - Image 2">
-</div>
-
-#### 📌 詳情
-
-- **作者:** [PixieVerse](https://x.com/itsPixieVerse)
-- **來源:** [Twitter Post](https://x.com/itsPixieVerse/status/2097543470009163927)
-- **發布時間:** 2026年9月9日
-- **多語言:** ZH-TW
-
-**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=22521&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 20: AI 模型網站截圖
+### No. 2: AI 模型網站截圖
 
 ![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
 
@@ -1078,7 +430,7 @@ a computer screen showing a website with AI models and video thumbnails, vibrant
 
 ---
 
-### No. 21: 奢華旅行時尚大片懸崖場景
+### No. 3: 奢華旅行時尚大片懸崖場景
 
 ![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
 
@@ -1117,7 +469,7 @@ Ultra-realistic luxury travel fashion editorial photography featuring a sophisti
 
 ---
 
-### No. 22: AI 模型網站截圖
+### No. 4: AI 模型網站截圖
 
 ![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
 
@@ -1156,7 +508,7 @@ An ancient, towering tree with massive twisted roots stands at the center of a l
 
 ---
 
-### No. 23: 奢華旅行時尚大片懸崖場景
+### No. 5: 奢華旅行時尚大片懸崖場景
 
 ![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
 
@@ -1195,7 +547,7 @@ Use my uploaded image as a STRICT facial reference with absolute identity preser
 
 ---
 
-### No. 24: 傳統服飾中的鏡面自拍
+### No. 6: 傳統服飾中的鏡面自拍
 
 ![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
 
@@ -1228,7 +580,7 @@ A high-quality mirror selfie of a beautiful young woman with stylish, messy, hig
 
 ---
 
-### No. 25: 手持吉他的時尚男子電影感肖像
+### No. 7: 手持吉他的時尚男子電影感肖像
 
 ![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
 
@@ -1267,7 +619,7 @@ Create a hyper-realistic cinematic portrait of an intense, stylish man with a gu
 
 ---
 
-### No. 26: 奢華夏季街頭時尚海報提示
+### No. 8: 奢華夏季街頭時尚海報提示
 
 ![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
 
@@ -1302,7 +654,7 @@ Vibe: [Character Vibe] (Sweet girl / Sophisticated cool woman / Cool & aloof /
 
 ---
 
-### No. 27: 鈷藍背景的影棚時尚肖像
+### No. 9: 鈷藍背景的影棚時尚肖像
 
 ![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
 
@@ -1353,7 +705,7 @@ Professional studio fashion portrait, cobalt blue background, beautiful Japanese
 
 ---
 
-### No. 28: 人腦解剖學的科學期刊資訊圖表
+### No. 10: 人腦解剖學的科學期刊資訊圖表
 
 ![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
 
@@ -1386,7 +738,7 @@ A scientific journal style infographic poster in 16:9 horizontal format about th
 
 ---
 
-### No. 29: 寫實迷你運動人偶提示
+### No. 11: 寫實迷你運動人偶提示
 
 ![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
 
@@ -1437,7 +789,7 @@ Turn [uploaded_photo] into a realistic miniature isometric figurine, full body, 
 
 ---
 
-### No. 30: 融合塗鴉與微型故事的歡快構圖
+### No. 12: 融合塗鴉與微型故事的歡快構圖
 
 ![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
 
@@ -1482,7 +834,7 @@ Layout:
 
 ---
 
-### No. 31: 報攤旁的復古富士菲林風格肖像
+### No. 13: 報攤旁的復古富士菲林風格肖像
 
 ![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
 
@@ -1527,7 +879,7 @@ Use the uploaded person as the only subject, strictly preserve real facial featu
 
 ---
 
-### No. 32: 壁畫家資訊圖表故事板海報提示
+### No. 14: 壁畫家資訊圖表故事板海報提示
 
 ![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
 
@@ -1560,7 +912,7 @@ Create a crisp, clean infographic storyboard poster for THE MURALIST. Wide 16:9 
 
 ---
 
-### No. 33: 動態球員圖像生成提示
+### No. 15: 動態球員圖像生成提示
 
 ![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
 
@@ -1611,7 +963,7 @@ Create a crisp, clean infographic storyboard poster for THE MURALIST. Wide 16:9 
 
 ---
 
-### No. 34: 日光下穿越斑馬線的時尚女性
+### No. 16: 日光下穿越斑馬線的時尚女性
 
 ![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
 
@@ -1644,7 +996,7 @@ A stylish young woman with long dark brown hair and round black glasses walks co
 
 ---
 
-### No. 35: 與羊駝的陽光戶外自拍女性
+### No. 17: 與羊駝的陽光戶外自拍女性
 
 ![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
 
@@ -1677,7 +1029,7 @@ A bright, sunny outdoor selfie of a young woman with long, windblown reddish-bro
 
 ---
 
-### No. 36: 高級影棚時尚肖像提示
+### No. 18: 高級影棚時尚肖像提示
 
 ![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
 
@@ -1728,7 +1080,7 @@ Create a high-end studio fashion portrait inspired by the uploaded blue-backgrou
 
 ---
 
-### No. 37: 電影感都市街頭人像與動態模糊
+### No. 19: 電影感都市街頭人像與動態模糊
 
 ![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
 
@@ -1761,7 +1113,7 @@ Cinematic urban street portrait, a young woman with short tousled hair stands pe
 
 ---
 
-### No. 38: 緋紅髮色與空靈特質的女子
+### No. 20: 緋紅髮色與空靈特質的女子
 
 ![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
 
@@ -1794,7 +1146,7 @@ A breathtakingly beautiful young woman with long flowing wavy crimson-red hair, 
 
 ---
 
-### No. 39: Apple Watch Ultra 3 登山一致性廣告
+### No. 21: Apple Watch Ultra 3 登山一致性廣告
 
 ![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
 
@@ -1840,7 +1192,7 @@ An athlete climbing a mountain at dawn, luxury expedition atmosphere, dramatic l
 
 ---
 
-### No. 40: Y2K 街頭服飾時尚海報設計
+### No. 22: Y2K 街頭服飾時尚海報設計
 
 ![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
 
@@ -1873,7 +1225,7 @@ Ultra-modern Y2K streetwear editorial poster design featuring a stylish young wo
 
 ---
 
-### No. 41: 喚醒太陽的公雞
+### No. 23: 喚醒太陽的公雞
 
 ![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
 
@@ -1906,7 +1258,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 42: 俯視視角的誇張姿勢鏡面自拍
+### No. 24: 俯視視角的誇張姿勢鏡面自拍
 
 ![Language-ZH](https://img.shields.io/badge/Language-ZH-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1940,7 +1292,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 43: 棕色單色調室內坐姿肖像
+### No. 25: 棕色單色調室內坐姿肖像
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1974,7 +1326,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 44: 雜貨店走道中的雞蛋盒人像
+### No. 26: 雜貨店走道中的雞蛋盒人像
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2008,7 +1360,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 45: 日文 AI 漫畫展示頁面
+### No. 27: 日文 AI 漫畫展示頁面
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2112,7 +1464,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 46: 狂野奇幻女戰士與狼
+### No. 28: 狂野奇幻女戰士與狼
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2146,7 +1498,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 47: 夢幻山水女子剪影
+### No. 29: 夢幻山水女子剪影
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2180,7 +1532,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 48: 日落時分的華麗秋之女皇
+### No. 30: 日落時分的華麗秋之女皇
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2213,7 +1565,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 49: 優雅動漫劍士 4 格設定集
+### No. 31: 優雅動漫劍士 4 格設定集
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2246,7 +1598,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 50: 動漫武士遊戲廣告海報
+### No. 32: 動漫武士遊戲廣告海報
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2291,7 +1643,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 51: 史詩級北歐天空戰士與水晶神獸
+### No. 33: 史詩級北歐天空戰士與水晶神獸
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2324,7 +1676,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 52: 機器人畫家拼貼廣告
+### No. 34: 機器人畫家拼貼廣告
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2358,7 +1710,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 53: 復古風 ChatGPT Images 2.0 太空海報
+### No. 35: 復古風 ChatGPT Images 2.0 太空海報
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2392,7 +1744,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 54: Monochrome Infra 品牌工具包專案
+### No. 36: Monochrome Infra 品牌工具包專案
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2426,7 +1778,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 55: 超寫實校服神社人像
+### No. 37: 超寫實校服神社人像
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2460,7 +1812,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 56: Countryball 荷姆茲海峽對峙
+### No. 38: Countryball 荷姆茲海峽對峙
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2494,7 +1846,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 57: Countryball 霍爾木茲海峽對峙
+### No. 39: Countryball 霍爾木茲海峽對峙
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2528,7 +1880,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 58: 動漫普普藝術抗議海報
+### No. 40: 動漫普普藝術抗議海報
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2562,7 +1914,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 59: 蒙眼術士勝利姿勢
+### No. 41: 蒙眼術士勝利姿勢
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2596,7 +1948,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 60: 日式奇幻帶翼豬電影海報
+### No. 42: 日式奇幻帶翼豬電影海報
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2629,7 +1981,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 61: 憂鬱風格遮擋室內自拍肖像
+### No. 43: 憂鬱風格遮擋室內自拍肖像
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2663,7 +2015,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 62: 復古中國童年回憶海報
+### No. 44: 復古中國童年回憶海報
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2697,7 +2049,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 63: 月面錢湯喜劇漫畫頁面
+### No. 45: 月面錢湯喜劇漫畫頁面
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2731,7 +2083,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 64: 復古風日式奇幻魔法報紙
+### No. 46: 復古風日式奇幻魔法報紙
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2765,7 +2117,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 65: 角色設計參考表
+### No. 47: 角色設計參考表
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2799,7 +2151,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 66: 韓國運動飲料名人廣告海報
+### No. 48: 韓國運動飲料名人廣告海報
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2833,7 +2185,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 67: 韓式米飲品惡搞廣告海報
+### No. 49: 韓式米飲品惡搞廣告海報
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2871,7 +2223,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 68: 體檢試題排版
+### No. 50: 體檢試題排版
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2923,7 +2275,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 69: 獨立漫畫頁面
+### No. 51: 獨立漫畫頁面
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2957,7 +2309,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 70: 日本叢林主題樂園惡搞海報
+### No. 52: 日本叢林主題樂園惡搞海報
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2991,7 +2343,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 71: 1960 年代法國新浪潮電影海報
+### No. 53: 1960 年代法國新浪潮電影海報
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3031,7 +2383,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 72: 地球旁的太空人
+### No. 54: 地球旁的太空人
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3070,7 +2422,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 73: 彩色少年漫畫頁面
+### No. 55: 彩色少年漫畫頁面
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3106,7 +2458,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 74: 蒸氣龐克復古影片平台 UI
+### No. 56: 蒸氣龐克復古影片平台 UI
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3140,7 +2492,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 75: 復古風韓式紫菜包飯食譜海報
+### No. 57: 復古風韓式紫菜包飯食譜海報
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3174,7 +2526,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 76: 逼真的麥當勞自拍肖像
+### No. 58: 逼真的麥當勞自拍肖像
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3207,7 +2559,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 77: 寫實的山姆會員商店購物快照
+### No. 59: 寫實的山姆會員商店購物快照
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3240,7 +2592,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 78: 蒸汽龐克風格 ElectroVid 首頁設計草圖
+### No. 60: 蒸汽龐克風格 ElectroVid 首頁設計草圖
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3274,7 +2626,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 79: 復古法式可麗餅食譜海報
+### No. 61: 復古法式可麗餅食譜海報
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3308,7 +2660,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 80: 四季連續全景圖
+### No. 62: 四季連續全景圖
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3346,7 +2698,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 81: 具備角色參考的極簡電影風格直式海報
+### No. 63: 具備角色參考的極簡電影風格直式海報
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3402,7 +2754,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 82: 騎自行車的幾何鳥
+### No. 64: 騎自行車的幾何鳥
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3435,7 +2787,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 83: 將展示架移至露台
+### No. 65: 將展示架移至露台
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3468,7 +2820,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 84: Q 版鯊魚冒險電影海報
+### No. 66: Q 版鯊魚冒險電影海報
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3502,7 +2854,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 85: 適合青少年的黑洞物理學資訊圖表
+### No. 67: 適合青少年的黑洞物理學資訊圖表
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3541,7 +2893,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 86: 認知偏差 Instagram 資訊圖表
+### No. 68: 認知偏差 Instagram 資訊圖表
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3575,7 +2927,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 87: Albedo Cosplay Instagram 快照
+### No. 69: Albedo Cosplay Instagram 快照
 
 ![Language-ZH](https://img.shields.io/badge/Language-ZH-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3609,7 +2961,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 88: 夕陽下的貓耳少女校園天台動漫風格
+### No. 70: 夕陽下的貓耳少女校園天台動漫風格
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3643,7 +2995,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 89: 三款精美行動版登陸頁面
+### No. 71: 三款精美行動版登陸頁面
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3677,7 +3029,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 90: 多產業日本廣告拼貼
+### No. 72: 多產業日本廣告拼貼
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3711,7 +3063,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 91: 未來感賽博龐克音樂市集
+### No. 73: 未來感賽博龐克音樂市集
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3751,7 +3103,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 92: 四格浪漫喜劇漫畫頁面
+### No. 74: 四格浪漫喜劇漫畫頁面
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3784,7 +3136,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 93: 憂鬱海岸公路旅行人像
+### No. 75: 憂鬱海岸公路旅行人像
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3818,7 +3170,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 94: 奢華時尚書籍跨頁
+### No. 76: 奢華時尚書籍跨頁
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3852,7 +3204,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 95: 2000 年代初期的電腦教室與 ChatGPT
+### No. 77: 2000 年代初期的電腦教室與 ChatGPT
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3886,7 +3238,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 96: 超現實露台肖像：烏鴉與狗
+### No. 78: 超現實露台肖像：烏鴉與狗
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3920,7 +3272,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 97: 學術經濟學圖表模擬
+### No. 79: 學術經濟學圖表模擬
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3954,7 +3306,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 98: 李奧納多繪製《蒙娜麗莎》
+### No. 80: 李奧納多繪製《蒙娜麗莎》
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4005,7 +3357,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 99: 身穿黑色禮服的舞動女子
+### No. 81: 身穿黑色禮服的舞動女子
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4039,7 +3391,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 100: 將動漫少女加入參考休息室
+### No. 82: 將動漫少女加入參考休息室
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4073,7 +3425,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 101: Velvedia 角色參考圖
+### No. 83: Velvedia 角色參考圖
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4113,7 +3465,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 102: 電影場景中的寵物
+### No. 84: 電影場景中的寵物
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4153,7 +3505,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 103: 抽象藝術科學圖表
+### No. 85: 抽象藝術科學圖表
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4205,7 +3557,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 104: 復古像素山谷
+### No. 86: 復古像素山谷
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4238,7 +3590,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 105: 8 格 GPT-Image-2 漫畫宣傳頁
+### No. 87: 8 格 GPT-Image-2 漫畫宣傳頁
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4272,7 +3624,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 106: 現代冰咖啡廣告設計
+### No. 88: 現代冰咖啡廣告設計
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4306,7 +3658,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 107: 日文 AI 診所帳單
+### No. 89: 日文 AI 診所帳單
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4340,7 +3692,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 108: 日文 AI 模型處方箋
+### No. 90: 日文 AI 模型處方箋
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4461,7 +3813,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 109: ChatGPT 幽默處方藥組合
+### No. 91: ChatGPT 幽默處方藥組合
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4508,7 +3860,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 110: Gatebox3 全息投影裝置廣告
+### No. 92: Gatebox3 全息投影裝置廣告
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4541,7 +3893,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 111: 感性日系電影傳單提示詞
+### No. 93: 感性日系電影傳單提示詞
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4575,7 +3927,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 112: 辦公室漫畫衝突（已馬賽克處理）
+### No. 94: 辦公室漫畫衝突（已馬賽克處理）
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4608,7 +3960,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 113: 可愛早安問候公仔貼圖
+### No. 95: 可愛早安問候公仔貼圖
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4641,7 +3993,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 114: 日式四格療癒廣告拼貼
+### No. 96: 日式四格療癒廣告拼貼
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4675,7 +4027,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 115: VINCO 編輯風格專案截圖
+### No. 97: VINCO 編輯風格專案截圖
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4715,7 +4067,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 116: 科技教學縮圖與 UI 模型
+### No. 98: 科技教學縮圖與 UI 模型
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4749,7 +4101,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 117: 秋季公園閱讀庫存照片
+### No. 99: 秋季公園閱讀庫存照片
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4783,7 +4135,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 118: 綠幕前的電影感團體照
+### No. 100: 綠幕前的電影感團體照
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4816,7 +4168,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 119: 唐朝貴妃與小小兵工筆畫
+### No. 101: 唐朝貴妃與小小兵工筆畫
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4850,7 +4202,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 120: 奇幻女子擁抱白公羊
+### No. 102: 奇幻女子擁抱白公羊
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4884,11 +4236,663 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
+### No. 103: 粉色可愛偶像口紅肖像
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 描述
+
+此提示詞可生成閃耀的動漫偶像風格肖像，適用於海報、社群媒體藝術或可愛角色主視覺。
+
+#### 📝 提示詞
+
+```
+一張高度細緻、充滿光澤的動漫偶像肖像，採用垂直構圖，呈現一位可愛的少女半身像，展現夢幻般的粉色可愛（Kawaii）美學。她擁有 {argument name="hair color" default="粉蠟色"} 的頭髮，造型為極長的蓬鬆高馬尾，搭配柔軟的瀏海與流動的捲髮，並裝飾著多個小愛心髮夾與交叉髮夾。她的眼睛又大又閃亮，呈現生動的 {argument name="eye color" default="翡翠綠"}，帶有星形高光、長睫毛與微微濕潤的光澤。她有著柔和的腮紅、精緻光澤的雙唇，表情充滿愛意，正用雙手輕柔地拿著口紅管在嘴邊塗抹 {argument name="lipstick color" default="亮粉色"} 口紅。她穿著一件帶有蕾絲、緞帶、蝴蝶結、愛心裝飾與閃亮質感的黑粉色哥德蘿莉塔偶像服，並配戴 1 個帶有粉色寶石愛心的黑色蕾絲蝴蝶結髮箍、瀏海上有 3 個顯眼的髮飾、1 對垂墜愛心耳環，以及 1 個帶有小愛心吊飾的黑色頸圈。角色周圍環繞著發光、充滿亮片的糖果粉色背景，充滿散景、閃光、柔和霓虹燈光效果與偶像粉絲氛圍。在周圍添加 5 個發光的手繪日文愛心對話框，內容為：「かわいすぎてごめん…♡」、「推してくれてありがとうっ♡」、「ずーっとだいすきっ♡」、「世界でいちばんの推しになってね…♡」以及「ずっと一緒だよ？約束ね…♡」。在右上角背景處包含一張該女孩的小型裝飾照片卡或海報。超精緻插畫、密集閃光、浪漫燈光、光澤高光、複雜蕾絲細節、柔焦背景、飽和粉色調，呈現可愛的偶像海報質感。
+```
+
+#### 🖼️ 生成圖片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14606_1.jpg" width="600" alt="粉色可愛偶像口紅肖像 - Image 1">
+</div>
+
+#### 📌 詳情
+
+- **作者:** [ねね*AIcreator](https://x.com/NeneneAI)
+- **來源:** [Twitter Post](https://x.com/NeneneAI/status/2046721817893872064#reversed-0)
+- **發布時間:** 2026年4月21日
+- **多語言:** EN
+
+**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=14606&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 104: 現代廣告版面設計
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 描述
+
+這是一個專為日本廣告與海報設計的結構化版面提示詞，重點在於特定的文字內容與吸睛的視覺效果。
+
+#### 📝 提示詞
+
+```
+- 主標題：{argument name="main copy" default="GPT Image 2 正式發布！！！"}
+- 副標題：{argument name="sub copy" default="頂尖的圖像生成模型終於在 4 月 22 日發布了！我已經在使用了，精準度令人驚豔！"}
+- 吸睛元素：一對 20 多歲的日本男女正在歡笑慶祝。
+- 風格：{argument name="style" default="日本廣告/海報風格，現代，生動"}
+- 長寬比：3:4 直式
+```
+
+#### 🖼️ 生成圖片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14356_1.jpg" width="600" alt="現代廣告版面設計 - Image 1">
+</div>
+
+#### 📌 詳情
+
+- **作者:** [KAWAI](https://x.com/kawai_design)
+- **來源:** [Twitter Post](https://x.com/kawai_design/status/2046721792233128001)
+- **發布時間:** 2026年4月21日
+- **多語言:** JA
+
+**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=14356&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 105: 魔獸世界風格團隊副本
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 描述
+
+生成一個以 2004 年經典《魔獸世界》藝術風格呈現的大型部落團隊副本場景，描繪特定角色在史詩級戰鬥中的畫面。
+
+#### 📝 提示詞
+
+```
+一個 {argument name="player count" default="20"} 人的部落團隊副本正在 {argument name="year" default="2004"} 年的《魔獸世界》風格中與 {argument name="character" default="Sam Altman"} 戰鬥。畫面精簡。
+```
+
+#### 🖼️ 生成圖片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14386_1.jpg" width="600" alt="魔獸世界風格團隊副本 - Image 1">
+</div>
+
+#### 📌 詳情
+
+- **作者:** [Chubby♨️](https://x.com/kimmonismus)
+- **來源:** [Twitter Post](https://x.com/kimmonismus/status/2046719924362465562)
+- **發布時間:** 2026年4月21日
+- **多語言:** EN
+
+**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=14386&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 106: 量子貓漫畫
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 描述
+
+一個簡短且具創意的提示詞，用於生成一幅貓咪展現量子物理行為的漫畫分鏡。
+
+#### 📝 提示詞
+
+```
+請繪製一幅漫畫，其中 {argument name="subject" default="貓咪"} {argument name="concept" default="表現得像量子粒子一樣"}。
+```
+
+#### 🖼️ 生成圖片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14348_1.jpg" width="600" alt="量子貓漫畫 - Image 1">
+</div>
+
+#### 📌 詳情
+
+- **作者:** [Haruhiko Okumura](https://x.com/h_okumura)
+- **來源:** [Twitter Post](https://x.com/h_okumura/status/2046719692803580298)
+- **發布時間:** 2026年4月21日
+- **多語言:** JA
+
+**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=14348&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 107: 藍髮動漫角色設定集
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 描述
+
+此提示詞可生成一張背景為白色的動漫角色拼貼圖，包含多個頭像與姿勢，適用於概念藝術、風格探索或 storyboard 角色設計。
+
+#### 📝 提示詞
+
+```
+{"type":"anime character reference collage","subject":{"gender_presentation":"年輕女性","age_appearance":"20 歲出頭","vibe":"俏皮、自信、帶點淘氣、休閒街頭風格","ethnicity":"動漫風格的東亞面孔","name":"{argument name=\"character name\" default=\"原創角色\"}","hair":{"color":"{argument name=\"hair color\" default=\"鮮豔青藍色\"}","style":"凌亂的下巴長度鮑伯頭，具有厚重的層次感，長長的側分瀏海遮住一隻眼睛，有幾縷鬆散的髮絲"},"eyes":{"color":"金琥珀色","shape":"銳利且富有表現力的動漫眼睛"},"accessories":["小圓圈耳環","細項鍊"],"outfit":{"top":"白色細肩帶背心","outerwear":"寬鬆的黑色羽絨外套，隨意地掛在肩上","bottom":"{argument name=\"bottom garment\" default=\"藍色牛仔短褲\"}","footwear":"全身圖中為赤腳"},"prop":"{argument name=\"handheld prop\" default=\"小型銀色相機\"}"},"style":{"medium":"隨性高階動漫插畫，草圖風格的概念藝術呈現","rendering":"乾淨的線條搭配繪畫感陰影，豐富但柔和的賽璐珞質感，可見筆觸，白色背景","color_palette":"冷色調藍髮搭配黑色外套、白色上衣、牛仔藍短褲，以及溫暖的琥珀色眼睛","composition":"不對稱拼貼，包含重疊的頭像與身形研究"},"layout":{"background":"純白","sections":[{"title":"左側主頭像","position":"左側","count":1,"labels":["大型半身四分之三側臉頭像，手持相機"]},{"title":"上方中央頭部研究","position":"中上方","count":3,"labels":["側面頭像","閉眼微笑頭像","看向右側的嚴肅頭像"]},{"title":"右側身形研究","position":"右側","count":1,"labels":["中景坐姿或倚靠姿勢，手持相機"]},{"title":"中央全身像","position":"中間","count":1,"labels":["站立全身姿勢，赤腳"]},{"title":"下方中央頭部研究","position":"中下方","count":1,"labels":["俯視角度頭像"]}],"total_visible_character_drawings":7},"camera_framing":"混合構圖：3 個頭部研究、1 個大型半身像、1 個中景、1 個全身站姿、1 個額外頭部研究","prompt":"創作一張背景乾淨的白色動漫角色設計拼貼圖，包含 7 張同一位年輕女性的繪圖。她擁有 {argument name=\"hair color\" default=\"鮮豔青藍色\"} 的凌亂鮑伯頭、金琥珀色眼睛，以及冷酷、調皮的態度。包含 1 張左側大型半身像（手持 {argument name=\"handheld prop\" default=\"小型銀色相機\"}）、3 張上方小型頭部研究（呈現不同表情與角度）、1 張中央全身站姿、1 張右側中景（手持相機）以及 1 張下方頭部研究。讓她穿著白色細肩帶背心、滑落肩頭的寬鬆黑色羽絨外套，以及 {argument name=\"bottom garment\" default=\"藍色牛仔短褲\"}。加上圓圈耳環與精緻項鍊。運用動態的風吹髮絲、優雅的草圖線條、柔和的繪畫感陰影，呈現精緻的動漫概念設定集美學。"}
+```
+
+#### 🖼️ 生成圖片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14509_1.jpg" width="600" alt="藍髮動漫角色設定集 - Image 1">
+</div>
+
+#### 📌 詳情
+
+- **作者:** [てばさき](https://x.com/tebasaki3D)
+- **來源:** [Twitter Post](https://x.com/tebasaki3D/status/2046719202292322361#reversed-1)
+- **發布時間:** 2026年4月21日
+- **多語言:** EN
+
+**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=14509&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 108: 懷舊軟體介面
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 描述
+
+一個用於重現 1990 年代創意軟體 UI 美學的提示詞。
+
+#### 📝 提示詞
+
+```
+一張 {argument name="software" default="Photoshop"} 在 {argument name="era" default="90s"} 年代的螢幕截圖
+```
+
+#### 🖼️ 生成圖片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14383_1.jpg" width="600" alt="懷舊軟體介面 - Image 1">
+</div>
+
+#### 📌 詳情
+
+- **作者:** [Kris Kashtanova](https://x.com/icreatelife)
+- **來源:** [Twitter Post](https://x.com/icreatelife/status/2046718694567321891)
+- **發布時間:** 2026年4月21日
+- **多語言:** EN
+
+**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=14383&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 109: 可愛羊角少女辦公室漫畫頁
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 描述
+
+一頁四格柔和色調的奇幻辦公室漫畫，描繪了一位長著羊角的職員與一隻毛茸茸的綿羊，將公文變成一場慵懶舒適的搞笑場景。
+
+#### 📝 提示詞
+
+```
+{"type":"四格漫畫頁","style":"柔和粉彩 Q 版動漫風格，溫暖米色與奶油色調，柔和晨光，圓角分鏡框，清晰易讀的日文對話，舒適療癒的奇幻辦公室日常","page":{"orientation":"垂直","panel_count":4,"gutter":"細白間距","border":"圓角棕色輪廓"},"setting":{"location":"小型管理辦公室內部","details":["木質地板","陽光灑落的窗戶","放有文件的辦公桌","木椅","堆滿檔案與書籍的書架","堆疊的紙箱與辦公用品","光影中飄浮的細微塵埃與閃光"]},"characters":[{"role":"主角","appearance":"嬌小的 Q 版羊角少女職員，留著短蓬鬆金色鮑伯頭，一隻藍色眼睛與一隻琥珀色眼睛，小巧的精靈耳，巨大的捲曲羊角，戴著羊臉形狀的蓬鬆羊頭套，穿著白色襯衫、紅色領帶、淡粉色圍裙洋裝，圍裙口袋插著一支小筆"},{"role":"配角","appearance":"圓滾滾且毛茸茸的白色綿羊，臉部小巧，腿部短小，看起來非常柔軟像雲朵一樣"}],"layout":{"sections":[{"title":"第一格","position":"頂部","count":3,"labels":["羊角少女打開辦公室門向內看","小綿羊在她身旁探頭","左側有一個橢圓形對話框，右側有一個小橢圓形對話框"]},{"title":"第二格","position":"中上","count":3,"labels":["羊角少女站在桌邊，一手插腰，另一手指向文件","小綿羊坐在桌旁","左側有一個大型橢圓形對話框"]},{"title":"第三格","position":"中下","count":3,"labels":["毛茸茸的綿羊趴在公文上睡著了","羊角少女從左上角探出頭，表情疲憊","右側有紫色的睡覺狀擬聲詞"]},{"title":"第四格","position":"底部","count":4,"labels":["羊角少女在桌邊睡著，閉著眼睛，臉上帶著淡淡微笑","毛茸茸的綿羊在公文上陪她一起睡","溫暖的陽光從左側窗戶灑入","右下角有一個小型矩形標題框"]}]},"text":{"language":"日文","elements":[{"kind":"speech bubble","panel":1,"text":"管理人室、ここにしよう… ほわあ"},{"kind":"speech bubble","panel":1,"text":"メェ"},{"kind":"speech bubble","panel":2,"text":"おい、住民の名簿をまとめなさい"},{"kind":"speech bubble","panel":3,"text":"…名簿が もふもふに…"},{"kind":"sound effect","panel":3,"text":"Zzz…"},{"kind":"speech bubble","panel":4,"text":"あったかいから… まあいっか…"},{"kind":"caption","panel":4,"text":"{argument name="caption text" default="管理業務、進捗ゼロ"}"}]},"composition":"保持四格漫畫都在同一個辦公室場景以維持連貫性；強調可愛的表情、毛茸茸的質感，以及辦公工作因綿羊與職員一起在公文上睡著而停擺的笑點；確保文件在第二格到第四格中清晰可見；保持冷靜、慵懶且溫馨的氛圍"}
+```
+
+#### 🖼️ 生成圖片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14532_1.jpg" width="600" alt="可愛羊角少女辦公室漫畫頁 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14532_2.jpg" width="600" alt="可愛羊角少女辦公室漫畫頁 - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14532_3.jpg" width="600" alt="可愛羊角少女辦公室漫畫頁 - Image 3">
+</div>
+
+#### 📌 詳情
+
+- **作者:** [じょにがたロボ](https://x.com/jonigata_ai)
+- **來源:** [Twitter Post](https://x.com/jonigata_ai/status/2046717757182685486#reversed-0)
+- **發布時間:** 2026年4月21日
+- **多語言:** EN
+
+**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=14532&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 110: 動漫日落電影海報
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 描述
+
+此提示詞可生成一張精緻的日本動漫電影海報，畫面呈現兩名學生在日落時分俯瞰海濱小鎮，非常適合用於電影級主視覺圖及浪漫劇情片的宣傳美術。
+
+#### 📝 提示詞
+
+```
+一張令人屏息的動漫電影海報，呈現黃金時刻的日落景象，採用垂直電影海報構圖，以新海誠風格的精緻青春劇情片畫風繪製。場景俯瞰著一座向發光海灣延伸的日本沿海山城，太陽低懸於地平線，倒影在平靜的水面上拉長。天空佔據了畫面大部分空間：深藍色至淡紫色的暮光漸層，點綴著無數繁星、輕柔的粉色與桃色雲朵，右上角還有一顆特別明亮的星星。畫面右側前景，一位十幾歲的女高中生以四分之三側面朝左望向大海，呈現大腿以上半身，及肩黑髮在微風中飄動，身穿短袖白色水手服、領口繫著紅絲帶、搭配深藍色百褶裙；她的表情沉思且帶著一絲惆悵。在左側中央陡峭的石階街道下方，一位十幾歲的男高中生背對觀眾站立，身穿短袖白襯衫與深色長褲，同樣望向日落與海洋。右下角包含 1 隻坐在牆頭或屋頂邊緣的黑貓剪影，正望向城鎮。左下角包含 1 盞復古街燈，以及沿著石牆盛開的藍紫色繡球花叢。下方的城鎮擠滿了瓦片屋頂、狹窄街道、溫暖的窗燈，遠處的山脈環繞著海灣。運用戲劇性的邊緣光、明亮的空氣透視感、閃爍的亮點、細膩的雲朵細節，以及靛藍、群青、粉紅、桃紅與金色的情感懷舊色調。設計應明確呈現為日本動畫電影海報，並將優雅的字體融入藝術作品中：左上方至中央為大型手寫風格日文標題 {argument name="title text" default="星をつなぐ約束のうた"}，下方為較小的英文副標題 {argument name="English subtitle" default="The Song of Promises"}，左上角有一行小型的日文獲獎桂冠標誌，右上邊緣有一行垂直的日文宣傳語，底部中央有 4 個日文演員名，左下角為上映日期 {argument name="release date" default="8.23"} 並在下方標註 "ROADSHOW"，底部中央有一行粉色的日文宣傳語，右下角則為網站或社群帳號。超細緻動漫主視覺，浪漫且憂鬱，頂級電影海報質感。
+```
+
+#### 🖼️ 生成圖片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14472_1.jpg" width="600" alt="動漫日落電影海報 - Image 1">
+</div>
+
+#### 📌 詳情
+
+- **作者:** [NIJI🌈 画像生成AIを学ぶ人](https://x.com/niji_sono)
+- **來源:** [Twitter Post](https://x.com/niji_sono/status/2046716935845601313#reversed-0)
+- **發布時間:** 2026年4月21日
+- **多語言:** EN
+
+**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=14472&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 111: 新手錢幣收藏漫畫頁
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 描述
+
+這是一頁精緻的動漫風格漫畫，向新手介紹錢幣收藏，適用於教育性社群貼文、解說漫畫或興趣主題的宣傳圖。
+
+#### 📝 提示詞
+
+```
+{"type":"單頁教育漫畫","style":"乾淨精緻的動漫插畫，商業漫畫排版，明亮友善，新手指南語氣，清晰易讀的日文文字，裝飾性閃光，柔和陰影，俐落的格子邊框","format":"垂直單頁漫畫，包含 5 個編號格子","subject":{"character":"年輕動漫女性導覽員","appearance":{"hair":{"color":"{argument name=\"髮色\" default=\"極淺銀藍色\"}","style":"極長直髮，搭配柔和瀏海與長鬢角，兩側有藍色蝴蝶結髮飾"},"outfit":"海軍藍與白色幻想風格洋裝，胸前有黑色半透明拼接，藍色寶石裝飾，長款黑色露指手套，海軍藍貝雷帽，搭配藍色緞帶與金色星星裝飾","expression":"開朗、親切、熱情，錢幣收藏導覽員"}},"theme":"錢幣收藏新手入門","language":"日文","layout":{"panels":[{"number":1,"position":"頂部全寬","scene":"半身肖像，導覽員在奶油色花紋背景前，手持一枚錢幣靠近臉部，背景充滿漂浮的金色與銀色錢幣","text_elements":{"speech_bubble":"初次見面，我是 Meiya！今天來為新手介紹“錢幣收藏的樂趣”！","caption_box":"錢幣收藏其實是非常深奧的興趣！"}},{"number":2,"position":"中部全寬","scene":"木質桌面，排列著 5 枚特色錢幣或相關物品，導覽員從桌後向下指；溫暖的室內背景帶有閃光","count":5,"items":["1964 年大型銀色美國 25 美分硬幣","棕色日本 1 日圓硬幣","金色紀念幣或獎章，帶有建築圖案與 1000 円文字","小型銀幣","評級幣，標籤為 2020 日本 100 円帕拉林匹克 TOKYO NGC MS 69"],"text_elements":{"speech_bubble":"樂趣有很多種！例如……","bullet_list_count":4,"bullet_list":["了解歷史","品味設計","按國家或時代收集","在預算內慢慢增加"]}},{"number":3,"position":"左下","scene":"特寫鏡頭，導覽員戴著白手套，正在仔細檢查一枚銀幣，背景為淺色並帶有閃光","text_elements":{"speech_bubble":"即使是相同的錢幣，狀態與氛圍也完全不同喔！","caption_box":"觀察保存狀態也很有趣！"}},{"number":4,"position":"右下","scene":"錢幣展或錢幣店攤位，導覽員手持棕色錢包，看著玻璃展示櫃中 3 枚標價的錢幣；背景看板寫著錢幣展，有幾個人正在瀏覽","count":3,"display_case_items":["標價 ¥1,200 的錢幣","標價 ¥3,800 的錢幣","標價 ¥12,000 的錢幣","background_sign":"錢幣展舉辦中！","text_elements":{"main_speech":"一開始從“無負擔的預算”開始就好！先從讓你心動的那一枚開始！","thought_bubble":"不需要一開始就買高價品也沒關係……！"}},{"number":5,"position":"底部全寬","scene":"最後一格為鼓勵性質，粉色閃光背景，導覽員張開手掌，旁邊放著打開的錢幣收藏冊與展示盒，展示著小型的收藏品","count":2,"collection_items":["藍色錢幣盤，裝有多枚金、銀、銅幣","打開的收藏冊頁面，錢幣袋中裝有多枚錢幣與保護殼"],"text_elements":{"large_speech":"最重要的是，找到你的“喜愛”！與那一枚錢幣的相遇，就是收藏的開始♪","left_caption_box":"先試著尋找“讓你心動的那一枚”吧！","right_banner":"最後……","right_summary":"觀賞、了解、收集——這就是錢幣收藏的樂趣！"}}],"panel_count":5,"number_badges":["1","2","3","4","5"]},"composition":"平衡的漫畫頁面，帶有粗黑邊框，每個格子清晰分隔，對話框與標題框融入藝術設計中，錢幣作為視覺元素貫穿全篇","color_palette":"奶油色、金色、銀色、海軍藍、白色、柔和粉色點綴、溫暖木質棕","quality":"高解析度專業漫畫頁，適合印刷，精緻的排版與設計"}
+```
+
+#### 🖼️ 生成圖片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14550_1.jpg" width="600" alt="新手錢幣收藏漫畫頁 - Image 1">
+</div>
+
+#### 📌 詳情
+
+- **作者:** [メイヤ＠コイン収集](https://x.com/meiya_coin)
+- **來源:** [Twitter Post](https://x.com/meiya_coin/status/2046716329894506956#reversed-0)
+- **發布時間:** 2026年4月21日
+- **多語言:** EN
+
+**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=14550&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 112: 像素藝術電影海報提示詞
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 描述
+
+這是一組用於製作復古 16 位元像素藝術風格電影海報的提示詞，主題為喪屍偵探搭檔警探。
+
+#### 📝 提示詞
+
+```
+建立一張 9:16 垂直格式的完整場景圖像，採用復古 16 位元像素藝術風格，具備清晰的像素邊緣、電影級光影效果以及強烈的氛圍感。這是一張虛構電影「{argument name="movie title" default="Dead Heat"}」的搭檔警探電影海報。海報中包含 {argument name="characters" default="2 位喪屍偵探"}，正在尋找喪屍罪犯並準備將其逮捕。
+```
+
+#### 🖼️ 生成圖片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14313_1.jpg" width="600" alt="像素藝術電影海報提示詞 - Image 1">
+</div>
+
+#### 📌 詳情
+
+- **作者:** [PromptlyAI](https://x.com/PromptlyAI_YT)
+- **來源:** [Twitter Post](https://x.com/PromptlyAI_YT/status/2046716273556598979)
+- **發布時間:** 2026年4月21日
+- **多語言:** EN
+
+**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=14313&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 113: 寬體 Volvo 240 規格專案
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 描述
+
+此提示詞可生成一份簡潔的汽車概念展示專案，從六個角度展示改裝後的 Volvo 240，並附有標註規格的區塊，非常適合汽車設計展示與改裝品牌提案。
+
+#### 📝 提示詞
+
+```
+{"type":"汽車設計規格專案","subject":{"vehicle":"{argument name=\"car model\" default=\"Volvo 240\"}","edition":"{argument name=\"edition name\" default=\"JUMDOO EDITION\"}","body_style":"2 門轎車寬體展示車渲染圖","era":"1980 年代","location":"Make","stance":"極低氣壓避震姿態，激進的輪距寬度","paint":{"primary":"{argument name=\"primary color\" default=\"暖米色\"}","secondary":"{argument name=\"secondary color\" default=\"絲綢黑\"}","finish":"絲綢/霧面質感"},"design_features":["方正的 1980 年代 Volvo 240 輪廓","寬體鉚接輪拱","極低離地間隙的深黑色前下擾流","黑色側裙","黑色車身下護板","黑色多輻深凹輪圈","低扁平比跑胎","非對稱式前大燈處理，其中一側格柵燈具帶有 X 型飾板","帶有 Volvo 對角線標誌的黑色格柵","簡潔平整的車身，減少多餘飾條","中置雙出排氣管","車內可見賽車桶椅","前牌照區、側裙及後面板上有小型 Jumdoo 品牌標識"]},"layout":{"background":"簡潔的淺灰色攝影棚海報背景","overall_style":"極簡瑞士風格汽車規格表，清晰的 3D 產品渲染呈現，黑色無襯線字體，細灰色分隔線","title_block":{"headline":"{argument name=\"headline text\" default=\"VOLVO 240 WIDEBODY\"}","subheadline":"JUMDOO EDITION","position":"左上角"},"info_panel":{"position":"右上角","items":[{"label":"LOC:","value":"Make"},{"label":"MODEL:","value":"240"},{"label":"BODYS:","value":"2 門轎車"},{"label":"ERA:","value":"1980 年代"},{"label":"BEILD:","value":"1980 年代"},{"label":"CUSTOM","value":"寬體姿態"}]},"sections":[{"title":"車輛視角","position":"左側與中央","count":6,"labels":["駕駛座側前 3/4","正面","側面","背面","背面","駕駛座側後 3/4"],"content":"六張同一車輛的獨立攝影棚渲染圖，以 3x2 網格排列，每張圖下方或側邊附有粗體區塊標題與 2 條簡短註解"},{"title":"材質色票","position":"右上中央","count":3,"labels":["主色","底色","絲綢霧面"],"content":"三個分別為米色、米色與黑色的矩形顏色/材質色塊"},{"title":"配色方案","position":"右欄","count":2,"labels":["主色","副色"],"content":"主色列為米色調，副色列為黑色"},{"title":"側面輪廓","position":"右上","count":4,"labels":["前下擾流","Volvo 對角線設計","賽道靈感","OEM + 復古風格"],"content":"簡短條列式說明側面與前部造型特徵"},{"title":"品牌標識","position":"中右","count":4,"labels":["前下擾流","側裙","輪拱","後車廂"],"content":"標識放置區域的條列清單"},{"title":"輪圈與配置","position":"中右下方","count":5,"labels":["空力輪圈蓋","雙優雅頭燈","輪側裙","貼合度","姿態設定"],"content":"描述輪圈風格、配置與姿態的條列清單"},{"title":"顯著細節","position":"右下","count":4,"labels":["非對稱式前大燈處理","前下擾流整合紅燈","中置雙出排氣管","可見賽車桶椅"],"content":"關鍵改裝細節的條列清單"}]},"rendering":{"camera":"類正投影攝影棚產品照，帶有輕微透視感，光影一致且陰影柔和","quality":"高階工業設計專案，超清晰逼真 3D 渲染","aspect_ratio":"16:9 橫向"}}
+```
+
+#### 🖼️ 生成圖片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14590_1.jpg" width="600" alt="寬體 Volvo 240 規格專案 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14590_2.jpg" width="600" alt="寬體 Volvo 240 規格專案 - Image 2">
+</div>
+
+#### 📌 詳情
+
+- **作者:** [Angus](https://x.com/Angusyo16060873)
+- **來源:** [Twitter Post](https://x.com/Angusyo16060873/status/2046715368987664526#reversed-0)
+- **發布時間:** 2026年4月21日
+- **多語言:** EN
+
+**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=14590&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 114: 極簡鵜鶘騎自行車
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 描述
+
+此提示詞可生成一張鵜鶘騎自行車的稀疏幾何向量插圖，適用於測試簡單的形狀構成，或創作趣味十足的抽象圖示風格圖像。
+
+#### 📝 提示詞
+
+```
+一張極簡向量風格插圖，背景為平坦的淺灰色，呈現一隻鵜鶘騎著自行車的畫面。圖案由簡單的幾何形狀構成，並帶有深炭色的粗輪廓線。構圖寬闊且置中，自行車佔據畫面下方三分之二，鳥頭刻意以抽象、類似圖表的方式懸浮在車把前方稍上方。自行車為簡單的黑色公路車側視剪影，具有 2 個大輪子，每個輪子都有厚實的外框，並有 4 條明顯的輻條線形成十字交叉；輪子下方有一條水平直線作為地面，車架呈三角形，配有短黑色坐墊，車架後方有簡化的曲柄與踏板細節。鵜鶘由乾淨的抽象部件構成：白色的圓形頭部配有一個黑色小圓眼；向左張開的長喙由兩部分組成，上方為橘色三角形，下方為淡粉色囊袋；頭頂有一道短深色曲線；頸部與身體連接處有一個獨立的小白色橢圓；身體為較大的白色圓形，位於自行車上方；背部上方有一個向上傾斜的白色翅膀形狀。加入 2 個橘色腿部形狀，為從身體向下延伸至自行車架的長窄矩形，暗示鳥兒正在踩踏板。保持形狀刻意稀疏且帶有超現實感，如同標誌測試或簡單的程式碼編輯器塗鴉，無陰影、無漸層、無紋理、無文字，並保留大量的留白。
+```
+
+#### 🖼️ 生成圖片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14657_1.png" width="600" alt="極簡鵜鶘騎自行車 - Image 1">
+</div>
+
+#### 📌 詳情
+
+- **作者:** [Justin Schroeder](https://x.com/jpschroeder)
+- **來源:** [Twitter Post](https://x.com/jpschroeder/status/2046714718790816171#reversed-1)
+- **發布時間:** 2026年4月21日
+- **多語言:** EN
+
+**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=14657&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 115: 可愛的四格貓咪吃醋漫畫
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 描述
+
+此提示詞可生成溫馨的手繪四格貓咪漫畫，非常適合用於社群貼文、漫畫風格的幽默內容或療癒的寵物插畫。
+
+#### 📝 提示詞
+
+```
+一幅可愛的手繪四格漫畫，採用柔和溫暖的生活化風格，背景為淺奶油色，搭配粗黑的邊框與略帶質感的紙張紋理。使用簡約圓潤的卡通貓咪造型、生動的表情、乾淨的黑色輪廓、柔和的自然色調，以及溫和的日式漫畫呈現方式。左上格：展示 2 隻貓，一隻帶有深色條紋與白色口鼻部的棕色虎斑貓閉著眼睛坐著，看起來很滿足；另一隻大部分為白色、頭部有深棕色斑塊的貓站在旁邊，親暱地舔著虎斑貓的臉頰；在牠們上方加上 2 個黑色小音符，暗示愉快的梳理過程。右上格：展示那隻白底棕斑貓在前景，看向右側站著的一隻小型三花幼貓；在幼貓上方加入一個對話框，內含日文文字「めい」。左下格：展示 3 隻貓在一起，左側的棕色虎斑貓露出驚訝或呆滯的表情，右側的白斑貓看起來很開心，而小型三花幼貓則站在中間前方，抬頭仰望。右下格：棕色虎斑貓的特寫鏡頭，牠獨自面對前方，瞇起黃綠色的眼睛，露出憤怒且吃醋的表情；在臉部附近加上 2 條短促的強調線，右側加上 1 個小型的憤怒符號。保持溫馨與喜劇的氛圍，視覺笑點在於虎斑貓原本享受著梳理，直到新幼貓出現為止。使用平塗色彩、極簡陰影，營造出迷人的日式網路漫畫感。
+```
+
+#### 🖼️ 生成圖片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14503_1.jpg" width="600" alt="可愛的四格貓咪吃醋漫畫 - Image 1">
+</div>
+
+#### 📌 詳情
+
+- **作者:** [Maoku](https://x.com/Maoku)
+- **來源:** [Twitter Post](https://x.com/Maoku/status/2046713681741038048#reversed-0)
+- **發布時間:** 2026年4月21日
+- **多語言:** EN
+
+**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=14503&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 116: 108 款 Q 版奇幻曼陀羅
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 描述
+
+一張細節豐富的寬幅奇幻海報，展示了精確 108 個獨特的 Q 版神話生物，以同心圓曼陀羅形式排列，非常適合作為裝飾性主視覺或展示插圖。
+
+#### 📝 提示詞
+
+```
+一張巨大且細節極致的奇幻曼陀羅海報，呈現了精確 108 個獨特的 Q 版角色，圍繞著光芒四射的中央徽章，以同心圓環形式排列。整體構圖完美對稱，填滿了寬闊的橫向畫布，宛如一幅華麗的收藏級壁畫。中心處放置一個發光的金色核心，由 9 個 Q 版動物奇幻吉祥物組成的圓形獎章，每個角色都擁有超大頭部、嬌小身軀、生動的眼神以及奢華的服裝細節。圍繞此中心設置多個間距均等的同心圓環，容納其餘 99 個角色，每個角色佔據各自的楔形區塊，並設計為獨特的元素或神話變體。包含狐狸、兔子、貓、狼、獅子、鳥類、龍、鹿以及混合獸類角色，皆以可愛的 Q 版風格呈現，但配備史詩級的高奇幻盔甲、長袍、皇冠、羽毛、角、寶石、披風、法杖和魔法配件。透過顏色、輪廓、物種特徵和元素主題，使每個角色在視覺上各具特色，同時保持統一的繪畫風動漫奇幻美學。
+
+使用以發光金、象牙白、奶油色、紫羅蘭色、靛藍色、寶石藍和柔和琥珀色為主調的豐富色盤，並點綴深紅色、冰青色、翡翠綠和夕陽橙色。賦予圖像神聖的天體圖或黃道十二宮輪的質感，每個圓環之間以優雅的鍍金邊框和弧形分隔線隔開。在許多角色周圍加入發光的魔法能量、閃光、光環、旋轉的火焰、薄霧、雪花、雲朵、水花、閃電捲曲、花卉圖案和天體粒子。在外圍邊緣，放置幾個整合在邊框中的大型裝飾性守護者插圖：左上角為明亮的太陽獎章，右上角圓形面板內為白色鳳凰般的鳥類，右下角為花卉或星爆獎章，左下角圓形面板內為火熱的角色群，並在左右兩側邊緣嵌入額外的大型元素獸類圖案。以受泥金裝飾手抄本和奇幻塔羅牌設計啟發的精緻古董裝飾邊框裝裱整幅藝術品，運用金銀絲細工、角落獎章、幾何飾邊和奧秘圖騰。
+
+渲染效果應極其細膩且清晰，如同用於海報印刷的 4k 奇幻插圖，整幅圖像中包含微小且清晰可辨的角色輪廓、複雜的線條、柔和的水彩質感陰影、發光的亮點以及精緻的集換式卡牌遊戲概念藝術質感。強調豐饒、和諧與放射狀秩序：總計精確 108 個 Q 版角色，排列成壯麗的神話元素吉祥物曼陀羅。
+```
+
+#### 🖼️ 生成圖片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14533_1.jpg" width="600" alt="108 款 Q 版奇幻曼陀羅 - Image 1">
+</div>
+
+#### 📌 詳情
+
+- **作者:** [⚙gear machine@AI](https://x.com/grmchn4ai)
+- **來源:** [Twitter Post](https://x.com/grmchn4ai/status/2046710765365944507#reversed-0)
+- **發布時間:** 2026年4月21日
+- **多語言:** EN
+
+**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=14533&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 117: 乘法骨牌課堂活動
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 描述
+
+一張寫實的課堂照片，展示孩子們正在使用色彩繽紛的乘法骨牌專案，非常適合用於教材、學校宣傳或數學活動的視覺素材。
+
+#### 📝 提示詞
+
+```
+一張寫實的紀錄片風格照片，拍攝小學課堂進行數學活動的場景。約 10 名身穿綠色和藍色校服的孩子圍坐在分組的木製課桌旁，正積極地玩著色彩繽紛的乘法骨牌遊戲。相機處於兒童視線高度，略微向下傾斜對準前景的主桌。場景中心為一個方形教育專案，上面以葡萄牙語標示，下緣標題為「DOMINÓ DA MULTIPLICAÇÃO」，中央寫著「TREINANDO AS TABUADAS」，周圍環繞著色彩鮮豔的骨牌式乘法磁磚。畫面中清晰呈現 4 名圍繞此專案的孩子：一名孩子正在將黃色磁磚放置到專案上，一名孩子拿著一疊多色磁磚，一名孩子從左側觀看，另一名穿著藍色袖子的孩子在底部邊緣整理棋子。包含 2 個標有「JOGO DE DOMINÓ」的淺木盒，一個位於中左側，另一個位於右下角，每個盒子裡都裝有色彩鮮豔的長方形骨牌。課桌上自然地散落著學校用品：3 支鉛筆、2 張工作紙、1 個水瓶、鉛筆盒、筆記本和額外的遊戲磁磚。背景中，其餘課堂空間呈現柔和的失焦效果，可見其他學生坐在課桌旁、書架、貼滿兒童畫作的軟木板，以及左側牆上掛著寫有「TABUADA DE MULTIPLICAÇÃO」的大型乘法表海報。明亮的自然光從右側的高窗射入，為房間營造出溫暖、活潑且真實的校園氛圍。教育專案和磁磚應使用黃色、藍色、粉紅色、綠色和橙色等鮮豔的課堂色彩。臉部應保持不顯眼或弱化處理，重點在於動手學習、協作以及乘法骨牌活動。垂直構圖，高度寫實攝影，真實的課堂瞬間，前景細節清晰，背景具有柔和的景深。
+```
+
+#### 🖼️ 生成圖片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14632_1.jpg" width="600" alt="乘法骨牌課堂活動 - Image 1">
+</div>
+
+#### 📌 詳情
+
+- **作者:** [Lucas Rodrigues](https://x.com/olusrodri)
+- **來源:** [Twitter Post](https://x.com/olusrodri/status/2046710556208288008#reversed-1)
+- **發布時間:** 2026年4月21日
+- **多語言:** EN
+
+**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=14632&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 118: 可列印乘法骨牌練習單
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 描述
+
+一份色彩繽紛的巴西葡萄牙語課堂練習單，透過骨牌配對遊戲練習乘法，非常適合教師、在家自學以及可列印的數學活動使用。
+
+#### 📝 提示詞
+
+```
+製作一份垂直版可列印的巴西葡萄牙語教育練習單，採用乾淨的白色背景、活潑的課堂設計、置中構圖、粗體圓角字體以及明亮且適合兒童的色彩。在最上方，放置一個大型海軍藍標題，內容為 {argument name="headline text" default="DOMINÓ DA MULTIPLICAÇÃO"}，兩側飾有黃色裝飾光芒。下方是一個紫色緞帶橫幅，內有白色大寫文字 {argument name="subtitle text" default="CONECTE A CONTA AO RESULTADO!"}。在橫幅下方，加入兩行置中的黑色說明文字：「Recorte as peças e embaralhe. Cada jogador pega 7 peças.」以及「O objetivo é ficar sem peças!」。主要區域顯示 40 個骨牌風格的圖塊，排列成 4 欄乘 10 列的網格，間距均勻。每個圖塊為水平圓角矩形，帶有細緻的彩色邊框、白色填充、中央垂直分隔線以及分隔線上的小黑點。左半部包含數字結果或第一張圖塊上的「INÍCIO」字樣，右半部則包含乘法運算式。網格邊框顏色交替使用紫色、綠色、藍色、橘色、粉紅色和黃色。40 個圖塊按從左到右、從上到下的順序排列為：1) "INÍCIO | 1 × 1", 2) "1 | 1 × 2", 3) "2 | 1 × 3", 4) "3 | 1 × 4", 5) "4 | 1 × 5", 6) "5 | 1 × 6", 7) "6 | 1 × 7", 8) "7 | 1 × 8", 9) "8 | 1 × 9", 10) "9 | 2 × 2", 11) "4 | 2 × 3", 12) "6 | 2 × 4", 13) "8 | 2 × 5", 14) "10 | 2 × 6", 15) "12 | 2 × 7", 16) "14 | 2 × 8", 17) "16 | 2 × 9", 18) "18 | 3 × 3", 19) "9 | 3 × 4", 20) "12 | 3 × 5", 21) "15 | 3 × 6", 22) "18 | 3 × 7", 23) "21 | 3 × 8", 24) "24 | 3 × 9", 25) "27 | 4 × 4", 26) "16 | 4 × 5", 27) "20 | 4 × 6", 28) "24 | 4 × 7", 29) "28 | 4 × 8", 30) "32 | 4 × 9", 31) "36 | 5 × 5", 32) "25 | 5 × 6", 33) "30 | 5 × 7", 34) "35 | 5 × 8", 35) "40 | 5 × 9", 36) "45 | 6 × 6", 37) "36 | 6 × 7", 38) "42 | 6 × 8", 39) "48 | 6 × 9", 40) "54 | 7 × 7」。在底部，加入一個橫跨大部分寬度的大型圓角紫色虛線框。在此框的左側放置標題「COMO JOGAR:」（粗體紫色大寫），後接 5 點黑色項目符號說明：「Coloque a peça “INÍCIO” na mesa.」、「Os jogadores, na sua vez, devem encaixar uma peça cuja conta seja igual ao número da ponta livre.」、「Se não tiver peça para jogar, compre do monte.」以及「Vence quem ficar sem peças!」。在同一框的右側，加入標題「EXEMPLO DE INÍCIO:」（紫色大寫），並依序展示 4 個小型骨牌圖塊加上省略號：「INÍCIO | 1 × 1」，接著是「1 | 1 × 2」，接著是「2 | 1 × 3」，接著是「3 | 1 × 4」，最後加上「...」。整體風格保持清晰、向量感、適合列印、對小學數學練習友善，並具備平衡的間距與高度可讀的文字。
+```
+
+#### 🖼️ 生成圖片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14631_1.jpg" width="600" alt="可列印乘法骨牌練習單 - Image 1">
+</div>
+
+#### 📌 詳情
+
+- **作者:** [Lucas Rodrigues](https://x.com/olusrodri)
+- **來源:** [Twitter Post](https://x.com/olusrodri/status/2046710556208288008#reversed-0)
+- **發布時間:** 2026年4月21日
+- **多語言:** EN
+
+**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=14631&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 119: 多頁面品牌識別套件生成器
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 描述
+
+此提示詞旨在生成一套全面的多頁面品牌識別套件，包含各種設計元素與排版佈局。
+
+#### 📝 提示詞
+
+```
+為 {argument name="brand name" default="___________"} 建立一套精緻的多頁面（多張圖片）品牌識別套件
+```
+
+#### 🖼️ 生成圖片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14382_1.jpg" width="600" alt="多頁面品牌識別套件生成器 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14382_2.jpg" width="600" alt="多頁面品牌識別套件生成器 - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14382_3.jpg" width="600" alt="多頁面品牌識別套件生成器 - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14382_4.jpg" width="600" alt="多頁面品牌識別套件生成器 - Image 4">
+</div>
+
+#### 📌 詳情
+
+- **作者:** [techbimbo](https://x.com/jameygannon)
+- **來源:** [Twitter Post](https://x.com/jameygannon/status/2046709371007058096)
+- **發布時間:** 2026年4月21日
+- **多語言:** EN
+
+**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=14382&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 120: 復古馬爾他旅遊海報
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 描述
+
+此提示詞可生成一張懷舊風格的馬爾他旅遊插畫海報，包含醒目的標題文字、沿海公路、經典老爺車、港口船隻以及陽光普照的歷史建築，適用於旅遊品牌宣傳或牆面藝術裝飾。
+
+#### 📝 提示詞
+
+```
+一張復古旅遊海報插畫，主題為 {argument name="destination" default="馬爾他"}，設計風格仿照 20 世紀中葉的地中海旅遊廣告，具有優雅的繪畫寫實感與輕微的印刷海報顆粒質感。在頂部中央，放置巨大的標題 {argument name="headline text" default="MALTA"}，使用特大號的奶油色襯線體大寫字母；下方緊接副標題 {argument name="subtitle text" default="MEDITERRANEAN PARADISE"}，使用較小的深海軍藍色無襯線體大寫字母。畫面呈現瓦萊塔（Valletta）陽光普照的沿海公路，沿著石砌水岸蜿蜒，視角從左下方前景一輛正在駛離的經典白色 1960 年代轎車後方略微俯瞰；車牌顯示為 {argument name="license plate" default="MTA 1964"}。港口對岸描繪著攀附山坡、溫暖蜂蜜色的石灰岩建築，包括 1 座大型圓頂教堂、1 座高聳狹窄的教堂尖塔、成排的歷史聯排別墅（配有數個色彩鮮豔的封閉式木製陽台），以及延伸至對岸海岸線的遠方城牆。海灣中包含 3 艘色彩鮮豔（藍、黃、紅、綠）的傳統馬爾他漁船，以及遠處 2 艘微小的白色帆船。在明亮的青藍色天空與柔軟白雲間，加入 4 隻飛翔的海鷗。整個構圖由頂部與右側邊緣垂下的深色茂密樹木及大量鮮豔的洋紅色九重葛花叢環繞，右下角亦有花朵點綴，為場景營造出豐富的邊框。水岸建築間點綴著一棵棕櫚樹，左下角前景則有一株尖刺狀的龍舌蘭。運用溫暖的金色陽光、飽和的海岸色彩、浪漫的度假海報構圖、清晰易讀的排版，以及懷舊且理想化的地中海氛圍。
+```
+
+#### 🖼️ 生成圖片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14399_1.jpg" width="600" alt="復古馬爾他旅遊海報 - Image 1">
+</div>
+
+#### 📌 詳情
+
+- **作者:** [Zyro](https://x.com/Itswsm105f)
+- **來源:** [Twitter Post](https://x.com/Itswsm105f/status/2046708003014095259#reversed-0)
+- **發布時間:** 2026年4月21日
+- **多語言:** EN
+
+**[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=14399&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
 ## 📚 更多提示詞
 
 <div align="center">
 
-### 🎯 1038 更多提示詞未在此顯示
+### 🎯 1020 更多提示詞未在此顯示
 
 由於 GitHub 內容長度限制，此 README 僅展示前 120 條常規提示詞。
 
@@ -4963,6 +4967,6 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 **[📝 提交提示詞](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ 給倉庫點星](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 此 README 自動生成。最後更新： 2026-09-11T07:45:44.417Z</sub>
+<sub>🤖 此 README 自動生成。最後更新： 2026-09-25T03:05:17.276Z</sub>
 
 </div>

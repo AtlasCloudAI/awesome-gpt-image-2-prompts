@@ -148,9 +148,9 @@ Bei Verwendung in Raycast können Sie die Argumente dynamisch ersetzen, um schne
 
 | Metrik | Anzahl |
 |--------|-------|
-| 📝 Gesamtanzahl Prompts | **1164** |
+| 📝 Gesamtanzahl Prompts | **1146** |
 | ⭐ Ausgewählt | **6** |
-| 🔄 Zuletzt aktualisiert | **Freitag, 11. September 2026 um 07:45:44 UTC** |
+| 🔄 Zuletzt aktualisiert | **Freitag, 25. September 2026 um 03:05:18 UTC** |
 
 </div>
 
@@ -372,544 +372,13 @@ Ein vertikales Referenzposter, das denselben chinesischen Satz in fünf berühmt
 
 > 📝 Sortiert nach Veröffentlichungsdatum (neueste zuerst)
 
-### No. 1: Cyberpunk-Neon-Bar-Szene Render
+### No. 1: Kulinarische Nahaufnahme eines McDonald's-Menüs in filmischer Inszenierung
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
 #### 📖 Beschreibung
 
-Eine Cyberpunk-Illustration eines Models, das an einer Bar sitzt, beleuchtet von dramatischem Magenta- und Fuchsia-Neonlicht.
-
-#### 📝 Prompt
-
-```
-A cyberpunk-style digital illustration or cinematic render of the attached model, seated on a stool at a bar counter. The entire scene is intensely illuminated by dramatic magenta and fuchsia-pink neon light, creating strong bloom effects and specular
-```
-
-#### 🖼️ Generierte Bilder
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22477_0.jpg" width="600" alt="Cyberpunk-Neon-Bar-Szene Render - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Autor:** [HER19845](https://x.com/her19845)
-- **Quelle:** [Twitter Post](https://x.com/her19845/status/2098239355076653382)
-- **Veröffentlicht:** 11. September 2026
-- **Sprachen:** DE-DE
-
-**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=22477&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 2: Lifestyle-Lebensmittelwerbung mit Spaghetti
-
-![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
-
-#### 📖 Beschreibung
-
-Eine Eingabeaufforderung für eine Lifestyle-Lebensmittelwerbung mit einem großen Spaghettiteller im Vordergrund und einer durchgehenden Nudellinie von der Gabel zum Mund.
-
-#### 📝 Prompt
-
-```
-In a lifestyle food ad, the meal and the pack should do different jobs. a large spaghetti plate pushed into the lower foreground, with one continuous fork-to-mouth noodle line The food creates the immediate craving, so the image feels
-```
-
-#### 🖼️ Generierte Bilder
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22484_0.jpg" width="600" alt="Lifestyle-Lebensmittelwerbung mit Spaghetti - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22484_1.jpg" width="600" alt="Lifestyle-Lebensmittelwerbung mit Spaghetti - Image 2">
-</div>
-
-#### 📌 Details
-
-- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Quelle:** [Twitter Post](https://x.com/ou_zhen599/status/2098076557327909148)
-- **Veröffentlicht:** 10. September 2026
-- **Sprachen:** DE-DE
-
-**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=22484&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 3: Verlassener Bergbahnhof im Nebel
-
-![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
-
-#### 📖 Beschreibung
-
-Ein kinematografisches Bild eines nebligen, verlassenen Bergbahnhofs mit Vintage-Lampen, die warmes Licht werfen.
-
-#### 📝 Prompt
-
-```
-A breathtaking cinematic scene at an abandoned train station lost in the mountains. Thick fog rolls across the empty platform. Vintage lamps cast warm golden light through the mist.
-```
-
-#### 🖼️ Generierte Bilder
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22494_0.jpg" width="600" alt="Verlassener Bergbahnhof im Nebel - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Autor:** [Compound Learning - Tech | Science](https://x.com/SheBuildsAI_)
-- **Quelle:** [Twitter Post](https://x.com/SheBuildsAI_/status/2098002802375303462)
-- **Veröffentlicht:** 10. September 2026
-- **Sprachen:** DE-DE
-
-**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=22494&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 4: Abwechselnde Porträts von Cremetiegel und SPF-Stick
-
-![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
-
-#### 📖 Beschreibung
-
-Eine Eingabeaufforderung für abwechselnde Produktporträts in einem einheitlichen Skincare-Board-Layout.
-
-#### 📝 Prompt
-
-```
-alternate intimate cream-jar portraits with upright SPF-stick portraits, while keeping the same grid, yellow family, and headline scale
-```
-
-#### 🖼️ Generierte Bilder
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22495_0.jpg" width="600" alt="Abwechselnde Porträts von Cremetiegel und SPF-Stick - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22495_1.jpg" width="600" alt="Abwechselnde Porträts von Cremetiegel und SPF-Stick - Image 2">
-</div>
-
-#### 📌 Details
-
-- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Quelle:** [Twitter Post](https://x.com/ou_zhen599/status/2097994547506937937)
-- **Veröffentlicht:** 10. September 2026
-- **Sprachen:** DE-DE
-
-**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=22495&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 5: Renaissance-Stil Hyperrealistisches Ölgemälde
-
-![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
-
-#### 📖 Beschreibung
-
-Eine Prompt zur Erzeugung eines texturierten, hyperrealistischen Ölgemäldes eines Models im Renaissance-Stil mit blasser Haut, rosigem Hauch, Sommersprossen und karminroten Lippen vor einem Stein-Hintergrund.
-
-#### 📝 Prompt
-
-```
-A textured, hyper-realistic oil painting in the Renaissance style, depicting the model shown across the entire image. Her skin is pale with a rosy flush and subtle freckles, and her lips are a crimson hue. The background is a textured, greenish-gray stone
-```
-
-#### 🖼️ Generierte Bilder
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22496_0.jpg" width="600" alt="Renaissance-Stil Hyperrealistisches Ölgemälde - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Autor:** [HER19845](https://x.com/her19845)
-- **Quelle:** [Twitter Post](https://x.com/her19845/status/2097974862409089528)
-- **Veröffentlicht:** 10. September 2026
-- **Sprachen:** DE-DE
-
-**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=22496&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 6: Dampf zu Architektonischer Silhouette
-
-![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
-
-#### 📖 Beschreibung
-
-Ein surrealistisches Bild, bei dem Dampf aus einer Tasse sich in eine Wolkenmasse verwandelt, die sich zu einer fernen architektonischen Silhouette auflöst.
-
-#### 📝 Prompt
-
-```
-tight translucent steam rising from the cup, gradually widening into cloud volume before resolving into a distant architectural silhouette
-```
-
-#### 🖼️ Generierte Bilder
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22499_0.jpg" width="600" alt="Dampf zu Architektonischer Silhouette - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22499_1.jpg" width="600" alt="Dampf zu Architektonischer Silhouette - Image 2">
-</div>
-
-#### 📌 Details
-
-- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Quelle:** [Twitter Post](https://x.com/ou_zhen599/status/2097961599134773369)
-- **Veröffentlicht:** 10. September 2026
-- **Sprachen:** DE-DE
-
-**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=22499&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 7: Mode-Charakter-Konzeptkunst-Blatt
-
-![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
-
-#### 📖 Beschreibung
-
-Eine Prompt zur Erstellung eines hyperrealistischen 3D-CGI-Charakterkonzeptblatts im Breitbildformat.
-
-#### 📝 Prompt
-
-```
-Create a premium, modern high-fashion CHARACTER CONCEPT ART SHEET in a 16:9 widescreen layout on a pure white background. Follow this exact structured composition and visual aesthetic: [STYLE]: hyper-realistic 3D CGI collectible-figurine
-```
-
-#### 🖼️ Generierte Bilder
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="Mode-Charakter-Konzeptkunst-Blatt - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="Mode-Charakter-Konzeptkunst-Blatt - Image 2">
-</div>
-
-#### 📌 Details
-
-- **Autor:** [PixieVerse](https://x.com/itsPixieVerse)
-- **Quelle:** [Twitter Post](https://x.com/itsPixieVerse/status/2097927369399128321)
-- **Veröffentlicht:** 10. September 2026
-- **Sprachen:** DE-DE
-
-**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 8: High-Fashion-Studio-Porträt mit Samthut
-
-![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
-
-#### 📖 Beschreibung
-
-Ein High-Fashion-Studio-Porträt einer eleganten ostasiatischen Frau mit gewelltem kurzem dunklem Haar, die einen breitkrempigen schwarzen Samt-Zylinder trägt.
-
-#### 📝 Prompt
-
-```
-High-fashion studio portrait of an elegant East Asian woman with wavy short dark hair wearing a wide brimmed black velvet top hat decorated
-```
-
-#### 🖼️ Generierte Bilder
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22507_0.jpg" width="600" alt="High-Fashion-Studio-Porträt mit Samthut - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Autor:** [Lavinia](https://x.com/laviniavelle)
-- **Quelle:** [Twitter Post](https://x.com/laviniavelle/status/2097915920392089761)
-- **Veröffentlicht:** 10. September 2026
-- **Sprachen:** DE-DE
-
-**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=22507&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 9: Cyberpunk-Neon-Bar-Szene Render
-
-![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
-
-#### 📖 Beschreibung
-
-Eine Cyberpunk-Illustration eines Models, das an einer Bar sitzt, beleuchtet von dramatischem Magenta- und Fuchsia-Neonlicht.
-
-#### 📝 Prompt
-
-```
-Create a premium photorealistic Apple foldable-phone concept infographic, inspired by the clean visual language of official Apple product presentations. Use a pure white background with a subtle glossy white floor
-```
-
-#### 🖼️ Generierte Bilder
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22477_0.jpg" width="600" alt="Cyberpunk-Neon-Bar-Szene Render - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22477_1.jpg" width="600" alt="Cyberpunk-Neon-Bar-Szene Render - Image 2">
-</div>
-
-#### 📌 Details
-
-- **Autor:** [simeon-sanai](https://x.com/Naiknelofar788)
-- **Quelle:** [Twitter Post](https://x.com/Naiknelofar788/status/2097877598118531379)
-- **Veröffentlicht:** 10. September 2026
-- **Sprachen:** DE-DE
-
-**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=22477&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 10: Lifestyle-Lebensmittelwerbung mit Spaghetti
-
-![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
-
-#### 📖 Beschreibung
-
-Eine Eingabeaufforderung für eine Lifestyle-Lebensmittelwerbung mit einem großen Spaghettiteller im Vordergrund und einer durchgehenden Nudellinie von der Gabel zum Mund.
-
-#### 📝 Prompt
-
-```
-mid-’80s home-computer magazine cover with chunky raster art, scanlines, dithering, and offset-print color.
-```
-
-#### 🖼️ Generierte Bilder
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22484_0.jpg" width="600" alt="Lifestyle-Lebensmittelwerbung mit Spaghetti - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Autor:** [D](https://x.com/D_the_Designer)
-- **Quelle:** [Twitter Post](https://x.com/D_the_Designer/status/2097731763246342171)
-- **Veröffentlicht:** 9. September 2026
-- **Sprachen:** DE-DE
-
-**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=22484&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 11: Redaktionelles Foto einer Frau im Coffeeshop
-
-![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
-
-#### 📖 Beschreibung
-
-Eine Eingabeaufforderung für ein redaktionelles Foto einer jungen asiatischen Frau in einem trendigen Coffeeshop.
-
-#### 📝 Prompt
-
-```
-A three-quarter, mid-length editorial photograph captures a 20-year-old Asian woman seated at a small round table inside a trendy coffee shop. She wears a fitted cream knit sweater and tailored denim jeans.
-```
-
-#### 🖼️ Generierte Bilder
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22485_0.jpg" width="600" alt="Redaktionelles Foto einer Frau im Coffeeshop - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22485_1.jpg" width="600" alt="Redaktionelles Foto einer Frau im Coffeeshop - Image 2">
-</div>
-
-#### 📌 Details
-
-- **Autor:** [Aivoxy](https://x.com/aivoxyy)
-- **Quelle:** [Twitter Post](https://x.com/aivoxyy/status/2097713856676348371)
-- **Veröffentlicht:** 9. September 2026
-- **Sprachen:** DE-DE
-
-**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=22485&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 12: Verlassener Bergbahnhof im Nebel
-
-![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
-
-#### 📖 Beschreibung
-
-Ein kinematografisches Bild eines nebligen, verlassenen Bergbahnhofs mit Vintage-Lampen, die warmes Licht werfen.
-
-#### 📝 Prompt
-
-```
-minimalist wallpaper inspired by the ancient Roman Empire, featuring a solitary Roman marble column and distant silhouette of the Colosseum against a vast, clean background, warm ivory stone
-```
-
-#### 🖼️ Generierte Bilder
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22494_0.jpg" width="600" alt="Verlassener Bergbahnhof im Nebel - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Autor:** [Shushant Lakhyani](https://x.com/shushant_l)
-- **Quelle:** [Twitter Post](https://x.com/shushant_l/status/2097686551484629473)
-- **Veröffentlicht:** 9. September 2026
-- **Sprachen:** DE-DE
-
-**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=22494&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 13: Poröser Tofuwürfel mit Brühentropfen
-
-![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
-
-#### 📖 Beschreibung
-
-Ein Bild eines porösen Tofuwürfels, der aus einem Topf gehoben wird, mit einem einzelnen daran hängenden bernsteinfarbenen Brühentropfen.
-
-#### 📝 Prompt
-
-```
-a porous tofu cube held above the pot with a single amber broth drip still attached to its bottom edge
-```
-
-#### 🖼️ Generierte Bilder
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22502_0.jpg" width="600" alt="Poröser Tofuwürfel mit Brühentropfen - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Quelle:** [Twitter Post](https://x.com/ou_zhen599/status/2097658335675994423)
-- **Veröffentlicht:** 9. September 2026
-- **Sprachen:** DE-DE
-
-**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=22502&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 14: Beladener Löffel mit Chili und Zutaten
-
-![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
-
-#### 📖 Beschreibung
-
-Eine detaillierte Eingabeaufforderung zur Erstellung eines Bildes eines löffelweise servierten Chili-Relishs mit deutlich erkennbaren Zutaten und Öl.
-
-#### 📝 Prompt
-
-```
-a loaded spoon with visibly separate red chili cubes, tea-darkened greens, bright green pepper, pale beans, and translucent amber-red oil
-```
-
-#### 🖼️ Generierte Bilder
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22503_0.jpg" width="600" alt="Beladener Löffel mit Chili und Zutaten - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Quelle:** [Twitter Post](https://x.com/ou_zhen599/status/2097658175029944470)
-- **Veröffentlicht:** 9. September 2026
-- **Sprachen:** DE-DE
-
-**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=22503&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 15: Mode-Charakter-Konzeptkunst-Blatt
-
-![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
-
-#### 📖 Beschreibung
-
-Eine Prompt zur Erstellung eines hyperrealistischen 3D-CGI-Charakterkonzeptblatts im Breitbildformat.
-
-#### 📝 Prompt
-
-```
-show the same carton in three proof zones: isolated hero pack, restrained ingredient context, then beside the finished steaming bowl
-```
-
-#### 🖼️ Generierte Bilder
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="Mode-Charakter-Konzeptkunst-Blatt - Image 1">
-</div>
-
-#### 📌 Details
-
-- **Autor:** [Loriel.AI](https://x.com/ou_zhen599)
-- **Quelle:** [Twitter Post](https://x.com/ou_zhen599/status/2097657820955189645)
-- **Veröffentlicht:** 9. September 2026
-- **Sprachen:** DE-DE
-
-**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 16: Kinematografisches McDonald's-Menü-Nahaufnahme-Video
-
-![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
-
-#### 📖 Beschreibung
-
-Eine Eingabeaufforderung zur Erstellung eines realistischen, kinematografischen Videos eines auf einem Holztisch ausgebreiteten McDonald's-Menüs.
+Eine Anleitung zur Erstellung eines realistischen, filmischen Videos eines McDonald's-Menüs, das auf einem Holztisch angerichtet ist.
 
 #### 📝 Prompt
 
@@ -922,7 +391,7 @@ Create a realistic, high-quality cinematic food video featuring a large McDonald
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="Kinematografisches McDonald's-Menü-Nahaufnahme-Video - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="Kulinarische Nahaufnahme eines McDonald's-Menüs in filmischer Inszenierung - Image 1">
 </div>
 
 #### 📌 Details
@@ -936,124 +405,7 @@ Create a realistic, high-quality cinematic food video featuring a large McDonald
 
 ---
 
-### No. 17: Premium Redaktionsfoto-Poster-Serie
-
-![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
-
-#### 📖 Beschreibung
-
-Eine Eingabeaufforderung zur Erstellung eines Premium-Redaktionskunstposters aus hochgeladenen Fotos in einem strengen 3:4-Hochformat.
-
-#### 📝 Prompt
-
-```
-Create a premium editorial art poster for every uploaded photograph, treating each image as its own independent composition and never merging multiple photos together. Use a strict 3:4 vertical format with the canvas split into two perfectly equal
-```
-
-#### 🖼️ Generierte Bilder
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22514_0.jpg" width="600" alt="Premium Redaktionsfoto-Poster-Serie - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22514_1.jpg" width="600" alt="Premium Redaktionsfoto-Poster-Serie - Image 2">
-</div>
-
-#### 📌 Details
-
-- **Autor:** [Sarmad Tahir](https://x.com/itxsarmadd)
-- **Quelle:** [Twitter Post](https://x.com/itxsarmadd/status/2097617414783647861)
-- **Veröffentlicht:** 9. September 2026
-- **Sprachen:** DE-DE
-
-**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=22514&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 18: Geteilte realistische und künstlerische Reisekomposition
-
-![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
-
-#### 📖 Beschreibung
-
-Eine Eingabeaufforderung für ein vertikal geteiltes Bild mit einem realistischen, kinematografischen Reisefoto oben und einem transformativen Abschnitt unten.
-
-#### 📝 Prompt
-
-```
-Create a refined editorial travel-art composition based on a reference photograph. The image is divided vertically into two parts: the upper section is a realistic cinematic travel photograph, while the lower section transforms the exact same
-```
-
-#### 🖼️ Generierte Bilder
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22516_0.jpg" width="600" alt="Geteilte realistische und künstlerische Reisekomposition - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22516_1.jpg" width="600" alt="Geteilte realistische und künstlerische Reisekomposition - Image 2">
-</div>
-
-#### 📌 Details
-
-- **Autor:** [Taaruk](https://x.com/Taaruk_)
-- **Quelle:** [Twitter Post](https://x.com/Taaruk_/status/2097568880680185895)
-- **Veröffentlicht:** 9. September 2026
-- **Sprachen:** DE-DE
-
-**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=22516&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 19: Gothic-Dungeon-Boss Morvath Illustration
-
-![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
-
-#### 📖 Beschreibung
-
-Eine 2D-Flachillustration eines überragenden Gothic-Dungeon-Bosses namens Morvath, zentriert im Bild, mit gehörntem Schädelhelm und violetten Augenschlitzen.
-
-#### 📝 Prompt
-
-```
-2d flat illustration, A single full-length figure centred in frame: Morvath, a gothic dungeon-boss colossus, towering and imposing, weight settled low, mantle sweeping the ground. Horned cathedral-bone skull helm, narrow violet eye slits. Angular
-```
-
-#### 🖼️ Generierte Bilder
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22521_0.jpg" width="600" alt="Gothic-Dungeon-Boss Morvath Illustration - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22521_1.jpg" width="600" alt="Gothic-Dungeon-Boss Morvath Illustration - Image 2">
-</div>
-
-#### 📌 Details
-
-- **Autor:** [PixieVerse](https://x.com/itsPixieVerse)
-- **Quelle:** [Twitter Post](https://x.com/itsPixieVerse/status/2097543470009163927)
-- **Veröffentlicht:** 9. September 2026
-- **Sprachen:** DE-DE
-
-**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=22521&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 20: Screenshot einer KI-Modell-Website
+### No. 2: Screenshot einer KI-Modell-Website
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -1078,7 +430,7 @@ a computer screen showing a website with AI models and video thumbnails, vibrant
 
 ---
 
-### No. 21: Luxus-Reise-Mode-Editorial an einer Klippe
+### No. 3: Luxus-Reise-Mode-Editorial an einer Klippe
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -1117,7 +469,7 @@ Ultra-realistic luxury travel fashion editorial photography featuring a sophisti
 
 ---
 
-### No. 22: Screenshot einer KI-Modell-Website
+### No. 4: Screenshot einer KI-Modell-Website
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -1156,7 +508,7 @@ An ancient, towering tree with massive twisted roots stands at the center of a l
 
 ---
 
-### No. 23: Luxus-Reise-Mode-Editorial an einer Klippe
+### No. 5: Luxus-Reise-Mode-Editorial an einer Klippe
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -1195,7 +547,7 @@ Use my uploaded image as a STRICT facial reference with absolute identity preser
 
 ---
 
-### No. 24: Spiegelselfie in traditioneller Kleidung
+### No. 6: Spiegelselfie in traditioneller Kleidung
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -1228,7 +580,7 @@ A high-quality mirror selfie of a beautiful young woman with stylish, messy, hig
 
 ---
 
-### No. 25: Filmisches Porträt eines stylischen Mannes mit Gitarre
+### No. 7: Filmisches Porträt eines stylischen Mannes mit Gitarre
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -1267,7 +619,7 @@ Create a hyper-realistic cinematic portrait of an intense, stylish man with a gu
 
 ---
 
-### No. 26: Prompt für Luxus-Summer-Streetwear-Modeposter
+### No. 8: Prompt für Luxus-Summer-Streetwear-Modeposter
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -1302,7 +654,7 @@ Vibe: [Character Vibe] (Sweet girl / Sophisticated cool woman / Cool & aloof /
 
 ---
 
-### No. 27: Studio-Modeporträt mit kobaltblauem Hintergrund
+### No. 9: Studio-Modeporträt mit kobaltblauem Hintergrund
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -1353,7 +705,7 @@ Professional studio fashion portrait, cobalt blue background, beautiful Japanese
 
 ---
 
-### No. 28: Wissenschaftliche Infografik zur Anatomie des menschlichen Gehirns
+### No. 10: Wissenschaftliche Infografik zur Anatomie des menschlichen Gehirns
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -1386,7 +738,7 @@ A scientific journal style infographic poster in 16:9 horizontal format about th
 
 ---
 
-### No. 29: Vorlage für realistische Miniatur-Sportfigur
+### No. 11: Vorlage für realistische Miniatur-Sportfigur
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -1437,7 +789,7 @@ Turn [uploaded_photo] into a realistic miniature isometric figurine, full body, 
 
 ---
 
-### No. 30: Fröhliche Komposition mit Kritzeleien und Mini-Geschichte
+### No. 12: Fröhliche Komposition mit Kritzeleien und Mini-Geschichte
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -1482,7 +834,7 @@ Layout:
 
 ---
 
-### No. 31: Vintage-Fujifilm-Porträt am Zeitungskiosk
+### No. 13: Vintage-Fujifilm-Porträt am Zeitungskiosk
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -1527,7 +879,7 @@ Use the uploaded person as the only subject, strictly preserve real facial featu
 
 ---
 
-### No. 32: Vorlage für Storyboard-Poster eines Wandmalers als Infografik
+### No. 14: Vorlage für Storyboard-Poster eines Wandmalers als Infografik
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -1560,7 +912,7 @@ Create a crisp, clean infographic storyboard poster for THE MURALIST. Wide 16:9 
 
 ---
 
-### No. 33: Vorlage zur Erzeugung dynamischer Spielerbilder
+### No. 15: Vorlage zur Erzeugung dynamischer Spielerbilder
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -1611,7 +963,7 @@ Eine strukturierte Vorlage zur Erzeugung von Bildern eines Spielers mit korrekte
 
 ---
 
-### No. 34: Stylische Frau überquert bei Tageslicht einen Zebrastreifen
+### No. 16: Stylische Frau überquert bei Tageslicht einen Zebrastreifen
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -1644,7 +996,7 @@ A stylish young woman with long dark brown hair and round black glasses walks co
 
 ---
 
-### No. 35: Frau mit Alpaka – sonniges Outdoor-Selfie
+### No. 17: Frau mit Alpaka – sonniges Outdoor-Selfie
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -1677,7 +1029,7 @@ A bright, sunny outdoor selfie of a young woman with long, windblown reddish-bro
 
 ---
 
-### No. 36: Vorlage für hochwertiges Studio-Modeporträt
+### No. 18: Vorlage für hochwertiges Studio-Modeporträt
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -1728,7 +1080,7 @@ Create a high-end studio fashion portrait inspired by the uploaded blue-backgrou
 
 ---
 
-### No. 37: Filmische urbane Straßenporträts mit Bewegungsunschärfe
+### No. 19: Filmische urbane Straßenporträts mit Bewegungsunschärfe
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -1761,7 +1113,7 @@ Cinematic urban street portrait, a young woman with short tousled hair stands pe
 
 ---
 
-### No. 38: Frau mit karminrotem Haar und ätherischen Zügen
+### No. 20: Frau mit karminrotem Haar und ätherischen Zügen
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -1794,7 +1146,7 @@ A breathtakingly beautiful young woman with long flowing wavy crimson-red hair, 
 
 ---
 
-### No. 39: Apple Watch Ultra 3 Konsistenz-Bergsteiger-Werbung
+### No. 21: Apple Watch Ultra 3 Konsistenz-Bergsteiger-Werbung
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -1840,7 +1192,7 @@ An athlete climbing a mountain at dawn, luxury expedition atmosphere, dramatic l
 
 ---
 
-### No. 40: Y2K Streetwear Editorial Poster Design
+### No. 22: Y2K Streetwear Editorial Poster Design
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -1873,7 +1225,7 @@ Ultra-modern Y2K streetwear editorial poster design featuring a stylish young wo
 
 ---
 
-### No. 41: Der Hahn, der die Sonne weckte
+### No. 23: Der Hahn, der die Sonne weckte
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -1906,7 +1258,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 42: Selfie von oben im Spiegel mit übertriebenen Posen
+### No. 24: Selfie von oben im Spiegel mit übertriebenen Posen
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1940,7 +1292,7 @@ Eine Vorlage zum Testen von Charakterkonsistenz und dynamischen Ausdrücken in e
 
 ---
 
-### No. 43: Sitzendes braunes monochromes Studio-Porträt
+### No. 25: Sitzendes braunes monochromes Studio-Porträt
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1974,7 +1326,7 @@ A realistic studio portrait of a young East Asian woman seated on a simple black
 
 ---
 
-### No. 44: Supermarktregal-Eierkarton-Porträt
+### No. 26: Supermarktregal-Eierkarton-Porträt
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2008,7 +1360,7 @@ A candid vertical smartphone photo of a {argument name="woman age" default="youn
 
 ---
 
-### No. 45: Japanische AI-Manga-Demoseite
+### No. 27: Japanische AI-Manga-Demoseite
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2112,7 +1464,7 @@ Eine polierte vierteilige Anime-Manga-Seite, die Catgirl-Charaktere zeigt, die a
 
 ---
 
-### No. 46: Wilde Fantasy-Kriegerin mit Wolf
+### No. 28: Wilde Fantasy-Kriegerin mit Wolf
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2146,7 +1498,7 @@ A cinematic fantasy portrait of a fierce female warrior walking forward across a
 
 ---
 
-### No. 47: Traumhafte Shanshui-Frauensilhouette
+### No. 29: Traumhafte Shanshui-Frauensilhouette
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2180,7 +1532,7 @@ A dreamy East Asian ink-and-watercolor fantasy illustration of a woman's side-pr
 
 ---
 
-### No. 48: Üppige Herbstkaiserin bei Sonnenuntergang
+### No. 30: Üppige Herbstkaiserin bei Sonnenuntergang
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -2213,7 +1565,7 @@ A hyper-luxurious fantasy portrait of an elegant woman in side profile, centered
 
 ---
 
-### No. 49: Vierteiliges Sheet einer eleganten Anime-Schwertkämpferin
+### No. 31: Vierteiliges Sheet einer eleganten Anime-Schwertkämpferin
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -2246,7 +1598,7 @@ A polished anime fantasy illustration sheet in a 2x2 grid showing the same elega
 
 ---
 
-### No. 50: Anime-Samurai-Spiel-Werbeplakat
+### No. 32: Anime-Samurai-Spiel-Werbeplakat
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -2291,7 +1643,7 @@ Create a high-impact vertical mobile game advertisement poster in glossy anime a
 
 ---
 
-### No. 51: Epischer nordischer Himmelskrieger mit Kristallbestien
+### No. 33: Epischer nordischer Himmelskrieger mit Kristallbestien
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -2324,7 +1676,7 @@ A dynamic high-fantasy anime illustration in a vertical poster composition, show
 
 ---
 
-### No. 52: Roboter-Maler-Collage-Werbung
+### No. 34: Roboter-Maler-Collage-Werbung
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2358,7 +1710,7 @@ Eine polierte, werbliche 2x2-Collage, die einen niedlichen Roboter zeigt, der vi
 
 ---
 
-### No. 53: Retro-ChatGPT-Images-2.0-Weltraum-Poster
+### No. 35: Retro-ChatGPT-Images-2.0-Weltraum-Poster
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2392,7 +1744,7 @@ A vintage mid-century space-race propaganda poster pasted on a rough white plast
 
 ---
 
-### No. 54: Monochromes Infra-Brand-Kit-Board
+### No. 36: Monochromes Infra-Brand-Kit-Board
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2426,7 +1778,7 @@ Ein sauberes schwarz-weißes Markenrichtlinien- und Merchandise-Präsentationsbo
 
 ---
 
-### No. 55: Fotorealistisches Porträt einer Schüleruniform am Schrein
+### No. 37: Fotorealistisches Porträt einer Schüleruniform am Schrein
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2460,7 +1812,7 @@ A photorealistic waist-up portrait of a {argument name="subject" default="young 
 
 ---
 
-### No. 56: Countryball-Straße-von-Hormuz-Konfrontation
+### No. 38: Countryball-Straße-von-Hormuz-Konfrontation
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2494,7 +1846,7 @@ A detailed satirical countryball meme illustration of the {argument name="waterw
 
 ---
 
-### No. 57: Countryball Hormusstraße-Konfrontation
+### No. 39: Countryball Hormusstraße-Konfrontation
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2528,7 +1880,7 @@ A humorous political meme illustration in a simple countryball cartoon style, sh
 
 ---
 
-### No. 58: Anime-Pop-Art-Protestplakat
+### No. 40: Anime-Pop-Art-Protestplakat
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2562,7 +1914,7 @@ A bold anime pop-art poster of a tall white-haired male sorcerer in a dark navy 
 
 ---
 
-### No. 59: Siegesszene eines blinden Zauberers
+### No. 41: Siegesszene eines blinden Zauberers
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2596,7 +1948,7 @@ A high-impact shonen manga anime illustration of a powerful white-haired sorcere
 
 ---
 
-### No. 60: Japanisches Fantasy-Flügelschwein Filmplakat
+### No. 42: Japanisches Fantasy-Flügelschwein Filmplakat
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -2629,7 +1981,7 @@ A dramatic Japanese fantasy movie poster in a painterly, ultra-detailed cinemati
 
 ---
 
-### No. 61: Düsteres zensiertes Indoor-Selfie-Porträt
+### No. 43: Düsteres zensiertes Indoor-Selfie-Porträt
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2663,7 +2015,7 @@ A realistic indoor selfie-style portrait of a young East Asian man from the ches
 
 ---
 
-### No. 62: Retro-Poster chinesischer Kindheitserinnerungen
+### No. 44: Retro-Poster chinesischer Kindheitserinnerungen
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2697,7 +2049,7 @@ A nostalgic Chinese retro collage poster about {argument name="theme title" defa
 
 ---
 
-### No. 63: Mond-Badehaus-Comedy-Manga-Seite
+### No. 45: Mond-Badehaus-Comedy-Manga-Seite
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2731,7 +2083,7 @@ A colorful single-page Japanese comic manga set in a whimsical lunar public bath
 
 ---
 
-### No. 64: Vintage japanische Fantasy-Zauberzeitung
+### No. 46: Vintage japanische Fantasy-Zauberzeitung
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2765,7 +2117,7 @@ Eine von der Meiji-Ära inspirierte japanische Fantasy-Zeitungs-Titelseite mit e
 
 ---
 
-### No. 65: Charakterdesign-Referenzblatt
+### No. 47: Charakterdesign-Referenzblatt
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2799,7 +2151,7 @@ Create a character design sheet for {argument name="character" default="Hermes A
 
 ---
 
-### No. 66: Koreanisches Sportgetränk-Promi-Werbeplakat
+### No. 48: Koreanisches Sportgetränk-Promi-Werbeplakat
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2833,7 +2185,7 @@ A bold Korean beverage advertisement poster in a glossy commercial photography s
 
 ---
 
-### No. 67: Koreanisches Reisgetränk-Parodie-Werbeplakat
+### No. 49: Koreanisches Reisgetränk-Parodie-Werbeplakat
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2871,7 +2223,7 @@ At the bottom foreground, place 2 food elements: a brass bowl filled with sweet 
 
 ---
 
-### No. 68: Physik-Prüfungsfragen-Layout
+### No. 50: Physik-Prüfungsfragen-Layout
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2923,7 +2275,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 69: Indie-Comicbuch-Seite
+### No. 51: Indie-Comicbuch-Seite
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2957,7 +2309,7 @@ A page of a comic book in the style of {argument name="comic style" default="mod
 
 ---
 
-### No. 70: Japanisches Dschungel-Freizeitpark-Parodie-Poster
+### No. 52: Japanisches Dschungel-Freizeitpark-Parodie-Poster
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2991,7 +2343,7 @@ A hyper-detailed Japanese parody theme park advertisement poster in a vertical f
 
 ---
 
-### No. 71: Filmplakat des französischen Nouvelle Vague der 1960er Jahre
+### No. 53: Filmplakat des französischen Nouvelle Vague der 1960er Jahre
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3031,7 +2383,7 @@ Keep all visible text in English. Use a theatrical poster composition.
 
 ---
 
-### No. 72: Astronaut neben lebender Erde
+### No. 54: Astronaut neben lebender Erde
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -3070,7 +2422,7 @@ A cinematic surreal space scene showing 1 astronaut floating in open space besid
 
 ---
 
-### No. 73: Kolorierte Shonen-Manga-Seite
+### No. 55: Kolorierte Shonen-Manga-Seite
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3106,7 +2458,7 @@ Additional instructions: Aspect ratio: Portrait 1440x2560. The pen should have a
 
 ---
 
-### No. 74: Steampunk-Vintage-Videoplattform-UI
+### No. 56: Steampunk-Vintage-Videoplattform-UI
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3140,7 +2492,7 @@ Create a full-screen fictional video platform homepage in a richly detailed stea
 
 ---
 
-### No. 75: Vintage koreanisches Gimbap-Rezept-Poster
+### No. 57: Vintage koreanisches Gimbap-Rezept-Poster
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3174,7 +2526,7 @@ Create a vintage Korean food poster on aged beige parchment paper with a slightl
 
 ---
 
-### No. 76: Realistisches McDonald's-Selfie-Porträt
+### No. 58: Realistisches McDonald's-Selfie-Porträt
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -3207,7 +2559,7 @@ A highly realistic casual smartphone selfie taken indoors at a McDonald's restau
 
 ---
 
-### No. 77: Realistischer Sam's Club-Einkaufsschnappschuss
+### No. 59: Realistischer Sam's Club-Einkaufsschnappschuss
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -3240,7 +2592,7 @@ A candid, highly realistic smartphone photo inside a busy Sam’s Club warehouse
 
 ---
 
-### No. 78: Steampunk ElectroVid Homepage-Mockup
+### No. 60: Steampunk ElectroVid Homepage-Mockup
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3274,7 +2626,7 @@ Create a full-screen fictional video streaming website homepage in a richly deta
 
 ---
 
-### No. 79: Vintage Französisches Crêpe-Rezeptplakat
+### No. 61: Vintage Französisches Crêpe-Rezeptplakat
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3308,7 +2660,7 @@ Ein reich illustriertes französisches Rezeptplakat im antiken Stil, das Butterc
 
 ---
 
-### No. 80: Vier-Jahreszeiten-Kontinuitätspanorama
+### No. 62: Vier-Jahreszeiten-Kontinuitätspanorama
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3346,7 +2698,7 @@ There are no visible dividing lines between seasons; the weather, lighting, and 
 
 ---
 
-### No. 81: Minimalistisches filmisches Hochformat-Poster mit Charakterreferenz
+### No. 63: Minimalistisches filmisches Hochformat-Poster mit Charakterreferenz
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3402,7 +2754,7 @@ Create a minimalist theater-style vertical poster for {argument name="user input
 
 ---
 
-### No. 82: Geometrischer Vogel fährt Fahrrad
+### No. 64: Geometrischer Vogel fährt Fahrrad
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -3435,7 +2787,7 @@ A minimalist flat vector illustration on a light gray background showing a whims
 
 ---
 
-### No. 83: Werbedisplay auf das Deck stellen
+### No. 65: Werbedisplay auf das Deck stellen
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -3468,7 +2820,7 @@ Using the provided reference image, keep the same garden, pond, trees, hillside,
 
 ---
 
-### No. 84: Chibi-Hai-Abenteuer-Filmplakat
+### No. 66: Chibi-Hai-Abenteuer-Filmplakat
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3502,7 +2854,7 @@ A bright, hyper-energetic Japanese movie poster illustration in a polished anime
 
 ---
 
-### No. 85: Jugendfreundliche Infografik zu Schwarzen Löchern und Physik
+### No. 67: Jugendfreundliche Infografik zu Schwarzen Löchern und Physik
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -3541,7 +2893,7 @@ Dieser Prompt erzeugt eine dichte, einseitige redaktionelle Wissenschaftsinfogra
 
 ---
 
-### No. 86: Kognitive Verzerrung Instagram-Infografik
+### No. 68: Kognitive Verzerrung Instagram-Infografik
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3575,7 +2927,7 @@ Create an {argument name="format" default="infographic"} for {argument name="pla
 
 ---
 
-### No. 87: Albedo-Cosplay Instagram-Momentaufnahme
+### No. 69: Albedo-Cosplay Instagram-Momentaufnahme
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3609,7 +2961,7 @@ Style: An Instagram story snapshot of an {argument name="character" default="Alb
 
 ---
 
-### No. 88: Sonnenuntergang-Catgirl-Schuldach-Anime
+### No. 70: Sonnenuntergang-Catgirl-Schuldach-Anime
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3643,7 +2995,7 @@ A high-quality anime illustration of a {argument name="character type" default="
 
 ---
 
-### No. 89: Drei Mobile-Landing-Pages für Beauty
+### No. 71: Drei Mobile-Landing-Pages für Beauty
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3677,7 +3029,7 @@ A polished promotional mockup showing 3 tall smartphone screens displayed side b
 
 ---
 
-### No. 90: Japanisches Werbe-Collage für mehrere Branchen
+### No. 72: Japanisches Werbe-Collage für mehrere Branchen
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3711,7 +3063,7 @@ A fictional Japanese advertisement. A horizontal 6-panel layout featuring ads fo
 
 ---
 
-### No. 91: Futuristischer Cyberpunk-Musikmarkt
+### No. 73: Futuristischer Cyberpunk-Musikmarkt
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3751,7 +3103,7 @@ A futuristic {argument name="scene" default="cyberpunk outdoor music market"} sc
 
 ---
 
-### No. 92: Vier-Panel Romantik-Komödie Manga-Seite
+### No. 74: Vier-Panel Romantik-Komödie Manga-Seite
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -3784,7 +3136,7 @@ Create a black-and-white manga page with 4 stacked horizontal panels, clean blac
 
 ---
 
-### No. 93: Stimmungsvolles Küstenstraßen-Porträt
+### No. 75: Stimmungsvolles Küstenstraßen-Porträt
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3818,7 +3170,7 @@ A cinematic candid photo of a {argument name="person" default="young woman"} sta
 
 ---
 
-### No. 94: Luxus-Modebuch-Doppelseite
+### No. 76: Luxus-Modebuch-Doppelseite
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3852,7 +3204,7 @@ A high-end editorial fashion photograph shown as an open large-format hardcover 
 
 ---
 
-### No. 95: Computerraum der frühen 2000er mit ChatGPT
+### No. 77: Computerraum der frühen 2000er mit ChatGPT
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3886,7 +3238,7 @@ A candid documentary-style photo of a {argument name="setting" default="high sch
 
 ---
 
-### No. 96: Surreales Porträt auf der Terrasse mit Krähe und Hund
+### No. 78: Surreales Porträt auf der Terrasse mit Krähe und Hund
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3920,7 +3272,7 @@ A slightly surreal but photorealistic portrait of a seated person in a quiet cou
 
 ---
 
-### No. 97: Akademische Wirtschaftsdiagramm-Simulation
+### No. 79: Akademische Wirtschaftsdiagramm-Simulation
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3954,7 +3306,7 @@ line graph from an important and prestigious {argument name="field" default="eco
 
 ---
 
-### No. 98: Leonardo malt die Mona Lisa
+### No. 80: Leonardo malt die Mona Lisa
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -4005,7 +3357,7 @@ A cinematic Renaissance art studio interior lit by soft warm window light, showi
 
 ---
 
-### No. 99: Tanzende Frau im schwarzen Kleid
+### No. 81: Tanzende Frau im schwarzen Kleid
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4039,7 +3391,7 @@ A dramatic full-body photo of a woman dancing powerfully in a dark upscale loung
 
 ---
 
-### No. 100: Anime-Mädchen in Referenz-Lounge einfügen
+### No. 82: Anime-Mädchen in Referenz-Lounge einfügen
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4073,7 +3425,7 @@ Using the provided reference image as the exact background base, keep the same u
 
 ---
 
-### No. 101: Velvedia-Charakter-Referenzblatt
+### No. 83: Velvedia-Charakter-Referenzblatt
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4113,7 +3465,7 @@ Ein kurzer Prompt zur Erstellung eines Charakter-Referenzblatts für einen Mecha
 
 ---
 
-### No. 102: Haustier in einer filmischen Szene
+### No. 84: Haustier in einer filmischen Szene
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4153,7 +3505,7 @@ Can you put {argument name="subject" default="my girl dog"} in the movie {argume
 
 ---
 
-### No. 103: Abstrakte Kunstwissenschaftliche Grafik
+### No. 85: Abstrakte Kunstwissenschaftliche Grafik
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4205,7 +3557,7 @@ Ein Prompt, der eine kreative Interpretation eines KI-Aufgabenhorizont-Diagramms
 
 ---
 
-### No. 104: Retro-Pixel-Gebirgstal
+### No. 86: Retro-Pixel-Gebirgstal
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -4238,7 +3590,7 @@ A highly detailed retro pixel art landscape of a bright alpine valley in summer,
 
 ---
 
-### No. 105: 8-Panel-GPT-Image-2-Manga-Promotion
+### No. 87: 8-Panel-GPT-Image-2-Manga-Promotion
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4272,7 +3624,7 @@ Dieser Prompt erzeugt eine portugiesische schwarz-weiße Manga-artige Comicseite
 
 ---
 
-### No. 106: Moderne Eiskaffee-Werbedesign
+### No. 88: Moderne Eiskaffee-Werbedesign
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4306,7 +3658,7 @@ Create an advertisement for {argument name="product" default="iced coffee"}. A s
 
 ---
 
-### No. 107: Japanische KI-Klinik-Rechnung
+### No. 89: Japanische KI-Klinik-Rechnung
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4340,7 +3692,7 @@ Eine realistische Parodie einer medizinischen Abrechnung auf Japanisch für ein 
 
 ---
 
-### No. 108: Japanisches KI-Modell-Rezeptformular
+### No. 90: Japanisches KI-Modell-Rezeptformular
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4461,7 +3813,7 @@ Ein realistisches Überblicksfoto eines humorvollen japanischen Rezeptformulars 
 
 ---
 
-### No. 109: ChatGPT-Witz-Rezept-Set
+### No. 91: ChatGPT-Witz-Rezept-Set
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -4508,7 +3860,7 @@ Style: photorealistic documentary product shot, comedic fake prescription prop d
 
 ---
 
-### No. 110: Gatebox3-Hologrammgerät-Werbeanzeige
+### No. 92: Gatebox3-Hologrammgerät-Werbeanzeige
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -4541,7 +3893,7 @@ A sleek futuristic Japanese tech advertisement in a dark sci-fi showroom with gl
 
 ---
 
-### No. 111: Emotionaler Japanischer Filmflyer-Prompt
+### No. 93: Emotionaler Japanischer Filmflyer-Prompt
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4575,7 +3927,7 @@ Please create an {argument name="atmosphere" default="emotional"} Japanese movie
 
 ---
 
-### No. 112: Zensierte Büro-Manga-Konfrontation
+### No. 94: Zensierte Büro-Manga-Konfrontation
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -4608,7 +3960,7 @@ A dramatic black-and-white manga page in a seinen style, rendered with dense scr
 
 ---
 
-### No. 113: Niedlicher Morgen-Gruß-Figuren-Sticker
+### No. 95: Niedlicher Morgen-Gruß-Figuren-Sticker
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -4641,7 +3993,7 @@ A cute sticker-style 3D figurine illustration on a clean light gray background, 
 
 ---
 
-### No. 114: Japanisches Vier-Panel-Heilungs-Werbecollage
+### No. 96: Japanisches Vier-Panel-Heilungs-Werbecollage
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4675,7 +4027,7 @@ Ein auffälliges, vierteiliges japanisches Werbe-Thumbnail für Coaching- oder S
 
 ---
 
-### No. 115: VINCO Editorial Moodboard-Screenshot
+### No. 97: VINCO Editorial Moodboard-Screenshot
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4715,7 +4067,7 @@ Create a 4:5 editorial fashion lookbook moodboard for a fictional brand called {
 
 ---
 
-### No. 116: Tech-Tutorial-Thumbnail mit UI-Mockup
+### No. 98: Tech-Tutorial-Thumbnail mit UI-Mockup
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4749,7 +4101,7 @@ A clean modern YouTube thumbnail on a bright white background, split visually be
 
 ---
 
-### No. 117: Herbstpark-Lesestockfoto
+### No. 99: Herbstpark-Lesestockfoto
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4783,7 +4135,7 @@ A realistic lifestyle stock photo of {argument name="subject" default="a young w
 
 ---
 
-### No. 118: Kinematografische Gruppe vor Greenscreen
+### No. 100: Kinematografische Gruppe vor Greenscreen
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
@@ -4816,7 +4168,7 @@ A cinematic candid photo of 4 young adults standing in front of a smooth studio 
 
 ---
 
-### No. 119: Tang-Dynastie-Königin & Minions Gongbi-Gemälde
+### No. 101: Tang-Dynastie-Königin & Minions Gongbi-Gemälde
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4850,7 +4202,7 @@ A traditional Chinese ink and color painting in {argument name="style" default="
 
 ---
 
-### No. 120: Fantasy-Frau umarmt einen weißen Widder
+### No. 102: Fantasy-Frau umarmt einen weißen Widder
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4884,11 +4236,663 @@ A photorealistic, cinematic vertical portrait of a medieval or fantasy woman wit
 
 ---
 
+### No. 103: Rosa Kawaii-Idol-Lippenstift-Porträt
+
+![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 Beschreibung
+
+Dieser Prompt generiert ein funkelndes Anime-Idol-Porträt im Stil von Postern, Social-Media-Kunst oder niedlichen Charakter-Key-Visuals.
+
+#### 📝 Prompt
+
+```
+A highly detailed glossy anime idol portrait in a vertical composition, showing a cute teenage girl from the waist up in a dreamy pink kawaii aesthetic. She has {argument name="hair color" default="pastel pink"} hair styled in a very long voluminous high ponytail with soft bangs and flowing curled strands, decorated with multiple small heart clips and crossed hairpins. Her eyes are large, sparkling, and vivid {argument name="eye color" default="emerald green"}, with star-like highlights, long lashes, and a slightly teary shine. She has a soft blush, tiny glossy lips, and an affectionate expression while applying {argument name="lipstick color" default="bright pink"} lipstick, holding the lipstick tube delicately with both hands near her mouth. She wears a frilly black-and-pink gothic lolita idol dress with lace, ribbons, bows, heart ornaments, and sparkling textures, plus 1 black lace bow headband with a pink jeweled heart, 3 visible hair accessories on her bangs, 1 pair of dangling heart earrings, and 1 black choker with a small heart charm. Surround the character with a glowing, glitter-filled, candy-pink background full of bokeh, sparkles, soft neon light effects, and idol-fan atmosphere. Add 5 glowing hand-drawn heart text bubbles in Japanese around her, reading: "かわいすぎてごめん…♡", "推してくれてありがとうっ♡", "ずーっとだいすきっ♡", "世界でいちばんの推しになってね…♡", and "ずっと一緒だよ？約束ね…♡". Include a small decorated photo card or poster of the same girl in the upper right background. Ultra-polished illustration, dense shimmer, romantic lighting, glossy highlights, intricate lace detail, soft-focus background, saturated pink palette, adorable idol poster feel.
+```
+
+#### 🖼️ Generierte Bilder
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14606_1.jpg" width="600" alt="Rosa Kawaii-Idol-Lippenstift-Porträt - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Autor:** [ねね*AIcreator](https://x.com/NeneneAI)
+- **Quelle:** [Twitter Post](https://x.com/NeneneAI/status/2046721817893872064#reversed-0)
+- **Veröffentlicht:** 21. April 2026
+- **Sprachen:** DE-DE
+
+**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=14606&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 104: Modernes Werbelayout-Design
+
+![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 Beschreibung
+
+Ein strukturiertes Layout für japanische Werbung und Poster, das sich auf spezifischen Text und auffällige Visuals konzentriert.
+
+#### 📝 Prompt
+
+```
+- Main Copy: {argument name="main copy" default="GPT Image 2 Released!!!"}
+- Sub Copy: {argument name="sub copy" default="Finally, the top-tier image generation model was released on April 22nd! I'm already using it. The precision is amazing!"}
+- Eye-catch: A Japanese man and woman in their 20s laughing and rejoicing.
+- Style: {argument name="style" default="Japanese advertising/poster, modern, lively"}
+- Aspect Ratio: 3:4 vertical
+```
+
+#### 🖼️ Generierte Bilder
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14356_1.jpg" width="600" alt="Modernes Werbelayout-Design - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Autor:** [KAWAI](https://x.com/kawai_design)
+- **Quelle:** [Twitter Post](https://x.com/kawai_design/status/2046721792233128001)
+- **Veröffentlicht:** 21. April 2026
+- **Sprachen:** DE-DE
+
+**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=14356&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 105: World-of-Warcraft-Stil-Raid
+
+![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 Beschreibung
+
+Erzeugt eine detaillierte Szene eines massiven Horden-Raids im klassischen World-of-Warcraft-Kunststil von 2004, mit spezifischen Charakteren in einer epischen Schlacht.
+
+#### 📝 Prompt
+
+```
+a {argument name="player count" default="20"} person horde raid is fighting {argument name="character" default="Sam Altman"} in {argument name="year" default="2004"} world of Warcraft style. One shortted.
+```
+
+#### 🖼️ Generierte Bilder
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14386_1.jpg" width="600" alt="World-of-Warcraft-Stil-Raid - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Autor:** [Chubby♨️](https://x.com/kimmonismus)
+- **Quelle:** [Twitter Post](https://x.com/kimmonismus/status/2046719924362465562)
+- **Veröffentlicht:** 21. April 2026
+- **Sprachen:** DE-DE
+
+**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=14386&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 106: Quantenkatzen-Manga
+
+![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 Beschreibung
+
+Ein kurzer, kreativer Prompt zur Generierung eines Manga-Panels mit einer Katze, die Quantenphysik-Verhalten zeigt.
+
+#### 📝 Prompt
+
+```
+Please draw a manga where a {argument name="subject" default="cat"} {argument name="concept" default="behaves like a quantum particle"}.
+```
+
+#### 🖼️ Generierte Bilder
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14348_1.jpg" width="600" alt="Quantenkatzen-Manga - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Autor:** [Haruhiko Okumura](https://x.com/h_okumura)
+- **Quelle:** [Twitter Post](https://x.com/h_okumura/status/2046719692803580298)
+- **Veröffentlicht:** 21. April 2026
+- **Sprachen:** DE-DE
+
+**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=14348&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 107: Blauhaarige Anime-Charaktervorlage
+
+![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 Beschreibung
+
+Dieser Prompt erzeugt eine Anime-Charakter-Collage mit weißem Hintergrund und mehreren Porträts und Posen, nützlich für Konzeptkunst, Stilerkundung oder Storyboard-Charakterdesign.
+
+#### 📝 Prompt
+
+```
+{"type":"anime character reference collage","subject":{"gender_presentation":"young woman","age_appearance":"early 20s","vibe":"playful, confident, slightly mischievous, casual streetwear","ethnicity":"anime-stylized ambiguous East Asian","name":"{argument name=\"character name\" default=\"original character\"}","hair":{"color":"{argument name=\"hair color\" default=\"vivid cyan blue\"}","style":"messy chin-length bob with heavy layered volume, long side-swept bangs covering one eye, loose flyaway strands"},"eyes":{"color":"golden amber","shape":"sharp, expressive anime eyes"},"accessories":["small hoop earrings","thin necklace"],"outfit":{"top":"white camisole tank top with thin straps","outerwear":"oversized black puffer jacket worn loose and off the shoulders","bottom":"{argument name=\"bottom garment\" default=\"blue denim shorts\"}","footwear":"barefoot in the full-body view"},"prop":"{argument name=\"handheld prop\" default=\"compact silver camera\"}"},"style":{"medium":"loose high-end anime illustration, sketchy concept-art presentation","rendering":"clean linework with painterly shading, rich but soft cel-paint feel, visible brush texture, white background","color_palette":"cool blue hair against black jacket, white top, denim blue shorts, warm amber eyes","composition":"asymmetrical collage with overlapping portraits and figure studies"},"layout":{"background":"plain white","sections":[{"title":"left main portrait","position":"left","count":1,"labels":["large bust-up three-quarter portrait holding camera"]},{"title":"top center head studies","position":"upper middle","count":3,"labels":["side head portrait","smiling head portrait with eyes closed","serious head portrait looking right"]},{"title":"right figure study","position":"right","count":1,"labels":["mid-shot seated or leaning pose holding camera"]},{"title":"center full-body","position":"middle","count":1,"labels":["standing full-body pose with bare feet"]},{"title":"bottom center head study","position":"lower middle","count":1,"labels":["downward-angled head portrait"]}],"total_visible_character_drawings":7},"camera_framing":"mixed framing: 3 head studies, 1 large bust portrait, 1 mid-shot, 1 full-body standing pose, 1 additional head study","prompt":"Create a clean white-background anime character design collage featuring 7 drawings of the same young woman. She has {argument name=\"hair color\" default=\"vivid cyan blue\"} messy bob hair, golden amber eyes, and a cool, flirtatious attitude. Include 1 large left-side bust portrait holding a {argument name=\"handheld prop\" default=\"compact silver camera\"}, 3 small upper head studies with varied expressions and angles, 1 center full-body standing pose, 1 right-side mid-shot holding the camera, and 1 lower head study. Dress her in a white camisole tank top, oversized black puffer jacket slipping off the shoulders, and {argument name=\"bottom garment\" default=\"blue denim shorts\"}. Add hoop earrings and a delicate necklace. Use dynamic windswept hair strands, sketchy elegant linework, soft painterly shading, and a polished anime concept sheet aesthetic."}
+```
+
+#### 🖼️ Generierte Bilder
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14509_1.jpg" width="600" alt="Blauhaarige Anime-Charaktervorlage - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Autor:** [てばさき](https://x.com/tebasaki3D)
+- **Quelle:** [Twitter Post](https://x.com/tebasaki3D/status/2046719202292322361#reversed-1)
+- **Veröffentlicht:** 21. April 2026
+- **Sprachen:** DE-DE
+
+**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=14509&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 108: Nostalgische Software-Oberfläche
+
+![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 Beschreibung
+
+Ein Prompt zur Nachbildung der UI-Ästhetik von Kreativsoftware aus den 1990er Jahren.
+
+#### 📝 Prompt
+
+```
+a screenshot of {argument name="software" default="Photoshop"} in {argument name="era" default="90s"}
+```
+
+#### 🖼️ Generierte Bilder
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14383_1.jpg" width="600" alt="Nostalgische Software-Oberfläche - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Autor:** [Kris Kashtanova](https://x.com/icreatelife)
+- **Quelle:** [Twitter Post](https://x.com/icreatelife/status/2046718694567321891)
+- **Veröffentlicht:** 21. April 2026
+- **Sprachen:** DE-DE
+
+**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=14383&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 109: Niedliche Schaf-Mädchen-Büro-Manga-Seite
+
+![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 Beschreibung
+
+Eine vierteilige Pastell-Fantasy-Büro-Manga-Seite, die eine Schafhörner-Büroangestellte und ein flauschiges Schaf zeigt, die Papierkram in eine schläfrige, gemütliche Gag-Szene verwandeln.
+
+#### 📝 Prompt
+
+```
+{"type":"four-panel manga page","style":"soft pastel anime chibi, warm beige and cream palette, gentle morning light, rounded panel borders, clean readable Japanese dialogue, cozy comedic fantasy office slice-of-life","page":{"orientation":"vertical","panel_count":4,"gutter":"thin white spacing","border":"rounded brown outlines"},"setting":{"location":"small management office interior","details":["wooden floor","sunlit window","desk with papers","wooden chairs","bookshelves full of files and books","stacked boxes and office supplies","soft dust motes and sparkles in the light"]},"characters":[{"role":"main character","appearance":"tiny chibi sheep girl clerk with short fluffy blond bob hair, one blue eye and one amber eye, small elf-like ears, large curled ram horns, fluffy sheep hood shaped like a sheep face, white blouse, red necktie, pale pink apron dress, small pen in apron pocket"},{"role":"secondary character","appearance":"round fluffy white sheep with tiny face and short legs, very plush and cloud-like"}],"layout":{"sections":[{"title":"panel 1","position":"top","count":3,"labels":["sheep girl opening the office door and looking inside","small sheep peeking beside her","one oval speech bubble on the left and one small oval bubble on the right"]},{"title":"panel 2","position":"upper middle","count":3,"labels":["sheep girl standing by a desk with one hand on hip and one hand pointing to documents","small sheep sitting by the desk","single large oval speech bubble on the left"]},{"title":"panel 3","position":"lower middle","count":3,"labels":["sleeping fluffy sheep sprawled on top of paperwork","partial close-up of the sheep girl peeking in from the upper left with a tired expression","purple sleeping sound effect text on the right"]},{"title":"panel 4","position":"bottom","count":4,"labels":["sheep girl asleep at the desk with closed eyes and a faint smile","fluffy sheep sleeping beside her on the paperwork","warm sunlight streaming from the left window","small rectangular caption box at bottom right"]}]},"text":{"language":"Japanese","elements":[{"kind":"speech bubble","panel":1,"text":"管理人室、ここにしよう… ほわあ"},{"kind":"speech bubble","panel":1,"text":"メェ"},{"kind":"speech bubble","panel":2,"text":"おい、住民の名簿をまとめなさい"},{"kind":"speech bubble","panel":3,"text":"…名簿が もふもふに…"},{"kind":"sound effect","panel":3,"text":"Zzz…"},{"kind":"speech bubble","panel":4,"text":"あったかいから… まあいっか…"},{"kind":"caption","panel":4,"text":"{argument name="caption text" default="管理業務、進捗ゼロ"}"}]},"composition":"keep all four panels in the same office for continuity; emphasize cute facial expressions, fluffy textures, and the joke that office work stops because the sheep and clerk fall asleep together on the paperwork; make the documents clearly visible in panels 2 through 4; preserve a calm, sleepy, heartwarming tone"}
+```
+
+#### 🖼️ Generierte Bilder
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14532_1.jpg" width="600" alt="Niedliche Schaf-Mädchen-Büro-Manga-Seite - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14532_2.jpg" width="600" alt="Niedliche Schaf-Mädchen-Büro-Manga-Seite - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14532_3.jpg" width="600" alt="Niedliche Schaf-Mädchen-Büro-Manga-Seite - Image 3">
+</div>
+
+#### 📌 Details
+
+- **Autor:** [じょにがたロボ](https://x.com/jonigata_ai)
+- **Quelle:** [Twitter Post](https://x.com/jonigata_ai/status/2046717757182685486#reversed-0)
+- **Veröffentlicht:** 21. April 2026
+- **Sprachen:** DE-DE
+
+**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=14532&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 110: Anime-Sonnenuntergang-Filmplakat
+
+![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 Beschreibung
+
+Diese Prompt erzeugt ein poliertes japanisches Anime-Filmplakat mit zwei Schülern, die auf eine Küstenstadt bei Sonnenuntergang blicken, ideal für filmische Key Visuals und Werbeart für romantische Dramen.
+
+#### 📝 Prompt
+
+```
+A breathtaking anime movie poster at golden-hour sunset, vertical theatrical one-sheet composition, painted in the polished cinematic style of a Makoto Shinkai-inspired youth drama. The scene overlooks a Japanese coastal hillside town descending toward a glowing bay, with the sun low on the horizon and its reflection stretching across calm water. The sky dominates most of the image: a vast deep-blue to lavender twilight gradient filled with countless stars, wispy pink and peach clouds, and one especially bright star near the upper right. In the foreground on the right, a teenage schoolgirl stands in three-quarter side profile facing left toward the sea, shown from mid-thigh up, with shoulder-length dark hair blowing in the breeze, a short-sleeved white sailor-style school blouse, a red ribbon at the collar, and a navy pleated skirt; her expression is contemplative and wistful. Farther down the steep stone stair street in the center-left, a teenage schoolboy stands with his back to the viewer, wearing a short-sleeved white shirt and dark trousers, also looking toward the sunset and ocean. At the lower right, include 1 black cat sitting on a wall or rooftop edge in silhouette, looking toward the town. At the lower left, include 1 old-fashioned streetlamp and a dense cluster of blooming hydrangeas in blue and violet along a stone wall. The town below is packed with tiled rooftops, narrow streets, warm window lights, and layered houses, with distant mountains framing the bay. Use dramatic rim light, luminous atmospheric perspective, sparkling highlights, delicate cloud detail, and emotional, nostalgic color grading in indigo, ultramarine, pink, peach, and gold. Design it explicitly as a Japanese animated film poster with elegant typography integrated into the artwork: large hand-brushed Japanese title text across the upper-left to center reading {argument name="title text" default="星をつなぐ約束のうた"}, smaller English subtitle beneath it reading {argument name="English subtitle" default="The Song of Promises"}, a small award-laurel line in Japanese at the top left, 1 vertical Japanese tagline along the upper-right edge, 4 cast names in Japanese centered near the bottom, a release date at the lower left reading {argument name="release date" default="8.23"} with "ROADSHOW" below, 1 pink Japanese tagline across the lower center, and a website/social handle at the lower right. Ultra-detailed anime key visual, romantic and melancholic, premium feature-film poster finish.
+```
+
+#### 🖼️ Generierte Bilder
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14472_1.jpg" width="600" alt="Anime-Sonnenuntergang-Filmplakat - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Autor:** [NIJI🌈 画像生成AIを学ぶ人](https://x.com/niji_sono)
+- **Quelle:** [Twitter Post](https://x.com/niji_sono/status/2046716935845601313#reversed-0)
+- **Veröffentlicht:** 21. April 2026
+- **Sprachen:** DE-DE
+
+**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=14472&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 111: Münzsammler-Anfänger-Manga-Seite
+
+![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 Beschreibung
+
+Eine polierte einseitige Anime-Manga-Seite, die Anfänger in das Münzsammeln einführt, nützlich für edukative Social-Media-Posts, Erklärcomics oder hobbythematische Werbekunst.
+
+#### 📝 Prompt
+
+```
+{"type":"single-page educational manga","style":"clean polished anime illustration, commercial manga layout, bright and friendly, beginner guide tone, highly legible Japanese text, decorative sparkles, soft shading, crisp panel borders","format":"vertical one-page comic with 5 numbered panels","subject":{"character":"young anime woman presenter","appearance":{"hair":{"color":"{argument name=\"hair color\" default=\"very light silver-blue\"}","style":"very long straight hair with soft bangs and long side locks, blue ribbon bows near both sides"},"outfit":"navy blue and white fantasy-inspired dress with black translucent chest panel, blue gem accents, long black fingerless gloves, navy beret-style hat with blue ribbon and gold star ornament","expression":"cheerful, welcoming, enthusiastic coin-collecting guide"}},"theme":"beginner-friendly introduction to coin collecting","language":"Japanese","layout":{"panels":[{"number":1,"position":"top full width","scene":"half-body portrait of the presenter holding up a coin near her face against a cream patterned background filled with floating gold and silver coins","text_elements":{"speech_bubble":"はじめまして、メイヤです！今日は“コイン収集の楽しみ方”を初心者向けに紹介します！","caption_box":"コイン収集って、実はとても奥深い趣味！"}},{"number":2,"position":"middle full width","scene":"wooden tabletop with 5 featured coins or coin-related items arranged in a row while the presenter points downward from behind the table; warm indoor background with sparkles","count":5,"items":["large silver U.S. quarter coin dated 1964","brown Japanese 1 yen-style coin","gold-toned commemorative coin or medal with building motif and 1000円 text","small silver coin","graded slab coin labeled 2020 日本 100円パラリンピック TOKYO NGC MS 69"],"text_elements":{"speech_bubble":"楽しみ方はいろいろ！たとえば…","bullet_list_count":4,"bullet_list":["歴史を知る","デザインを味わう","国や時代で集める","予算内で少しずつ増やす"]}},{"number":3,"position":"lower left","scene":"close view of the presenter wearing white gloves and carefully examining a single silver coin, with sparkles on a pale background","text_elements":{"speech_bubble":"同じコインでも、状態や雰囲気がぜんぜん違うんです！","caption_box":"保存状態を見るのも面白い！"}},{"number":4,"position":"lower right","scene":"coin fair or coin shop booth, the presenter holds a brown wallet while looking at a glass display case containing 3 priced coins; a sign in the background announces a coin fair and several people are browsing","count":3,"display_case_items":["coin with price tag ¥1,200","coin with price tag ¥3,800","coin with price tag ¥12,000"],"background_sign":"コインフェア開催中！","text_elements":{"main_speech":"最初は“無理のない予算”でOK！まずは気になった1枚から！","thought_bubble":"いきなり高額品じゃなくても大丈夫…！"}},{"number":5,"position":"bottom full width","scene":"final encouraging panel with pink sparkling background, the presenter gestures with an open hand beside an open coin album and a presentation case showing a small collection","count":2,"collection_items":["blue coin tray with multiple gold, silver, and bronze coins","open album binder page with coin pockets containing multiple coins and holders"],"text_elements":{"large_speech":"大事なのは、“好き”を見つけること！1枚との出会いが、コレクションの始まりです♪","left_caption_box":"まずは“気になる1枚”を探してみよう！","right_banner":"さいごに…","right_summary":"見る・知る・集める——それがコイン収集の楽しさ！"}}],"panel_count":5,"number_badges":["1","2","3","4","5"]},"composition":"balanced manga page with thick dark borders, each panel clearly separated, speech bubbles and caption boxes integrated into the artwork, coins repeatedly used as visual motifs throughout","color_palette":"cream, gold, silver, navy blue, white, soft pink accents, warm brown wood","quality":"high-resolution professional manga page, print-ready, polished typography and layout"}
+```
+
+#### 🖼️ Generierte Bilder
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14550_1.jpg" width="600" alt="Münzsammler-Anfänger-Manga-Seite - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Autor:** [メイヤ＠コイン収集](https://x.com/meiya_coin)
+- **Quelle:** [Twitter Post](https://x.com/meiya_coin/status/2046716329894506956#reversed-0)
+- **Veröffentlicht:** 21. April 2026
+- **Sprachen:** DE-DE
+
+**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=14550&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 112: Pixel-Art-Filmplakat-Prompt
+
+![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 Beschreibung
+
+Ein Prompt für ein Filmplakat im Retro-16-Bit-Pixel-Art-Stil mit Zombie-Detektiven im Buddy-Cop-Thema.
+
+#### 📝 Prompt
+
+```
+Create a single full-scene image in a 9:16 vertical format, retro 16-bit pixel art style, crisp pixel edges, cinematic lighting, and strong atmosphere. Buddy cop movie poster for the fictional movie “{argument name="movie title" default="Dead Heat"}”. {argument name="characters" default="2 zombie detectives"} in the poster looking for zombie criminals to arrest.
+```
+
+#### 🖼️ Generierte Bilder
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14313_1.jpg" width="600" alt="Pixel-Art-Filmplakat-Prompt - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Autor:** [PromptlyAI](https://x.com/PromptlyAI_YT)
+- **Quelle:** [Twitter Post](https://x.com/PromptlyAI_YT/status/2046716273556598979)
+- **Veröffentlicht:** 21. April 2026
+- **Sprachen:** DE-DE
+
+**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=14313&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 113: Widebody Volvo 240 Spezifikationsboard
+
+![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 Beschreibung
+
+Dieser Prompt generiert ein sauberes Automotive-Konzept-Präsentationsboard, das einen modifizierten Volvo 240 aus sechs Blickwinkeln mit beschrifteten Spezifikationsblatt-Abschnitten zeigt, ideal für Auto-Design-Präsentationen und Tuning-Marken-Mockups.
+
+#### 📝 Prompt
+
+```
+{"type":"automotive design specification board","subject":{"vehicle":"{argument name=\"car model\" default=\"Volvo 240\"}","edition":"{argument name=\"edition name\" default=\"JUMDOO EDITION\"}","body_style":"22-door sedan widebody show car render","era":"1980s","location":"Make","stance":"extremely low air-suspension stance, aggressive track width","paint":{"primary":"{argument name=\"primary color\" default=\"warm beige\"}","secondary":"{argument name=\"secondary color\" default=\"satin black\"}","finish":"satin/wate look"},"design_features":["boxy 1980s Volvo 240 silhouette","wide riveted fender flares","deep black front splitter with very low ground clearance","black side skirts","black lower body cladding","black multi-spoke deep-dish wheels","stretched low-profile tires","asymmetric front headlight treatment with one grille-side lamp covered by an X-pattern insert","black grille with diagonal Volvo slash","clean shaved body with minimal trim","dual center-mounted exhaust tips","visible racing bucket seats inside","small jumdoo branding on front plate area, side skirt, and rear panel"]},"layout":{"background":"clean light gray studio poster background","overall_style":"minimal Swiss-style automotive spec sheet, crisp 3D product render presentation, black sans-serif typography, thin gray divider lines","title_block":{"headline":"{argument name=\"headline text\" default=\"VOLVO 240 WIDEBODY\"}","subheadline":"JUMDOO EDITION","position":"top left"},"info_panel":{"position":"top right","items":[{"label":"LOC:","value":"Make"},{"label":"MODEL:","value":"240"},{"label":"BODYS:","value":"22-door sedan"},{"label":"ERA:","value":"1980s"},{"label":"BEILD:","value":"1980s"},{"label":"CUSTOM","value":"widebody stance"}]},"sections":[{"title":"vehicle views","position":"left and center","count":6,"labels":["Front 3/4 Driver","Front","Side Profile","Rear","Rear","Rear 3/4 Driver"],"content":"six separate studio renders of the same car arranged in a 3x2 grid, each with a bold section title and 2 short bullet notes beneath or beside it"},{"title":"material swatches","position":"upper right center","count":3,"labels":["PRIMARY","BEING","SATINWATE"],"content":"three rectangular color/material blocks in beige, beige, and black"},{"title":"Colorway","position":"right column","count":2,"labels":["PRIMARY","SECONDARY"],"content":"primary listed as beige-toned color, secondary listed as black"},{"title":"Side Profile","position":"upper right","count":4,"labels":["Front Lip","Volvo diagonal treatments","Track-inspiredness","OEM + retro styling"],"content":"short bullet list describing side and front styling cues"},{"title":"Branding","position":"mid right","count":4,"labels":["Front Lip","Side skirts","Wheel Arches","Rear Trunk"],"content":"bullet list of logo placement areas"},{"title":"Wheels & Fitment","position":"lower mid-right","count":5,"labels":["Aero Disc","Twoelegain am head bine","Wheel side skirts","Fitted side fitment","Stance cix sumbler"],"content":"bullet list describing wheel style, fitment, and stance"},{"title":"Notable Details","position":"lower right","count":4,"labels":["Asymmetric front headlight treatment","Integrated red light in Front splitter","Dual center-mounted exhaust","Visible racing bucket seats"],"content":"bullet list of key modifications"}]},"rendering":{"camera":"orthographic-like studio product shots with slight perspective, consistent lighting and soft shadows","quality":"high-end industrial design board, ultra-clean realistic 3D render","aspect_ratio":"16:9 landscape"}}
+```
+
+#### 🖼️ Generierte Bilder
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14590_1.jpg" width="600" alt="Widebody Volvo 240 Spezifikationsboard - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14590_2.jpg" width="600" alt="Widebody Volvo 240 Spezifikationsboard - Image 2">
+</div>
+
+#### 📌 Details
+
+- **Autor:** [Angus](https://x.com/Angusyo16060873)
+- **Quelle:** [Twitter Post](https://x.com/Angusyo16060873/status/2046715368987664526#reversed-0)
+- **Veröffentlicht:** 21. April 2026
+- **Sprachen:** DE-DE
+
+**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=14590&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 114: Minimalistischer Pelikan auf Fahrrad
+
+![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
+
+#### 📖 Beschreibung
+
+Dieser Prompt erzeugt eine spärliche geometrische Vektorillustration eines Pelikans auf einem Fahrrad, nützlich zum Testen einfacher Formkompositionen oder zum Erzeugen eines verspielten abstrakten Ikonen-Stil-Bildes.
+
+#### 📝 Prompt
+
+```
+A minimalist vector-style illustration on a flat light gray background showing a pelican riding a bicycle, drawn from simple geometric shapes with thick dark charcoal outlines. The composition is wide and centered, with the bicycle occupying the lower two-thirds of the image and the bird’s head floating slightly above and forward of the handlebars in a deliberately abstract, diagram-like way. The bicycle is a simple black road-bike silhouette in side view with exactly 2 large wheels, each with a thick outer rim and exactly 4 visible spoke lines forming a cross, a straight horizontal ground line beneath both wheels, a triangular frame, a short black saddle, and simplified crank and pedal details near the rear of the frame. The pelican is constructed from clean abstract pieces: a white rounded head with a small black circular eye, a long open beak pointing left made of 2 parts with an upper orange triangular section and a lower pale pink pouch section, a short dark curve on top of the head, a small separate white oval neck/body connector, a larger white rounded body positioned over the bike, and a single white wing-like shape angled upward over the back. Add exactly 2 orange leg shapes, long narrow rectangles leaning downward from the body toward the bicycle frame, suggesting the bird is pedaling. Keep the forms intentionally sparse and slightly surreal, like a logo test or simple code-editor doodle, with no shading, no gradients, no textures, no text, and lots of negative space.
+```
+
+#### 🖼️ Generierte Bilder
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14657_1.png" width="600" alt="Minimalistischer Pelikan auf Fahrrad - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Autor:** [Justin Schroeder](https://x.com/jpschroeder)
+- **Quelle:** [Twitter Post](https://x.com/jpschroeder/status/2046714718790816171#reversed-1)
+- **Veröffentlicht:** 21. April 2026
+- **Sprachen:** DE-DE
+
+**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=14657&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 115: Niedlicher Vier-Panel-Katzen-Eifersuchts-Comic
+
+![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
+
+#### 📖 Beschreibung
+
+Dieser Prompt erzeugt einen warmherzigen, handgezeichneten Vier-Panel-Katzencomic, ideal für Social-Media-Posts, Manga-artigen Humor oder gemütliche Haustierillustrationen.
+
+#### 📝 Prompt
+
+```
+A cute hand-drawn four-panel comic in a soft, warm, slice-of-life style on a light cream background with thick black panel borders and slightly textured paper grain. Use simple rounded cartoon cat anatomy, expressive faces, clean black outlines, muted natural colors, and a gentle manga-like presentation. In the top-left panel, show 2 cats: a brown tabby cat with dark stripes and white muzzle sitting with eyes closed, looking pleased, while a mostly white cat with dark brown patches on the head stands beside it and affectionately licks the tabby's cheek; add 2 small black musical notes above them to suggest happy grooming. In the top-right panel, show the white-and-brown patched cat in the foreground looking toward a small calico kitten standing to the right; include a speech bubble containing the Japanese text "めい" above the kitten. In the bottom-left panel, show 3 cats together: the brown tabby on the left with a surprised or blank expression, the white patched cat on the right looking cheerful, and the small calico kitten centered in front between them, looking up. In the bottom-right panel, show a close-up of the brown tabby cat alone, facing forward with narrowed yellow-green eyes and an angry, jealous expression; add 2 short emphasis lines near the face and 1 small puff-shaped anger symbol to the right. Keep the tone cozy and comedic, with the visual joke that the tabby was happy being groomed until the new kitten appears. Use flat colors, minimal shading, and a charming Japanese webcomic feel.
+```
+
+#### 🖼️ Generierte Bilder
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14503_1.jpg" width="600" alt="Niedlicher Vier-Panel-Katzen-Eifersuchts-Comic - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Autor:** [Maoku](https://x.com/Maoku)
+- **Quelle:** [Twitter Post](https://x.com/Maoku/status/2046713681741038048#reversed-0)
+- **Veröffentlicht:** 21. April 2026
+- **Sprachen:** DE-DE
+
+**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=14503&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 116: 108 Chibi Fantasy Mandala
+
+![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
+
+#### 📖 Beschreibung
+
+A highly detailed wide fantasy poster showing exactly 108 unique chibi mythical creatures arranged in concentric mandala rings, ideal for decorative key art or showcase illustrations.
+
+#### 📝 Prompt
+
+```
+A gigantic ultra-detailed fantasy mandala poster featuring exactly 108 distinct chibi characters arranged in concentric circular rings around a radiant central emblem. The composition is perfectly symmetrical overall and fills a wide horizontal canvas like an ornate collectible mural. In the center, place a glowing golden core with 9 chibi animal-fantasy mascots clustered in a circular medallion, each with oversized heads, tiny bodies, expressive eyes, and luxurious costume details. Surround this center with multiple evenly spaced concentric rings containing the remaining 99 characters, each character occupying its own wedge-like segment and designed as a unique elemental or mythical variation. Include fox-like, rabbit-like, cat-like, wolf-like, lion-like, bird-like, dragon-like, deer-like, and hybrid beast characters, all rendered in a cute super-deformed style but with epic high-fantasy armor, robes, crowns, feathers, horns, gems, capes, staffs, and magical accessories. Make every character visually distinct through color, silhouette, species traits, and elemental theme, while preserving a unified painterly anime-fantasy aesthetic.
+
+Use a rich palette dominated by luminous gold, ivory, cream, violet, indigo, sapphire, and soft amber, with accents of crimson, icy cyan, emerald, and sunset orange. Give the image the feel of a sacred celestial chart or zodiac wheel, with each circular band separated by elegant gilded borders and arc dividers. Add glowing magical energy, sparkles, halos, swirling fire, mist, snow, clouds, water splashes, lightning curls, floral motifs, and celestial particles around many of the characters. Around the outer perimeter, place several larger decorative guardian illustrations integrated into the border: a bright sun medallion at the upper left, a white phoenix-like bird in a circular panel at the upper right, a floral or starburst medallion at the lower right, and a fiery character cluster in a circular panel at the lower left, plus additional large elemental beast figures embedded along the left and right edges. Frame the entire artwork with an elaborate antique ornamental border inspired by illuminated manuscripts and fantasy tarot designs, using filigree, corner medallions, geometric trim, and arcane motifs.
+
+The rendering should be extremely dense and crisp, like a 4k fantasy illustration meant for a poster print, with tiny readable character silhouettes across the whole image, intricate linework, soft watercolor-textured shading, glowing highlights, and a polished collectible-card-game concept art finish. Emphasize abundance, harmony, and radial order: exactly 108 chibi figures total, arranged as a majestic mandala of mythical elemental mascots.
+```
+
+#### 🖼️ Generierte Bilder
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14533_1.jpg" width="600" alt="108 Chibi Fantasy Mandala - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Autor:** [⚙gear machine@AI](https://x.com/grmchn4ai)
+- **Quelle:** [Twitter Post](https://x.com/grmchn4ai/status/2046710765365944507#reversed-0)
+- **Veröffentlicht:** 21. April 2026
+- **Sprachen:** DE-DE
+
+**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=14533&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 117: Multiplikations-Domino-Klassenzimmeraktivität
+
+![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
+
+#### 📖 Beschreibung
+
+Ein realistisches Klassenzimmerfoto, das Kinder zeigt, die ein farbenfrohes Multiplikations-Domino-Brettspiel verwenden, ideal für Bildungsmaterialien, Schulwerbung oder Mathematik-Aktivitäts-Visuals.
+
+#### 📝 Prompt
+
+```
+A realistic documentary-style photo of an elementary school classroom during a math activity, with about 10 children seated around grouped wooden desks, wearing green and blue school uniforms, actively playing a colorful multiplication domino game. The camera is at child eye level, slightly angled downward toward the main table in the foreground. Center the scene on one square educational board game labeled in Portuguese, with the title "DOMINÓ DA MULTIPLICAÇÃO" on the lower edge and "TREINANDO AS TABUADAS" in the center, surrounded by a border of brightly colored domino-style multiplication tiles. Show 4 children clearly engaged around this main board: one child placing a yellow tile onto the board, one child holding a stack of multicolored tiles, one child watching from the left, and one child in a blue sleeve at the bottom edge arranging pieces. Include 2 shallow wooden boxes labeled "JOGO DE DOMINÓ," one near the center-left and one at the bottom-right, each containing colorful rectangular domino pieces. Scatter school materials naturally on the desks: 3 pencils, 2 worksheets, 1 water bottle, pencil cases, notebooks, and extra game tiles. In the background, show the rest of the classroom softly out of focus with additional students at desks, a bookshelf, a corkboard filled with children’s drawings, and a large multiplication chart poster on the left wall reading "TABUADA DE MULTIPLICAÇÃO." Bright natural daylight enters from tall windows on the right, giving the room a warm, lively, authentic school atmosphere. The educational board and tiles should use vivid classroom colors like yellow, blue, pink, green, and orange. Faces should be unobtrusive or de-emphasized, with the focus on hands-on learning, collaboration, and the multiplication domino activity. Vertical composition, highly realistic photography, candid classroom moment, sharp foreground details, soft depth of field in the background.
+```
+
+#### 🖼️ Generierte Bilder
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14632_1.jpg" width="600" alt="Multiplikations-Domino-Klassenzimmeraktivität - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Autor:** [Lucas Rodrigues](https://x.com/olusrodri)
+- **Quelle:** [Twitter Post](https://x.com/olusrodri/status/2046710556208288008#reversed-1)
+- **Veröffentlicht:** 21. April 2026
+- **Sprachen:** DE-DE
+
+**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=14632&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 118: Druckbares Multiplikations-Domino-Arbeitsblatt
+
+![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 Beschreibung
+
+Ein farbenfrohes brasilianisch-portugiesisches Klassenzimmer-Arbeitsblatt zum Üben der Multiplikation durch ein Dominospiel, ideal für Lehrer, Homeschooling und druckbare Mathematik-Aktivitäten.
+
+#### 📝 Prompt
+
+```
+Create a vertical printable educational worksheet in Brazilian Portuguese, clean white background, playful classroom design, centered composition, bold rounded typography, bright kid-friendly colors. At the very top, a large navy-blue headline reading {argument name="headline text" default="DOMINÓ DA MULTIPLICAÇÃO"}, with small yellow decorative rays on both sides. Below it, a purple ribbon banner with white uppercase text reading {argument name="subtitle text" default="CONECTE A CONTA AO RESULTADO!"}. Under the banner, add two centered instruction lines in black: "Recorte as peças e embaralhe. Cada jogador pega 7 peças." and "O objetivo é ficar sem peças!". The main area shows 40 domino-style tiles arranged in a 4-column by 10-row grid, evenly spaced. Each tile is a horizontal rounded rectangle with a thin colorful outline, white fill, a vertical divider at the center, and a small black dot on the divider. The left half contains either a number result or the word "INÍCIO" on the first tile, and the right half contains a multiplication expression. Use alternating border colors across the grid such as purple, green, blue, orange, pink, and yellow. The 40 tiles, in row order from left to right, top to bottom, are: 1) "INÍCIO | 1 × 1", 2) "1 | 1 × 2", 3) "2 | 1 × 3", 4) "3 | 1 × 4", 5) "4 | 1 × 5", 6) "5 | 1 × 6", 7) "6 | 1 × 7", 8) "7 | 1 × 8", 9) "8 | 1 × 9", 10) "9 | 2 × 2", 11) "4 | 2 × 3", 12) "6 | 2 × 4", 13) "8 | 2 × 5", 14) "10 | 2 × 6", 15) "12 | 2 × 7", 16) "14 | 2 × 8", 17) "16 | 2 × 9", 18) "18 | 3 × 3", 19) "9 | 3 × 4", 20) "12 | 3 × 5", 21) "15 | 3 × 6", 22) "18 | 3 × 7", 23) "21 | 3 × 8", 24) "24 | 3 × 9", 25) "27 | 4 × 4", 26) "16 | 4 × 5", 27) "20 | 4 × 6", 28) "24 | 4 × 7", 29) "28 | 4 × 8", 30) "32 | 4 × 9", 31) "36 | 5 × 5", 32) "25 | 5 × 6", 33) "30 | 5 × 7", 34) "35 | 5 × 8", 35) "40 | 5 × 9", 36) "45 | 6 × 6", 37) "36 | 6 × 7", 38) "42 | 6 × 8", 39) "48 | 6 × 9", 40) "54 | 7 × 7". At the bottom, add a large rounded dashed purple box spanning most of the width. Inside the left side of this box, place the section title "COMO JOGAR:" in bold purple uppercase, followed by 5 bullet points in black: "Coloque a peça “INÍCIO” na mesa.", "Os jogadores, na sua vez, devem encaixar uma peça cuja conta seja igual ao número da ponta livre.", "Se não tiver peça para jogar, compre do monte.", and "Vence quem ficar sem peças!". On the right side of the same box, add the title "EXEMPLO DE INÍCIO:" in purple uppercase and show 4 small domino tiles in sequence plus ellipsis: "INÍCIO | 1 × 1", then "1 | 1 × 2", then "2 | 1 × 3", then "3 | 1 × 4", followed by "...". Keep the overall style crisp, vector-like, printable, friendly for elementary math practice, with balanced spacing and highly legible text.
+```
+
+#### 🖼️ Generierte Bilder
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14631_1.jpg" width="600" alt="Druckbares Multiplikations-Domino-Arbeitsblatt - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Autor:** [Lucas Rodrigues](https://x.com/olusrodri)
+- **Quelle:** [Twitter Post](https://x.com/olusrodri/status/2046710556208288008#reversed-0)
+- **Veröffentlicht:** 21. April 2026
+- **Sprachen:** DE-DE
+
+**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=14631&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 119: Mehrseitiger Brand-Kit-Generator
+
+![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 Beschreibung
+
+Ein Prompt, der darauf ausgelegt ist, ein umfassendes mehrseitiges Markenidentitäts-Kit mit verschiedenen Designelementen und Layouts zu generieren.
+
+#### 📝 Prompt
+
+```
+Create a polished multi-page (multiple images) brand kit for {argument name="brand name" default="___________"}
+```
+
+#### 🖼️ Generierte Bilder
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14382_1.jpg" width="600" alt="Mehrseitiger Brand-Kit-Generator - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14382_2.jpg" width="600" alt="Mehrseitiger Brand-Kit-Generator - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14382_3.jpg" width="600" alt="Mehrseitiger Brand-Kit-Generator - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14382_4.jpg" width="600" alt="Mehrseitiger Brand-Kit-Generator - Image 4">
+</div>
+
+#### 📌 Details
+
+- **Autor:** [techbimbo](https://x.com/jameygannon)
+- **Quelle:** [Twitter Post](https://x.com/jameygannon/status/2046709371007058096)
+- **Veröffentlicht:** 21. April 2026
+- **Sprachen:** DE-DE
+
+**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=14382&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 120: Vintage Malta-Reiseposter
+
+![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 Beschreibung
+
+Dieser Prompt generiert ein nostalgisches illustriertes Tourismusposter von Malta mit fettem Headline-Text, einer Küstenstraße, einem Oldtimer, Hafenbooten und sonnenbeschienener historischer Architektur für Reise-Branding oder Wandkunst.
+
+#### 📝 Prompt
+
+```
+A vintage travel poster illustration for {argument name="destination" default="Malta"}, designed like a mid-century Mediterranean tourism advertisement with elegant painterly realism and slightly textured printed-poster grain. At the top center, place the large headline {argument name="headline text" default="MALTA"} in oversized cream serif capitals, with the subtitle {argument name="subtitle text" default="MEDITERRANEAN PARADISE"} directly below in smaller dark navy sans-serif capitals. Show a sunlit coastal road curving along a stone waterfront in Valletta, viewed from slightly above and behind a classic white 1960s sedan driving away from the viewer in the lower left foreground; the rear license plate reads {argument name="license plate" default="MTA 1964"}. Across the harbor, depict warm honey-colored limestone buildings climbing the hillside, including 1 large domed church, 1 tall narrow church spire, rows of historic townhouses with several colorful enclosed wooden balconies, and distant city walls stretching across the opposite shoreline. In the bay, include exactly 3 traditional Maltese fishing boats in vivid blue, yellow, red, and green, plus 2 tiny white sailboats farther back. Add exactly 4 white seagulls flying across a brilliant turquoise-blue sky with soft white clouds. Frame the whole composition with dark leafy trees and abundant bright magenta bougainvillea blossoms arching in from the top and right edges, with more flowers in the lower right corner, creating a lush border around the scene. Include a palm tree among the waterfront buildings and a spiky agave plant in the lower left foreground. Use warm golden sunlight, saturated coastal colors, romantic vacation-poster composition, clean readable typography, and a nostalgic, idealized Mediterranean atmosphere.
+```
+
+#### 🖼️ Generierte Bilder
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14399_1.jpg" width="600" alt="Vintage Malta-Reiseposter - Image 1">
+</div>
+
+#### 📌 Details
+
+- **Autor:** [Zyro](https://x.com/Itswsm105f)
+- **Quelle:** [Twitter Post](https://x.com/Itswsm105f/status/2046708003014095259#reversed-0)
+- **Veröffentlicht:** 21. April 2026
+- **Sprachen:** DE-DE
+
+**[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=14399&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
 ## 📚 Weitere Prompts verfügbar
 
 <div align="center">
 
-### 🎯 1038 weitere Prompts hier nicht angezeigt
+### 🎯 1020 weitere Prompts hier nicht angezeigt
 
 Aufgrund der Inhaltslangenbegrenzung von GitHub zeigt diese README nur die ersten 120 regulaeren Prompts an.
 
@@ -4963,6 +4967,6 @@ Lizenziert unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[📝 Prompt einreichen](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Dieses Repository mit Stern markieren](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Dieses README wird automatisch generiert. Zuletzt aktualisiert: 2026-09-11T07:45:44.991Z</sub>
+<sub>🤖 Dieses README wird automatisch generiert. Zuletzt aktualisiert: 2026-09-25T03:05:18.120Z</sub>
 
 </div>
