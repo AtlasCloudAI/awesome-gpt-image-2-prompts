@@ -150,7 +150,7 @@ Lors de l'utilisation dans Raycast, vous pouvez remplacer dynamiquement les argu
 |--------|-------|
 | 📝 Total des prompts | **1146** |
 | ⭐ En vedette | **6** |
-| 🔄 Dernière mise à jour | **vendredi 25 septembre 2026 à 03:05:18 UTC** |
+| 🔄 Dernière mise à jour | **samedi 26 septembre 2026 à 03:08:25 UTC** |
 
 </div>
 
@@ -378,7 +378,7 @@ Une affiche de référence verticale montrant la même phrase chinoise rendue da
 
 #### 📖 Description
 
-Une instruction pour créer une vidéo réaliste et cinématographique d'un repas McDonald's disposé sur une table en bois.
+Une instruction pour créer une vidéo réaliste et cinématographique d'un repas McDonald's étalé sur une table en bois.
 
 #### 📝 Prompt
 
@@ -4967,6 +4967,6 @@ Sous licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[📝 Soumettre un prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Mettre une étoile à ce dépôt](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Ce README est généré automatiquement. Dernière mise à jour : 2026-09-25T03:05:18.188Z</sub>
+<sub>🤖 Ce README est généré automatiquement. Dernière mise à jour : 2026-09-26T03:08:25.258Z</sub>
 
 </div>

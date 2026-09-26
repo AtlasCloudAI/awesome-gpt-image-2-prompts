@@ -150,7 +150,7 @@ by {argument name="author" default="Steve Jobs"}
 |--------|-------|
 | 📝 提示词总数 | **1146** |
 | ⭐ 精选 | **6** |
-| 🔄 最后更新 | **2026年9月25日星期五 UTC 03:05:17** |
+| 🔄 最后更新 | **2026年9月26日星期六 UTC 03:08:18** |
 
 </div>
 
@@ -378,7 +378,7 @@ by {argument name="author" default="Steve Jobs"}
 
 #### 📖 描述
 
-一个用于创作麦当劳套餐在木桌上展开的逼真、电影感视频的提示词。
+一个用于创作麦当劳套餐在木桌上展开的写实、电影感视频的提示词。
 
 #### 📝 提示词
 
@@ -4967,6 +4967,6 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 **[📝 提交提示词](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ 给仓库点星](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 此 README 自动生成。最后更新： 2026-09-25T03:05:17.103Z</sub>
+<sub>🤖 此 README 自动生成。最后更新： 2026-09-26T03:08:18.751Z</sub>
 
 </div>

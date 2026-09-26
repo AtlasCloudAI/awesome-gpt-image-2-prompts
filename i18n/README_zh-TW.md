@@ -150,7 +150,7 @@ by {argument name="author" default="Steve Jobs"}
 |--------|-------|
 | 📝 提示詞總數 | **1146** |
 | ⭐ 精選 | **6** |
-| 🔄 最後更新 | **2026年9月25日 星期五 凌晨3:05:17 [UTC]** |
+| 🔄 最後更新 | **2026年9月26日 星期六 凌晨3:08:19 [UTC]** |
 
 </div>
 
@@ -378,7 +378,7 @@ by {argument name="author" default="Steve Jobs"}
 
 #### 📖 描述
 
-一個用於創作逼真、具電影感影片的提示，內容是麥當勞餐點擺放在木桌上的場景。
+一個用於創作逼真、具電影感影片的提示，內容為麥當勞餐點擺放在木桌上的畫面。
 
 #### 📝 提示詞
 
@@ -4967,6 +4967,6 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 **[📝 提交提示詞](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ 給倉庫點星](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 此 README 自動生成。最後更新： 2026-09-25T03:05:17.276Z</sub>
+<sub>🤖 此 README 自動生成。最後更新： 2026-09-26T03:08:19.618Z</sub>
 
 </div>

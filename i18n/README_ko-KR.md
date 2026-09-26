@@ -150,7 +150,7 @@ Raycast에서 사용하면 인수를 동적으로 교체하여 빠르게 반복�
 |--------|-------|
 | 📝 총 프롬프트 수 | **1146** |
 | ⭐ 추천 | **6** |
-| 🔄 마지막 업데이트 | **2026년 9월 25일 금요일 오전 3시 5분 17초 UTC** |
+| 🔄 마지막 업데이트 | **2026년 9월 26일 토요일 오전 3시 8분 20초 UTC** |
 
 </div>
 
@@ -372,13 +372,13 @@ GPT Image 2에서 사용할 수 있도록 설계된 도시 음식 순위 포스�
 
 > 📝 게시일 기준 정렬(최신순)
 
-### No. 1: 시네마틱 맥도날드 식사 구성 근접 샷
+### No. 1: 시네마틱한 맥도날드 식사 세트 클로즈업
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
 #### 📖 설명
 
-나무 테이블 위에 놓인 맥도날드 식사 구성을 사실적이고 영화적인 느낌으로 담은 영상을 제작하기 위한 프롬프트입니다.
+나무 테이블 위에 놓인 맥도날드 식사 세트를 사실적이고 영화적 느낌으로 담은 영상을 제작하기 위한 프롬프트입니다.
 
 #### 📝 프롬프트
 
@@ -391,7 +391,7 @@ Create a realistic, high-quality cinematic food video featuring a large McDonald
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="시네마틱 맥도날드 식사 구성 근접 샷 - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="시네마틱한 맥도날드 식사 세트 클로즈업 - Image 1">
 </div>
 
 #### 📌 상세 정보
@@ -4967,6 +4967,6 @@ GitHub 콘텐츠 길이 제한으로 인해 이 README에는 일반 프롬프트
 **[📝 프롬프트 제출](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ 이 저장소에 스타 추가](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 이 README는 자동으로 생성됩니다. 마지막 업데이트: 2026-09-25T03:05:17.572Z</sub>
+<sub>🤖 이 README는 자동으로 생성됩니다. 마지막 업데이트: 2026-09-26T03:08:21.025Z</sub>
 
 </div>

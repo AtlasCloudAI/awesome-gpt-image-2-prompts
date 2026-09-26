@@ -150,7 +150,7 @@ Quando usado no Raycast, você pode substituir dinamicamente os argumentos para 
 |--------|-------|
 | 📝 Total de prompts | **1146** |
 | ⭐ Destaque | **6** |
-| 🔄 Última atualização | **sexta-feira, 25 de setembro de 2026 às 03:05:18 UTC** |
+| 🔄 Última atualização | **sábado, 26 de setembro de 2026 às 03:08:26 UTC** |
 
 </div>
 
@@ -372,7 +372,7 @@ Um pôster de referência vertical mostrando a mesma frase chinesa renderizada e
 
 > 📝 Ordenado por data de publicação (mais recente primeiro)
 
-### No. 1: Close-Up Cinematográfico de uma Refeição do McDonald's
+### No. 1: Close-Up Cinemático de uma Refeição do McDonald's
 
 ![Language-PT-BR](https://img.shields.io/badge/Language-PT-BR-blue)
 
@@ -391,7 +391,7 @@ Create a realistic, high-quality cinematic food video featuring a large McDonald
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="Close-Up Cinematográfico de uma Refeição do McDonald's - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="Close-Up Cinemático de uma Refeição do McDonald's - Image 1">
 </div>
 
 #### 📌 Detalhes
@@ -4967,6 +4967,6 @@ Licenciado sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[📝 Enviar um prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Dar estrela a este repositório](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Este README é gerado automaticamente. Última atualização: 2026-09-25T03:05:18.435Z</sub>
+<sub>🤖 Este README é gerado automaticamente. Última atualização: 2026-09-26T03:08:26.866Z</sub>
 
 </div>

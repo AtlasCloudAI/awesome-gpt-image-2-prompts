@@ -150,7 +150,7 @@ Bei Verwendung in Raycast können Sie die Argumente dynamisch ersetzen, um schne
 |--------|-------|
 | 📝 Gesamtanzahl Prompts | **1146** |
 | ⭐ Ausgewählt | **6** |
-| 🔄 Zuletzt aktualisiert | **Freitag, 25. September 2026 um 03:05:18 UTC** |
+| 🔄 Zuletzt aktualisiert | **Samstag, 26. September 2026 um 03:08:24 UTC** |
 
 </div>
 
@@ -372,13 +372,13 @@ Ein vertikales Referenzposter, das denselben chinesischen Satz in fünf berühmt
 
 > 📝 Sortiert nach Veröffentlichungsdatum (neueste zuerst)
 
-### No. 1: Kulinarische Nahaufnahme eines McDonald's-Menüs in filmischer Inszenierung
+### No. 1: Cinematische Nahaufnahme eines McDonald's-Menüs
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
 #### 📖 Beschreibung
 
-Eine Anleitung zur Erstellung eines realistischen, filmischen Videos eines McDonald's-Menüs, das auf einem Holztisch angerichtet ist.
+Eine Anleitung zur Erstellung eines realistischen, filmischen Videos eines auf einem Holztisch angerichteten McDonald's-Menüs.
 
 #### 📝 Prompt
 
@@ -391,7 +391,7 @@ Create a realistic, high-quality cinematic food video featuring a large McDonald
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="Kulinarische Nahaufnahme eines McDonald's-Menüs in filmischer Inszenierung - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="Cinematische Nahaufnahme eines McDonald's-Menüs - Image 1">
 </div>
 
 #### 📌 Details
@@ -4967,6 +4967,6 @@ Lizenziert unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[📝 Prompt einreichen](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Dieses Repository mit Stern markieren](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Dieses README wird automatisch generiert. Zuletzt aktualisiert: 2026-09-25T03:05:18.120Z</sub>
+<sub>🤖 Dieses README wird automatisch generiert. Zuletzt aktualisiert: 2026-09-26T03:08:24.670Z</sub>
 
 </div>
