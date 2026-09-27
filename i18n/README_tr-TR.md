@@ -150,7 +150,7 @@ Raycast'te kullanıldığında, hızlı yinelemeler için argümanları dinamik 
 |--------|-------|
 | 📝 Toplam İstem | **1146** |
 | ⭐ Öne Çıkan | **6** |
-| 🔄 Son Güncelleme | **26 Eylül 2026 Cumartesi 03:08:27 UTC** |
+| 🔄 Son Güncelleme | **27 Eylül 2026 Pazar 03:08:31 UTC** |
 
 </div>
 
@@ -372,13 +372,13 @@ Aynı Çince ifadenin beş ünlü kaligrafi stilinde işlendiği dikey bir refer
 
 > 📝 Yayın tarihine göre sıralandı (en yeni önce)
 
-### No. 1: Sinematik McDonald's Yemek Sunumu Yakın Çekim
+### No. 1: Sinematik McDonald's Yemek Sunumu
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
 #### 📖 Açıklama
 
-Ahşap bir masada sunulan McDonald's yemeğinin gerçekçi ve sinematik bir videosunu oluşturmak için bir prompt.
+Ahşap bir masada sunulan bir McDonald's yemeğinin gerçekçi ve sinematik bir videosunu oluşturmak için bir prompt.
 
 #### 📝 İstem
 
@@ -391,7 +391,7 @@ Create a realistic, high-quality cinematic food video featuring a large McDonald
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="Sinematik McDonald's Yemek Sunumu Yakın Çekim - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="Sinematik McDonald's Yemek Sunumu - Image 1">
 </div>
 
 #### 📌 Detaylar
@@ -4967,6 +4967,6 @@ Detaylı yönergeler için [CONTRIBUTING.md](docs/CONTRIBUTING.md) dosyasına ba
 **[📝 Bir İstem Gönder](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Bu depoya yıldız verin](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Bu README otomatik olarak oluşturulmuştur. Son güncelleme: 2026-09-26T03:08:27.441Z</sub>
+<sub>🤖 Bu README otomatik olarak oluşturulmuştur. Son güncelleme: 2026-09-27T03:08:31.338Z</sub>
 
 </div>

@@ -150,7 +150,7 @@ Khi sử dụng trong Raycast, bạn có thể thay thế động các đối s�
 |--------|-------|
 | 📝 Tổng số câu lệnh | **1146** |
 | ⭐ Nổi bật | **6** |
-| 🔄 Cập nhật lần cuối | **lúc 03:08:22 UTC Thứ Bảy, 26 tháng 9, 2026** |
+| 🔄 Cập nhật lần cuối | **lúc 03:08:26 UTC Chủ Nhật, 27 tháng 9, 2026** |
 
 </div>
 
@@ -372,13 +372,13 @@ Một áp phích tham chiếu dọc thể hiện cùng một cụm từ tiếng 
 
 > 📝 Sắp xếp theo ngày xuất bản (mới nhất trước)
 
-### No. 1: Cận Cảnh Bữa Ăn McDonald's Trải Dài Trong Phong Cách Điện Ảnh
+### No. 1: Bữa Ăn McDonald's Trải Dài Đầy Tính Điện Ảnh
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
 #### 📖 Mô tả
 
-Một gợi ý để tạo video chân thực, mang phong cách điện ảnh về một bữa ăn McDonald's được bày biện trên bàn gỗ.
+Một gợi ý để tạo ra một video chân thực, mang tính điện ảnh về một bữa ăn McDonald's được bày biện trên một chiếc bàn gỗ.
 
 #### 📝 Câu lệnh
 
@@ -391,7 +391,7 @@ Create a realistic, high-quality cinematic food video featuring a large McDonald
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="Cận Cảnh Bữa Ăn McDonald's Trải Dài Trong Phong Cách Điện Ảnh - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="Bữa Ăn McDonald's Trải Dài Đầy Tính Điện Ảnh - Image 1">
 </div>
 
 #### 📌 Chi tiết
@@ -4967,6 +4967,6 @@ Xem [CONTRIBUTING.md](docs/CONTRIBUTING.md) để biết hướng dẫn chi ti�
 **[📝 Gửi một câu lệnh](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Đánh dấu sao cho kho lưu trữ này](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 README này được tạo tự động. Cập nhật lần cuối: 2026-09-26T03:08:22.365Z</sub>
+<sub>🤖 README này được tạo tự động. Cập nhật lần cuối: 2026-09-27T03:08:26.278Z</sub>
 
 </div>

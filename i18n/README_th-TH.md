@@ -150,7 +150,7 @@ by {argument name="author" default="Steve Jobs"}
 |--------|-------|
 | 📝 คำสั่งทั้งหมด | **1146** |
 | ⭐ แนะนำ | **6** |
-| 🔄 อัปเดตล่าสุด | **วันเสาร์ที่ 26 กันยายน พ.ศ. 2569 เวลา 3 นาฬิกา 08 นาที 21 วินาที UTC** |
+| 🔄 อัปเดตล่าสุด | **วันอาทิตย์ที่ 27 กันยายน พ.ศ. 2569 เวลา 3 นาฬิกา 08 นาที 25 วินาที UTC** |
 
 </div>
 
@@ -372,13 +372,13 @@ by {argument name="author" default="Steve Jobs"}
 
 > 📝 เรียงตามวันที่เผยแพร่ (ใหม่ล่าสุดก่อน)
 
-### No. 1: มุมมองระยะใกล้ของอาหารแมคโดนัลด์จัดวางแบบภาพยนตร์
+### No. 1: มื้ออาหารแมคโดนัลด์แบบภาพยนตร์
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
 #### 📖 คำอธิบาย
 
-คำอธิบายสำหรับการสร้างวิดีโอสมจริงแบบภาพยนตร์ของอาหารแมคโดนัลด์ที่จัดวางบนโต๊ะไม้
+คำสั่งสำหรับการสร้างวิดีโอสมจริงแบบภาพยนตร์ของมื้ออาหารแมคโดนัลด์ที่จัดวางอยู่บนโต๊ะไม้
 
 #### 📝 คำสั่ง
 
@@ -391,7 +391,7 @@ Create a realistic, high-quality cinematic food video featuring a large McDonald
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="มุมมองระยะใกล้ของอาหารแมคโดนัลด์จัดวางแบบภาพยนตร์ - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="มื้ออาหารแมคโดนัลด์แบบภาพยนตร์ - Image 1">
 </div>
 
 #### 📌 รายละเอียด
@@ -4967,6 +4967,6 @@ generate a image of physical {argument name="subject" default="high school exam"
 **[📝 ส่งคำสั่ง](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ ให้ดาวกับที่เก็บนี้](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 README นี้ถูกสร้างขึ้นโดยอัตโนมัติ อัปเดตล่าสุด: 2026-09-26T03:08:21.831Z</sub>
+<sub>🤖 README นี้ถูกสร้างขึ้นโดยอัตโนมัติ อัปเดตล่าสุด: 2026-09-27T03:08:25.745Z</sub>
 
 </div>
