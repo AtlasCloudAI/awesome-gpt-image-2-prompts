@@ -150,7 +150,7 @@ When used in Raycast, you can dynamically replace the arguments for quick iterat
 |--------|-------|
 | 📝 Total Prompts | **1146** |
 | ⭐ Featured | **6** |
-| 🔄 Last Updated | **Sunday, September 27, 2026 at 3:08:21 AM UTC** |
+| 🔄 Last Updated | **Monday, September 28, 2026 at 3:08:17 AM UTC** |
 
 </div>
 
@@ -372,7 +372,7 @@ A vertical reference poster showing the same Chinese phrase rendered in five fam
 
 > 📝 Sorted by publish date (newest first)
 
-### No. 1: Cinematic McDonald's Meal Spread
+### No. 1: Cinematic McDonald's Meal Spread Close-Up
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -391,7 +391,7 @@ Create a realistic, high-quality cinematic food video featuring a large McDonald
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="Cinematic McDonald's Meal Spread - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="Cinematic McDonald's Meal Spread Close-Up - Image 1">
 </div>
 
 #### 📌 Details
@@ -4967,6 +4967,6 @@ Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[📝 Submit a Prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Star this repo](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 This README is automatically generated. Last updated: 2026-09-27T03:08:22.019Z</sub>
+<sub>🤖 This README is automatically generated. Last updated: 2026-09-28T03:08:17.718Z</sub>
 
 </div>

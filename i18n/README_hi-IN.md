@@ -150,7 +150,7 @@ Raycast में उपयोग करते समय, आप त्वरि
 |--------|-------|
 | 📝 कुल प्रॉम्पट्स | **1146** |
 | ⭐ विशेष | **6** |
-| 🔄 अंतिम अपडेट | **रविवार, 27 सितंबर 2026 को 3:08:26 am UTC बजे** |
+| 🔄 अंतिम अपडेट | **सोमवार, 28 सितंबर 2026 को 3:08:22 am UTC बजे** |
 
 </div>
 
@@ -372,13 +372,13 @@ A cinematic cyberpunk night raid on a rain-soaked rooftop balcony in a dense fut
 
 > 📝 प्रकाशन तिथि के अनुसार क्रमबद्ध (नवीनतम पहले)
 
-### No. 1: सिनेमाई मैकडॉनल्ड्स भोजन का प्रसार
+### No. 1: सिनेमाई मैकडॉनल्ड्स भोजन विस्तार क्लोज-अप
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
 #### 📖 विवरण
 
-एक लकड़ी की मेज पर मैकडॉनल्ड्स भोजन के प्रसार का यथार्थवादी, सिनेमाई वीडियो बनाने के लिए एक प्रॉम्प्ट।
+लकड़ी की मेज पर फैले मैकडॉनल्ड्स भोजन के यथार्थवादी, सिनेमाई वीडियो बनाने के लिए एक प्रॉम्प्ट।
 
 #### 📝 प्रॉम्पट
 
@@ -391,7 +391,7 @@ Create a realistic, high-quality cinematic food video featuring a large McDonald
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="सिनेमाई मैकडॉनल्ड्स भोजन का प्रसार - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="सिनेमाई मैकडॉनल्ड्स भोजन विस्तार क्लोज-अप - Image 1">
 </div>
 
 #### 📌 विवरण
@@ -4967,6 +4967,6 @@ Gallery me ye features bhi hain:
 **[📝 एक प्रॉम्पट जमा करें](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ इस रिपॉजिटरी को स्टार करें](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 यह README स्वचालित रूप से जेनरेट किया गया है। अंतिम अपडेट: 2026-09-27T03:08:26.857Z</sub>
+<sub>🤖 यह README स्वचालित रूप से जेनरेट किया गया है। अंतिम अपडेट: 2026-09-28T03:08:22.361Z</sub>
 
 </div>

@@ -150,7 +150,7 @@ Lors de l'utilisation dans Raycast, vous pouvez remplacer dynamiquement les argu
 |--------|-------|
 | 📝 Total des prompts | **1146** |
 | ⭐ En vedette | **6** |
-| 🔄 Dernière mise à jour | **dimanche 27 septembre 2026 à 03:08:28 UTC** |
+| 🔄 Dernière mise à jour | **lundi 28 septembre 2026 à 03:08:24 UTC** |
 
 </div>
 
@@ -372,13 +372,13 @@ Une affiche de référence verticale montrant la même phrase chinoise rendue da
 
 > 📝 Trié par date de publication (plus récent en premier)
 
-### No. 1: Présentation Cinématographique d'un Repas McDonald's
+### No. 1: Gros plan cinématographique d'un repas McDonald's
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
 #### 📖 Description
 
-Un prompt pour créer une vidéo réaliste et cinématographique d'un repas McDonald's étalé sur une table en bois.
+Une consigne pour créer une vidéo réaliste et cinématographique d'un repas McDonald's disposé sur une table en bois.
 
 #### 📝 Prompt
 
@@ -391,7 +391,7 @@ Create a realistic, high-quality cinematic food video featuring a large McDonald
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="Présentation Cinématographique d'un Repas McDonald's - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="Gros plan cinématographique d'un repas McDonald's - Image 1">
 </div>
 
 #### 📌 Détails
@@ -4967,6 +4967,6 @@ Sous licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[📝 Soumettre un prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Mettre une étoile à ce dépôt](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Ce README est généré automatiquement. Dernière mise à jour : 2026-09-27T03:08:29.002Z</sub>
+<sub>🤖 Ce README est généré automatiquement. Dernière mise à jour : 2026-09-28T03:08:24.546Z</sub>
 
 </div>

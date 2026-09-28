@@ -150,7 +150,7 @@ Bei Verwendung in Raycast können Sie die Argumente dynamisch ersetzen, um schne
 |--------|-------|
 | 📝 Gesamtanzahl Prompts | **1146** |
 | ⭐ Ausgewählt | **6** |
-| 🔄 Zuletzt aktualisiert | **Sonntag, 27. September 2026 um 03:08:28 UTC** |
+| 🔄 Zuletzt aktualisiert | **Montag, 28. September 2026 um 03:08:23 UTC** |
 
 </div>
 
@@ -372,13 +372,13 @@ Ein vertikales Referenzposter, das denselben chinesischen Satz in fünf berühmt
 
 > 📝 Sortiert nach Veröffentlichungsdatum (neueste zuerst)
 
-### No. 1: Kinematografisches McDonald's-Menü-Arrangement
+### No. 1: Kinematografische Nahaufnahme eines McDonald's-Menüs
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
 #### 📖 Beschreibung
 
-Eine Vorlage zur Erstellung eines realistischen, kinematografischen Videos eines auf einem Holztisch angerichteten McDonald's-Menüs.
+Eine Anleitung zur Erstellung eines realistischen, kinematografischen Videos eines auf einem Holztisch angerichteten McDonald's-Menüs.
 
 #### 📝 Prompt
 
@@ -391,7 +391,7 @@ Create a realistic, high-quality cinematic food video featuring a large McDonald
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="Kinematografisches McDonald's-Menü-Arrangement - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="Kinematografische Nahaufnahme eines McDonald's-Menüs - Image 1">
 </div>
 
 #### 📌 Details
@@ -4967,6 +4967,6 @@ Lizenziert unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[📝 Prompt einreichen](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Dieses Repository mit Stern markieren](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Dieses README wird automatisch generiert. Zuletzt aktualisiert: 2026-09-27T03:08:28.451Z</sub>
+<sub>🤖 Dieses README wird automatisch generiert. Zuletzt aktualisiert: 2026-09-28T03:08:24.001Z</sub>
 
 </div>

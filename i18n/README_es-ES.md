@@ -150,7 +150,7 @@ by {argument name="author" default="Steve Jobs"}
 |--------|-------|
 | 📝 Total de prompts | **1146** |
 | ⭐ Destacado | **6** |
-| 🔄 Última actualización | **domingo, 27 de septiembre de 2026, 3:08:27 UTC** |
+| 🔄 Última actualización | **lunes, 28 de septiembre de 2026, 3:08:22 UTC** |
 
 </div>
 
@@ -372,13 +372,13 @@ Un póster de referencia vertical que muestra la misma frase china representada 
 
 > 📝 Ordenado por fecha de publicación (más reciente primero)
 
-### No. 1: Despliegue Cinematográfico de una Comida de McDonald's
+### No. 1: Plano Detalle Cinematográfico de una Comida de McDonald's
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
 #### 📖 Descripción
 
-Un prompt para crear un video realista y cinematográfico de un despliegue de comida de McDonald's sobre una mesa de madera.
+Una indicación para crear un video realista y cinematográfico de una comida de McDonald's desplegada sobre una mesa de madera.
 
 #### 📝 Prompt
 
@@ -391,7 +391,7 @@ Create a realistic, high-quality cinematic food video featuring a large McDonald
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="Despliegue Cinematográfico de una Comida de McDonald's - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="Plano Detalle Cinematográfico de una Comida de McDonald's - Image 1">
 </div>
 
 #### 📌 Detalles
@@ -4967,6 +4967,6 @@ Licenciado bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[📝 Enviar un prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Dar estrella a este repositorio](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Este README se genera automáticamente. Última actualización: 2026-09-27T03:08:27.402Z</sub>
+<sub>🤖 Este README se genera automáticamente. Última actualización: 2026-09-28T03:08:22.943Z</sub>
 
 </div>
