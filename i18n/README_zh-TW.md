@@ -150,7 +150,7 @@ by {argument name="author" default="Steve Jobs"}
 |--------|-------|
 | 📝 提示詞總數 | **1146** |
 | ⭐ 精選 | **6** |
-| 🔄 最後更新 | **2026年9月28日 星期一 凌晨3:08:18 [UTC]** |
+| 🔄 最後更新 | **2026年9月29日 星期二 凌晨3:08:58 [UTC]** |
 
 </div>
 
@@ -372,13 +372,13 @@ by {argument name="author" default="Steve Jobs"}
 
 > 📝 按發布日期排序（最新優先）
 
-### No. 1: 麥當勞餐點特寫鏡頭
+### No. 1: Cinematic McDonald's Meal Spread Close-Up
 
 ![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
 
 #### 📖 描述
 
-一個用於創作寫實、電影感影片的提示，內容為麥當勞餐點擺放在木桌上的場景。
+A prompt for creating a realistic, cinematic video of a McDonald's meal spread on a wooden table.
 
 #### 📝 提示詞
 
@@ -391,7 +391,7 @@ Create a realistic, high-quality cinematic food video featuring a large McDonald
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="麥當勞餐點特寫鏡頭 - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="Cinematic McDonald's Meal Spread Close-Up - Image 1">
 </div>
 
 #### 📌 詳情
@@ -4967,6 +4967,6 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 **[📝 提交提示詞](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ 給倉庫點星](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 此 README 自動生成。最後更新： 2026-09-28T03:08:19.050Z</sub>
+<sub>🤖 此 README 自動生成。最後更新： 2026-09-29T03:08:58.334Z</sub>
 
 </div>

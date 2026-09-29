@@ -150,7 +150,7 @@ Bei Verwendung in Raycast können Sie die Argumente dynamisch ersetzen, um schne
 |--------|-------|
 | 📝 Gesamtanzahl Prompts | **1146** |
 | ⭐ Ausgewählt | **6** |
-| 🔄 Zuletzt aktualisiert | **Montag, 28. September 2026 um 03:08:23 UTC** |
+| 🔄 Zuletzt aktualisiert | **Dienstag, 29. September 2026 um 03:09:03 UTC** |
 
 </div>
 
@@ -372,13 +372,13 @@ Ein vertikales Referenzposter, das denselben chinesischen Satz in fünf berühmt
 
 > 📝 Sortiert nach Veröffentlichungsdatum (neueste zuerst)
 
-### No. 1: Kinematografische Nahaufnahme eines McDonald's-Menüs
+### No. 1: Cinematic McDonald's Meal Spread Close-Up
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
 #### 📖 Beschreibung
 
-Eine Anleitung zur Erstellung eines realistischen, kinematografischen Videos eines auf einem Holztisch angerichteten McDonald's-Menüs.
+A prompt for creating a realistic, cinematic video of a McDonald's meal spread on a wooden table.
 
 #### 📝 Prompt
 
@@ -391,7 +391,7 @@ Create a realistic, high-quality cinematic food video featuring a large McDonald
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="Kinematografische Nahaufnahme eines McDonald's-Menüs - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="Cinematic McDonald's Meal Spread Close-Up - Image 1">
 </div>
 
 #### 📌 Details
@@ -4967,6 +4967,6 @@ Lizenziert unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[📝 Prompt einreichen](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Dieses Repository mit Stern markieren](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Dieses README wird automatisch generiert. Zuletzt aktualisiert: 2026-09-28T03:08:24.001Z</sub>
+<sub>🤖 Dieses README wird automatisch generiert. Zuletzt aktualisiert: 2026-09-29T03:09:03.759Z</sub>
 
 </div>
