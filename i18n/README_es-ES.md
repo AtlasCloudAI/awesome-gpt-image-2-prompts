@@ -150,7 +150,7 @@ by {argument name="author" default="Steve Jobs"}
 |--------|-------|
 | 📝 Total de prompts | **1146** |
 | ⭐ Destacado | **6** |
-| 🔄 Última actualización | **martes, 29 de septiembre de 2026, 3:09:02 UTC** |
+| 🔄 Última actualización | **miércoles, 30 de septiembre de 2026, 3:06:54 UTC** |
 
 </div>
 
@@ -372,7 +372,7 @@ Un póster de referencia vertical que muestra la misma frase china representada 
 
 > 📝 Ordenado por fecha de publicación (más reciente primero)
 
-### No. 1: Cinematic McDonald's Meal Spread Close-Up
+### No. 1: Cinematic McDonald's Meal Spread Video
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
@@ -391,7 +391,7 @@ Create a realistic, high-quality cinematic food video featuring a large McDonald
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="Cinematic McDonald's Meal Spread Close-Up - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="Cinematic McDonald's Meal Spread Video - Image 1">
 </div>
 
 #### 📌 Detalles
@@ -4967,6 +4967,6 @@ Licenciado bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[📝 Enviar un prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Dar estrella a este repositorio](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Este README se genera automáticamente. Última actualización: 2026-09-29T03:09:02.623Z</sub>
+<sub>🤖 Este README se genera automáticamente. Última actualización: 2026-09-30T03:06:54.372Z</sub>
 
 </div>

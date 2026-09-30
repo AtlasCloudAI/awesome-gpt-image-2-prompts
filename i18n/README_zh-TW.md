@@ -150,7 +150,7 @@ by {argument name="author" default="Steve Jobs"}
 |--------|-------|
 | 📝 提示詞總數 | **1146** |
 | ⭐ 精選 | **6** |
-| 🔄 最後更新 | **2026年9月29日 星期二 凌晨3:08:58 [UTC]** |
+| 🔄 最後更新 | **2026年9月30日 星期三 凌晨3:06:53 [UTC]** |
 
 </div>
 
@@ -372,7 +372,7 @@ by {argument name="author" default="Steve Jobs"}
 
 > 📝 按發布日期排序（最新優先）
 
-### No. 1: Cinematic McDonald's Meal Spread Close-Up
+### No. 1: Cinematic McDonald's Meal Spread Video
 
 ![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
 
@@ -391,7 +391,7 @@ Create a realistic, high-quality cinematic food video featuring a large McDonald
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="Cinematic McDonald's Meal Spread Close-Up - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="Cinematic McDonald's Meal Spread Video - Image 1">
 </div>
 
 #### 📌 詳情
@@ -4967,6 +4967,6 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 **[📝 提交提示詞](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ 給倉庫點星](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 此 README 自動生成。最後更新： 2026-09-29T03:08:58.334Z</sub>
+<sub>🤖 此 README 自動生成。最後更新： 2026-09-30T03:06:53.904Z</sub>
 
 </div>

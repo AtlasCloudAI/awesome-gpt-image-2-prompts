@@ -150,7 +150,7 @@ by {argument name="author" default="Steve Jobs"}
 |--------|-------|
 | 📝 คำสั่งทั้งหมด | **1146** |
 | ⭐ แนะนำ | **6** |
-| 🔄 อัปเดตล่าสุด | **วันอังคารที่ 29 กันยายน พ.ศ. 2569 เวลา 3 นาฬิกา 09 นาที 00 วินาที UTC** |
+| 🔄 อัปเดตล่าสุด | **วันพุธที่ 30 กันยายน พ.ศ. 2569 เวลา 3 นาฬิกา 06 นาที 54 วินาที UTC** |
 
 </div>
 
@@ -372,13 +372,13 @@ by {argument name="author" default="Steve Jobs"}
 
 > 📝 เรียงตามวันที่เผยแพร่ (ใหม่ล่าสุดก่อน)
 
-### No. 1: ภาพมุมใกล้ของอาหารแมคโดนัลด์จัดเต็มในสไตล์ภาพยนตร์
+### No. 1: Cinematic McDonald's Meal Spread Video
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
 #### 📖 คำอธิบาย
 
-คำอธิบายสำหรับการสร้างวิดีโอสมจริงในสไตล์ภาพยนตร์ของอาหารแมคโดนัลด์ที่จัดวางบนโต๊ะไม้
+A prompt for creating a realistic, cinematic video of a McDonald's meal spread on a wooden table.
 
 #### 📝 คำสั่ง
 
@@ -391,7 +391,7 @@ Create a realistic, high-quality cinematic food video featuring a large McDonald
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="ภาพมุมใกล้ของอาหารแมคโดนัลด์จัดเต็มในสไตล์ภาพยนตร์ - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="Cinematic McDonald's Meal Spread Video - Image 1">
 </div>
 
 #### 📌 รายละเอียด
@@ -4967,6 +4967,6 @@ generate a image of physical {argument name="subject" default="high school exam"
 **[📝 ส่งคำสั่ง](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ ให้ดาวกับที่เก็บนี้](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 README นี้ถูกสร้างขึ้นโดยอัตโนมัติ อัปเดตล่าสุด: 2026-09-29T03:09:00.726Z</sub>
+<sub>🤖 README นี้ถูกสร้างขึ้นโดยอัตโนมัติ อัปเดตล่าสุด: 2026-09-30T03:06:54.163Z</sub>
 
 </div>

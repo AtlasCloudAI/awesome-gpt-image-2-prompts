@@ -150,7 +150,7 @@ Khi sử dụng trong Raycast, bạn có thể thay thế động các đối s�
 |--------|-------|
 | 📝 Tổng số câu lệnh | **1146** |
 | ⭐ Nổi bật | **6** |
-| 🔄 Cập nhật lần cuối | **lúc 03:09:01 UTC Thứ Ba, 29 tháng 9, 2026** |
+| 🔄 Cập nhật lần cuối | **lúc 03:06:54 UTC Thứ Tư, 30 tháng 9, 2026** |
 
 </div>
 
@@ -372,13 +372,13 @@ Một áp phích tham chiếu dọc thể hiện cùng một cụm từ tiếng 
 
 > 📝 Sắp xếp theo ngày xuất bản (mới nhất trước)
 
-### No. 1: Cinematic McDonald's Meal Spread Close-Up
+### No. 1: Video Trình Bày Bữa Ăn McDonald's Đậm Chất Điện Ảnh
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
 #### 📖 Mô tả
 
-A prompt for creating a realistic, cinematic video of a McDonald's meal spread on a wooden table.
+Một gợi ý để tạo video chân thực, mang phong cách điện ảnh về bữa ăn McDonald's được bày trải trên bàn gỗ.
 
 #### 📝 Câu lệnh
 
@@ -391,7 +391,7 @@ Create a realistic, high-quality cinematic food video featuring a large McDonald
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="Cinematic McDonald's Meal Spread Close-Up - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="Video Trình Bày Bữa Ăn McDonald's Đậm Chất Điện Ảnh - Image 1">
 </div>
 
 #### 📌 Chi tiết
@@ -4967,6 +4967,6 @@ Xem [CONTRIBUTING.md](docs/CONTRIBUTING.md) để biết hướng dẫn chi ti�
 **[📝 Gửi một câu lệnh](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Đánh dấu sao cho kho lưu trữ này](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 README này được tạo tự động. Cập nhật lần cuối: 2026-09-29T03:09:01.352Z</sub>
+<sub>🤖 README này được tạo tự động. Cập nhật lần cuối: 2026-09-30T03:06:54.227Z</sub>
 
 </div>
