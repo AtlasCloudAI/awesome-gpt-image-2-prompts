@@ -148,9 +148,9 @@ by {argument name="author" default="Steve Jobs"}
 
 | เมตริก | จำนวน |
 |--------|-------|
-| 📝 คำสั่งทั้งหมด | **1146** |
+| 📝 คำสั่งทั้งหมด | **1145** |
 | ⭐ แนะนำ | **6** |
-| 🔄 อัปเดตล่าสุด | **วันพุธที่ 30 กันยายน พ.ศ. 2569 เวลา 3 นาฬิกา 06 นาที 54 วินาที UTC** |
+| 🔄 อัปเดตล่าสุด | **วันพฤหัสบดีที่ 1 ตุลาคม พ.ศ. 2569 เวลา 3 นาฬิกา 06 นาที 02 วินาที UTC** |
 
 </div>
 
@@ -372,40 +372,7 @@ by {argument name="author" default="Steve Jobs"}
 
 > 📝 เรียงตามวันที่เผยแพร่ (ใหม่ล่าสุดก่อน)
 
-### No. 1: Cinematic McDonald's Meal Spread Video
-
-![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
-
-#### 📖 คำอธิบาย
-
-A prompt for creating a realistic, cinematic video of a McDonald's meal spread on a wooden table.
-
-#### 📝 คำสั่ง
-
-```
-Create a realistic, high-quality cinematic food video featuring a large McDonald’s meal spread on a wooden table. Show Quarter Pounder burgers, crispy chicken nuggets, golden French fries, and ice-cold Coca-Cola drinks. Start with a smooth close-up of
-```
-
-#### 🖼️ รูปภาพที่สร้าง
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22512_0.jpg" width="600" alt="Cinematic McDonald's Meal Spread Video - Image 1">
-</div>
-
-#### 📌 รายละเอียด
-
-- **ผู้เขียน:** [Seerat Fatima](https://x.com/SeeratFatima112)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/SeeratFatima112/status/2097623063919735063)
-- **เผยแพร่เมื่อ:** 9 กันยายน 2569
-- **ภาษา:** TH-TH
-
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=22512&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 2: ภาพหน้าจอเว็บไซต์โมเดล AI
+### No. 1: ภาพหน้าจอเว็บไซต์โมเดล AI
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -430,7 +397,7 @@ a computer screen showing a website with AI models and video thumbnails, vibrant
 
 ---
 
-### No. 3: ภาพแฟชั่นเอ็ดดิทอเรียลการเดินทางสุดหรูฉากหน้าผาชายทะเล
+### No. 2: ภาพแฟชั่นเอ็ดดิทอเรียลการเดินทางสุดหรูฉากหน้าผาชายทะเล
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -469,7 +436,7 @@ Ultra-realistic luxury travel fashion editorial photography featuring a sophisti
 
 ---
 
-### No. 4: ภาพหน้าจอเว็บไซต์โมเดล AI
+### No. 3: ภาพหน้าจอเว็บไซต์โมเดล AI
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -508,7 +475,7 @@ An ancient, towering tree with massive twisted roots stands at the center of a l
 
 ---
 
-### No. 5: ภาพแฟชั่นเอ็ดดิทอเรียลการเดินทางสุดหรูฉากหน้าผาชายทะเล
+### No. 4: ภาพแฟชั่นเอ็ดดิทอเรียลการเดินทางสุดหรูฉากหน้าผาชายทะเล
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -547,7 +514,7 @@ Use my uploaded image as a STRICT facial reference with absolute identity preser
 
 ---
 
-### No. 6: เซลฟี่หน้ากระจกในชุดแต่งกายแบบดั้งเดิม
+### No. 5: เซลฟี่หน้ากระจกในชุดแต่งกายแบบดั้งเดิม
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -580,7 +547,7 @@ A high-quality mirror selfie of a beautiful young woman with stylish, messy, hig
 
 ---
 
-### No. 7: ภาพบุคคลเชิงภาพยนตร์ของชายสไตล์ล้ำพร้อมกีตาร์
+### No. 6: ภาพบุคคลเชิงภาพยนตร์ของชายสไตล์ล้ำพร้อมกีตาร์
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -619,7 +586,7 @@ Create a hyper-realistic cinematic portrait of an intense, stylish man with a gu
 
 ---
 
-### No. 8: คำอธิบายโปสเตอร์แฟชั่นสตรีทแวร์ฤดูร้อนสุดล้ำ
+### No. 7: คำอธิบายโปสเตอร์แฟชั่นสตรีทแวร์ฤดูร้อนสุดล้ำ
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -654,7 +621,7 @@ Vibe: [Character Vibe] (Sweet girl / Sophisticated cool woman / Cool & aloof /
 
 ---
 
-### No. 9: ภาพบุคคลแฟชั่นในสตูดิโอพร้อมพื้นหลังสีน้ำเงินโคบอลต์
+### No. 8: ภาพบุคคลแฟชั่นในสตูดิโอพร้อมพื้นหลังสีน้ำเงินโคบอลต์
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -705,7 +672,7 @@ Professional studio fashion portrait, cobalt blue background, beautiful Japanese
 
 ---
 
-### No. 10: อินโฟกราฟิกวารสารวิทยาศาสตร์เกี่ยวกับกายวิภาคของสมองมนุษย์
+### No. 9: อินโฟกราฟิกวารสารวิทยาศาสตร์เกี่ยวกับกายวิภาคของสมองมนุษย์
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -738,7 +705,7 @@ A scientific journal style infographic poster in 16:9 horizontal format about th
 
 ---
 
-### No. 11: คำอธิบายฟิกเกอร์กีฬาแบบมิเนียเจอร์สมจริง
+### No. 10: คำอธิบายฟิกเกอร์กีฬาแบบมิเนียเจอร์สมจริง
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -789,7 +756,7 @@ Turn [uploaded_photo] into a realistic miniature isometric figurine, full body, 
 
 ---
 
-### No. 12: องค์ประกอบที่ร่าเริงพร้อมภาพวาดดูลและเรื่องราวย่อย
+### No. 11: องค์ประกอบที่ร่าเริงพร้อมภาพวาดดูลและเรื่องราวย่อย
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -834,7 +801,7 @@ Layout:
 
 ---
 
-### No. 13: ภาพบุคคลสไตล์ฟูจิฟิล์มวินเทจที่แผงหนังสือพิมพ์
+### No. 12: ภาพบุคคลสไตล์ฟูจิฟิล์มวินเทจที่แผงหนังสือพิมพ์
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -879,7 +846,7 @@ Use the uploaded person as the only subject, strictly preserve real facial featu
 
 ---
 
-### No. 14: คำอธิบายโปสเตอร์สตอรี่บอร์ดอินโฟกราฟิกของจิตรกรฝาผนัง
+### No. 13: คำอธิบายโปสเตอร์สตอรี่บอร์ดอินโฟกราฟิกของจิตรกรฝาผนัง
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -912,7 +879,7 @@ Create a crisp, clean infographic storyboard poster for THE MURALIST. Wide 16:9 
 
 ---
 
-### No. 15: คำอธิบายสร้างภาพผู้เล่นแบบมีพลวัต
+### No. 14: คำอธิบายสร้างภาพผู้เล่นแบบมีพลวัต
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -963,7 +930,7 @@ Create a crisp, clean infographic storyboard poster for THE MURALIST. Wide 16:9 
 
 ---
 
-### No. 16: ผู้หญิงสไตล์ล้ำกำลังข้ามทางม้าลายในเวลากลางวัน
+### No. 15: ผู้หญิงสไตล์ล้ำกำลังข้ามทางม้าลายในเวลากลางวัน
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -996,7 +963,7 @@ A stylish young woman with long dark brown hair and round black glasses walks co
 
 ---
 
-### No. 17: ผู้หญิงกับอัลปาก้าถ่ายเซลฟี่กลางแจ้งในวันแดดจ้า
+### No. 16: ผู้หญิงกับอัลปาก้าถ่ายเซลฟี่กลางแจ้งในวันแดดจ้า
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1029,7 +996,7 @@ A bright, sunny outdoor selfie of a young woman with long, windblown reddish-bro
 
 ---
 
-### No. 18: คำอธิบายภาพบุคคลแฟชั่นในสตูดิโอระดับไฮเอนด์
+### No. 17: คำอธิบายภาพบุคคลแฟชั่นในสตูดิโอระดับไฮเอนด์
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1080,7 +1047,7 @@ Create a high-end studio fashion portrait inspired by the uploaded blue-backgrou
 
 ---
 
-### No. 19: ภาพบุคคลบนถนนในเมืองแบบภาพยนตร์พร้อมเบลอการเคลื่อนไหว
+### No. 18: ภาพบุคคลบนถนนในเมืองแบบภาพยนตร์พร้อมเบลอการเคลื่อนไหว
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1113,7 +1080,7 @@ Cinematic urban street portrait, a young woman with short tousled hair stands pe
 
 ---
 
-### No. 20: หญิงสาวกับผมสีแดงเข้มและลักษณะที่เหนือจริง
+### No. 19: หญิงสาวกับผมสีแดงเข้มและลักษณะที่เหนือจริง
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1146,7 +1113,7 @@ A breathtakingly beautiful young woman with long flowing wavy crimson-red hair, 
 
 ---
 
-### No. 21: โฆษณา Apple Watch Ultra 3 ความสม่ำเสมอในการปีนเขา
+### No. 20: โฆษณา Apple Watch Ultra 3 ความสม่ำเสมอในการปีนเขา
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1192,7 +1159,7 @@ An athlete climbing a mountain at dawn, luxury expedition atmosphere, dramatic l
 
 ---
 
-### No. 22: ดีไซน์โปสเตอร์แฟชั่นสตรีทแวร์แนว Y2K
+### No. 21: ดีไซน์โปสเตอร์แฟชั่นสตรีทแวร์แนว Y2K
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1225,7 +1192,7 @@ Ultra-modern Y2K streetwear editorial poster design featuring a stylish young wo
 
 ---
 
-### No. 23: ไก่ผู้ริเริ่มดวงอาทิตย์
+### No. 22: ไก่ผู้ริเริ่มดวงอาทิตย์
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -1258,7 +1225,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 24: เซลฟี่หน้ากระจกมุมสูงพร้อมท่าโพสสุดเหวี่ยง
+### No. 23: เซลฟี่หน้ากระจกมุมสูงพร้อมท่าโพสสุดเหวี่ยง
 
 ![Language-ZH](https://img.shields.io/badge/Language-ZH-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1292,7 +1259,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 25: ภาพถ่ายพอร์ตเทรตในสตูดิโอโทนสีน้ำตาลแบบนั่ง
+### No. 24: ภาพถ่ายพอร์ตเทรตในสตูดิโอโทนสีน้ำตาลแบบนั่ง
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1326,7 +1293,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 26: ภาพถ่ายพอร์ตเทรตถือกล่องไข่ในทางเดินซูเปอร์มาร์เก็ต
+### No. 25: ภาพถ่ายพอร์ตเทรตถือกล่องไข่ในทางเดินซูเปอร์มาร์เก็ต
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1360,7 +1327,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 27: หน้าตัวอย่างมังงะ AI ภาษาญี่ปุ่น
+### No. 26: หน้าตัวอย่างมังงะ AI ภาษาญี่ปุ่น
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1464,7 +1431,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 28: นักรบสาวแฟนตาซีสุดแกร่งกับหมาป่าคู่ใจ
+### No. 27: นักรบสาวแฟนตาซีสุดแกร่งกับหมาป่าคู่ใจ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1498,7 +1465,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 29: ภาพเงาหญิงสาวในสไตล์ภูเขาและสายน้ำอันชวนฝัน
+### No. 28: ภาพเงาหญิงสาวในสไตล์ภูเขาและสายน้ำอันชวนฝัน
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1532,7 +1499,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 30: จักรพรรดินีแห่งฤดูใบไม้ร่วงอันหรูหราท่ามกลางแสงอาทิตย์อัสดง
+### No. 29: จักรพรรดินีแห่งฤดูใบไม้ร่วงอันหรูหราท่ามกลางแสงอาทิตย์อัสดง
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -1565,7 +1532,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 31: ภาพประกอบ 4 ช่องของนักดาบสาวสไตล์อนิเมะสุดสง่างาม
+### No. 30: ภาพประกอบ 4 ช่องของนักดาบสาวสไตล์อนิเมะสุดสง่างาม
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -1598,7 +1565,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 32: โปสเตอร์โฆษณาเกมอนิเมะซามูไร
+### No. 31: โปสเตอร์โฆษณาเกมอนิเมะซามูไร
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -1643,7 +1610,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 33: นักรบแห่งท้องนภาสไตล์นอร์สสุดอลังการพร้อมสัตว์อสูรคริสตัล
+### No. 32: นักรบแห่งท้องนภาสไตล์นอร์สสุดอลังการพร้อมสัตว์อสูรคริสตัล
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -1676,7 +1643,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 34: โฆษณาภาพคอลลาจหุ่นยนต์จิตรกร
+### No. 33: โฆษณาภาพคอลลาจหุ่นยนต์จิตรกร
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1710,7 +1677,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 35: โปสเตอร์แนวเรโทร ChatGPT Images 2.0 ธีมอวกาศ
+### No. 34: โปสเตอร์แนวเรโทร ChatGPT Images 2.0 ธีมอวกาศ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1744,7 +1711,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 36: บอร์ดชุดแบรนด์ Monochrome Infra
+### No. 35: บอร์ดชุดแบรนด์ Monochrome Infra
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1778,7 +1745,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 37: ภาพถ่ายพอร์ตเทรตสมจริงในชุดนักเรียนหน้าศาลเจ้า
+### No. 36: ภาพถ่ายพอร์ตเทรตสมจริงในชุดนักเรียนหน้าศาลเจ้า
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1812,7 +1779,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 38: ภาพล้อเลียน Countryball วิกฤตการณ์ช่องแคบฮอร์มุซ
+### No. 37: ภาพล้อเลียน Countryball วิกฤตการณ์ช่องแคบฮอร์มุซ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1846,7 +1813,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 39: Countryball กับสถานการณ์ตึงเครียดที่ช่องแคบฮอร์มุซ
+### No. 38: Countryball กับสถานการณ์ตึงเครียดที่ช่องแคบฮอร์มุซ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1880,7 +1847,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 40: โปสเตอร์ประท้วงสไตล์อนิเมะป๊อปอาร์ต
+### No. 39: โปสเตอร์ประท้วงสไตล์อนิเมะป๊อปอาร์ต
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1914,7 +1881,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 41: ท่าโพสแห่งชัยชนะของจอมเวทผู้ปิดตา
+### No. 40: ท่าโพสแห่งชัยชนะของจอมเวทผู้ปิดตา
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1948,7 +1915,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 42: โปสเตอร์ภาพยนตร์แฟนตาซีญี่ปุ่นรูปหมูมีปีก
+### No. 41: โปสเตอร์ภาพยนตร์แฟนตาซีญี่ปุ่นรูปหมูมีปีก
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -1981,7 +1948,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 43: ภาพถ่ายเซลฟี่ในร่มแบบมีเซนเซอร์ในบรรยากาศมู้ดดี้
+### No. 42: ภาพถ่ายเซลฟี่ในร่มแบบมีเซนเซอร์ในบรรยากาศมู้ดดี้
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2015,7 +1982,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 44: โปสเตอร์ย้อนยุคความทรงจำวัยเด็กในจีน
+### No. 43: โปสเตอร์ย้อนยุคความทรงจำวัยเด็กในจีน
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2049,7 +2016,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 45: หน้ามังงะคอมเมดี้โรงอาบน้ำบนดวงจันทร์
+### No. 44: หน้ามังงะคอมเมดี้โรงอาบน้ำบนดวงจันทร์
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2083,7 +2050,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 46: หนังสือพิมพ์แฟนตาซีเวทมนตร์สไตล์ญี่ปุ่นย้อนยุค
+### No. 45: หนังสือพิมพ์แฟนตาซีเวทมนตร์สไตล์ญี่ปุ่นย้อนยุค
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2117,7 +2084,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 47: แผ่นอ้างอิงการออกแบบตัวละคร
+### No. 46: แผ่นอ้างอิงการออกแบบตัวละคร
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2151,7 +2118,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 48: โปสเตอร์โฆษณาเครื่องดื่มเกลือแร่สไตล์เกาหลีโดยเซเลบริตี้
+### No. 47: โปสเตอร์โฆษณาเครื่องดื่มเกลือแร่สไตล์เกาหลีโดยเซเลบริตี้
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2185,7 +2152,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 49: โปสเตอร์โฆษณาล้อเลียนเครื่องดื่มข้าวเกาหลี
+### No. 48: โปสเตอร์โฆษณาล้อเลียนเครื่องดื่มข้าวเกาหลี
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2223,7 +2190,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 50: รูปแบบคำถามข้อสอบวิชาฟิสิกส์
+### No. 49: รูปแบบคำถามข้อสอบวิชาฟิสิกส์
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2275,7 +2242,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 51: หน้าหนังสือการ์ตูนอินดี้
+### No. 50: หน้าหนังสือการ์ตูนอินดี้
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2309,7 +2276,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 52: โปสเตอร์ล้อเลียนสวนสนุกธีมป่าญี่ปุ่น
+### No. 51: โปสเตอร์ล้อเลียนสวนสนุกธีมป่าญี่ปุ่น
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2343,7 +2310,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 53: โปสเตอร์ภาพยนตร์ French New Wave ยุค 1960
+### No. 52: โปสเตอร์ภาพยนตร์ French New Wave ยุค 1960
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2383,7 +2350,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 54: นักบินอวกาศข้างโลกที่มีชีวิต
+### No. 53: นักบินอวกาศข้างโลกที่มีชีวิต
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2422,7 +2389,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 55: หน้ามังงะโชเน็นแบบลงสี
+### No. 54: หน้ามังงะโชเน็นแบบลงสี
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2458,7 +2425,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 56: UI แพลตฟอร์มวิดีโอสไตล์วินเทจสตีมพังค์
+### No. 55: UI แพลตฟอร์มวิดีโอสไตล์วินเทจสตีมพังค์
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2492,7 +2459,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 57: โปสเตอร์สูตรอาหารคิมบับเกาหลีสไตล์วินเทจ
+### No. 56: โปสเตอร์สูตรอาหารคิมบับเกาหลีสไตล์วินเทจ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2526,7 +2493,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 58: ภาพถ่ายเซลฟี่สมจริงใน McDonald's
+### No. 57: ภาพถ่ายเซลฟี่สมจริงใน McDonald's
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2559,7 +2526,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 59: ภาพถ่ายบรรยากาศการช้อปปิ้งที่สมจริงใน Sam's Club
+### No. 58: ภาพถ่ายบรรยากาศการช้อปปิ้งที่สมจริงใน Sam's Club
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2592,7 +2559,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 60: ม็อคอัพหน้าแรกเว็บไซต์ ElectroVid สไตล์สตีมพังค์
+### No. 59: ม็อคอัพหน้าแรกเว็บไซต์ ElectroVid สไตล์สตีมพังค์
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2626,7 +2593,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 61: โปสเตอร์สูตรทำเครปฝรั่งเศสสไตล์วินเทจ
+### No. 60: โปสเตอร์สูตรทำเครปฝรั่งเศสสไตล์วินเทจ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2660,7 +2627,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 62: ภาพพาโนรามาต่อเนื่องสี่ฤดูกาล
+### No. 61: ภาพพาโนรามาต่อเนื่องสี่ฤดูกาล
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2698,7 +2665,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 63: โปสเตอร์แนวตั้งสไตล์มินิมอลแบบภาพยนตร์พร้อมการอ้างอิงตัวละคร
+### No. 62: โปสเตอร์แนวตั้งสไตล์มินิมอลแบบภาพยนตร์พร้อมการอ้างอิงตัวละคร
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2754,7 +2721,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 64: นกเรขาคณิตปั่นจักรยาน
+### No. 63: นกเรขาคณิตปั่นจักรยาน
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2787,7 +2754,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 65: ย้ายขาตั้งป้ายโฆษณาไปไว้บนระเบียงไม้
+### No. 64: ย้ายขาตั้งป้ายโฆษณาไปไว้บนระเบียงไม้
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2820,7 +2787,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 66: โปสเตอร์ภาพยนตร์การผจญภัยของฉลามจิ๋ว
+### No. 65: โปสเตอร์ภาพยนตร์การผจญภัยของฉลามจิ๋ว
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2854,7 +2821,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 67: อินโฟกราฟิกฟิสิกส์หลุมดำฉบับวัยรุ่นเข้าใจง่าย
+### No. 66: อินโฟกราฟิกฟิสิกส์หลุมดำฉบับวัยรุ่นเข้าใจง่าย
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2893,7 +2860,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 68: อินโฟกราฟิกเกี่ยวกับอคติทางความคิดสำหรับ Instagram
+### No. 67: อินโฟกราฟิกเกี่ยวกับอคติทางความคิดสำหรับ Instagram
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2927,7 +2894,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 69: ภาพถ่าย Instagram คอสเพลย์ Albedo
+### No. 68: ภาพถ่าย Instagram คอสเพลย์ Albedo
 
 ![Language-ZH](https://img.shields.io/badge/Language-ZH-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2961,7 +2928,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 70: อนิเมะสาวน้อยหูแมวบนดาดฟ้าโรงเรียนยามพระอาทิตย์ตก
+### No. 69: อนิเมะสาวน้อยหูแมวบนดาดฟ้าโรงเรียนยามพระอาทิตย์ตก
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2995,7 +2962,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 71: 3 หน้า Landing Page เว็บไซต์ความงามบนมือถือ
+### No. 70: 3 หน้า Landing Page เว็บไซต์ความงามบนมือถือ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3029,7 +2996,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 72: ภาพคอลลาจโฆษณาญี่ปุ่นหลากหลายอุตสาหกรรม
+### No. 71: ภาพคอลลาจโฆษณาญี่ปุ่นหลากหลายอุตสาหกรรม
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3063,7 +3030,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 73: ตลาดดนตรีไซเบอร์พังก์แห่งอนาคต
+### No. 72: ตลาดดนตรีไซเบอร์พังก์แห่งอนาคต
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3103,7 +3070,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 74: หน้ามังงะแนวโรแมนติกคอมเมดี้แบบ 4 ช่อง
+### No. 73: หน้ามังงะแนวโรแมนติกคอมเมดี้แบบ 4 ช่อง
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3136,7 +3103,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 75: ภาพถ่ายพอร์ตเทรตริมชายฝั่งในบรรยากาศเหงา ๆ
+### No. 74: ภาพถ่ายพอร์ตเทรตริมชายฝั่งในบรรยากาศเหงา ๆ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3170,7 +3137,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 76: ภาพหน้าหนังสือแฟชั่นหรูหรา
+### No. 75: ภาพหน้าหนังสือแฟชั่นหรูหรา
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3204,7 +3171,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 77: ห้องคอมพิวเตอร์ยุคต้นปี 2000 กับ ChatGPT
+### No. 76: ห้องคอมพิวเตอร์ยุคต้นปี 2000 กับ ChatGPT
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3238,7 +3205,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 78: ภาพพอร์ตเทรตแนวเซอร์เรียลบนลานบ้านพร้อมอีกาและสุนัข
+### No. 77: ภาพพอร์ตเทรตแนวเซอร์เรียลบนลานบ้านพร้อมอีกาและสุนัข
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3272,7 +3239,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 79: การจำลองแผนภูมิเศรษฐศาสตร์เชิงวิชาการ
+### No. 78: การจำลองแผนภูมิเศรษฐศาสตร์เชิงวิชาการ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3306,7 +3273,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 80: เลโอนาร์โดกำลังวาดภาพโมนาลิซา
+### No. 79: เลโอนาร์โดกำลังวาดภาพโมนาลิซา
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3357,7 +3324,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 81: หญิงสาวเต้นรำในชุดเดรสสีดำ
+### No. 80: หญิงสาวเต้นรำในชุดเดรสสีดำ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3391,7 +3358,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 82: เพิ่มตัวละครสาวอนิเมะลงใน Reference Lounge
+### No. 81: เพิ่มตัวละครสาวอนิเมะลงใน Reference Lounge
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3425,7 +3392,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 83: แผ่นอ้างอิงตัวละคร Velvedia
+### No. 82: แผ่นอ้างอิงตัวละคร Velvedia
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3465,7 +3432,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 84: สัตว์เลี้ยงในฉากภาพยนตร์
+### No. 83: สัตว์เลี้ยงในฉากภาพยนตร์
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3505,7 +3472,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 85: กราฟวิทยาศาสตร์ศิลปะนามธรรม
+### No. 84: กราฟวิทยาศาสตร์ศิลปะนามธรรม
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3557,7 +3524,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 86: หุบเขาภูเขาพิกเซลย้อนยุค
+### No. 85: หุบเขาภูเขาพิกเซลย้อนยุค
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3590,7 +3557,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 87: พรอมต์การ์ตูน 8 ช่องสำหรับโปรโมต GPT-Image-2
+### No. 86: พรอมต์การ์ตูน 8 ช่องสำหรับโปรโมต GPT-Image-2
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3624,7 +3591,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 88: การออกแบบโฆษณาไอซ์คอฟฟี่สไตล์โมเดิร์น
+### No. 87: การออกแบบโฆษณาไอซ์คอฟฟี่สไตล์โมเดิร์น
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3658,7 +3625,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 89: ใบแจ้งหนี้คลินิก AI ภาษาญี่ปุ่น
+### No. 88: ใบแจ้งหนี้คลินิก AI ภาษาญี่ปุ่น
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3692,7 +3659,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 90: ใบสั่งยา AI โมเดลภาษาญี่ปุ่น
+### No. 89: ใบสั่งยา AI โมเดลภาษาญี่ปุ่น
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3813,7 +3780,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 91: ชุดใบสั่งยาตลกสำหรับ ChatGPT
+### No. 90: ชุดใบสั่งยาตลกสำหรับ ChatGPT
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3860,7 +3827,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 92: โฆษณาอุปกรณ์โฮโลแกรม Gatebox3
+### No. 91: โฆษณาอุปกรณ์โฮโลแกรม Gatebox3
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3893,7 +3860,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 93: พรอมต์สำหรับสร้างใบปิดภาพยนตร์ญี่ปุ่นแนวซึ้งกินใจ
+### No. 92: พรอมต์สำหรับสร้างใบปิดภาพยนตร์ญี่ปุ่นแนวซึ้งกินใจ
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3927,7 +3894,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 94: มังงะออฟฟิศสุดดราม่าพร้อมเซ็นเซอร์
+### No. 93: มังงะออฟฟิศสุดดราม่าพร้อมเซ็นเซอร์
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3960,7 +3927,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 95: สติกเกอร์ฟิกเกอร์ทักทายยามเช้าสุดน่ารัก
+### No. 94: สติกเกอร์ฟิกเกอร์ทักทายยามเช้าสุดน่ารัก
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3993,7 +3960,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 96: คอลลาจภาพโฆษณา 4 ช่องสไตล์ญี่ปุ่นเพื่อการเยียวยาจิตใจ
+### No. 95: คอลลาจภาพโฆษณา 4 ช่องสไตล์ญี่ปุ่นเพื่อการเยียวยาจิตใจ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4027,7 +3994,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 97: ภาพหน้าจอมู้ดบอร์ดเชิงบรรณาธิการของ VINCO
+### No. 96: ภาพหน้าจอมู้ดบอร์ดเชิงบรรณาธิการของ VINCO
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4067,7 +4034,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 98: ภาพปกวิดีโอสอนใช้งานเทคโนโลยีพร้อมตัวอย่าง UI
+### No. 97: ภาพปกวิดีโอสอนใช้งานเทคโนโลยีพร้อมตัวอย่าง UI
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4101,7 +4068,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 99: ภาพสต็อกคนอ่านหนังสือในสวนสาธารณะช่วงฤดูใบไม้ร่วง
+### No. 98: ภาพสต็อกคนอ่านหนังสือในสวนสาธารณะช่วงฤดูใบไม้ร่วง
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4135,7 +4102,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 100: กลุ่มคนในบรรยากาศภาพยนตร์หน้าฉากกรีนสกรีน
+### No. 99: กลุ่มคนในบรรยากาศภาพยนตร์หน้าฉากกรีนสกรีน
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4168,7 +4135,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 101: ภาพวาดกงปี่ราชินีสมัยราชวงศ์ถังและเหล่ามินเนี่ยน
+### No. 100: ภาพวาดกงปี่ราชินีสมัยราชวงศ์ถังและเหล่ามินเนี่ยน
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4202,7 +4169,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 102: หญิงสาวในจินตนาการกำลังกอดแกะเขาขาว
+### No. 101: หญิงสาวในจินตนาการกำลังกอดแกะเขาขาว
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4236,7 +4203,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 103: ภาพพอร์ตเทรตไอดอลสาวสไตล์คาวาอี้สีชมพู
+### No. 102: ภาพพอร์ตเทรตไอดอลสาวสไตล์คาวาอี้สีชมพู
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4270,7 +4237,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 104: การออกแบบเลย์เอาต์โฆษณาสมัยใหม่
+### No. 103: การออกแบบเลย์เอาต์โฆษณาสมัยใหม่
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4308,7 +4275,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 105: เรดสไตล์ World of Warcraft
+### No. 104: เรดสไตล์ World of Warcraft
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4342,7 +4309,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 106: มังงะแมวควอนตัม
+### No. 105: มังงะแมวควอนตัม
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4376,7 +4343,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 107: แผ่นภาพตัวละครอนิเมะผมสีฟ้า
+### No. 106: แผ่นภาพตัวละครอนิเมะผมสีฟ้า
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4410,7 +4377,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 108: อินเทอร์เฟซซอฟต์แวร์สไตล์ย้อนยุค
+### No. 107: อินเทอร์เฟซซอฟต์แวร์สไตล์ย้อนยุค
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4444,7 +4411,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 109: หน้ามังงะสาวน้อยแกะสุดน่ารักในออฟฟิศ
+### No. 108: หน้ามังงะสาวน้อยแกะสุดน่ารักในออฟฟิศ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4490,7 +4457,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 110: โปสเตอร์ภาพยนตร์อนิเมะฉากพระอาทิตย์ตก
+### No. 109: โปสเตอร์ภาพยนตร์อนิเมะฉากพระอาทิตย์ตก
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4524,7 +4491,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 111: หน้ามังงะแนะนำการสะสมเหรียญสำหรับมือใหม่
+### No. 110: หน้ามังงะแนะนำการสะสมเหรียญสำหรับมือใหม่
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4558,7 +4525,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 112: พรอมต์สร้างโปสเตอร์ภาพยนตร์สไตล์พิกเซลอาร์ต
+### No. 111: พรอมต์สร้างโปสเตอร์ภาพยนตร์สไตล์พิกเซลอาร์ต
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4592,7 +4559,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 113: บอร์ดข้อมูลจำเพาะ Volvo 240 Widebody
+### No. 112: บอร์ดข้อมูลจำเพาะ Volvo 240 Widebody
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4632,7 +4599,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 114: ภาพนกกระทุงขี่จักรยานสไตล์มินิมอล
+### No. 113: ภาพนกกระทุงขี่จักรยานสไตล์มินิมอล
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4665,7 +4632,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 115: การ์ตูนช่องแมวขี้หึงสุดน่ารัก
+### No. 114: การ์ตูนช่องแมวขี้หึงสุดน่ารัก
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4698,7 +4665,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 116: 108 Chibi Fantasy Mandala
+### No. 115: 108 Chibi Fantasy Mandala
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4735,7 +4702,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 117: กิจกรรมในชั้นเรียนด้วยโดมิโนการคูณ
+### No. 116: กิจกรรมในชั้นเรียนด้วยโดมิโนการคูณ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4768,7 +4735,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 118: ใบงานโดมิโนการคูณแบบพิมพ์ได้
+### No. 117: ใบงานโดมิโนการคูณแบบพิมพ์ได้
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4802,7 +4769,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 119: เครื่องมือสร้างชุดแบรนด์แบบหลายหน้า
+### No. 118: เครื่องมือสร้างชุดแบรนด์แบบหลายหน้า
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4854,7 +4821,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 120: โปสเตอร์ท่องเที่ยวสไตล์วินเทจของมอลตา
+### No. 119: โปสเตอร์ท่องเที่ยวสไตล์วินเทจของมอลตา
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4888,11 +4855,44 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
+### No. 120: เปลี่ยนภาพแมวให้เป็นภาพพอร์ตเทรตคน
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+พรอมต์นี้จะเปลี่ยนภาพอ้างอิงของแมวให้เป็นภาพคนเสมือนจริง โดยยังคงท่าทาง องค์ประกอบ และฉากหลังเดิมไว้ เพื่อสร้างสรรค์ภาพพอร์ตเทรตที่เปลี่ยนสัตว์เลี้ยงให้เป็นคนอย่างสนุกสนาน
+
+#### 📝 คำสั่ง
+
+```
+ใช้ภาพอ้างอิงที่กำหนดให้ เปลี่ยนแมวตัวนั้นให้เป็นภาพพอร์ตเทรตคนแบบสมจริง โดยยังคงท่าทางการนั่ง มุมกล้อง การจัดวางภาพ และฉากหลังเป็นเก้าอี้กำมะหยี่สีเทอร์ควอยซ์เดิมไว้ รักษาลวดลายสีส้มขาวของแมวไว้เป็นแรงบันดาลใจสำหรับรูปลักษณ์ของคน: ให้เป็นหญิงสาวผิวขาวที่มีผมสีส้มขิงดูอบอุ่นและมีสีหน้าที่นุ่มนวลสงบ สวมชุดลำลองสีขาวออฟไวท์ที่ดูสบายตา: เสื้อไหมพรมคอวีทรงหลวม 1 ตัว และกางเกงขายาวสีครีมแบบมีเชือกผูกเอว 1 ตัว นั่งอยู่บนเก้าอี้อย่างเป็นธรรมชาติด้วยท่าทางที่ผ่อนคลาย สร้างภาพให้มีความสมจริงเหมือนภาพถ่าย ใช้แสงธรรมชาติภายในอาคารที่นุ่มนวล และมีคุณภาพระดับภาพถ่ายไลฟ์สไตล์เชิงบรรณาธิการ
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14670_1.jpg" width="600" alt="เปลี่ยนภาพแมวให้เป็นภาพพอร์ตเทรตคน - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Bojan Tunguz](https://x.com/tunguz)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/tunguz/status/2046707703481852106#reversed-1)
+- **เผยแพร่เมื่อ:** 21 เมษายน 2569
+- **ภาษา:** EN
+
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=14670&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
 ## 📚 มีคำสั่งเพิ่มเติม
 
 <div align="center">
 
-### 🎯 1020 คำสั่งเพิ่มเติมที่ไม่ได้แสดงที่นี่
+### 🎯 1019 คำสั่งเพิ่มเติมที่ไม่ได้แสดงที่นี่
 
 เนื่องจากข้อจำกัดด้านความยาวของเนื้อหาใน GitHub README นี้จะแสดงพรอมต์ทั่วไปเพียง 120 รายการแรกเท่านั้น
 
@@ -4967,6 +4967,6 @@ generate a image of physical {argument name="subject" default="high school exam"
 **[📝 ส่งคำสั่ง](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ ให้ดาวกับที่เก็บนี้](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 README นี้ถูกสร้างขึ้นโดยอัตโนมัติ อัปเดตล่าสุด: 2026-09-30T03:06:54.163Z</sub>
+<sub>🤖 README นี้ถูกสร้างขึ้นโดยอัตโนมัติ อัปเดตล่าสุด: 2026-10-01T03:06:02.025Z</sub>
 
 </div>
