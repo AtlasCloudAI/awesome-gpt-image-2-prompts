@@ -150,7 +150,7 @@ Khi sử dụng trong Raycast, bạn có thể thay thế động các đối s�
 |--------|-------|
 | 📝 Tổng số câu lệnh | **1145** |
 | ⭐ Nổi bật | **6** |
-| 🔄 Cập nhật lần cuối | **lúc 03:04:33 UTC Thứ Ba, 27 tháng 10, 2026** |
+| 🔄 Cập nhật lần cuối | **lúc 03:04:03 UTC Thứ Tư, 28 tháng 10, 2026** |
 
 </div>
 
@@ -4967,6 +4967,6 @@ Xem [CONTRIBUTING.md](docs/CONTRIBUTING.md) để biết hướng dẫn chi ti�
 **[📝 Gửi một câu lệnh](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Đánh dấu sao cho kho lưu trữ này](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 README này được tạo tự động. Cập nhật lần cuối: 2026-10-27T03:04:33.398Z</sub>
+<sub>🤖 README này được tạo tự động. Cập nhật lần cuối: 2026-10-28T03:04:03.450Z</sub>
 
 </div>
