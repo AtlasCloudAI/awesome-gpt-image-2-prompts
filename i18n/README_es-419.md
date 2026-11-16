@@ -150,7 +150,7 @@ by {argument name="author" default="Steve Jobs"}
 |--------|-------|
 | 📝 Total de prompts | **1145** |
 | ⭐ Destacado | **6** |
-| 🔄 Última actualización | **domingo, 15 de noviembre de 2026, 3:02:40 a.m. UTC** |
+| 🔄 Última actualización | **lunes, 16 de noviembre de 2026, 3:02:54 a.m. UTC** |
 
 </div>
 
@@ -4967,6 +4967,6 @@ Licenciado bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[📝 Enviar un prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Dar estrella a este repositorio](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Este README se genera automáticamente. Última actualización: 2026-11-15T03:02:40.225Z</sub>
+<sub>🤖 Este README se genera automáticamente. Última actualización: 2026-11-16T03:02:54.026Z</sub>
 
 </div>
