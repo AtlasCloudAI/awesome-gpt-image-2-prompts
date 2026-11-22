@@ -150,7 +150,7 @@ by {argument name="author" default="Steve Jobs"}
 |--------|-------|
 | 📝 提示词总数 | **1145** |
 | ⭐ 精选 | **6** |
-| 🔄 最后更新 | **2026年11月21日星期六 UTC 03:02:40** |
+| 🔄 最后更新 | **2026年11月22日星期日 UTC 03:02:38** |
 
 </div>
 
@@ -4967,6 +4967,6 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 **[📝 提交提示词](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ 给仓库点星](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 此 README 自动生成。最后更新： 2026-11-21T03:02:40.390Z</sub>
+<sub>🤖 此 README 自动生成。最后更新： 2026-11-22T03:02:38.377Z</sub>
 
 </div>

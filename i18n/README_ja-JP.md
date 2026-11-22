@@ -150,7 +150,7 @@ Raycast で使用すると、引数を動的に置き換えて迅速に反復で
 |--------|-------|
 | 📝 プロンプト総数 | **1145** |
 | ⭐ おすすめ | **6** |
-| 🔄 最終更新 | **2026年11月21日土曜日 3:02:40 UTC** |
+| 🔄 最終更新 | **2026年11月22日日曜日 3:02:38 UTC** |
 
 </div>
 
@@ -4967,6 +4967,6 @@ GitHub の表示長制限により、この README では通常プロンプト�
 **[📝 プロンプトを提出](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ このリポジトリにスターを付ける](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 この README は自動生成されています。最終更新： 2026-11-21T03:02:40.694Z</sub>
+<sub>🤖 この README は自動生成されています。最終更新： 2026-11-22T03:02:38.545Z</sub>
 
 </div>
