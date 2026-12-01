@@ -150,7 +150,7 @@ by {argument name="author" default="Steve Jobs"}
 |--------|-------|
 | 📝 คำสั่งทั้งหมด | **1145** |
 | ⭐ แนะนำ | **6** |
-| 🔄 อัปเดตล่าสุด | **วันจันทร์ที่ 30 พฤศจิกายน พ.ศ. 2569 เวลา 3 นาฬิกา 02 นาที 55 วินาที UTC** |
+| 🔄 อัปเดตล่าสุด | **วันอังคารที่ 1 ธันวาคม พ.ศ. 2569 เวลา 3 นาฬิกา 02 นาที 45 วินาที UTC** |
 
 </div>
 
@@ -4967,6 +4967,6 @@ generate a image of physical {argument name="subject" default="high school exam"
 **[📝 ส่งคำสั่ง](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ ให้ดาวกับที่เก็บนี้](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 README นี้ถูกสร้างขึ้นโดยอัตโนมัติ อัปเดตล่าสุด: 2026-11-30T03:02:55.673Z</sub>
+<sub>🤖 README นี้ถูกสร้างขึ้นโดยอัตโนมัติ อัปเดตล่าสุด: 2026-12-01T03:02:45.418Z</sub>
 
 </div>
