@@ -150,7 +150,7 @@ Lors de l'utilisation dans Raycast, vous pouvez remplacer dynamiquement les argu
 |--------|-------|
 | 📝 Total des prompts | **1145** |
 | ⭐ En vedette | **6** |
-| 🔄 Dernière mise à jour | **lundi 7 décembre 2026 à 03:02:57 UTC** |
+| 🔄 Dernière mise à jour | **mardi 8 décembre 2026 à 03:02:49 UTC** |
 
 </div>
 
@@ -4967,6 +4967,6 @@ Sous licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[📝 Soumettre un prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Mettre une étoile à ce dépôt](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Ce README est généré automatiquement. Dernière mise à jour : 2026-12-07T03:02:57.971Z</sub>
+<sub>🤖 Ce README est généré automatiquement. Dernière mise à jour : 2026-12-08T03:02:49.621Z</sub>
 
 </div>
