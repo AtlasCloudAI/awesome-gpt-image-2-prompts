@@ -148,9 +148,9 @@ Raycast में उपयोग करते समय, आप त्वरि
 
 | मीट्रिक | गिनती |
 |--------|-------|
-| 📝 कुल प्रॉम्पट्स | **1145** |
+| 📝 कुल प्रॉम्पट्स | **1152** |
 | ⭐ विशेष | **6** |
-| 🔄 अंतिम अपडेट | **बुधवार, 9 दिसंबर 2026 को 3:02:59 am UTC बजे** |
+| 🔄 अंतिम अपडेट | **बुधवार, 9 दिसंबर 2026 को 6:01:37 am UTC बजे** |
 
 </div>
 
@@ -372,7 +372,346 @@ A cinematic cyberpunk night raid on a rain-soaked rooftop balcony in a dense fut
 
 > 📝 प्रकाशन तिथि के अनुसार क्रमबद्ध (नवीनतम पहले)
 
-### No. 1: एआई मॉडल वेबसाइट स्क्रीनशॉट
+### No. 1: Minimalist Pastel Watercolor Japanese Landscape
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+GPT Image 2 On ChatGPT
+
+PROMPT:
+Transform the uploaded reference image into a beautiful, minimalist pastel watercolor illustration while preserving the original scene, composition, camera angle, persp
+
+#### 📝 प्रॉम्पट
+
+```
+Transform the uploaded reference image into a beautiful, minimalist pastel watercolor illustration while preserving the original scene, composition, camera angle, perspective, and recognizable landmarks.
+
+STYLE: Dreamy Japanese-inspired landscape
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="Minimalist Pastel Watercolor Japanese Landscape - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="Minimalist Pastel Watercolor Japanese Landscape - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="Minimalist Pastel Watercolor Japanese Landscape - Image 3">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Sairah](https://x.com/Sairah_0)
+- **स्रोत:** [Twitter Post](https://x.com/Sairah_0/status/2129915851323433379)
+- **प्रकाशित:** 7 दिसंबर 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 2: Premium Cinematic Fitness Ad Collage
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+Discipline looks good on you.
+
+#### 📝 प्रॉम्पट
+
+```
+-
+Create a premium cinematic luxury fitness advertising campaign in a 3-panel magazine collage layout.
+
+Feature the SAME athletic woman in ALL THREE panels, maintaining identical facial features, hairstyle, body
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22516_0.jpg" width="600" alt="Premium Cinematic Fitness Ad Collage - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Wania](https://x.com/AIwithWania)
+- **स्रोत:** [Twitter Post](https://x.com/AIwithWania/status/2129474863597576601)
+- **प्रकाशित:** 6 दिसंबर 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=22516&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 3: Premium Sports Fashion Football Ad
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+GAME ON ⚽🔥
+
+GPT Image 2 on ChatGPT
+
+Prompt : .
+
+#### 📝 प्रॉम्पट
+
+```
+.
+
+Create a premium, ultra-realistic sports fashion advertisement featuring a confident female football athlete with long dark braided hair, wearing a stylish red-and-white football jersey (number 10), matching shorts, white football
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22520_0.jpg" width="600" alt="Premium Sports Fashion Football Ad - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Smiling Khan](https://x.com/AIwithkhan)
+- **स्रोत:** [Twitter Post](https://x.com/AIwithkhan/status/2129227747688128616)
+- **प्रकाशित:** 5 दिसंबर 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=22520&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 4: Korean Hanji Paper Art Miniature Diorama
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+GPT Image 2 on ChatGPT
+
+MASTER PROMPT — KOREAN HANJI PAPER ART | WHIMSICAL 3D MINIATURE DIORAMA
+
+Create a beautiful, highly detailed, handcrafted 3D paper-art illustration featuring [YOUR SUBJECT / OB
+
+#### 📝 प्रॉम्पट
+
+```
+GPT Image 2 on ChatGPT
+
+MASTER PROMPT — KOREAN HANJI PAPER ART | WHIMSICAL 3D MINIATURE DIORAMA
+
+Create a beautiful, highly detailed, handcrafted 3D paper-art illustration featuring [YOUR SUBJECT / OBJECT / CITY / SCENE], reimagined as a whimsical miniature world inspired by
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22525_0.jpg" width="600" alt="Korean Hanji Paper Art Miniature Diorama - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22525_1.jpg" width="600" alt="Korean Hanji Paper Art Miniature Diorama - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22525_2.jpg" width="600" alt="Korean Hanji Paper Art Miniature Diorama - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22525_3.jpg" width="600" alt="Korean Hanji Paper Art Miniature Diorama - Image 4">
+</div>
+
+##### Image 5
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22525_4.jpg" width="600" alt="Korean Hanji Paper Art Miniature Diorama - Image 5">
+</div>
+
+##### Image 6
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22525_5.jpg" width="600" alt="Korean Hanji Paper Art Miniature Diorama - Image 6">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Visual AI Club](https://x.com/visualaiclub)
+- **स्रोत:** [Twitter Post](https://x.com/visualaiclub/status/2128900334009356726)
+- **प्रकाशित:** 4 दिसंबर 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=22525&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 5: Cinematic Tennis Fashion Collage
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+GPT Image 2 on ChatGPT 🔥
+
+Prompt :
+
+Cinematic sports fashion collage, 3-panel layout, top panel large hero shot of a female tennis athlete sitting confidently on an oversized tilted tennis racket, dee
+
+#### 📝 प्रॉम्पट
+
+```
+Cinematic sports fashion collage, 3-panel layout, top panel large hero shot of a female tennis athlete sitting confidently on an oversized tilted tennis racket, deep green luxury court backdrop, reflective glossy floor, bold oversized
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22528_0.jpg" width="600" alt="Cinematic Tennis Fashion Collage - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Aniya](https://x.com/aniyaintel)
+- **स्रोत:** [Twitter Post](https://x.com/aniyaintel/status/2128707338840498346)
+- **प्रकाशित:** 4 दिसंबर 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=22528&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 6: The Other Half Pop Art Portrait
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+GPT Image 2 on ChatGPT
+
+UPLOAD ONE REFERENCE IMAGE BEFORE GENERATING
+
+MAIN PROMPT
+
+Create a hyper-realistic editorial conceptual portrait titled “The Other Half,” combining natural photography with bo
+
+#### 📝 प्रॉम्पट
+
+```
+GPT Image 2 on ChatGPT
+
+UPLOAD ONE REFERENCE IMAGE BEFORE GENERATING
+
+MAIN PROMPT
+
+Create a hyper-realistic editorial conceptual portrait titled “The Other Half,” combining natural photography with bold 1960s-inspired Pop Art. Use the uploaded image only as a reference for the
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22540_0.jpg" width="600" alt="The Other Half Pop Art Portrait - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22540_1.jpg" width="600" alt="The Other Half Pop Art Portrait - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22540_2.jpg" width="600" alt="The Other Half Pop Art Portrait - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22540_3.jpg" width="600" alt="The Other Half Pop Art Portrait - Image 4">
+</div>
+
+##### Image 5
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22540_4.jpg" width="600" alt="The Other Half Pop Art Portrait - Image 5">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Visual AI Club](https://x.com/visualaiclub)
+- **स्रोत:** [Twitter Post](https://x.com/visualaiclub/status/2128522793134195013)
+- **प्रकाशित:** 3 दिसंबर 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=22540&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 7: Luxury Tech Fashion Campaign
+
+![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
+
+#### 📖 विवरण
+
+GPT Image 2 on ChatGPT 
+
+Prompt :
+
+A Luxury tech fashion campaign, oversized professional telephoto camera lens placed horizontally like a sculptural object, female model in white shorts and fitted cr
+
+#### 📝 प्रॉम्पट
+
+```
+A Luxury tech fashion campaign, oversized professional telephoto camera lens placed horizontally like a sculptural object, female model in white shorts and fitted crop top sitting confidently on the lens, one leg bent and one extended downward,
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22551_0.jpg" width="600" alt="Luxury Tech Fashion Campaign - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Aniya](https://x.com/aniyaintel)
+- **स्रोत:** [Twitter Post](https://x.com/aniyaintel/status/2127973365331980596)
+- **प्रकाशित:** 2 दिसंबर 2026
+- **भाषाएं:** HI-IN
+
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=22551&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 8: एआई मॉडल वेबसाइट स्क्रीनशॉट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -397,7 +736,7 @@ a computer screen showing a website with AI models and video thumbnails, vibrant
 
 ---
 
-### No. 2: लक्जरी यात्रा फैशन एडिटोरियल चट्टानी दृश्य
+### No. 9: लक्जरी यात्रा फैशन एडिटोरियल चट्टानी दृश्य
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -436,7 +775,7 @@ Ultra-realistic luxury travel fashion editorial photography featuring a sophisti
 
 ---
 
-### No. 3: एआई मॉडल वेबसाइट स्क्रीनशॉट
+### No. 10: एआई मॉडल वेबसाइट स्क्रीनशॉट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -475,7 +814,7 @@ An ancient, towering tree with massive twisted roots stands at the center of a l
 
 ---
 
-### No. 4: लक्जरी यात्रा फैशन एडिटोरियल चट्टानी दृश्य
+### No. 11: लक्जरी यात्रा फैशन एडिटोरियल चट्टानी दृश्य
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -514,7 +853,7 @@ Use my uploaded image as a STRICT facial reference with absolute identity preser
 
 ---
 
-### No. 5: पारंपरिक पोशाक में दर्पण सेल्फी
+### No. 12: पारंपरिक पोशाक में दर्पण सेल्फी
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -547,7 +886,7 @@ A high-quality mirror selfie of a beautiful young woman with stylish, messy, hig
 
 ---
 
-### No. 6: गिटार वाले स्टाइलिश व्यक्ति का सिनेमाई चित्र
+### No. 13: गिटार वाले स्टाइलिश व्यक्ति का सिनेमाई चित्र
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -586,7 +925,7 @@ Create a hyper-realistic cinematic portrait of an intense, stylish man with a gu
 
 ---
 
-### No. 7: लक्ज़री समर स्ट्रीटवियर फैशन पोस्टर प्रॉम्प्ट
+### No. 14: लक्ज़री समर स्ट्रीटवियर फैशन पोस्टर प्रॉम्प्ट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -621,7 +960,7 @@ Vibe: [Character Vibe] (Sweet girl / Sophisticated cool woman / Cool & aloof /
 
 ---
 
-### No. 8: कोबाल्ट ब्लू बैकग्राउंड के साथ स्टूडियो फैशन पोर्ट्रेट
+### No. 15: कोबाल्ट ब्लू बैकग्राउंड के साथ स्टूडियो फैशन पोर्ट्रेट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -672,7 +1011,7 @@ Professional studio fashion portrait, cobalt blue background, beautiful Japanese
 
 ---
 
-### No. 9: मानव मस्तिष्क की शारीरिक रचना का वैज्ञानिक जर्नल इन्फोग्राफिक
+### No. 16: मानव मस्तिष्क की शारीरिक रचना का वैज्ञानिक जर्नल इन्फोग्राफिक
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -705,7 +1044,7 @@ A scientific journal style infographic poster in 16:9 horizontal format about th
 
 ---
 
-### No. 10: यथार्थवादी लघु खेल पुतला प्रॉम्प्ट
+### No. 17: यथार्थवादी लघु खेल पुतला प्रॉम्प्ट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -756,7 +1095,7 @@ Turn [uploaded_photo] into a realistic miniature isometric figurine, full body, 
 
 ---
 
-### No. 11: डूडल और सूक्ष्म कहानी के साथ हर्षित रचना
+### No. 18: डूडल और सूक्ष्म कहानी के साथ हर्षित रचना
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -801,7 +1140,7 @@ Layout:
 
 ---
 
-### No. 12: अखबार की दुकान पर विंटेज फ़ूजीफिल्म पोर्ट्रेट
+### No. 19: अखबार की दुकान पर विंटेज फ़ूजीफिल्म पोर्ट्रेट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -846,7 +1185,7 @@ Use the uploaded person as the only subject, strictly preserve real facial featu
 
 ---
 
-### No. 13: भित्ति चित्रकार इन्फोग्राफिक स्टोरीबोर्ड पोस्टर प्रॉम्प्ट
+### No. 20: भित्ति चित्रकार इन्फोग्राफिक स्टोरीबोर्ड पोस्टर प्रॉम्प्ट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -879,7 +1218,7 @@ Create a crisp, clean infographic storyboard poster for THE MURALIST. Wide 16:9 
 
 ---
 
-### No. 14: गतिशील खिलाड़ी छवि निर्माण प्रॉम्प्ट
+### No. 21: गतिशील खिलाड़ी छवि निर्माण प्रॉम्प्ट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -930,7 +1269,7 @@ Create a crisp, clean infographic storyboard poster for THE MURALIST. Wide 16:9 
 
 ---
 
-### No. 15: दिन के उजाले में ज़ेबरा क्रॉसिंग पार करती स्टाइलिश महिला
+### No. 22: दिन के उजाले में ज़ेबरा क्रॉसिंग पार करती स्टाइलिश महिला
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -963,7 +1302,7 @@ A stylish young woman with long dark brown hair and round black glasses walks co
 
 ---
 
-### No. 16: अल्पाका के साथ धूप में बाहरी सेल्फी लेती महिला
+### No. 23: अल्पाका के साथ धूप में बाहरी सेल्फी लेती महिला
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -996,7 +1335,7 @@ A bright, sunny outdoor selfie of a young woman with long, windblown reddish-bro
 
 ---
 
-### No. 17: हाई-एंड स्टूडियो फैशन पोर्ट्रेट प्रॉम्प्ट
+### No. 24: हाई-एंड स्टूडियो फैशन पोर्ट्रेट प्रॉम्प्ट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1047,7 +1386,7 @@ Create a high-end studio fashion portrait inspired by the uploaded blue-backgrou
 
 ---
 
-### No. 18: सिनेमैटिक शहरी सड़क चित्रण गति धुंध के साथ
+### No. 25: सिनेमैटिक शहरी सड़क चित्रण गति धुंध के साथ
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1080,7 +1419,7 @@ Cinematic urban street portrait, a young woman with short tousled hair stands pe
 
 ---
 
-### No. 19: क्रिमसन बालों और अलौकिक विशेषताओं वाली महिला
+### No. 26: क्रिमसन बालों और अलौकिक विशेषताओं वाली महिला
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1113,7 +1452,7 @@ A breathtakingly beautiful young woman with long flowing wavy crimson-red hair, 
 
 ---
 
-### No. 20: एप्पल वॉच अल्ट्रा 3 स्थिरता पर्वतारोहण विज्ञापन
+### No. 27: एप्पल वॉच अल्ट्रा 3 स्थिरता पर्वतारोहण विज्ञापन
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1159,7 +1498,7 @@ An athlete climbing a mountain at dawn, luxury expedition atmosphere, dramatic l
 
 ---
 
-### No. 21: वाई2के स्ट्रीटवियर एडिटोरियल पोस्टर डिज़ाइन
+### No. 28: वाई2के स्ट्रीटवियर एडिटोरियल पोस्टर डिज़ाइन
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1192,7 +1531,7 @@ Ultra-modern Y2K streetwear editorial poster design featuring a stylish young wo
 
 ---
 
-### No. 22: वह मुर्गा जिसने सूरज को उगाया
+### No. 29: वह मुर्गा जिसने सूरज को उगाया
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1225,7 +1564,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 23: ओवरहेड मिरर सेल्फी अतिरंजित मुद्राओं के साथ
+### No. 30: ओवरहेड मिरर सेल्फी अतिरंजित मुद्राओं के साथ
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1259,7 +1598,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 24: बैठी हुई भूरी मोनोक्रोम स्टूडियो पोर्ट्रेट
+### No. 31: बैठी हुई भूरी मोनोक्रोम स्टूडियो पोर्ट्रेट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1293,7 +1632,7 @@ A realistic studio portrait of a young East Asian woman seated on a simple black
 
 ---
 
-### No. 25: किराने की गलियारे में अंडे के डिब्बे का पोर्ट्रेट
+### No. 32: किराने की गलियारे में अंडे के डिब्बे का पोर्ट्रेट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1327,7 +1666,7 @@ A candid vertical smartphone photo of a {argument name="woman age" default="youn
 
 ---
 
-### No. 26: जापानी एआई मंगा डेमो पेज
+### No. 33: जापानी एआई मंगा डेमो पेज
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1431,7 +1770,7 @@ A candid vertical smartphone photo of a {argument name="woman age" default="youn
 
 ---
 
-### No. 27: वाइल्ड फंतासी वॉरियर विद वुल्फ
+### No. 34: वाइल्ड फंतासी वॉरियर विद वुल्फ
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1465,7 +1804,7 @@ A cinematic fantasy portrait of a fierce female warrior walking forward across a
 
 ---
 
-### No. 28: स्वप्निल शानशुई महिला सिल्हूट
+### No. 35: स्वप्निल शानशुई महिला सिल्हूट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1499,7 +1838,7 @@ A dreamy East Asian ink-and-watercolor fantasy illustration of a woman's side-pr
 
 ---
 
-### No. 29: शानदार शरद ऋतु साम्राज्ञी सूर्यास्त में
+### No. 36: शानदार शरद ऋतु साम्राज्ञी सूर्यास्त में
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1532,7 +1871,7 @@ A hyper-luxurious fantasy portrait of an elegant woman in side profile, centered
 
 ---
 
-### No. 30: एलिगेंट एनीमे स्वॉर्ड्सवुमन 4-पैनल शीट
+### No. 37: एलिगेंट एनीमे स्वॉर्ड्सवुमन 4-पैनल शीट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1565,7 +1904,7 @@ A polished anime fantasy illustration sheet in a 2x2 grid showing the same elega
 
 ---
 
-### No. 31: एनीम समुराई गेम विज्ञापन पोस्टर
+### No. 38: एनीम समुराई गेम विज्ञापन पोस्टर
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1610,7 +1949,7 @@ Create a high-impact vertical mobile game advertisement poster in glossy anime a
 
 ---
 
-### No. 32: महाकाव्य नॉर्स स्काई वॉरियर विद क्रिस्टल बीस्ट्स
+### No. 39: महाकाव्य नॉर्स स्काई वॉरियर विद क्रिस्टल बीस्ट्स
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1643,7 +1982,7 @@ A dynamic high-fantasy anime illustration in a vertical poster composition, show
 
 ---
 
-### No. 33: रोबोट पेंटर कोलाज विज्ञापन
+### No. 40: रोबोट पेंटर कोलाज विज्ञापन
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1677,7 +2016,7 @@ A dynamic high-fantasy anime illustration in a vertical poster composition, show
 
 ---
 
-### No. 34: रेट्रो चैटजीपीटी इमेजेज 2.0 स्पेस पोस्टर
+### No. 41: रेट्रो चैटजीपीटी इमेजेज 2.0 स्पेस पोस्टर
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1711,7 +2050,7 @@ A vintage mid-century space-race propaganda poster pasted on a rough white plast
 
 ---
 
-### No. 35: मोनोक्रोम इन्फ्रा ब्रांड किट बोर्ड
+### No. 42: मोनोक्रोम इन्फ्रा ब्रांड किट बोर्ड
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1745,7 +2084,7 @@ A vintage mid-century space-race propaganda poster pasted on a rough white plast
 
 ---
 
-### No. 36: फोटोरियल स्कूल यूनिफॉर्म श्राइन पोर्ट्रेट
+### No. 43: फोटोरियल स्कूल यूनिफॉर्म श्राइन पोर्ट्रेट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1779,7 +2118,7 @@ A photorealistic waist-up portrait of a {argument name="subject" default="young 
 
 ---
 
-### No. 37: कंट्रीबॉल होर्मुज जलडमरूमध्य गतिरोध
+### No. 44: कंट्रीबॉल होर्मुज जलडमरूमध्य गतिरोध
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1813,7 +2152,7 @@ A detailed satirical countryball meme illustration of the {argument name="waterw
 
 ---
 
-### No. 38: कंट्रीबॉल होर्मुज जलडमरूमध्य गतिरोध
+### No. 45: कंट्रीबॉल होर्मुज जलडमरूमध्य गतिरोध
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1847,7 +2186,7 @@ A humorous political meme illustration in a simple countryball cartoon style, sh
 
 ---
 
-### No. 39: अनीमे पॉप-आर्ट प्रोटेस्ट पोस्टर
+### No. 46: अनीमे पॉप-आर्ट प्रोटेस्ट पोस्टर
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1881,7 +2220,7 @@ A bold anime pop-art poster of a tall white-haired male sorcerer in a dark navy 
 
 ---
 
-### No. 40: आंखों पर पट्टी बंधे जादूगर की विजय मुद्रा
+### No. 47: आंखों पर पट्टी बंधे जादूगर की विजय मुद्रा
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1915,7 +2254,7 @@ A high-impact shonen manga anime illustration of a powerful white-haired sorcere
 
 ---
 
-### No. 41: जापानी फंतासी पंखों वाला सूअर फिल्म पोस्टर
+### No. 48: जापानी फंतासी पंखों वाला सूअर फिल्म पोस्टर
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -1948,7 +2287,7 @@ A dramatic Japanese fantasy movie poster in a painterly, ultra-detailed cinemati
 
 ---
 
-### No. 42: मूडी सेंसर्ड इंडोर सेल्फ़ी पोर्ट्रेट
+### No. 49: मूडी सेंसर्ड इंडोर सेल्फ़ी पोर्ट्रेट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1982,7 +2321,7 @@ A realistic indoor selfie-style portrait of a young East Asian man from the ches
 
 ---
 
-### No. 43: रेट्रो चीनी बचपन की याद पोस्टर
+### No. 50: रेट्रो चीनी बचपन की याद पोस्टर
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2016,7 +2355,7 @@ A nostalgic Chinese retro collage poster about {argument name="theme title" defa
 
 ---
 
-### No. 44: लूनर बाथहाउस कॉमेडी मंगा पेज
+### No. 51: लूनर बाथहाउस कॉमेडी मंगा पेज
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2050,7 +2389,7 @@ A colorful single-page Japanese comic manga set in a whimsical lunar public bath
 
 ---
 
-### No. 45: विंटेज जापानी फंतासी जादू अखबार
+### No. 52: विंटेज जापानी फंतासी जादू अखबार
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2084,7 +2423,7 @@ A colorful single-page Japanese comic manga set in a whimsical lunar public bath
 
 ---
 
-### No. 46: पात्र डिज़ाइन संदर्भ शीट
+### No. 53: पात्र डिज़ाइन संदर्भ शीट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2118,7 +2457,7 @@ Create a character design sheet for {argument name="character" default="Hermes A
 
 ---
 
-### No. 47: कोरियाई स्पोर्ट्स ड्रिंक सेलिब्रिटी एड पोस्टर
+### No. 54: कोरियाई स्पोर्ट्स ड्रिंक सेलिब्रिटी एड पोस्टर
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2152,7 +2491,7 @@ A bold Korean beverage advertisement poster in a glossy commercial photography s
 
 ---
 
-### No. 48: कोरियाई राइस ड्रिंक पैरोडी विज्ञापन पोस्टर
+### No. 55: कोरियाई राइस ड्रिंक पैरोडी विज्ञापन पोस्टर
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2190,7 +2529,7 @@ At the bottom foreground, place 2 food elements: a brass bowl filled with sweet 
 
 ---
 
-### No. 49: शारीरिक परीक्षा प्रश्न लेआउट
+### No. 56: शारीरिक परीक्षा प्रश्न लेआउट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2242,7 +2581,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 50: इंडी कॉमिक बुक पेज
+### No. 57: इंडी कॉमिक बुक पेज
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2276,7 +2615,7 @@ A page of a comic book in the style of {argument name="comic style" default="mod
 
 ---
 
-### No. 51: जापानी जंगल थीम पार्क पैरोडी पोस्टर
+### No. 58: जापानी जंगल थीम पार्क पैरोडी पोस्टर
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2310,7 +2649,7 @@ A hyper-detailed Japanese parody theme park advertisement poster in a vertical f
 
 ---
 
-### No. 52: 1960 के दशक की फ्रेंच न्यू वेव फिल्म पोस्टर
+### No. 59: 1960 के दशक की फ्रेंच न्यू वेव फिल्म पोस्टर
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2350,7 +2689,7 @@ Keep all visible text in English. Use a theatrical poster composition.
 
 ---
 
-### No. 53: जीवित पृथ्वी के बगल में अंतरिक्ष यात्री
+### No. 60: जीवित पृथ्वी के बगल में अंतरिक्ष यात्री
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -2389,7 +2728,7 @@ A cinematic surreal space scene showing 1 astronaut floating in open space besid
 
 ---
 
-### No. 54: रंगीन शोनेन मंगा पेज
+### No. 61: रंगीन शोनेन मंगा पेज
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2425,7 +2764,7 @@ Additional instructions: Aspect ratio: Portrait 1440x2560. The pen should have a
 
 ---
 
-### No. 55: स्टीमपंक विंटेज वीडियो प्लेटफ़ॉर्म यूआई
+### No. 62: स्टीमपंक विंटेज वीडियो प्लेटफ़ॉर्म यूआई
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2459,7 +2798,7 @@ Create a full-screen fictional video platform homepage in a richly detailed stea
 
 ---
 
-### No. 56: विंटेज कोरियन गिम्बाप रेसिपी पोस्टर
+### No. 63: विंटेज कोरियन गिम्बाप रेसिपी पोस्टर
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2493,7 +2832,7 @@ Create a vintage Korean food poster on aged beige parchment paper with a slightl
 
 ---
 
-### No. 57: यथार्थवादी मैकडॉनल्ड्स सेल्फी पोर्ट्रेट
+### No. 64: यथार्थवादी मैकडॉनल्ड्स सेल्फी पोर्ट्रेट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -2526,7 +2865,7 @@ A highly realistic casual smartphone selfie taken indoors at a McDonald's restau
 
 ---
 
-### No. 58: यथार्थवादी सैम्स क्लब शॉपिंग स्नैपशॉट
+### No. 65: यथार्थवादी सैम्स क्लब शॉपिंग स्नैपशॉट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -2559,7 +2898,7 @@ A candid, highly realistic smartphone photo inside a busy Sam’s Club warehouse
 
 ---
 
-### No. 59: स्टीमपंक इलेक्ट्रोविड होमपेज मॉकअप
+### No. 66: स्टीमपंक इलेक्ट्रोविड होमपेज मॉकअप
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2593,7 +2932,7 @@ Create a full-screen fictional video streaming website homepage in a richly deta
 
 ---
 
-### No. 60: विंटेज फ्रेंच क्रेप रेसिपी पोस्टर
+### No. 67: विंटेज फ्रेंच क्रेप रेसिपी पोस्टर
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2627,7 +2966,7 @@ Create a full-screen fictional video streaming website homepage in a richly deta
 
 ---
 
-### No. 61: चार ऋतुओं का निरंतरता पैनोरमा
+### No. 68: चार ऋतुओं का निरंतरता पैनोरमा
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2665,7 +3004,7 @@ There are no visible dividing lines between seasons; the weather, lighting, and 
 
 ---
 
-### No. 62: मिनिमलिस्ट सिनेमैटिक वर्टिकल पोस्टर चरित्र संदर्भ के साथ
+### No. 69: मिनिमलिस्ट सिनेमैटिक वर्टिकल पोस्टर चरित्र संदर्भ के साथ
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2721,7 +3060,7 @@ Create a minimalist theater-style vertical poster for {argument name="user input
 
 ---
 
-### No. 63: ज्यामितीय पक्षी साइकिल की सवारी करते हुए
+### No. 70: ज्यामितीय पक्षी साइकिल की सवारी करते हुए
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -2754,7 +3093,7 @@ A minimalist flat vector illustration on a light gray background showing a whims
 
 ---
 
-### No. 64: डिस्प्ले स्टैंड को डेक पर ले जाएं
+### No. 71: डिस्प्ले स्टैंड को डेक पर ले जाएं
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -2787,7 +3126,7 @@ Using the provided reference image, keep the same garden, pond, trees, hillside,
 
 ---
 
-### No. 65: चिबी शार्क एडवेंचर मूवी पोस्टर
+### No. 72: चिबी शार्क एडवेंचर मूवी पोस्टर
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2821,7 +3160,7 @@ A bright, hyper-energetic Japanese movie poster illustration in a polished anime
 
 ---
 
-### No. 66: किशोर-अनुकूल ब्लैक होल भौतिकी इन्फोग्राफिक
+### No. 73: किशोर-अनुकूल ब्लैक होल भौतिकी इन्फोग्राफिक
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -2860,7 +3199,7 @@ A bright, hyper-energetic Japanese movie poster illustration in a polished anime
 
 ---
 
-### No. 67: संज्ञानात्मक पूर्वाग्रह इंस्टाग्राम इन्फोग्राफिक
+### No. 74: संज्ञानात्मक पूर्वाग्रह इंस्टाग्राम इन्फोग्राफिक
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2894,7 +3233,7 @@ Create an {argument name="format" default="infographic"} for {argument name="pla
 
 ---
 
-### No. 68: अल्बेडो कॉसप्ले इंस्टाग्राम स्नैपशॉट
+### No. 75: अल्बेडो कॉसप्ले इंस्टाग्राम स्नैपशॉट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2928,7 +3267,7 @@ Style: An Instagram story snapshot of an {argument name="character" default="Alb
 
 ---
 
-### No. 69: सनसेट कैटगर्ल स्कूल रूफटॉप एनीमे
+### No. 76: सनसेट कैटगर्ल स्कूल रूफटॉप एनीमे
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2962,7 +3301,7 @@ A high-quality anime illustration of a {argument name="character type" default="
 
 ---
 
-### No. 70: थ्री ब्यूटी मोबाइल लैंडिंग पेजेस
+### No. 77: थ्री ब्यूटी मोबाइल लैंडिंग पेजेस
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2996,7 +3335,7 @@ A polished promotional mockup showing 3 tall smartphone screens displayed side b
 
 ---
 
-### No. 71: बहु-उद्योग जापानी विज्ञापन कोलाज
+### No. 78: बहु-उद्योग जापानी विज्ञापन कोलाज
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3030,7 +3369,7 @@ A fictional Japanese advertisement. A horizontal 6-panel layout featuring ads fo
 
 ---
 
-### No. 72: भविष्यवादी साइबरपंक संगीत बाजार
+### No. 79: भविष्यवादी साइबरपंक संगीत बाजार
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3070,7 +3409,7 @@ A futuristic {argument name="scene" default="cyberpunk outdoor music market"} sc
 
 ---
 
-### No. 73: चार-पैनल रोमांटिक कॉमेडी मंगा पृष्ठ
+### No. 80: चार-पैनल रोमांटिक कॉमेडी मंगा पृष्ठ
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -3103,7 +3442,7 @@ Create a black-and-white manga page with 4 stacked horizontal panels, clean blac
 
 ---
 
-### No. 74: मूडी तटीय सड़क यात्रा चित्र
+### No. 81: मूडी तटीय सड़क यात्रा चित्र
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3137,7 +3476,7 @@ A cinematic candid photo of a {argument name="person" default="young woman"} sta
 
 ---
 
-### No. 75: लक्जरी फैशन बुक स्प्रेड
+### No. 82: लक्जरी फैशन बुक स्प्रेड
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3171,7 +3510,7 @@ A high-end editorial fashion photograph shown as an open large-format hardcover 
 
 ---
 
-### No. 76: शुरुआती 2000 के कंप्यूटर लैब विद चैटजीपीटी
+### No. 83: शुरुआती 2000 के कंप्यूटर लैब विद चैटजीपीटी
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3205,7 +3544,7 @@ A candid documentary-style photo of a {argument name="setting" default="high sch
 
 ---
 
-### No. 77: कौवे और कुत्ते के साथ अतियथार्थवादी पैटियो चित्र
+### No. 84: कौवे और कुत्ते के साथ अतियथार्थवादी पैटियो चित्र
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3239,7 +3578,7 @@ A slightly surreal but photorealistic portrait of a seated person in a quiet cou
 
 ---
 
-### No. 78: अकादमिक अर्थशास्त्र चार्ट सिमुलेशन
+### No. 85: अकादमिक अर्थशास्त्र चार्ट सिमुलेशन
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3273,7 +3612,7 @@ line graph from an important and prestigious {argument name="field" default="eco
 
 ---
 
-### No. 79: मोना लिसा चित्रित करते हुए लियोनार्डो
+### No. 86: मोना लिसा चित्रित करते हुए लियोनार्डो
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -3324,7 +3663,7 @@ A cinematic Renaissance art studio interior lit by soft warm window light, showi
 
 ---
 
-### No. 80: काले ड्रेस में नाचती हुई महिला
+### No. 87: काले ड्रेस में नाचती हुई महिला
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3358,7 +3697,7 @@ A dramatic full-body photo of a woman dancing powerfully in a dark upscale loung
 
 ---
 
-### No. 81: संदर्भ लाउंज में एनीमे लड़की जोड़ें
+### No. 88: संदर्भ लाउंज में एनीमे लड़की जोड़ें
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3392,7 +3731,7 @@ Using the provided reference image as the exact background base, keep the same u
 
 ---
 
-### No. 82: वेल्वेडिया चरित्र संदर्भ शीट
+### No. 89: वेल्वेडिया चरित्र संदर्भ शीट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3432,7 +3771,7 @@ Using the provided reference image as the exact background base, keep the same u
 
 ---
 
-### No. 83: सिनेमाई दृश्य में पालतू जानवर
+### No. 90: सिनेमाई दृश्य में पालतू जानवर
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3472,7 +3811,7 @@ Can you put {argument name="subject" default="my girl dog"} in the movie {argume
 
 ---
 
-### No. 84: अमूर्त कला वैज्ञानिक ग्राफ
+### No. 91: अमूर्त कला वैज्ञानिक ग्राफ
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3524,7 +3863,7 @@ Can you put {argument name="subject" default="my girl dog"} in the movie {argume
 
 ---
 
-### No. 85: रेट्रो पिक्सल माउंटेन वैली
+### No. 92: रेट्रो पिक्सल माउंटेन वैली
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -3557,7 +3896,7 @@ A highly detailed retro pixel art landscape of a bright alpine valley in summer,
 
 ---
 
-### No. 86: 8-पैनल GPT-Image-2 मंगा प्रोमो
+### No. 93: 8-पैनल GPT-Image-2 मंगा प्रोमो
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3591,7 +3930,7 @@ A highly detailed retro pixel art landscape of a bright alpine valley in summer,
 
 ---
 
-### No. 87: आधुनिक आइस्ड कॉफी विज्ञापन डिज़ाइन
+### No. 94: आधुनिक आइस्ड कॉफी विज्ञापन डिज़ाइन
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3625,7 +3964,7 @@ Create an advertisement for {argument name="product" default="iced coffee"}. A s
 
 ---
 
-### No. 88: जापानी एआई क्लिनिक बिलिंग स्टेटमेंट
+### No. 95: जापानी एआई क्लिनिक बिलिंग स्टेटमेंट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3659,7 +3998,7 @@ Create an advertisement for {argument name="product" default="iced coffee"}. A s
 
 ---
 
-### No. 89: जापानी एआई मॉडल प्रिस्क्रिप्शन शीट
+### No. 96: जापानी एआई मॉडल प्रिस्क्रिप्शन शीट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3780,7 +4119,7 @@ Create an advertisement for {argument name="product" default="iced coffee"}. A s
 
 ---
 
-### No. 90: चैटजीपीटी मज़ाकिया प्रिस्क्रिप्शन सेट
+### No. 97: चैटजीपीटी मज़ाकिया प्रिस्क्रिप्शन सेट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -3827,7 +4166,7 @@ Style: photorealistic documentary product shot, comedic fake prescription prop d
 
 ---
 
-### No. 91: गेटबॉक्स3 होलोग्राम डिवाइस विज्ञापन
+### No. 98: गेटबॉक्स3 होलोग्राम डिवाइस विज्ञापन
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -3860,7 +4199,7 @@ A sleek futuristic Japanese tech advertisement in a dark sci-fi showroom with gl
 
 ---
 
-### No. 92: भावनात्मक जापानी मूवी फ्लायर प्रॉम्प्ट
+### No. 99: भावनात्मक जापानी मूवी फ्लायर प्रॉम्प्ट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3894,7 +4233,7 @@ Please create an {argument name="atmosphere" default="emotional"} Japanese movie
 
 ---
 
-### No. 93: सेंसर्ड ऑफिस मंगा कन्फ्रंटेशन
+### No. 100: सेंसर्ड ऑफिस मंगा कन्फ्रंटेशन
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -3927,7 +4266,7 @@ A dramatic black-and-white manga page in a seinen style, rendered with dense scr
 
 ---
 
-### No. 94: प्यारी सुबह की शुभकामना फिगर स्टिकर
+### No. 101: प्यारी सुबह की शुभकामना फिगर स्टिकर
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -3960,7 +4299,7 @@ A cute sticker-style 3D figurine illustration on a clean light gray background, 
 
 ---
 
-### No. 95: जापानी चार-पैनल हीलिंग विज्ञापन कोलाज
+### No. 102: जापानी चार-पैनल हीलिंग विज्ञापन कोलाज
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3994,7 +4333,7 @@ A cute sticker-style 3D figurine illustration on a clean light gray background, 
 
 ---
 
-### No. 96: VINCO एडिटोरियल मूडबोर्ड स्क्रीनशॉट
+### No. 103: VINCO एडिटोरियल मूडबोर्ड स्क्रीनशॉट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4034,7 +4373,7 @@ Create a 4:5 editorial fashion lookbook moodboard for a fictional brand called {
 
 ---
 
-### No. 97: टेक ट्यूटोरियल थंबनेल यूआई मॉकअप के साथ
+### No. 104: टेक ट्यूटोरियल थंबनेल यूआई मॉकअप के साथ
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4068,7 +4407,7 @@ A clean modern YouTube thumbnail on a bright white background, split visually be
 
 ---
 
-### No. 98: शरद ऋतु पार्क पठन स्टॉक फोटो
+### No. 105: शरद ऋतु पार्क पठन स्टॉक फोटो
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4102,7 +4441,7 @@ A realistic lifestyle stock photo of {argument name="subject" default="a young w
 
 ---
 
-### No. 99: ग्रीन स्क्रीन के सामने सिनेमाई समूह
+### No. 106: ग्रीन स्क्रीन के सामने सिनेमाई समूह
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -4135,7 +4474,7 @@ A cinematic candid photo of 4 young adults standing in front of a smooth studio 
 
 ---
 
-### No. 100: तांग राजवंश रानी और मिनियन्स गोंगबी पेंटिंग
+### No. 107: तांग राजवंश रानी और मिनियन्स गोंगबी पेंटिंग
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4169,7 +4508,7 @@ A traditional Chinese ink and color painting in {argument name="style" default="
 
 ---
 
-### No. 101: फंतासी महिला एक सफेद भेड़ के बच्चे को गले लगाते हुए
+### No. 108: फंतासी महिला एक सफेद भेड़ के बच्चे को गले लगाते हुए
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4203,7 +4542,7 @@ A photorealistic, cinematic vertical portrait of a medieval or fantasy woman wit
 
 ---
 
-### No. 102: गुलाबी कावाई आइडल लिपस्टिक चित्र
+### No. 109: गुलाबी कावाई आइडल लिपस्टिक चित्र
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4237,7 +4576,7 @@ A highly detailed glossy anime idol portrait in a vertical composition, showing 
 
 ---
 
-### No. 103: आधुनिक विज्ञापन लेआउट डिज़ाइन
+### No. 110: आधुनिक विज्ञापन लेआउट डिज़ाइन
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4275,7 +4614,7 @@ A highly detailed glossy anime idol portrait in a vertical composition, showing 
 
 ---
 
-### No. 104: वर्ल्ड ऑफ वारक्राफ्ट स्टाइल रेड
+### No. 111: वर्ल्ड ऑफ वारक्राफ्ट स्टाइल रेड
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4309,7 +4648,7 @@ a {argument name="player count" default="20"} person horde raid is fighting {arg
 
 ---
 
-### No. 105: क्वांटम कैट मंगा
+### No. 112: क्वांटम कैट मंगा
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4343,7 +4682,7 @@ Please draw a manga where a {argument name="subject" default="cat"} {argument na
 
 ---
 
-### No. 106: नीली-बालों वाली एनीमे किरदार शीट
+### No. 113: नीली-बालों वाली एनीमे किरदार शीट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4377,7 +4716,7 @@ Please draw a manga where a {argument name="subject" default="cat"} {argument na
 
 ---
 
-### No. 107: नॉस्टैल्जिक सॉफ़्टवेयर इंटरफ़ेस
+### No. 114: नॉस्टैल्जिक सॉफ़्टवेयर इंटरफ़ेस
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4411,7 +4750,7 @@ a screenshot of {argument name="software" default="Photoshop"} in {argument name
 
 ---
 
-### No. 108: प्यारी भेड़-लड़की ऑफिस मंगा पेज
+### No. 115: प्यारी भेड़-लड़की ऑफिस मंगा पेज
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4457,7 +4796,7 @@ a screenshot of {argument name="software" default="Photoshop"} in {argument name
 
 ---
 
-### No. 109: एनिमे सनसेट फिल्म पोस्टर
+### No. 116: एनिमे सनसेट फिल्म पोस्टर
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4491,7 +4830,7 @@ A breathtaking anime movie poster at golden-hour sunset, vertical theatrical one
 
 ---
 
-### No. 110: शुरुआती सिक्का संग्रहण मंगा पेज
+### No. 117: शुरुआती सिक्का संग्रहण मंगा पेज
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4525,7 +4864,7 @@ A breathtaking anime movie poster at golden-hour sunset, vertical theatrical one
 
 ---
 
-### No. 111: पिक्सेल आर्ट मूवी पोस्टर प्रॉम्प्ट
+### No. 118: पिक्सेल आर्ट मूवी पोस्टर प्रॉम्प्ट
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4559,7 +4898,7 @@ Create a single full-scene image in a 9:16 vertical format, retro 16-bit pixel a
 
 ---
 
-### No. 112: वाइडबॉडी वोल्वो 240 स्पेक बोर्ड
+### No. 119: वाइडबॉडी वोल्वो 240 स्पेक बोर्ड
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4599,7 +4938,7 @@ Create a single full-scene image in a 9:16 vertical format, retro 16-bit pixel a
 
 ---
 
-### No. 113: मिनिमल पेलिकन राइडिंग बाइसिकल
+### No. 120: मिनिमल पेलिकन राइडिंग बाइसिकल
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
@@ -4632,267 +4971,11 @@ A minimalist vector-style illustration on a flat light gray background showing a
 
 ---
 
-### No. 114: प्यारा चार-पैनल बिल्ली ईर्ष्या कॉमिक
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-यह प्रॉम्प्ट एक सौम्य, हाथ से बनी चार-पैनल बिल्ली कॉमिक उत्पन्न करता है जो सोशल पोस्ट, मंगा-शैली वाले हास्य, या आरामदायक पालतू चित्रण के लिए आदर्श है।
-
-#### 📝 प्रॉम्पट
-
-```
-A cute hand-drawn four-panel comic in a soft, warm, slice-of-life style on a light cream background with thick black panel borders and slightly textured paper grain. Use simple rounded cartoon cat anatomy, expressive faces, clean black outlines, muted natural colors, and a gentle manga-like presentation. In the top-left panel, show 2 cats: a brown tabby cat with dark stripes and white muzzle sitting with eyes closed, looking pleased, while a mostly white cat with dark brown patches on the head stands beside it and affectionately licks the tabby's cheek; add 2 small black musical notes above them to suggest happy grooming. In the top-right panel, show the white-and-brown patched cat in the foreground looking toward a small calico kitten standing to the right; include a speech bubble containing the Japanese text "めい" above the kitten. In the bottom-left panel, show 3 cats together: the brown tabby on the left with a surprised or blank expression, the white patched cat on the right looking cheerful, and the small calico kitten centered in front between them, looking up. In the bottom-right panel, show a close-up of the brown tabby cat alone, facing forward with narrowed yellow-green eyes and an angry, jealous expression; add 2 short emphasis lines near the face and 1 small puff-shaped anger symbol to the right. Keep the tone cozy and comedic, with the visual joke that the tabby was happy being groomed until the new kitten appears. Use flat colors, minimal shading, and a charming Japanese webcomic feel.
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14503_1.jpg" width="600" alt="प्यारा चार-पैनल बिल्ली ईर्ष्या कॉमिक - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Maoku](https://x.com/Maoku)
-- **स्रोत:** [Twitter Post](https://x.com/Maoku/status/2046713681741038048#reversed-0)
-- **प्रकाशित:** 21 अप्रैल 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14503&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 115: 108 चिबी फ़ैंटेसी मंडला
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक अत्यधिक विस्तृत चौड़ा फ़ैंटेसी पोस्टर जो ठीक 108 अद्वितीय चिबी पौराणिक जीवों को संकेंद्रित मंडला रिंग्स में व्यवस्थित दिखाता है, जो सजावटी की आर्ट या शोकेस इलस्ट्रेशन के लिए आदर्श है।
-
-#### 📝 प्रॉम्पट
-
-```
-A gigantic ultra-detailed fantasy mandala poster featuring exactly 108 distinct chibi characters arranged in concentric circular rings around a radiant central emblem. The composition is perfectly symmetrical overall and fills a wide horizontal canvas like an ornate collectible mural. In the center, place a glowing golden core with 9 chibi animal-fantasy mascots clustered in a circular medallion, each with oversized heads, tiny bodies, expressive eyes, and luxurious costume details. Surround this center with multiple evenly spaced concentric rings containing the remaining 99 characters, each character occupying its own wedge-like segment and designed as a unique elemental or mythical variation. Include fox-like, rabbit-like, cat-like, wolf-like, lion-like, bird-like, dragon-like, deer-like, and hybrid beast characters, all rendered in a cute super-deformed style but with epic high-fantasy armor, robes, crowns, feathers, horns, gems, capes, staffs, and magical accessories. Make every character visually distinct through color, silhouette, species traits, and elemental theme, while preserving a unified painterly anime-fantasy aesthetic.
-
-Use a rich palette dominated by luminous gold, ivory, cream, violet, indigo, sapphire, and soft amber, with accents of crimson, icy cyan, emerald, and sunset orange. Give the image the feel of a sacred celestial chart or zodiac wheel, with each circular band separated by elegant gilded borders and arc dividers. Add glowing magical energy, sparkles, halos, swirling fire, mist, snow, clouds, water splashes, lightning curls, floral motifs, and celestial particles around many of the characters. Around the outer perimeter, place several larger decorative guardian illustrations integrated into the border: a bright sun medallion at the upper left, a white phoenix-like bird in a circular panel at the upper right, a floral or starburst medallion at the lower right, and a fiery character cluster in a circular panel at the lower left, plus additional large elemental beast figures embedded along the left and right edges. Frame the entire artwork with an elaborate antique ornamental border inspired by illuminated manuscripts and fantasy tarot designs, using filigree, corner medallions, geometric trim, and arcane motifs.
-
-The rendering should be extremely dense and crisp, like a 4k fantasy illustration meant for a poster print, with tiny readable character silhouettes across the whole image, intricate linework, soft watercolor-textured shading, glowing highlights, and a polished collectible-card-game concept art finish. Emphasize abundance, harmony, and radial order: exactly 108 chibi figures total, arranged as a majestic mandala of mythical elemental mascots.
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14533_1.jpg" width="600" alt="108 चिबी फ़ैंटेसी मंडला - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [⚙gear machine@AI](https://x.com/grmchn4ai)
-- **स्रोत:** [Twitter Post](https://x.com/grmchn4ai/status/2046710765365944507#reversed-0)
-- **प्रकाशित:** 21 अप्रैल 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14533&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 116: गुणा डोमिनो कक्षा गतिविधि
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-एक यथार्थवादी कक्षा का फोटो जो बच्चों को एक रंगीन गुणा डोमिनो बोर्ड गेम का उपयोग करते हुए दिखाता है, जो शैक्षिक सामग्री, स्कूल प्रचार या गणित गतिविधि विज़ुअल्स के लिए आदर्श है।
-
-#### 📝 प्रॉम्पट
-
-```
-A realistic documentary-style photo of an elementary school classroom during a math activity, with about 10 children seated around grouped wooden desks, wearing green and blue school uniforms, actively playing a colorful multiplication domino game. The camera is at child eye level, slightly angled downward toward the main table in the foreground. Center the scene on one square educational board game labeled in Portuguese, with the title "DOMINÓ DA MULTIPLICAÇÃO" on the lower edge and "TREINANDO AS TABUADAS" in the center, surrounded by a border of brightly colored domino-style multiplication tiles. Show 4 children clearly engaged around this main board: one child placing a yellow tile onto the board, one child holding a stack of multicolored tiles, one child watching from the left, and one child in a blue sleeve at the bottom edge arranging pieces. Include 2 shallow wooden boxes labeled "JOGO DE DOMINÓ," one near the center-left and one at the bottom-right, each containing colorful rectangular domino pieces. Scatter school materials naturally on the desks: 3 pencils, 2 worksheets, 1 water bottle, pencil cases, notebooks, and extra game tiles. In the background, show the rest of the classroom softly out of focus with additional students at desks, a bookshelf, a corkboard filled with children’s drawings, and a large multiplication chart poster on the left wall reading "TABUADA DE MULTIPLICAÇÃO." Bright natural daylight enters from tall windows on the right, giving the room a warm, lively, authentic school atmosphere. The educational board and tiles should use vivid classroom colors like yellow, blue, pink, green, and orange. Faces should be unobtrusive or de-emphasized, with the focus on hands-on learning, collaboration, and the multiplication domino activity. Vertical composition, highly realistic photography, candid classroom moment, sharp foreground details, soft depth of field in the background.
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14632_1.jpg" width="600" alt="गुणा डोमिनो कक्षा गतिविधि - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Lucas Rodrigues](https://x.com/olusrodri)
-- **स्रोत:** [Twitter Post](https://x.com/olusrodri/status/2046710556208288008#reversed-1)
-- **प्रकाशित:** 21 अप्रैल 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14632&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 117: प्रिंटेबल गुणा डोमिनो वर्कशीट
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
-
-#### 📖 विवरण
-
-गुणा का अभ्यास करने के लिए डोमिनो मिलान गेम के माध्यम से एक रंगीन ब्राज़ीलियाई पुर्तगाली कक्षा वर्कशीट, जो शिक्षकों, होमस्कूलिंग और प्रिंटेबल गणित गतिविधियों के लिए आदर्श है।
-
-#### 📝 प्रॉम्पट
-
-```
-Create a vertical printable educational worksheet in Brazilian Portuguese, clean white background, playful classroom design, centered composition, bold rounded typography, bright kid-friendly colors. At the very top, a large navy-blue headline reading {argument name="headline text" default="DOMINÓ DA MULTIPLICAÇÃO"}, with small yellow decorative rays on both sides. Below it, a purple ribbon banner with white uppercase text reading {argument name="subtitle text" default="CONECTE A CONTA AO RESULTADO!"}. Under the banner, add two centered instruction lines in black: "Recorte as peças e embaralhe. Cada jogador pega 7 peças." and "O objetivo é ficar sem peças!". The main area shows 40 domino-style tiles arranged in a 4-column by 10-row grid, evenly spaced. Each tile is a horizontal rounded rectangle with a thin colorful outline, white fill, a vertical divider at the center, and a small black dot on the divider. The left half contains either a number result or the word "INÍCIO" on the first tile, and the right half contains a multiplication expression. Use alternating border colors across the grid such as purple, green, blue, orange, pink, and yellow. The 40 tiles, in row order from left to right, top to bottom, are: 1) "INÍCIO | 1 × 1", 2) "1 | 1 × 2", 3) "2 | 1 × 3", 4) "3 | 1 × 4", 5) "4 | 1 × 5", 6) "5 | 1 × 6", 7) "6 | 1 × 7", 8) "7 | 1 × 8", 9) "8 | 1 × 9", 10) "9 | 2 × 2", 11) "4 | 2 × 3", 12) "6 | 2 × 4", 13) "8 | 2 × 5", 14) "10 | 2 × 6", 15) "12 | 2 × 7", 16) "14 | 2 × 8", 17) "16 | 2 × 9", 18) "18 | 3 × 3", 19) "9 | 3 × 4", 20) "12 | 3 × 5", 21) "15 | 3 × 6", 22) "18 | 3 × 7", 23) "21 | 3 × 8", 24) "24 | 3 × 9", 25) "27 | 4 × 4", 26) "16 | 4 × 5", 27) "20 | 4 × 6", 28) "24 | 4 × 7", 29) "28 | 4 × 8", 30) "32 | 4 × 9", 31) "36 | 5 × 5", 32) "25 | 5 × 6", 33) "30 | 5 × 7", 34) "35 | 5 × 8", 35) "40 | 5 × 9", 36) "45 | 6 × 6", 37) "36 | 6 × 7", 38) "42 | 6 × 8", 39) "48 | 6 × 9", 40) "54 | 7 × 7". At the bottom, add a large rounded dashed purple box spanning most of the width. Inside the left side of this box, place the section title "COMO JOGAR:" in bold purple uppercase, followed by 5 bullet points in black: "Coloque a peça “INÍCIO” na mesa.", "Os jogadores, na sua vez, devem encaixar uma peça cuja conta seja igual ao número da ponta livre.", "Se não tiver peça para jogar, compre do monte.", and "Vence quem ficar sem peças!". On the right side of the same box, add the title "EXEMPLO DE INÍCIO:" in purple uppercase and show 4 small domino tiles in sequence plus ellipsis: "INÍCIO | 1 × 1", then "1 | 1 × 2", then "2 | 1 × 3", then "3 | 1 × 4", followed by "...". Keep the overall style crisp, vector-like, printable, friendly for elementary math practice, with balanced spacing and highly legible text.
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14631_1.jpg" width="600" alt="प्रिंटेबल गुणा डोमिनो वर्कशीट - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Lucas Rodrigues](https://x.com/olusrodri)
-- **स्रोत:** [Twitter Post](https://x.com/olusrodri/status/2046710556208288008#reversed-0)
-- **प्रकाशित:** 21 अप्रैल 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14631&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 118: मल्टी-पेज ब्रांड किट जेनरेटर
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
-
-#### 📖 विवरण
-
-एक प्रॉम्प्ट जिसे विभिन्न डिज़ाइन तत्वों और लेआउट सहित एक व्यापक मल्टी-पेज ब्रांड आइडेंटिटी किट जनरेट करने के लिए डिज़ाइन किया गया है।
-
-#### 📝 प्रॉम्पट
-
-```
-Create a polished multi-page (multiple images) brand kit for {argument name="brand name" default="___________"}
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14382_1.jpg" width="600" alt="मल्टी-पेज ब्रांड किट जेनरेटर - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14382_2.jpg" width="600" alt="मल्टी-पेज ब्रांड किट जेनरेटर - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14382_3.jpg" width="600" alt="मल्टी-पेज ब्रांड किट जेनरेटर - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14382_4.jpg" width="600" alt="मल्टी-पेज ब्रांड किट जेनरेटर - Image 4">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [techbimbo](https://x.com/jameygannon)
-- **स्रोत:** [Twitter Post](https://x.com/jameygannon/status/2046709371007058096)
-- **प्रकाशित:** 21 अप्रैल 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14382&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 119: विंटेज माल्टा यात्रा पोस्टर
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
-
-#### 📖 विवरण
-
-यह प्रॉम्प्ट माल्टा का एक उदासीन सचित्र पर्यटन पोस्टर जनरेट करता है जिसमें बोल्ड हेडलाइन टेक्स्ट, एक तटीय सड़क, क्लासिक कार, बंदरगाह नौकाएं और धूप से जगमगाती ऐतिहासिक वास्तुकला है, यात्रा ब्रांडिंग या दीवार कला के लिए।
-
-#### 📝 प्रॉम्पट
-
-```
-A vintage travel poster illustration for {argument name="destination" default="Malta"}, designed like a mid-century Mediterranean tourism advertisement with elegant painterly realism and slightly textured printed-poster grain. At the top center, place the large headline {argument name="headline text" default="MALTA"} in oversized cream serif capitals, with the subtitle {argument name="subtitle text" default="MEDITERRANEAN PARADISE"} directly below in smaller dark navy sans-serif capitals. Show a sunlit coastal road curving along a stone waterfront in Valletta, viewed from slightly above and behind a classic white 1960s sedan driving away from the viewer in the lower left foreground; the rear license plate reads {argument name="license plate" default="MTA 1964"}. Across the harbor, depict warm honey-colored limestone buildings climbing the hillside, including 1 large domed church, 1 tall narrow church spire, rows of historic townhouses with several colorful enclosed wooden balconies, and distant city walls stretching across the opposite shoreline. In the bay, include exactly 3 traditional Maltese fishing boats in vivid blue, yellow, red, and green, plus 2 tiny white sailboats farther back. Add exactly 4 white seagulls flying across a brilliant turquoise-blue sky with soft white clouds. Frame the whole composition with dark leafy trees and abundant bright magenta bougainvillea blossoms arching in from the top and right edges, with more flowers in the lower right corner, creating a lush border around the scene. Include a palm tree among the waterfront buildings and a spiky agave plant in the lower left foreground. Use warm golden sunlight, saturated coastal colors, romantic vacation-poster composition, clean readable typography, and a nostalgic, idealized Mediterranean atmosphere.
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14399_1.jpg" width="600" alt="विंटेज माल्टा यात्रा पोस्टर - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Zyro](https://x.com/Itswsm105f)
-- **स्रोत:** [Twitter Post](https://x.com/Itswsm105f/status/2046708003014095259#reversed-0)
-- **प्रकाशित:** 21 अप्रैल 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14399&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 120: बिल्ली से मानव चित्र रूपांतरण
-
-![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
-
-#### 📖 विवरण
-
-यह प्रॉम्प्ट एक बिल्ली के संदर्भ फोटो को एक फोटोरियलिस्टिक मानव संस्करण में बदलता है, जबकि मूल मुद्रा, कंपोजिशन और सेटिंग को बनाए रखता है, जिससे पालतू जानवर से व्यक्ति के मनोरंजक चित्र बनते हैं।
-
-#### 📝 प्रॉम्पट
-
-```
-Using the provided reference image, turn the cat into a realistic human portrait while keeping the same lounging pose, camera angle, framing, and the same plush turquoise chair background. Preserve the cat’s orange-and-white color pattern as inspiration for the human look: make the person a fair-skinned young woman with warm ginger hair and a soft, calm expression. Dress her in cozy off-white loungewear: 1 loose knit V-neck sweater and 1 pair of cream drawstring pants, seated naturally in the chair with relaxed body language. Make it photorealistic, soft natural indoor lighting, editorial lifestyle photo quality.
-```
-
-#### 🖼️ उत्पन्न चित्र
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14670_1.jpg" width="600" alt="बिल्ली से मानव चित्र रूपांतरण - Image 1">
-</div>
-
-#### 📌 विवरण
-
-- **लेखक:** [Bojan Tunguz](https://x.com/tunguz)
-- **स्रोत:** [Twitter Post](https://x.com/tunguz/status/2046707703481852106#reversed-1)
-- **प्रकाशित:** 21 अप्रैल 2026
-- **भाषाएं:** HI-IN
-
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=14670&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
 ## 📚 अधिक प्रॉम्पट्स उपलब्ध
 
 <div align="center">
 
-### 🎯 1019 और प्रॉम्पट्स यहां नहीं दिखाए गए हैं
+### 🎯 1026 और प्रॉम्पट्स यहां नहीं दिखाए गए हैं
 
 GitHub ki samagri lambai seema ke karan, is README me keval pahale 120 regular prompts dikhaye gaye hain.
 
@@ -4967,6 +5050,6 @@ Gallery me ye features bhi hain:
 **[📝 एक प्रॉम्पट जमा करें](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ इस रिपॉजिटरी को स्टार करें](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 यह README स्वचालित रूप से जेनरेट किया गया है। अंतिम अपडेट: 2026-12-09T03:02:59.895Z</sub>
+<sub>🤖 यह README स्वचालित रूप से जेनरेट किया गया है। अंतिम अपडेट: 2026-12-09T06:01:37.131Z</sub>
 
 </div>
