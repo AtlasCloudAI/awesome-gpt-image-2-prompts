@@ -148,9 +148,9 @@ Raycast で使用すると、引数を動的に置き換えて迅速に反復で
 
 | 指標 | 数 |
 |--------|-------|
-| 📝 プロンプト総数 | **1152** |
+| 📝 プロンプト総数 | **1146** |
 | ⭐ おすすめ | **6** |
-| 🔄 最終更新 | **2026年12月9日水曜日 6:01:36 UTC** |
+| 🔄 最終更新 | **2026年12月10日木曜日 4:54:41 UTC** |
 
 </div>
 
@@ -372,23 +372,19 @@ GPT Image 2 で使用するために設計された、都市のグルメラン�
 
 > 📝 公開日でソート（新しい順）
 
-### No. 1: ミニマリストのパステル水彩日本風景
+### No. 1: テキストイラストレーションを備えたバウハウス・タイポグラフィックポスター
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
 #### 📖 説明
 
-GPT Image 2 On ChatGPT
-
-プロンプト:
-アップロードされた参照画像を、元のシーン、構図、カメラアングル、視点を保ちながら、美しいミニマリストのパステル水彩イラストレーションに変換してください
+ナノバナナ3 対 GPTイメージ2。
 
 #### 📝 プロンプト
 
 ```
-Transform the uploaded reference image into a beautiful, minimalist pastel watercolor illustration while preserving the original scene, composition, camera angle, perspective, and recognizable landmarks.
-
-STYLE: Dreamy Japanese-inspired landscape
+A 2:3 vertical Bauhaus typographic illustrated poster on warm cream paper with clean margins, where the exact text "I DID NOT APPROVED THIS CODE REVIEW" forms the geometric illustration.
+Every letter and word is constructed directly from
 ```
 
 #### 🖼️ 生成画像
@@ -396,322 +392,27 @@ STYLE: Dreamy Japanese-inspired landscape
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="ミニマリストのパステル水彩日本風景 - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22502_0.jpg" width="600" alt="テキストイラストレーションを備えたバウハウス・タイポグラフィックポスター - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="ミニマリストのパステル水彩日本風景 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="ミニマリストのパステル水彩日本風景 - Image 3">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22502_1.jpg" width="600" alt="テキストイラストレーションを備えたバウハウス・タイポグラフィックポスター - Image 2">
 </div>
 
 #### 📌 詳細
 
-- **作者:** [Sairah](https://x.com/Sairah_0)
-- **ソース:** [Twitter Post](https://x.com/Sairah_0/status/2129915851323433379)
-- **公開日:** 2026年12月7日
+- **作者:** [Freddy Montes](https://x.com/fmontes)
+- **ソース:** [Twitter Post](https://x.com/fmontes/status/2130836354535678168)
+- **公開日:** 2026年12月10日
 - **言語:** JA-JP
 
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=22502&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 2: プレミアムシネマティックフィットネス広告コラージュ
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-規律はあなたに似合う。
-
-#### 📝 プロンプト
-
-```
--
-Create a premium cinematic luxury fitness advertising campaign in a 3-panel magazine collage layout.
-
-Feature the SAME athletic woman in ALL THREE panels, maintaining identical facial features, hairstyle, body
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22516_0.jpg" width="600" alt="プレミアムシネマティックフィットネス広告コラージュ - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Wania](https://x.com/AIwithWania)
-- **ソース:** [Twitter Post](https://x.com/AIwithWania/status/2129474863597576601)
-- **公開日:** 2026年12月6日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=22516&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 3: プレミアムスポーツファッションフットボール広告
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-ゲームオン ⚽🔥
-
-GPT Image 2 on ChatGPT
-
-プロンプト : .
-
-#### 📝 プロンプト
-
-```
-.
-
-Create a premium, ultra-realistic sports fashion advertisement featuring a confident female football athlete with long dark braided hair, wearing a stylish red-and-white football jersey (number 10), matching shorts, white football
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22520_0.jpg" width="600" alt="プレミアムスポーツファッションフットボール広告 - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Smiling Khan](https://x.com/AIwithkhan)
-- **ソース:** [Twitter Post](https://x.com/AIwithkhan/status/2129227747688128616)
-- **公開日:** 2026年12月5日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=22520&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 4: 韓国ハンジ紙アートミニチュアジオラマ
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-GPT Image 2 on ChatGPT
-
-マスタープロンプト — 韓国ハンジ紙アート | ウィムジカルな3Dミニチュアジオラマ
-
-美しく、非常に詳細な、手作りの3D紙アートイラストレーションを作成してください。[あなたの主題/オブジェクト]を特徴として
-
-#### 📝 プロンプト
-
-```
-GPT Image 2 on ChatGPT
-
-MASTER PROMPT — KOREAN HANJI PAPER ART | WHIMSICAL 3D MINIATURE DIORAMA
-
-Create a beautiful, highly detailed, handcrafted 3D paper-art illustration featuring [YOUR SUBJECT / OBJECT / CITY / SCENE], reimagined as a whimsical miniature world inspired by
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22525_0.jpg" width="600" alt="韓国ハンジ紙アートミニチュアジオラマ - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22525_1.jpg" width="600" alt="韓国ハンジ紙アートミニチュアジオラマ - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22525_2.jpg" width="600" alt="韓国ハンジ紙アートミニチュアジオラマ - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22525_3.jpg" width="600" alt="韓国ハンジ紙アートミニチュアジオラマ - Image 4">
-</div>
-
-##### Image 5
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22525_4.jpg" width="600" alt="韓国ハンジ紙アートミニチュアジオラマ - Image 5">
-</div>
-
-##### Image 6
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22525_5.jpg" width="600" alt="韓国ハンジ紙アートミニチュアジオラマ - Image 6">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Visual AI Club](https://x.com/visualaiclub)
-- **ソース:** [Twitter Post](https://x.com/visualaiclub/status/2128900334009356726)
-- **公開日:** 2026年12月4日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=22525&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 5: シネマティックテニスファッションコラージュ
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-GPT Image 2 on ChatGPT 🔥
-
-プロンプト :
-
-シネマティックスポーツファッションコラージュ、3パネルレイアウト、トップパネルは巨大な傾いたテニスラケットに自信を持って座る女性テニス選手の大きなヒーローショット、ディー
-
-#### 📝 プロンプト
-
-```
-Cinematic sports fashion collage, 3-panel layout, top panel large hero shot of a female tennis athlete sitting confidently on an oversized tilted tennis racket, deep green luxury court backdrop, reflective glossy floor, bold oversized
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22528_0.jpg" width="600" alt="シネマティックテニスファッションコラージュ - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Aniya](https://x.com/aniyaintel)
-- **ソース:** [Twitter Post](https://x.com/aniyaintel/status/2128707338840498346)
-- **公開日:** 2026年12月4日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=22528&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 6: もう半分のポップアートポートレート
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-GPT Image 2 on ChatGPT
-
-生成前に1枚の参照画像をアップロードしてください
-
-メインプロンプト
-
-「もう半分」と題された、自然な写真とボーを組み合わせたハイパーリアリスティックな編集コンセプチュアルポートレートを作成してください
-
-#### 📝 プロンプト
-
-```
-GPT Image 2 on ChatGPT
-
-UPLOAD ONE REFERENCE IMAGE BEFORE GENERATING
-
-MAIN PROMPT
-
-Create a hyper-realistic editorial conceptual portrait titled “The Other Half,” combining natural photography with bold 1960s-inspired Pop Art. Use the uploaded image only as a reference for the
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22540_0.jpg" width="600" alt="もう半分のポップアートポートレート - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22540_1.jpg" width="600" alt="もう半分のポップアートポートレート - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22540_2.jpg" width="600" alt="もう半分のポップアートポートレート - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22540_3.jpg" width="600" alt="もう半分のポップアートポートレート - Image 4">
-</div>
-
-##### Image 5
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22540_4.jpg" width="600" alt="もう半分のポップアートポートレート - Image 5">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Visual AI Club](https://x.com/visualaiclub)
-- **ソース:** [Twitter Post](https://x.com/visualaiclub/status/2128522793134195013)
-- **公開日:** 2026年12月3日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=22540&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 7: ラグジュアリーテックファッションキャンペーン
-
-![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
-
-#### 📖 説明
-
-GPT Image 2 on ChatGPT 
-
-プロンプト :
-
-ラグジュアリーテックファッションキャンペーン、彫刻的なオブジェクトのように水平に置かれた特大のプロフェッショナル望遠カメラレンズ、白いショーツとフィットしたクルーの女性モデル
-
-#### 📝 プロンプト
-
-```
-A Luxury tech fashion campaign, oversized professional telephoto camera lens placed horizontally like a sculptural object, female model in white shorts and fitted crop top sitting confidently on the lens, one leg bent and one extended downward,
-```
-
-#### 🖼️ 生成画像
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22551_0.jpg" width="600" alt="ラグジュアリーテックファッションキャンペーン - Image 1">
-</div>
-
-#### 📌 詳細
-
-- **作者:** [Aniya](https://x.com/aniyaintel)
-- **ソース:** [Twitter Post](https://x.com/aniyaintel/status/2127973365331980596)
-- **公開日:** 2026年12月2日
-- **言語:** JA-JP
-
-**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=22551&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 8: AIモデルウェブサイトのスクリーンショット
+### No. 2: AIモデルウェブサイトのスクリーンショット
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -736,7 +437,7 @@ a computer screen showing a website with AI models and video thumbnails, vibrant
 
 ---
 
-### No. 9: 高級旅行ファッション エディトリアル 崖の上の情景
+### No. 3: 高級旅行ファッション エディトリアル 崖の上の情景
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -775,7 +476,7 @@ Ultra-realistic luxury travel fashion editorial photography featuring a sophisti
 
 ---
 
-### No. 10: AIモデルウェブサイトのスクリーンショット
+### No. 4: AIモデルウェブサイトのスクリーンショット
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -814,7 +515,7 @@ An ancient, towering tree with massive twisted roots stands at the center of a l
 
 ---
 
-### No. 11: 高級旅行ファッション エディトリアル 崖の上の情景
+### No. 5: 高級旅行ファッション エディトリアル 崖の上の情景
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -853,7 +554,7 @@ Use my uploaded image as a STRICT facial reference with absolute identity preser
 
 ---
 
-### No. 12: 伝統衣装でのミラーセルフィー
+### No. 6: 伝統衣装でのミラーセルフィー
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -886,7 +587,7 @@ A high-quality mirror selfie of a beautiful young woman with stylish, messy, hig
 
 ---
 
-### No. 13: ギターを持つスタイリッシュな男性の映画的ポートレート
+### No. 7: ギターを持つスタイリッシュな男性の映画的ポートレート
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -925,7 +626,7 @@ Create a hyper-realistic cinematic portrait of an intense, stylish man with a gu
 
 ---
 
-### No. 14: ラグジュアリーサマーストリートウェアファッションポスタープロンプト
+### No. 8: ラグジュアリーサマーストリートウェアファッションポスタープロンプト
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -960,7 +661,7 @@ Vibe: [Character Vibe] (Sweet girl / Sophisticated cool woman / Cool & aloof /
 
 ---
 
-### No. 15: コバルトブルーの背景を伴うスタジオファッションポートレート
+### No. 9: コバルトブルーの背景を伴うスタジオファッションポートレート
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1011,7 +712,7 @@ Professional studio fashion portrait, cobalt blue background, beautiful Japanese
 
 ---
 
-### No. 16: 人間の脳解剖学の科学雑誌風インフォグラフィック
+### No. 10: 人間の脳解剖学の科学雑誌風インフォグラフィック
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1044,7 +745,7 @@ A scientific journal style infographic poster in 16:9 horizontal format about th
 
 ---
 
-### No. 17: リアルなミニチュアスポーツフィギュアプロンプト
+### No. 11: リアルなミニチュアスポーツフィギュアプロンプト
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1095,7 +796,7 @@ Turn [uploaded_photo] into a realistic miniature isometric figurine, full body, 
 
 ---
 
-### No. 18: 落書きとミクロストーリーを伴う陽気な構図
+### No. 12: 落書きとミクロストーリーを伴う陽気な構図
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1140,7 +841,7 @@ Layout:
 
 ---
 
-### No. 19: 新聞キオスクでのビンテージ富士フィルム風ポートレート
+### No. 13: 新聞キオスクでのビンテージ富士フィルム風ポートレート
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1185,7 +886,7 @@ Use the uploaded person as the only subject, strictly preserve real facial featu
 
 ---
 
-### No. 20: 壁画作家のインフォグラフィックストーリーボードポスタープロンプト
+### No. 14: 壁画作家のインフォグラフィックストーリーボードポスタープロンプト
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1218,7 +919,7 @@ Create a crisp, clean infographic storyboard poster for THE MURALIST. Wide 16:9 
 
 ---
 
-### No. 21: ダイナミックなプレイヤー画像生成プロンプト
+### No. 15: ダイナミックなプレイヤー画像生成プロンプト
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1269,7 +970,7 @@ Create a crisp, clean infographic storyboard poster for THE MURALIST. Wide 16:9 
 
 ---
 
-### No. 22: 日中、横断歩道を渡るスタイリッシュな女性
+### No. 16: 日中、横断歩道を渡るスタイリッシュな女性
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1302,7 +1003,7 @@ A stylish young woman with long dark brown hair and round black glasses walks co
 
 ---
 
-### No. 23: アルパカと一緒の晴れた屋外セルフィー女性
+### No. 17: アルパカと一緒の晴れた屋外セルフィー女性
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1335,7 +1036,7 @@ A bright, sunny outdoor selfie of a young woman with long, windblown reddish-bro
 
 ---
 
-### No. 24: ハイエンドスタジオファッションポートレートプロンプト
+### No. 18: ハイエンドスタジオファッションポートレートプロンプト
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1386,7 +1087,7 @@ Create a high-end studio fashion portrait inspired by the uploaded blue-backgrou
 
 ---
 
-### No. 25: シネマティックな都市ストリートポートレートとモーションブラー
+### No. 19: シネマティックな都市ストリートポートレートとモーションブラー
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1419,7 +1120,7 @@ Cinematic urban street portrait, a young woman with short tousled hair stands pe
 
 ---
 
-### No. 26: 深紅の髪と幻想的な特徴を持つ女性
+### No. 20: 深紅の髪と幻想的な特徴を持つ女性
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1452,7 +1153,7 @@ A breathtakingly beautiful young woman with long flowing wavy crimson-red hair, 
 
 ---
 
-### No. 27: Apple Watch Ultra 3 一貫性 山岳登山広告
+### No. 21: Apple Watch Ultra 3 一貫性 山岳登山広告
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1498,7 +1199,7 @@ An athlete climbing a mountain at dawn, luxury expedition atmosphere, dramatic l
 
 ---
 
-### No. 28: Y2K ストリートウェア エディトリアル ポスターデザイン
+### No. 22: Y2K ストリートウェア エディトリアル ポスターデザイン
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1531,7 +1232,7 @@ Ultra-modern Y2K streetwear editorial poster design featuring a stylish young wo
 
 ---
 
-### No. 29: 太陽を起こした雄鶏
+### No. 23: 太陽を起こした雄鶏
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -1564,7 +1265,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 30: オーバーヘッド・ミラー・セルフィーと大げさなポーズ
+### No. 24: オーバーヘッド・ミラー・セルフィーと大げさなポーズ
 
 ![Language-ZH](https://img.shields.io/badge/Language-ZH-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1598,7 +1299,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 31: ブラウンのモノトーンで統一したスタジオでの座り姿のポートレート
+### No. 25: ブラウンのモノトーンで統一したスタジオでの座り姿のポートレート
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1632,7 +1333,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 32: スーパーの卵パックを持つ女性のポートレート
+### No. 26: スーパーの卵パックを持つ女性のポートレート
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1666,7 +1367,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 33: 日本語 AI マンガデモページ
+### No. 27: 日本語 AI マンガデモページ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1770,7 +1471,7 @@ AI によるマンガのテキスト品質をアピールするのに最適な�
 
 ---
 
-### No. 34: 狼を連れたワイルドなファンタジー戦士
+### No. 28: 狼を連れたワイルドなファンタジー戦士
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1804,7 +1505,7 @@ AI によるマンガのテキスト品質をアピールするのに最適な�
 
 ---
 
-### No. 35: 夢幻的な山水画風の女性シルエット
+### No. 29: 夢幻的な山水画風の女性シルエット
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1838,7 +1539,7 @@ AI によるマンガのテキスト品質をアピールするのに最適な�
 
 ---
 
-### No. 36: 夕日に映える豪華絢爛な秋の女帝
+### No. 30: 夕日に映える豪華絢爛な秋の女帝
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -1871,7 +1572,7 @@ AI によるマンガのテキスト品質をアピールするのに最適な�
 
 ---
 
-### No. 37: 優雅なアニメ風女剣士の 4 コマシート
+### No. 31: 優雅なアニメ風女剣士の 4 コマシート
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -1904,7 +1605,7 @@ AI によるマンガのテキスト品質をアピールするのに最適な�
 
 ---
 
-### No. 38: アニメ風侍ゲーム広告ポスター
+### No. 32: アニメ風侍ゲーム広告ポスター
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -1949,7 +1650,7 @@ AI によるマンガのテキスト品質をアピールするのに最適な�
 
 ---
 
-### No. 39: クリスタルビーストを従えた北欧神話風の天空の戦士
+### No. 33: クリスタルビーストを従えた北欧神話風の天空の戦士
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -1982,7 +1683,7 @@ AI によるマンガのテキスト品質をアピールするのに最適な�
 
 ---
 
-### No. 40: ロボット画家のコラージュ広告
+### No. 34: ロボット画家のコラージュ広告
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2016,7 +1717,7 @@ AI によるマンガのテキスト品質をアピールするのに最適な�
 
 ---
 
-### No. 41: レトロな ChatGPT Images 2.0 スペースポスター
+### No. 35: レトロな ChatGPT Images 2.0 スペースポスター
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2050,7 +1751,7 @@ ChatGPT Images 2.0 を宇宙時代のロケット広告として描いた、風�
 
 ---
 
-### No. 42: モノクローム Infra ブランドキットボード
+### No. 36: モノクローム Infra ブランドキットボード
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2084,7 +1785,7 @@ ChatGPT Images 2.0 を宇宙時代のロケット広告として描いた、風�
 
 ---
 
-### No. 43: フォトリアルな制服姿の神社ポートレート
+### No. 37: フォトリアルな制服姿の神社ポートレート
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2118,7 +1819,7 @@ ChatGPT Images 2.0 を宇宙時代のロケット広告として描いた、風�
 
 ---
 
-### No. 44: カントリーボール：ホルムズ海峡の対峙
+### No. 38: カントリーボール：ホルムズ海峡の対峙
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2152,7 +1853,7 @@ ChatGPT Images 2.0 を宇宙時代のロケット広告として描いた、風�
 
 ---
 
-### No. 45: カントリーボール：ホルムズ海峡の対峙
+### No. 39: カントリーボール：ホルムズ海峡の対峙
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2186,7 +1887,7 @@ ChatGPT Images 2.0 を宇宙時代のロケット広告として描いた、風�
 
 ---
 
-### No. 46: アニメ風ポップアート・プロテストポスター
+### No. 40: アニメ風ポップアート・プロテストポスター
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2220,7 +1921,7 @@ ChatGPT Images 2.0 を宇宙時代のロケット広告として描いた、風�
 
 ---
 
-### No. 47: 目隠しをした呪術師の勝利ポーズ
+### No. 41: 目隠しをした呪術師の勝利ポーズ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2254,7 +1955,7 @@ ChatGPT Images 2.0 を宇宙時代のロケット広告として描いた、風�
 
 ---
 
-### No. 48: 日本のファンタジー映画「翼の豚」ポスター
+### No. 42: 日本のファンタジー映画「翼の豚」ポスター
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2287,7 +1988,7 @@ ChatGPT Images 2.0 を宇宙時代のロケット広告として描いた、風�
 
 ---
 
-### No. 49: ムードのあるモザイク加工済み室内自撮りポートレート
+### No. 43: ムードのあるモザイク加工済み室内自撮りポートレート
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2321,7 +2022,7 @@ ChatGPT Images 2.0 を宇宙時代のロケット広告として描いた、風�
 
 ---
 
-### No. 50: レトロな中国の子供時代の思い出ポスター
+### No. 44: レトロな中国の子供時代の思い出ポスター
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2355,7 +2056,7 @@ ChatGPT Images 2.0 を宇宙時代のロケット広告として描いた、風�
 
 ---
 
-### No. 51: 月面銭湯コメディ漫画ページ
+### No. 45: 月面銭湯コメディ漫画ページ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2389,7 +2090,7 @@ ChatGPT Images 2.0 を宇宙時代のロケット広告として描いた、風�
 
 ---
 
-### No. 52: ヴィンテージ風 日本ファンタジー魔法新聞
+### No. 46: ヴィンテージ風 日本ファンタジー魔法新聞
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2423,7 +2124,7 @@ ChatGPT Images 2.0 を宇宙時代のロケット広告として描いた、風�
 
 ---
 
-### No. 53: キャラクターデザイン参照シート
+### No. 47: キャラクターデザイン参照シート
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2457,7 +2158,7 @@ ChatGPT Images 2.0 を宇宙時代のロケット広告として描いた、風�
 
 ---
 
-### No. 54: 韓国のスポーツドリンクのセレブリティ広告ポスター
+### No. 48: 韓国のスポーツドリンクのセレブリティ広告ポスター
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2491,7 +2192,7 @@ ChatGPT Images 2.0 を宇宙時代のロケット広告として描いた、風�
 
 ---
 
-### No. 55: 韓国の米飲料パロディ広告ポスター
+### No. 49: 韓国の米飲料パロディ広告ポスター
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2529,7 +2230,7 @@ ChatGPT Images 2.0 を宇宙時代のロケット広告として描いた、風�
 
 ---
 
-### No. 56: 身体検査問題のレイアウト
+### No. 50: 身体検査問題のレイアウト
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2581,7 +2282,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 57: インディーコミックブックページ
+### No. 51: インディーコミックブックページ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2615,7 +2316,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 58: 日本のジャングル・テーマパーク風パロディポスター
+### No. 52: 日本のジャングル・テーマパーク風パロディポスター
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2649,7 +2350,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 59: 1960 年代フランス・ヌーヴェルヴァーグ風映画ポスター
+### No. 53: 1960 年代フランス・ヌーヴェルヴァーグ風映画ポスター
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2689,7 +2390,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 60: 生命の宿る地球の傍らに浮かぶ宇宙飛行士
+### No. 54: 生命の宿る地球の傍らに浮かぶ宇宙飛行士
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2728,7 +2429,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 61: カラー少年漫画のページ
+### No. 55: カラー少年漫画のページ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2764,7 +2465,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 62: スチームパンク・ヴィンテージ風動画プラットフォーム UI
+### No. 56: スチームパンク・ヴィンテージ風動画プラットフォーム UI
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2798,7 +2499,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 63: ヴィンテージ風韓国海苔巻き（キンパ）レシピポスター
+### No. 57: ヴィンテージ風韓国海苔巻き（キンパ）レシピポスター
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2832,7 +2533,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 64: マクドナルドでのリアルな自撮りポートレート
+### No. 58: マクドナルドでのリアルな自撮りポートレート
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2865,7 +2566,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 65: リアルな Sam's Club でのショッピングスナップショット
+### No. 59: リアルな Sam's Club でのショッピングスナップショット
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2898,7 +2599,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 66: スチームパンク風 ElectroVid ホームページモックアップ
+### No. 60: スチームパンク風 ElectroVid ホームページモックアップ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2932,7 +2633,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 67: ヴィンテージ風フランス風クレープのレシピポスター
+### No. 61: ヴィンテージ風フランス風クレープのレシピポスター
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2966,7 +2667,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 68: 四季の連続パノラマ
+### No. 62: 四季の連続パノラマ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3004,7 +2705,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 69: キャラクター参照を活用したミニマルで映画的な縦型ポスター
+### No. 63: キャラクター参照を活用したミニマルで映画的な縦型ポスター
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3060,7 +2761,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 70: 自転車に乗る幾何学的な鳥
+### No. 64: 自転車に乗る幾何学的な鳥
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3093,7 +2794,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 71: ディスプレイスタンドをウッドデッキ上に配置
+### No. 65: ディスプレイスタンドをウッドデッキ上に配置
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3126,7 +2827,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 72: ちびサメ・アドベンチャー 映画ポスター
+### No. 66: ちびサメ・アドベンチャー 映画ポスター
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3160,7 +2861,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 73: 10 代向けブラックホール物理学インフォグラフィック
+### No. 67: 10 代向けブラックホール物理学インフォグラフィック
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3199,7 +2900,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 74: 認知バイアスに関する Instagram インフォグラフィック
+### No. 68: 認知バイアスに関する Instagram インフォグラフィック
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3233,7 +2934,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 75: アルベドのコスプレ Instagram スナップショット
+### No. 69: アルベドのコスプレ Instagram スナップショット
 
 ![Language-ZH](https://img.shields.io/badge/Language-ZH-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3267,7 +2968,7 @@ Instagram ストーリー風の、反抗的で表情豊かなコスプレ写真�
 
 ---
 
-### No. 76: 夕暮れの屋上と猫耳女子高生のアニメ風イラスト
+### No. 70: 夕暮れの屋上と猫耳女子高生のアニメ風イラスト
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3301,7 +3002,7 @@ Instagram ストーリー風の、反抗的で表情豊かなコスプレ写真�
 
 ---
 
-### No. 77: ビューティー系モバイルランディングページ 3 選
+### No. 71: ビューティー系モバイルランディングページ 3 選
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3335,7 +3036,7 @@ AI で生成したコスメブランドのランディングページコンセ�
 
 ---
 
-### No. 78: マルチ業界向け日本語広告コラージュ
+### No. 72: マルチ業界向け日本語広告コラージュ
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3369,7 +3070,7 @@ AI で生成したコスメブランドのランディングページコンセ�
 
 ---
 
-### No. 79: 未来的なサイバーパンク音楽市場
+### No. 73: 未来的なサイバーパンク音楽市場
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3409,7 +3110,7 @@ AI で生成したコスメブランドのランディングページコンセ�
 
 ---
 
-### No. 80: 4 コマ漫画風ラブコメページ
+### No. 74: 4 コマ漫画風ラブコメページ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3442,7 +3143,7 @@ AI で生成したコスメブランドのランディングページコンセ�
 
 ---
 
-### No. 81: ムード漂う海岸沿いのロードトリップ・ポートレート
+### No. 75: ムード漂う海岸沿いのロードトリップ・ポートレート
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3476,7 +3177,7 @@ AI で生成したコスメブランドのランディングページコンセ�
 
 ---
 
-### No. 82: ラグジュアリーファッション誌の見開きページ
+### No. 76: ラグジュアリーファッション誌の見開きページ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3510,7 +3211,7 @@ AI で生成したコスメブランドのランディングページコンセ�
 
 ---
 
-### No. 83: 2000 年代初頭のコンピュータ室と ChatGPT
+### No. 77: 2000 年代初頭のコンピュータ室と ChatGPT
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3544,7 +3245,7 @@ AI で生成したコスメブランドのランディングページコンセ�
 
 ---
 
-### No. 84: カラスと犬を伴うパティオでのシュールなポートレート
+### No. 78: カラスと犬を伴うパティオでのシュールなポートレート
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3578,7 +3279,7 @@ AI で生成したコスメブランドのランディングページコンセ�
 
 ---
 
-### No. 85: 学術経済学チャートシミュレーション
+### No. 79: 学術経済学チャートシミュレーション
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3612,7 +3313,7 @@ AI で生成したコスメブランドのランディングページコンセ�
 
 ---
 
-### No. 86: レオナルド・ダ・ヴィンチによるモナ・リザの制作
+### No. 80: レオナルド・ダ・ヴィンチによるモナ・リザの制作
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3663,7 +3364,7 @@ AI で生成したコスメブランドのランディングページコンセ�
 
 ---
 
-### No. 87: 黒いドレスで踊る女性
+### No. 81: 黒いドレスで踊る女性
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3697,7 +3398,7 @@ AI で生成したコスメブランドのランディングページコンセ�
 
 ---
 
-### No. 88: アニメキャラクターをリファレンスラウンジに追加
+### No. 82: アニメキャラクターをリファレンスラウンジに追加
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3731,7 +3432,7 @@ AI で生成したコスメブランドのランディングページコンセ�
 
 ---
 
-### No. 89: Velvedia キャラクターリファレンスシート
+### No. 83: Velvedia キャラクターリファレンスシート
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3771,7 +3472,7 @@ AI で生成したコスメブランドのランディングページコンセ�
 
 ---
 
-### No. 90: 映画のようなシーンにペットを登場させる
+### No. 84: 映画のようなシーンにペットを登場させる
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3811,7 +3512,7 @@ AI で生成したコスメブランドのランディングページコンセ�
 
 ---
 
-### No. 91: 抽象芸術的な科学グラフ
+### No. 85: 抽象芸術的な科学グラフ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3863,7 +3564,7 @@ Jean-Michel Basquiat の独特なスタイルとヴォイニッチ手稿の美�
 
 ---
 
-### No. 92: レトロなピクセルアートの山岳渓谷
+### No. 86: レトロなピクセルアートの山岳渓谷
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3896,7 +3597,7 @@ Jean-Michel Basquiat の独特なスタイルとヴォイニッチ手稿の美�
 
 ---
 
-### No. 93: 8 コマ GPT-Image-2 マンガ風プロモーション
+### No. 87: 8 コマ GPT-Image-2 マンガ風プロモーション
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3930,7 +3631,7 @@ Jean-Michel Basquiat の独特なスタイルとヴォイニッチ手稿の美�
 
 ---
 
-### No. 94: モダンなアイスコーヒーの広告デザイン
+### No. 88: モダンなアイスコーヒーの広告デザイン
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3964,7 +3665,7 @@ Jean-Michel Basquiat の独特なスタイルとヴォイニッチ手稿の美�
 
 ---
 
-### No. 95: 日本語版 AI 診療明細書
+### No. 89: 日本語版 AI 診療明細書
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3998,7 +3699,7 @@ AI モデル向けに作成された、リアルな日本語の医療明細書�
 
 ---
 
-### No. 96: 日本語 AI モデル用処方箋シート
+### No. 90: 日本語 AI モデル用処方箋シート
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4119,7 +3820,7 @@ AI モデル向けのユーモラスな日本語処方箋を模した、リア�
 
 ---
 
-### No. 97: ChatGPT 用 処方箋ジョークセット
+### No. 91: ChatGPT 用 処方箋ジョークセット
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4166,7 +3867,7 @@ ChatGPT をテーマにした、ユーモアあふれる日本の処方箋と薬
 
 ---
 
-### No. 98: Gatebox3 ホログラムデバイス広告
+### No. 92: Gatebox3 ホログラムデバイス広告
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4199,7 +3900,7 @@ ChatGPT をテーマにした、ユーモアあふれる日本の処方箋と薬
 
 ---
 
-### No. 99: 感情を揺さぶる日本映画のチラシ用プロンプト
+### No. 93: 感情を揺さぶる日本映画のチラシ用プロンプト
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4233,7 +3934,7 @@ ChatGPT をテーマにした、ユーモアあふれる日本の処方箋と薬
 
 ---
 
-### No. 100: 検閲済みオフィス漫画の対立シーン
+### No. 94: 検閲済みオフィス漫画の対立シーン
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4266,7 +3967,7 @@ ChatGPT をテーマにした、ユーモアあふれる日本の処方箋と薬
 
 ---
 
-### No. 101: かわいい朝の挨拶フィギュア風ステッカー
+### No. 95: かわいい朝の挨拶フィギュア風ステッカー
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4299,7 +4000,7 @@ ChatGPT をテーマにした、ユーモアあふれる日本の処方箋と薬
 
 ---
 
-### No. 102: 日本語の 4 分割ヒーリング広告コラージュ
+### No. 96: 日本語の 4 分割ヒーリング広告コラージュ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4333,7 +4034,7 @@ ChatGPT をテーマにした、ユーモアあふれる日本の処方箋と薬
 
 ---
 
-### No. 103: VINCO エディトリアル・ムードボードのスクリーンショット
+### No. 97: VINCO エディトリアル・ムードボードのスクリーンショット
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4373,7 +4074,7 @@ ChatGPT をテーマにした、ユーモアあふれる日本の処方箋と薬
 
 ---
 
-### No. 104: テック系チュートリアル用サムネイル（UIモックアップ付き）
+### No. 98: テック系チュートリアル用サムネイル（UIモックアップ付き）
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4407,7 +4108,7 @@ ChatGPT をテーマにした、ユーモアあふれる日本の処方箋と薬
 
 ---
 
-### No. 105: 秋の公園で読書をする人物のストックフォト
+### No. 99: 秋の公園で読書をする人物のストックフォト
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4441,7 +4142,7 @@ ChatGPT をテーマにした、ユーモアあふれる日本の処方箋と薬
 
 ---
 
-### No. 106: グリーンバックの前に立つシネマティックなグループ
+### No. 100: グリーンバックの前に立つシネマティックなグループ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4474,7 +4175,7 @@ ChatGPT をテーマにした、ユーモアあふれる日本の処方箋と薬
 
 ---
 
-### No. 107: 唐代貴婦とミニオンの工筆画
+### No. 101: 唐代貴婦とミニオンの工筆画
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4508,7 +4209,7 @@ ChatGPT をテーマにした、ユーモアあふれる日本の処方箋と薬
 
 ---
 
-### No. 108: 白い羊を抱くファンタジーの女性
+### No. 102: 白い羊を抱くファンタジーの女性
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4542,7 +4243,7 @@ ChatGPT をテーマにした、ユーモアあふれる日本の処方箋と薬
 
 ---
 
-### No. 109: ピンクでかわいいアイドル風リップスティックのポートレート
+### No. 103: ピンクでかわいいアイドル風リップスティックのポートレート
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4576,7 +4277,7 @@ ChatGPT をテーマにした、ユーモアあふれる日本の処方箋と薬
 
 ---
 
-### No. 110: モダンな広告レイアウトデザイン
+### No. 104: モダンな広告レイアウトデザイン
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4614,7 +4315,7 @@ ChatGPT をテーマにした、ユーモアあふれる日本の処方箋と薬
 
 ---
 
-### No. 111: World of Warcraft 風のレイド
+### No. 105: World of Warcraft 風のレイド
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4648,7 +4349,7 @@ ChatGPT をテーマにした、ユーモアあふれる日本の処方箋と薬
 
 ---
 
-### No. 112: 量子猫マンガ
+### No. 106: 量子猫マンガ
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4682,7 +4383,7 @@ ChatGPT をテーマにした、ユーモアあふれる日本の処方箋と薬
 
 ---
 
-### No. 113: 青髪のアニメキャラクターシート
+### No. 107: 青髪のアニメキャラクターシート
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4716,7 +4417,7 @@ ChatGPT をテーマにした、ユーモアあふれる日本の処方箋と薬
 
 ---
 
-### No. 114: ノスタルジックなソフトウェアインターフェース
+### No. 108: ノスタルジックなソフトウェアインターフェース
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4750,7 +4451,7 @@ ChatGPT をテーマにした、ユーモアあふれる日本の処方箋と薬
 
 ---
 
-### No. 115: 羊の女の子の可愛いオフィス漫画ページ
+### No. 109: 羊の女の子の可愛いオフィス漫画ページ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4796,7 +4497,7 @@ ChatGPT をテーマにした、ユーモアあふれる日本の処方箋と薬
 
 ---
 
-### No. 116: アニメ風夕暮れの映画ポスター
+### No. 110: アニメ風夕暮れの映画ポスター
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4830,7 +4531,7 @@ ChatGPT をテーマにした、ユーモアあふれる日本の処方箋と薬
 
 ---
 
-### No. 117: 初心者向けコイン収集マンガページ
+### No. 111: 初心者向けコイン収集マンガページ
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4864,7 +4565,7 @@ ChatGPT をテーマにした、ユーモアあふれる日本の処方箋と薬
 
 ---
 
-### No. 118: ピクセルアート風映画ポスターのプロンプト
+### No. 112: ピクセルアート風映画ポスターのプロンプト
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4898,7 +4599,7 @@ ChatGPT をテーマにした、ユーモアあふれる日本の処方箋と薬
 
 ---
 
-### No. 119: ワイドボディ Volvo 240 スペックボード
+### No. 113: ワイドボディ Volvo 240 スペックボード
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4938,7 +4639,7 @@ ChatGPT をテーマにした、ユーモアあふれる日本の処方箋と薬
 
 ---
 
-### No. 120: 自転車に乗るペリカンのミニマルなイラスト
+### No. 114: 自転車に乗るペリカンのミニマルなイラスト
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4971,11 +4672,234 @@ ChatGPT をテーマにした、ユーモアあふれる日本の処方箋と薬
 
 ---
 
+### No. 115: 猫の嫉妬を描いたかわいい 4 コマ漫画
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 説明
+
+このプロンプトは、SNS 投稿やマンガ風のユーモア、心温まるペットのイラストに最適な、手描き風の温かみのある猫の 4 コマ漫画を生成します。
+
+#### 📝 プロンプト
+
+```
+淡いクリーム色の背景に、太い黒枠とわずかにテクスチャ感のある紙の質感を加えた、柔らかく温かみのある日常系スタイルの手描き風 4 コマ漫画。丸みを帯びたシンプルな猫のキャラクター、表情豊かな顔立ち、すっきりとした黒の輪郭線、落ち着いた自然な色合い、そして優しいマンガ風の表現を用いてください。左上のコマには 2 匹の猫を描きます。1 匹はダークブラウンの縞模様と白い口元を持つ茶トラ猫で、目を閉じて満足そうに座っています。もう 1 匹は頭にダークブラウンの斑点がある白猫で、隣に立って茶トラ猫の頬を愛情を込めて舐めています。幸せな毛づくろいの様子を表すために、2 匹の上に小さな黒い音符を 2 つ追加してください。右上のコマには、手前に白と茶の斑点模様の猫を描き、右側に立っている小さな三毛の子猫の方を向かせます。子猫の上に「めい」という日本語のテキストが入った吹き出しを追加してください。左下のコマには 3 匹の猫を一緒に描きます。左側に驚いたような、あるいは無表情な茶トラ猫、右側に陽気な様子の斑点模様の白猫、そして中央手前に見上げるような小さな三毛の子猫を配置してください。右下のコマには、茶トラ猫のアップを描きます。正面を向き、黄緑色の目を細めて怒ったような嫉妬の表情を浮かべています。顔の近くに短い強調線を 2 本、右側に小さな怒りマークを 1 つ追加してください。茶トラ猫が毛づくろいされて幸せだったところに新しい子猫が現れるという視覚的なジョークを交え、全体的に居心地が良くコミカルなトーンを維持してください。フラットな色使いと最小限の影付けで、魅力的な日本の Web マンガのような雰囲気を出してください。
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14503_1.jpg" width="600" alt="猫の嫉妬を描いたかわいい 4 コマ漫画 - Image 1">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Maoku](https://x.com/Maoku)
+- **ソース:** [Twitter Post](https://x.com/Maoku/status/2046713681741038048#reversed-0)
+- **公開日:** 2026年4月21日
+- **言語:** EN
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=14503&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 116: 108 体のちびファンタジー・マンダラ
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 説明
+
+108 体のユニークなちび神話生物を同心円状のマンダラに配置した、非常に詳細なワイドファンタジーポスター。装飾的なキーアートやショーケース用のイラストに最適です。
+
+#### 📝 プロンプト
+
+```
+中央に輝くエンブレムを配し、その周囲を同心円状に 108 体の個性豊かなちびキャラクターが囲む、超高精細な巨大ファンタジー・マンダラポスターです。全体的に完璧な対称性を保ち、豪華なコレクターズ・ミューラルのように横長のキャンバスを埋め尽くす構成となっています。中央には黄金に輝くコアを配置し、その周りを 9 体のちび動物ファンタジー・マスコットが円形のメダル状に囲みます。各キャラクターは、大きな頭に小さな体、表情豊かな瞳、そして豪華な衣装のディテールが特徴です。その周囲には、残りの 99 体のキャラクターが均等な間隔で同心円状に配置され、各キャラクターは扇形のセグメントに収まり、それぞれが独自の属性や神話的なバリエーションとしてデザインされています。キツネ、ウサギ、ネコ、オオカミ、ライオン、鳥、ドラゴン、シカ、そしてハイブリッドな獣のキャラクターなど、すべてがキュートなスーパーデフォルメスタイルで描かれつつ、壮大なハイファンタジーの鎧、ローブ、冠、羽、角、宝石、マント、杖、魔法のアクセサリーを身にまとっています。色、シルエット、種族の特徴、属性テーマを通じてすべてのキャラクターを視覚的に区別しつつ、統一された絵画調のアニメ・ファンタジーの美学を維持してください。
+
+輝くゴールド、アイボリー、クリーム、バイオレット、インディゴ、サファイア、ソフトアンバーを基調とし、クリムゾン、アイシーシアン、エメラルド、サンセットオレンジをアクセントにした豊かなパレットを使用してください。神聖な天体図や黄道十二宮のホイールのような雰囲気を与え、各円環はエレガントな金色の境界線と弧状の仕切りで区切ります。多くのキャラクターの周囲には、輝く魔法のエネルギー、火花、光輪、渦巻く炎、霧、雪、雲、水しぶき、稲妻の渦、花のモチーフ、天体の粒子を加えてください。外周には、境界線に統合されたいくつかの大きな装飾的ガーディアンのイラストを配置します。左上に明るい太陽のメダル、右上に円形パネルに入った白いフェニックスのような鳥、右下に花やスターバーストのメダル、左下に円形パネルに入った炎のキャラクターの集団、さらに左右の端には大きな属性獣のフィギュアを配置します。イルミネーテッド・マニュスクリプト（装飾写本）やファンタジータロットのデザインから着想を得た、フィリグリー、コーナーメダル、幾何学的なトリム、神秘的なモチーフを用いた精巧なアンティーク調の装飾枠で全体を囲んでください。
+
+ポスター印刷を想定した 4k ファンタジーイラストのように、非常に高密度で鮮明なレンダリングを施してください。画像全体にわたって小さなキャラクターのシルエットが判別でき、複雑な線画、柔らかな水彩テクスチャの陰影、輝くハイライト、そして洗練されたトレーディングカードゲームのコンセプトアートのような仕上がりを目指します。豊かさ、調和、そして放射状の秩序を強調し、神話的な属性マスコットによる壮大なマンダラとして、合計 108 体のちびフィギュアを配置してください。
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14533_1.jpg" width="600" alt="108 体のちびファンタジー・マンダラ - Image 1">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [⚙gear machine@AI](https://x.com/grmchn4ai)
+- **ソース:** [Twitter Post](https://x.com/grmchn4ai/status/2046710765365944507#reversed-0)
+- **公開日:** 2026年4月21日
+- **言語:** EN
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=14533&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 117: 掛け算ドミノの教室アクティビティ
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 説明
+
+カラフルな掛け算ドミノボードゲームで遊ぶ子供たちのリアルな教室風景。教材、学校のプロモーション、算数アクティビティのビジュアルに最適です。
+
+#### 📝 プロンプト
+
+```
+算数の授業中の小学校の教室を捉えた、ドキュメンタリースタイルのリアルな写真。緑と青の制服を着た 10 人ほどの子供たちが木製の机を囲んで座り、カラフルな掛け算ドミノゲームに熱中している様子。カメラは子供の目線の高さにあり、手前のメインテーブルに向かってわずかに見下ろすアングル。画面中央には、ポルトガル語で「DOMINÓ DA MULTIPLICAÇÃO（掛け算ドミノ）」と下部に、「TREINANDO AS TABUADAS（九九の練習）」と中央に記された正方形の教育用ボードゲームを配置。その周囲を色鮮やかなドミノ風の掛け算タイルが囲んでいる。このメインボードを囲んで夢中になっている 4 人の子供たちを鮮明に描写する。1 人は黄色いタイルをボードに置き、1 人は色とりどりのタイルの束を持ち、1 人は左側から見守り、もう 1 人は手前で袖が青い服を着てピースを並べている。中央左と右下に「JOGO DE DOMINÓ」とラベルが貼られた浅い木箱を 2 つ配置し、それぞれの中にカラフルな長方形のドミノピースを入れる。机の上には鉛筆 3 本、ワークシート 2 枚、水筒 1 本、筆箱、ノート、予備のゲームタイルを自然に散らす。背景には、他の生徒たちが座る机、本棚、子供たちの絵が貼られたコルクボード、左側の壁には「TABUADA DE MULTIPLICAÇÃO（掛け算九九表）」と書かれた大きなポスターを、ピントをぼかして配置する。右側の高い窓から明るい自然光が差し込み、温かみのある活気に満ちた本物の学校の雰囲気を演出する。教育用ボードとタイルには、黄色、青、ピンク、緑、オレンジといった鮮やかな教室カラーを使用する。顔は目立たせないようにし、ハンズオン学習、協力、掛け算ドミノのアクティビティに焦点を当てる。縦構図、非常にリアルな写真、教室での何気ない瞬間、手前の鮮明なディテール、背景の柔らかな被写界深度。
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14632_1.jpg" width="600" alt="掛け算ドミノの教室アクティビティ - Image 1">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Lucas Rodrigues](https://x.com/olusrodri)
+- **ソース:** [Twitter Post](https://x.com/olusrodri/status/2046710556208288008#reversed-1)
+- **公開日:** 2026年4月21日
+- **言語:** EN
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=14632&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 118: 印刷用掛け算ドミノワークシート
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 説明
+
+掛け算の練習をドミノ合わせゲームで行うための、ブラジルポルトガル語のカラフルな教室用ワークシートです。教師、ホームスクーリング、印刷可能な算数アクティビティに最適です。
+
+#### 📝 プロンプト
+
+```
+ブラジルポルトガル語で作成された、縦型の印刷用教育ワークシートです。清潔感のある白い背景、遊び心のある教室向けデザイン、中央揃えの構成、太めの丸みを帯びたフォント、子供向けの明るい色使いで作成してください。最上部には、{argument name="headline text" default="DOMINÓ DA MULTIPLICAÇÃO"} と書かれた大きなネイビーブルーの見出しを配置し、その両側に小さな黄色の装飾的な光のラインを添えてください。その下に、白い大文字で {argument name="subtitle text" default="CONECTE A CONTA AO RESULTADO!"} と書かれた紫色のリボンバナーを配置します。バナーの下には、黒字で2行の指示文を中央揃えで追加してください：「Recorte as peças e embaralhe. Cada jogador pega 7 peças.」および「O objetivo é ficar sem peças!」。メインエリアには、4列×10行のグリッド状に等間隔で配置された40枚のドミノ風タイルを表示します。各タイルは、細いカラフルな枠線、白い塗りつぶし、中央の垂直仕切り、仕切り上の小さな黒い点を持つ、水平方向の角丸長方形です。左半分には数値の結果、または最初のタイルには「INÍCIO」という単語を入れ、右半分には掛け算の式を入れます。グリッド全体で紫、緑、青、オレンジ、ピンク、黄色といった枠線の色を交互に使用してください。40枚のタイルは、左から右、上から下への順で以下の通りです：1) 「INÍCIO | 1 × 1」、2) 「1 | 1 × 2」、3) 「2 | 1 × 3」、4) 「3 | 1 × 4」、5) 「4 | 1 × 5」、6) 「5 | 1 × 6」、7) 「6 | 1 × 7」、8) 「7 | 1 × 8」、9) 「8 | 1 × 9」、10) 「9 | 2 × 2」、11) 「4 | 2 × 3」、12) 「6 | 2 × 4」、13) 「8 | 2 × 5」、14) 「10 | 2 × 6」、15) 「12 | 2 × 7」、16) 「14 | 2 × 8」、17) 「16 | 2 × 9」、18) 「18 | 3 × 3」、19) 「9 | 3 × 4」、20) 「12 | 3 × 5」、21) 「15 | 3 × 6」、22) 「18 | 3 × 7」、23) 「21 | 3 × 8」、24) 「24 | 3 × 9」、25) 「27 | 4 × 4」、26) 「16 | 4 × 5」、27) 「20 | 4 × 6」、28) 「24 | 4 × 7」、29) 「28 | 4 × 8」、30) 「32 | 4 × 9」、31) 「36 | 5 × 5」、32) 「25 | 5 × 6」、33) 「30 | 5 × 7」、34) 「35 | 5 × 8」、35) 「40 | 5 × 9」、36) 「45 | 6 × 6」、37) 「36 | 6 × 7」、38) 「42 | 6 × 8」、39) 「48 | 6 × 9」、40) 「54 | 7 × 7」。下部には、幅の大部分を占める大きな角丸の紫色の破線ボックスを追加します。このボックスの左側には、太字の紫の大文字で「COMO JOGAR:」というセクションタイトルを配置し、その後に黒字で4つの箇条書きを続けます：「Coloque a peça “INÍCIO” na mesa.」、「Os jogadores, na sua vez, devem encaixar uma peça cuja conta seja igual ao número da ponta livre.」、「Se não tiver peça para jogar, compre do monte.」、「Vence quem ficar sem peças!」。同じボックスの右側には、紫の大文字で「EXEMPLO DE INÍCIO:」というタイトルを追加し、4枚の小さなドミノタイルを順に並べ、最後に省略記号を表示します：「INÍCIO | 1 × 1」、次に「1 | 1 × 2」、次に「2 | 1 × 3」、次に「3 | 1 × 4」、続いて「...」。全体的に、小学校の算数の練習に適した、鮮明でベクター風の印刷可能なスタイルを維持し、バランスの取れた間隔と非常に読みやすいテキストを心がけてください。
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14631_1.jpg" width="600" alt="印刷用掛け算ドミノワークシート - Image 1">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Lucas Rodrigues](https://x.com/olusrodri)
+- **ソース:** [Twitter Post](https://x.com/olusrodri/status/2046710556208288008#reversed-0)
+- **公開日:** 2026年4月21日
+- **言語:** EN
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=14631&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 119: マルチページ・ブランドキット生成ツール
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 説明
+
+さまざまなデザイン要素やレイアウトを含む、包括的なマルチページ形式のブランドアイデンティティキットを生成するためのプロンプトです。
+
+#### 📝 プロンプト
+
+```
+{argument name="brand name" default="___________"} のための、洗練されたマルチページ（複数画像）ブランドキットを作成してください
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14382_1.jpg" width="600" alt="マルチページ・ブランドキット生成ツール - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14382_2.jpg" width="600" alt="マルチページ・ブランドキット生成ツール - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14382_3.jpg" width="600" alt="マルチページ・ブランドキット生成ツール - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14382_4.jpg" width="600" alt="マルチページ・ブランドキット生成ツール - Image 4">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [techbimbo](https://x.com/jameygannon)
+- **ソース:** [Twitter Post](https://x.com/jameygannon/status/2046709371007058096)
+- **公開日:** 2026年4月21日
+- **言語:** EN
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=14382&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
+### No. 120: マルタのヴィンテージ風トラベルポスター
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 説明
+
+このプロンプトは、マルタのノスタルジックな観光ポスターを生成します。大胆な見出し、海岸沿いの道路、クラシックカー、港のボート、そして陽光に照らされた歴史的建造物が描かれ、旅行のブランディングやウォールアートに最適です。
+
+#### 📝 プロンプト
+
+```
+ミッドセンチュリーの地中海観光広告のような、エレガントで絵画的なリアリズムと、わずかにテクスチャ感のある印刷ポスターの質感を備えた、{argument name="destination" default="マルタ"} のヴィンテージ風トラベルポスターのイラスト。中央上部には、大きなクリーム色のセリフ体大文字で {argument name="headline text" default="MALTA"} という見出しを配置し、そのすぐ下に、より小さなダークネイビーのサンセリフ体大文字で {argument name="subtitle text" default="MEDITERRANEAN PARADISE"} というサブタイトルを配置してください。ヴァレッタの石造りの海岸沿いを曲がる陽光に照らされた海岸道路を描き、左手前の前景には、視点から遠ざかる1960年代のクラシックな白いセダンを少し後ろから見下ろすアングルで配置してください。リアのナンバープレートには {argument name="license plate" default="MTA 1964"} と記載します。港の向こう側には、丘の斜面に立ち並ぶ温かみのあるハチミツ色の石灰岩の建物群を描き、大きなドーム型の教会 1 棟、高く細い教会の尖塔 1 棟、色鮮やかな木製の張り出し窓がある歴史的なタウンハウスの列、そして対岸に広がる遠くの城壁を含めてください。湾内には、鮮やかな青、黄、赤、緑の伝統的なマルタの漁船を正確に 3 隻、さらに遠くに小さな白いヨットを 2 隻描いてください。鮮やかなターコイズブルーの空と柔らかな白い雲の中を飛ぶ白いカモメを正確に 4 羽配置してください。構図全体を、上部と右端からアーチ状に伸びる暗い葉の木々と、鮮やかなマゼンタ色のブーゲンビリアの花で縁取り、右下の隅にも花を添えて、シーンの周囲に豊かな境界線を作り出してください。海岸沿いの建物の中にヤシの木を 1 本、左下の前景にトゲのあるアガベの植物を配置してください。温かみのある黄金色の陽光、彩度の高い海岸の色合い、ロマンチックなバケーションポスターの構図、読みやすいタイポグラフィ、そしてノスタルジックで理想化された地中海の雰囲気を取り入れてください。
+```
+
+#### 🖼️ 生成画像
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14399_1.jpg" width="600" alt="マルタのヴィンテージ風トラベルポスター - Image 1">
+</div>
+
+#### 📌 詳細
+
+- **作者:** [Zyro](https://x.com/Itswsm105f)
+- **ソース:** [Twitter Post](https://x.com/Itswsm105f/status/2046708003014095259#reversed-0)
+- **公開日:** 2026年4月21日
+- **言語:** EN
+
+**[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=14399&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
 ## 📚 その他のプロンプト
 
 <div align="center">
 
-### 🎯 1026 さらに多くのプロンプトがあります
+### 🎯 1020 さらに多くのプロンプトがあります
 
 GitHub の表示長制限により、この README では通常プロンプトの先頭 120 件のみ表示しています。
 
@@ -5050,6 +4974,6 @@ GitHub の表示長制限により、この README では通常プロンプト�
 **[📝 プロンプトを提出](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ このリポジトリにスターを付ける](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 この README は自動生成されています。最終更新： 2026-12-09T06:01:36.499Z</sub>
+<sub>🤖 この README は自動生成されています。最終更新： 2026-12-10T04:54:41.108Z</sub>
 
 </div>
