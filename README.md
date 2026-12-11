@@ -150,7 +150,7 @@ When used in Raycast, you can dynamically replace the arguments for quick iterat
 |--------|-------|
 | 📝 Total Prompts | **1146** |
 | ⭐ Featured | **6** |
-| 🔄 Last Updated | **Thursday, December 10, 2026 at 4:54:40 AM UTC** |
+| 🔄 Last Updated | **Friday, December 11, 2026 at 6:44:58 AM UTC** |
 
 </div>
 
@@ -372,19 +372,26 @@ A vertical reference poster showing the same Chinese phrase rendered in five fam
 
 > 📝 Sorted by publish date (newest first)
 
-### No. 1: Bauhaus Typographic Poster With Text Illustration
+### No. 1: Vintage Amber Glow Cinematic Fashion Portrait
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
 #### 📖 Description
 
-Nano Banana 3 vs GPT Image 2.
+GPT Image 2 on ChatGPT
+
+Upload a reference image before generating.
 
 #### 📝 Prompt
 
 ```
-A 2:3 vertical Bauhaus typographic illustrated poster on warm cream paper with clean margins, where the exact text "I DID NOT APPROVED THIS CODE REVIEW" forms the geometric illustration.
-Every letter and word is constructed directly from
+GPT Image 2 on ChatGPT
+
+Upload a reference image before generating.
+
+MASTER PROMPT — VINTAGE AMBER GLOW | CINEMATIC FASHION EDITORIAL
+
+Transform the uploaded photograph into a luxurious cinematic vintage fashion-editorial portrait with warm amber lighting, dreamy optical
 ```
 
 #### 🖼️ Generated Images
@@ -392,23 +399,41 @@ Every letter and word is constructed directly from
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22502_0.jpg" width="600" alt="Bauhaus Typographic Poster With Text Illustration - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="Vintage Amber Glow Cinematic Fashion Portrait - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22502_1.jpg" width="600" alt="Bauhaus Typographic Poster With Text Illustration - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="Vintage Amber Glow Cinematic Fashion Portrait - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="Vintage Amber Glow Cinematic Fashion Portrait - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="Vintage Amber Glow Cinematic Fashion Portrait - Image 4">
+</div>
+
+##### Image 5
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="Vintage Amber Glow Cinematic Fashion Portrait - Image 5">
 </div>
 
 #### 📌 Details
 
-- **Author:** [Freddy Montes](https://x.com/fmontes)
-- **Source:** [Twitter Post](https://x.com/fmontes/status/2130836354535678168)
+- **Author:** [Visual AI Club](https://x.com/visualaiclub)
+- **Source:** [Twitter Post](https://x.com/visualaiclub/status/2131053736453624092)
 - **Published:** December 10, 2026
 - **Languages:** EN
 
-**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=22502&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
@@ -4974,6 +4999,6 @@ Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[📝 Submit a Prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Star this repo](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 This README is automatically generated. Last updated: 2026-12-10T04:54:40.834Z</sub>
+<sub>🤖 This README is automatically generated. Last updated: 2026-12-11T06:44:58.404Z</sub>
 
 </div>

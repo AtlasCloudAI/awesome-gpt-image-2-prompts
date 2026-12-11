@@ -150,7 +150,7 @@ Lors de l'utilisation dans Raycast, vous pouvez remplacer dynamiquement les argu
 |--------|-------|
 | 📝 Total des prompts | **1146** |
 | ⭐ En vedette | **6** |
-| 🔄 Dernière mise à jour | **jeudi 10 décembre 2026 à 04:54:41 UTC** |
+| 🔄 Dernière mise à jour | **vendredi 11 décembre 2026 à 06:44:59 UTC** |
 
 </div>
 
@@ -372,19 +372,26 @@ Une affiche de référence verticale montrant la même phrase chinoise rendue da
 
 > 📝 Trié par date de publication (plus récent en premier)
 
-### No. 1: Affiche typographique Bauhaus avec illustration textuelle
+### No. 1: Portrait de mode cinématographique à l'éclat ambré vintage
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
 #### 📖 Description
 
-Nano Banana 3 contre GPT Image 2.
+GPT Image 2 sur ChatGPT
+
+Téléchargez une image de référence avant de générer.
 
 #### 📝 Prompt
 
 ```
-A 2:3 vertical Bauhaus typographic illustrated poster on warm cream paper with clean margins, where the exact text "I DID NOT APPROVED THIS CODE REVIEW" forms the geometric illustration.
-Every letter and word is constructed directly from
+GPT Image 2 on ChatGPT
+
+Upload a reference image before generating.
+
+MASTER PROMPT — VINTAGE AMBER GLOW | CINEMATIC FASHION EDITORIAL
+
+Transform the uploaded photograph into a luxurious cinematic vintage fashion-editorial portrait with warm amber lighting, dreamy optical
 ```
 
 #### 🖼️ Images générées
@@ -392,23 +399,41 @@ Every letter and word is constructed directly from
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22502_0.jpg" width="600" alt="Affiche typographique Bauhaus avec illustration textuelle - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="Portrait de mode cinématographique à l'éclat ambré vintage - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22502_1.jpg" width="600" alt="Affiche typographique Bauhaus avec illustration textuelle - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="Portrait de mode cinématographique à l'éclat ambré vintage - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="Portrait de mode cinématographique à l'éclat ambré vintage - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="Portrait de mode cinématographique à l'éclat ambré vintage - Image 4">
+</div>
+
+##### Image 5
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="Portrait de mode cinématographique à l'éclat ambré vintage - Image 5">
 </div>
 
 #### 📌 Détails
 
-- **Auteur:** [Freddy Montes](https://x.com/fmontes)
-- **Source:** [Twitter Post](https://x.com/fmontes/status/2130836354535678168)
+- **Auteur:** [Visual AI Club](https://x.com/visualaiclub)
+- **Source:** [Twitter Post](https://x.com/visualaiclub/status/2131053736453624092)
 - **Publié:** 10 décembre 2026
 - **Langues:** FR-FR
 
-**[👉 Essayer maintenant →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=fr-FR&id=22502&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 Essayer maintenant →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=fr-FR&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
@@ -4974,6 +4999,6 @@ Sous licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[📝 Soumettre un prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Mettre une étoile à ce dépôt](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Ce README est généré automatiquement. Dernière mise à jour : 2026-12-10T04:54:41.749Z</sub>
+<sub>🤖 Ce README est généré automatiquement. Dernière mise à jour : 2026-12-11T06:44:59.312Z</sub>
 
 </div>

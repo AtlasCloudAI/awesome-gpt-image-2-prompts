@@ -150,7 +150,7 @@ Raycast में उपयोग करते समय, आप त्वरि
 |--------|-------|
 | 📝 कुल प्रॉम्पट्स | **1146** |
 | ⭐ विशेष | **6** |
-| 🔄 अंतिम अपडेट | **गुरुवार, 10 दिसंबर 2026 को 4:54:41 am UTC बजे** |
+| 🔄 अंतिम अपडेट | **शुक्रवार, 11 दिसंबर 2026 को 6:44:59 am UTC बजे** |
 
 </div>
 
@@ -372,19 +372,26 @@ A cinematic cyberpunk night raid on a rain-soaked rooftop balcony in a dense fut
 
 > 📝 प्रकाशन तिथि के अनुसार क्रमबद्ध (नवीनतम पहले)
 
-### No. 1: बॉहॉस टाइपोग्राफिक पोस्टर: पाठ और चित्रण के साथ
+### No. 1: विंटेज एम्बर चमक सिनेमाई फैशन चित्र
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
 #### 📖 विवरण
 
-नैनो बनाना 3 बनाम जीपीटी इमेज 2
+जीपीटी छवि 2 चैटजीपीटी पर
+
+जनरेट करने से पहले एक संदर्भ छवि अपलोड करें।
 
 #### 📝 प्रॉम्पट
 
 ```
-A 2:3 vertical Bauhaus typographic illustrated poster on warm cream paper with clean margins, where the exact text "I DID NOT APPROVED THIS CODE REVIEW" forms the geometric illustration.
-Every letter and word is constructed directly from
+GPT Image 2 on ChatGPT
+
+Upload a reference image before generating.
+
+MASTER PROMPT — VINTAGE AMBER GLOW | CINEMATIC FASHION EDITORIAL
+
+Transform the uploaded photograph into a luxurious cinematic vintage fashion-editorial portrait with warm amber lighting, dreamy optical
 ```
 
 #### 🖼️ उत्पन्न चित्र
@@ -392,23 +399,41 @@ Every letter and word is constructed directly from
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22502_0.jpg" width="600" alt="बॉहॉस टाइपोग्राफिक पोस्टर: पाठ और चित्रण के साथ - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="विंटेज एम्बर चमक सिनेमाई फैशन चित्र - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22502_1.jpg" width="600" alt="बॉहॉस टाइपोग्राफिक पोस्टर: पाठ और चित्रण के साथ - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="विंटेज एम्बर चमक सिनेमाई फैशन चित्र - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="विंटेज एम्बर चमक सिनेमाई फैशन चित्र - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="विंटेज एम्बर चमक सिनेमाई फैशन चित्र - Image 4">
+</div>
+
+##### Image 5
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="विंटेज एम्बर चमक सिनेमाई फैशन चित्र - Image 5">
 </div>
 
 #### 📌 विवरण
 
-- **लेखक:** [Freddy Montes](https://x.com/fmontes)
-- **स्रोत:** [Twitter Post](https://x.com/fmontes/status/2130836354535678168)
+- **लेखक:** [Visual AI Club](https://x.com/visualaiclub)
+- **स्रोत:** [Twitter Post](https://x.com/visualaiclub/status/2131053736453624092)
 - **प्रकाशित:** 10 दिसंबर 2026
 - **भाषाएं:** HI-IN
 
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=22502&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
@@ -4974,6 +4999,6 @@ Gallery me ye features bhi hain:
 **[📝 एक प्रॉम्पट जमा करें](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ इस रिपॉजिटरी को स्टार करें](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 यह README स्वचालित रूप से जेनरेट किया गया है। अंतिम अपडेट: 2026-12-10T04:54:41.443Z</sub>
+<sub>🤖 यह README स्वचालित रूप से जेनरेट किया गया है। अंतिम अपडेट: 2026-12-11T06:44:59.033Z</sub>
 
 </div>

@@ -150,7 +150,7 @@ by {argument name="author" default="Steve Jobs"}
 |--------|-------|
 | 📝 提示词总数 | **1146** |
 | ⭐ 精选 | **6** |
-| 🔄 最后更新 | **2026年12月10日星期四 UTC 04:54:40** |
+| 🔄 最后更新 | **2026年12月11日星期五 UTC 06:44:58** |
 
 </div>
 
@@ -372,19 +372,26 @@ by {argument name="author" default="Steve Jobs"}
 
 > 📝 按发布日期排序（最新优先）
 
-### No. 1: 包豪斯字体设计海报与文字插图
+### No. 1: 复古琥珀光辉电影感时尚肖像
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
 #### 📖 描述
 
-Nano Banana 3 与 GPT Image 2 对比。
+ChatGPT上的GPT图像2
+
+请先上传参考图像再生成。
 
 #### 📝 提示词
 
 ```
-A 2:3 vertical Bauhaus typographic illustrated poster on warm cream paper with clean margins, where the exact text "I DID NOT APPROVED THIS CODE REVIEW" forms the geometric illustration.
-Every letter and word is constructed directly from
+GPT Image 2 on ChatGPT
+
+Upload a reference image before generating.
+
+MASTER PROMPT — VINTAGE AMBER GLOW | CINEMATIC FASHION EDITORIAL
+
+Transform the uploaded photograph into a luxurious cinematic vintage fashion-editorial portrait with warm amber lighting, dreamy optical
 ```
 
 #### 🖼️ 生成图片
@@ -392,23 +399,41 @@ Every letter and word is constructed directly from
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22502_0.jpg" width="600" alt="包豪斯字体设计海报与文字插图 - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="复古琥珀光辉电影感时尚肖像 - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22502_1.jpg" width="600" alt="包豪斯字体设计海报与文字插图 - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="复古琥珀光辉电影感时尚肖像 - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="复古琥珀光辉电影感时尚肖像 - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="复古琥珀光辉电影感时尚肖像 - Image 4">
+</div>
+
+##### Image 5
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="复古琥珀光辉电影感时尚肖像 - Image 5">
 </div>
 
 #### 📌 详情
 
-- **作者:** [Freddy Montes](https://x.com/fmontes)
-- **来源:** [Twitter Post](https://x.com/fmontes/status/2130836354535678168)
+- **作者:** [Visual AI Club](https://x.com/visualaiclub)
+- **来源:** [Twitter Post](https://x.com/visualaiclub/status/2131053736453624092)
 - **发布时间:** 2026年12月10日
 - **多语言:** ZH-CN
 
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=22502&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
@@ -4974,6 +4999,6 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 **[📝 提交提示词](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ 给仓库点星](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 此 README 自动生成。最后更新： 2026-12-10T04:54:40.933Z</sub>
+<sub>🤖 此 README 自动生成。最后更新： 2026-12-11T06:44:58.505Z</sub>
 
 </div>

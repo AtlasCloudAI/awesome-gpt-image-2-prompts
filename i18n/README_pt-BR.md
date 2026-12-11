@@ -150,7 +150,7 @@ Quando usado no Raycast, você pode substituir dinamicamente os argumentos para 
 |--------|-------|
 | 📝 Total de prompts | **1146** |
 | ⭐ Destaque | **6** |
-| 🔄 Última atualização | **quinta-feira, 10 de dezembro de 2026 às 04:54:41 UTC** |
+| 🔄 Última atualização | **sexta-feira, 11 de dezembro de 2026 às 06:44:59 UTC** |
 
 </div>
 
@@ -372,19 +372,26 @@ Um pôster de referência vertical mostrando a mesma frase chinesa renderizada e
 
 > 📝 Ordenado por data de publicação (mais recente primeiro)
 
-### No. 1: Pôster Tipográfico Bauhaus com Ilustração de Texto
+### No. 1: Retrato de Moda Cinematográfico com Brilho Âmbar Vintage
 
 ![Language-PT-BR](https://img.shields.io/badge/Language-PT-BR-blue)
 
 #### 📖 Descrição
 
-Nano Banana 3 versus GPT Image 2.
+Imagem GPT 2 no ChatGPT
+
+Faça o upload de uma imagem de referência antes de gerar.
 
 #### 📝 Prompt
 
 ```
-A 2:3 vertical Bauhaus typographic illustrated poster on warm cream paper with clean margins, where the exact text "I DID NOT APPROVED THIS CODE REVIEW" forms the geometric illustration.
-Every letter and word is constructed directly from
+GPT Image 2 on ChatGPT
+
+Upload a reference image before generating.
+
+MASTER PROMPT — VINTAGE AMBER GLOW | CINEMATIC FASHION EDITORIAL
+
+Transform the uploaded photograph into a luxurious cinematic vintage fashion-editorial portrait with warm amber lighting, dreamy optical
 ```
 
 #### 🖼️ Imagens geradas
@@ -392,23 +399,41 @@ Every letter and word is constructed directly from
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22502_0.jpg" width="600" alt="Pôster Tipográfico Bauhaus com Ilustração de Texto - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="Retrato de Moda Cinematográfico com Brilho Âmbar Vintage - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22502_1.jpg" width="600" alt="Pôster Tipográfico Bauhaus com Ilustração de Texto - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="Retrato de Moda Cinematográfico com Brilho Âmbar Vintage - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="Retrato de Moda Cinematográfico com Brilho Âmbar Vintage - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="Retrato de Moda Cinematográfico com Brilho Âmbar Vintage - Image 4">
+</div>
+
+##### Image 5
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="Retrato de Moda Cinematográfico com Brilho Âmbar Vintage - Image 5">
 </div>
 
 #### 📌 Detalhes
 
-- **Autor:** [Freddy Montes](https://x.com/fmontes)
-- **Fonte:** [Twitter Post](https://x.com/fmontes/status/2130836354535678168)
+- **Autor:** [Visual AI Club](https://x.com/visualaiclub)
+- **Fonte:** [Twitter Post](https://x.com/visualaiclub/status/2131053736453624092)
 - **Publicado:** 10 de dezembro de 2026
 - **Idiomas:** PT-BR
 
-**[👉 Experimente agora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=pt-BR&id=22502&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 Experimente agora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=pt-BR&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
@@ -4974,6 +4999,6 @@ Licenciado sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[📝 Enviar um prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Dar estrela a este repositório](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Este README é gerado automaticamente. Última atualização: 2026-12-10T04:54:41.895Z</sub>
+<sub>🤖 Este README é gerado automaticamente. Última atualização: 2026-12-11T06:44:59.448Z</sub>
 
 </div>

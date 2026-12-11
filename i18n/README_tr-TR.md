@@ -150,7 +150,7 @@ Raycast'te kullanıldığında, hızlı yinelemeler için argümanları dinamik 
 |--------|-------|
 | 📝 Toplam İstem | **1146** |
 | ⭐ Öne Çıkan | **6** |
-| 🔄 Son Güncelleme | **10 Aralık 2026 Perşembe 04:54:42 UTC** |
+| 🔄 Son Güncelleme | **11 Aralık 2026 Cuma 06:44:59 UTC** |
 
 </div>
 
@@ -372,19 +372,26 @@ Aynı Çince ifadenin beş ünlü kaligrafi stilinde işlendiği dikey bir refer
 
 > 📝 Yayın tarihine göre sıralandı (en yeni önce)
 
-### No. 1: Bauhaus Tipografik Poster ve Metin İllüstrasyonu
+### No. 1: Vintage Kehribar Parıltısı Sinematik Moda Portresi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
 #### 📖 Açıklama
 
-Nano Banana 3 vs GPT Image 2.
+ChatGPT üzerinde GPT Image 2
+
+Oluşturmadan önce bir referans görseli yükleyin.
 
 #### 📝 İstem
 
 ```
-A 2:3 vertical Bauhaus typographic illustrated poster on warm cream paper with clean margins, where the exact text "I DID NOT APPROVED THIS CODE REVIEW" forms the geometric illustration.
-Every letter and word is constructed directly from
+GPT Image 2 on ChatGPT
+
+Upload a reference image before generating.
+
+MASTER PROMPT — VINTAGE AMBER GLOW | CINEMATIC FASHION EDITORIAL
+
+Transform the uploaded photograph into a luxurious cinematic vintage fashion-editorial portrait with warm amber lighting, dreamy optical
 ```
 
 #### 🖼️ Oluşturulan Görseller
@@ -392,23 +399,41 @@ Every letter and word is constructed directly from
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22502_0.jpg" width="600" alt="Bauhaus Tipografik Poster ve Metin İllüstrasyonu - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="Vintage Kehribar Parıltısı Sinematik Moda Portresi - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22502_1.jpg" width="600" alt="Bauhaus Tipografik Poster ve Metin İllüstrasyonu - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="Vintage Kehribar Parıltısı Sinematik Moda Portresi - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="Vintage Kehribar Parıltısı Sinematik Moda Portresi - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="Vintage Kehribar Parıltısı Sinematik Moda Portresi - Image 4">
+</div>
+
+##### Image 5
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="Vintage Kehribar Parıltısı Sinematik Moda Portresi - Image 5">
 </div>
 
 #### 📌 Detaylar
 
-- **Yazar:** [Freddy Montes](https://x.com/fmontes)
-- **Kaynak:** [Twitter Post](https://x.com/fmontes/status/2130836354535678168)
+- **Yazar:** [Visual AI Club](https://x.com/visualaiclub)
+- **Kaynak:** [Twitter Post](https://x.com/visualaiclub/status/2131053736453624092)
 - **Yayınlandı:** 10 Aralık 2026
 - **Diller:** TR-TR
 
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=22502&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
@@ -4974,6 +4999,6 @@ Detaylı yönergeler için [CONTRIBUTING.md](docs/CONTRIBUTING.md) dosyasına ba
 **[📝 Bir İstem Gönder](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Bu depoya yıldız verin](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Bu README otomatik olarak oluşturulmuştur. Son güncelleme: 2026-12-10T04:54:42.029Z</sub>
+<sub>🤖 Bu README otomatik olarak oluşturulmuştur. Son güncelleme: 2026-12-11T06:44:59.580Z</sub>
 
 </div>

@@ -150,7 +150,7 @@ by {argument name="author" default="Steve Jobs"}
 |--------|-------|
 | 📝 Total de prompts | **1146** |
 | ⭐ Destacado | **6** |
-| 🔄 Última actualización | **jueves, 10 de diciembre de 2026, 4:54:41 UTC** |
+| 🔄 Última actualización | **viernes, 11 de diciembre de 2026, 6:44:59 UTC** |
 
 </div>
 
@@ -372,19 +372,26 @@ Un póster de referencia vertical que muestra la misma frase china representada 
 
 > 📝 Ordenado por fecha de publicación (más reciente primero)
 
-### No. 1: Póster Tipográfico Bauhaus con Ilustración de Texto
+### No. 1: Retrato de Moda Cinematográfico con Resplandor Ámbar Vintage
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
 #### 📖 Descripción
 
-Nano Banana 3 contra GPT Image 2.
+GPT Image 2 en ChatGPT
+
+Sube una imagen de referencia antes de generar.
 
 #### 📝 Prompt
 
 ```
-A 2:3 vertical Bauhaus typographic illustrated poster on warm cream paper with clean margins, where the exact text "I DID NOT APPROVED THIS CODE REVIEW" forms the geometric illustration.
-Every letter and word is constructed directly from
+GPT Image 2 on ChatGPT
+
+Upload a reference image before generating.
+
+MASTER PROMPT — VINTAGE AMBER GLOW | CINEMATIC FASHION EDITORIAL
+
+Transform the uploaded photograph into a luxurious cinematic vintage fashion-editorial portrait with warm amber lighting, dreamy optical
 ```
 
 #### 🖼️ Imágenes generadas
@@ -392,23 +399,41 @@ Every letter and word is constructed directly from
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22502_0.jpg" width="600" alt="Póster Tipográfico Bauhaus con Ilustración de Texto - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="Retrato de Moda Cinematográfico con Resplandor Ámbar Vintage - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22502_1.jpg" width="600" alt="Póster Tipográfico Bauhaus con Ilustración de Texto - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="Retrato de Moda Cinematográfico con Resplandor Ámbar Vintage - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="Retrato de Moda Cinematográfico con Resplandor Ámbar Vintage - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="Retrato de Moda Cinematográfico con Resplandor Ámbar Vintage - Image 4">
+</div>
+
+##### Image 5
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="Retrato de Moda Cinematográfico con Resplandor Ámbar Vintage - Image 5">
 </div>
 
 #### 📌 Detalles
 
-- **Autor:** [Freddy Montes](https://x.com/fmontes)
-- **Fuente:** [Twitter Post](https://x.com/fmontes/status/2130836354535678168)
+- **Autor:** [Visual AI Club](https://x.com/visualaiclub)
+- **Fuente:** [Twitter Post](https://x.com/visualaiclub/status/2131053736453624092)
 - **Publicado:** 10 de diciembre de 2026
 - **Idiomas:** ES-ES
 
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=22502&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
@@ -4974,6 +4999,6 @@ Licenciado bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[📝 Enviar un prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Dar estrella a este repositorio](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Este README se genera automáticamente. Última actualización: 2026-12-10T04:54:41.517Z</sub>
+<sub>🤖 Este README se genera automáticamente. Última actualización: 2026-12-11T06:44:59.112Z</sub>
 
 </div>

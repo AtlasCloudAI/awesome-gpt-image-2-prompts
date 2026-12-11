@@ -150,7 +150,7 @@ by {argument name="author" default="Steve Jobs"}
 |--------|-------|
 | 📝 คำสั่งทั้งหมด | **1146** |
 | ⭐ แนะนำ | **6** |
-| 🔄 อัปเดตล่าสุด | **วันพฤหัสบดีที่ 10 ธันวาคม พ.ศ. 2569 เวลา 4 นาฬิกา 54 นาที 41 วินาที UTC** |
+| 🔄 อัปเดตล่าสุด | **วันศุกร์ที่ 11 ธันวาคม พ.ศ. 2569 เวลา 6 นาฬิกา 44 นาที 58 วินาที UTC** |
 
 </div>
 
@@ -372,19 +372,26 @@ by {argument name="author" default="Steve Jobs"}
 
 > 📝 เรียงตามวันที่เผยแพร่ (ใหม่ล่าสุดก่อน)
 
-### No. 1: โปสเตอร์ตัวอักษรบาวเฮาส์พร้อมภาพประกอบข้อความ
+### No. 1: ภาพบุคคลแฟชั่นวินเทจด้วยแสงอำพันเรืองรองแบบภาพยนตร์
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
 #### 📖 คำอธิบาย
 
-Nano Banana 3 เทียบกับ GPT Image 2
+GPT Image 2 บน ChatGPT
+
+อัปโหลดภาพอ้างอิงก่อนการสร้าง
 
 #### 📝 คำสั่ง
 
 ```
-A 2:3 vertical Bauhaus typographic illustrated poster on warm cream paper with clean margins, where the exact text "I DID NOT APPROVED THIS CODE REVIEW" forms the geometric illustration.
-Every letter and word is constructed directly from
+GPT Image 2 on ChatGPT
+
+Upload a reference image before generating.
+
+MASTER PROMPT — VINTAGE AMBER GLOW | CINEMATIC FASHION EDITORIAL
+
+Transform the uploaded photograph into a luxurious cinematic vintage fashion-editorial portrait with warm amber lighting, dreamy optical
 ```
 
 #### 🖼️ รูปภาพที่สร้าง
@@ -392,23 +399,41 @@ Every letter and word is constructed directly from
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22502_0.jpg" width="600" alt="โปสเตอร์ตัวอักษรบาวเฮาส์พร้อมภาพประกอบข้อความ - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="ภาพบุคคลแฟชั่นวินเทจด้วยแสงอำพันเรืองรองแบบภาพยนตร์ - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22502_1.jpg" width="600" alt="โปสเตอร์ตัวอักษรบาวเฮาส์พร้อมภาพประกอบข้อความ - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="ภาพบุคคลแฟชั่นวินเทจด้วยแสงอำพันเรืองรองแบบภาพยนตร์ - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="ภาพบุคคลแฟชั่นวินเทจด้วยแสงอำพันเรืองรองแบบภาพยนตร์ - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="ภาพบุคคลแฟชั่นวินเทจด้วยแสงอำพันเรืองรองแบบภาพยนตร์ - Image 4">
+</div>
+
+##### Image 5
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="ภาพบุคคลแฟชั่นวินเทจด้วยแสงอำพันเรืองรองแบบภาพยนตร์ - Image 5">
 </div>
 
 #### 📌 รายละเอียด
 
-- **ผู้เขียน:** [Freddy Montes](https://x.com/fmontes)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/fmontes/status/2130836354535678168)
+- **ผู้เขียน:** [Visual AI Club](https://x.com/visualaiclub)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/visualaiclub/status/2131053736453624092)
 - **เผยแพร่เมื่อ:** 10 ธันวาคม 2569
 - **ภาษา:** TH-TH
 
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=22502&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
@@ -4974,6 +4999,6 @@ generate a image of physical {argument name="subject" default="high school exam"
 **[📝 ส่งคำสั่ง](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ ให้ดาวกับที่เก็บนี้](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 README นี้ถูกสร้างขึ้นโดยอัตโนมัติ อัปเดตล่าสุด: 2026-12-10T04:54:41.298Z</sub>
+<sub>🤖 README นี้ถูกสร้างขึ้นโดยอัตโนมัติ อัปเดตล่าสุด: 2026-12-11T06:44:58.893Z</sub>
 
 </div>
