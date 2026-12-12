@@ -150,7 +150,7 @@ Raycast में उपयोग करते समय, आप त्वरि
 |--------|-------|
 | 📝 कुल प्रॉम्पट्स | **1146** |
 | ⭐ विशेष | **6** |
-| 🔄 अंतिम अपडेट | **शुक्रवार, 11 दिसंबर 2026 को 6:44:59 am UTC बजे** |
+| 🔄 अंतिम अपडेट | **शनिवार, 12 दिसंबर 2026 को 8:10:39 am UTC बजे** |
 
 </div>
 
@@ -372,13 +372,13 @@ A cinematic cyberpunk night raid on a rain-soaked rooftop balcony in a dense fut
 
 > 📝 प्रकाशन तिथि के अनुसार क्रमबद्ध (नवीनतम पहले)
 
-### No. 1: विंटेज एम्बर चमक सिनेमाई फैशन चित्र
+### No. 1: शास्त्रीय बैंकनोट सुरक्षा इंटैग्लियो उत्कीर्णन रूपांतरण
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
 #### 📖 विवरण
 
-जीपीटी छवि 2 चैटजीपीटी पर
+चैटजीपीटी पर जीपीटी इमेज 2
 
 जनरेट करने से पहले एक संदर्भ छवि अपलोड करें।
 
@@ -387,11 +387,11 @@ A cinematic cyberpunk night raid on a rain-soaked rooftop balcony in a dense fut
 ```
 GPT Image 2 on ChatGPT
 
-Upload a reference image before generating.
+Upload one reference image before generating.
 
-MASTER PROMPT — VINTAGE AMBER GLOW | CINEMATIC FASHION EDITORIAL
+MAIN PROMPT
 
-Transform the uploaded photograph into a luxurious cinematic vintage fashion-editorial portrait with warm amber lighting, dreamy optical
+Transform the entire uploaded image into one unified classical banknote-security intaglio engraving. Use the image only as a visual reference. Recreate everything actually present while preserving
 ```
 
 #### 🖼️ उत्पन्न चित्र
@@ -399,38 +399,38 @@ Transform the uploaded photograph into a luxurious cinematic vintage fashion-edi
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="विंटेज एम्बर चमक सिनेमाई फैशन चित्र - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="शास्त्रीय बैंकनोट सुरक्षा इंटैग्लियो उत्कीर्णन रूपांतरण - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="विंटेज एम्बर चमक सिनेमाई फैशन चित्र - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="शास्त्रीय बैंकनोट सुरक्षा इंटैग्लियो उत्कीर्णन रूपांतरण - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="विंटेज एम्बर चमक सिनेमाई फैशन चित्र - Image 3">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="शास्त्रीय बैंकनोट सुरक्षा इंटैग्लियो उत्कीर्णन रूपांतरण - Image 3">
 </div>
 
 ##### Image 4
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="विंटेज एम्बर चमक सिनेमाई फैशन चित्र - Image 4">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="शास्त्रीय बैंकनोट सुरक्षा इंटैग्लियो उत्कीर्णन रूपांतरण - Image 4">
 </div>
 
 ##### Image 5
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="विंटेज एम्बर चमक सिनेमाई फैशन चित्र - Image 5">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="शास्त्रीय बैंकनोट सुरक्षा इंटैग्लियो उत्कीर्णन रूपांतरण - Image 5">
 </div>
 
 #### 📌 विवरण
 
 - **लेखक:** [Visual AI Club](https://x.com/visualaiclub)
-- **स्रोत:** [Twitter Post](https://x.com/visualaiclub/status/2131053736453624092)
-- **प्रकाशित:** 10 दिसंबर 2026
+- **स्रोत:** [Twitter Post](https://x.com/visualaiclub/status/2131451121658925064)
+- **प्रकाशित:** 11 दिसंबर 2026
 - **भाषाएं:** HI-IN
 
 **[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
@@ -4999,6 +4999,6 @@ Gallery me ye features bhi hain:
 **[📝 एक प्रॉम्पट जमा करें](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ इस रिपॉजिटरी को स्टार करें](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 यह README स्वचालित रूप से जेनरेट किया गया है। अंतिम अपडेट: 2026-12-11T06:44:59.033Z</sub>
+<sub>🤖 यह README स्वचालित रूप से जेनरेट किया गया है। अंतिम अपडेट: 2026-12-12T08:10:39.254Z</sub>
 
 </div>

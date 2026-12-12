@@ -150,7 +150,7 @@ Raycast で使用すると、引数を動的に置き換えて迅速に反復で
 |--------|-------|
 | 📝 プロンプト総数 | **1146** |
 | ⭐ おすすめ | **6** |
-| 🔄 最終更新 | **2026年12月11日金曜日 6:44:58 UTC** |
+| 🔄 最終更新 | **2026年12月12日土曜日 8:10:38 UTC** |
 
 </div>
 
@@ -372,7 +372,7 @@ GPT Image 2 で使用するために設計された、都市のグルメラン�
 
 > 📝 公開日でソート（新しい順）
 
-### No. 1: ヴィンテージ・アンバーグローのシネマティック・ファッションポートレート
+### No. 1: 古典的紙幣防偽凹版印刷変換
 
 ![Language-JA-JP](https://img.shields.io/badge/Language-JA-JP-blue)
 
@@ -380,18 +380,18 @@ GPT Image 2 で使用するために設計された、都市のグルメラン�
 
 ChatGPT上のGPT Image 2
 
-生成前に参考画像をアップロードしてください。
+生成前に参照画像を1枚アップロードしてください。
 
 #### 📝 プロンプト
 
 ```
 GPT Image 2 on ChatGPT
 
-Upload a reference image before generating.
+Upload one reference image before generating.
 
-MASTER PROMPT — VINTAGE AMBER GLOW | CINEMATIC FASHION EDITORIAL
+MAIN PROMPT
 
-Transform the uploaded photograph into a luxurious cinematic vintage fashion-editorial portrait with warm amber lighting, dreamy optical
+Transform the entire uploaded image into one unified classical banknote-security intaglio engraving. Use the image only as a visual reference. Recreate everything actually present while preserving
 ```
 
 #### 🖼️ 生成画像
@@ -399,38 +399,38 @@ Transform the uploaded photograph into a luxurious cinematic vintage fashion-edi
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="ヴィンテージ・アンバーグローのシネマティック・ファッションポートレート - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="古典的紙幣防偽凹版印刷変換 - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="ヴィンテージ・アンバーグローのシネマティック・ファッションポートレート - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="古典的紙幣防偽凹版印刷変換 - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="ヴィンテージ・アンバーグローのシネマティック・ファッションポートレート - Image 3">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="古典的紙幣防偽凹版印刷変換 - Image 3">
 </div>
 
 ##### Image 4
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="ヴィンテージ・アンバーグローのシネマティック・ファッションポートレート - Image 4">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="古典的紙幣防偽凹版印刷変換 - Image 4">
 </div>
 
 ##### Image 5
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="ヴィンテージ・アンバーグローのシネマティック・ファッションポートレート - Image 5">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="古典的紙幣防偽凹版印刷変換 - Image 5">
 </div>
 
 #### 📌 詳細
 
 - **作者:** [Visual AI Club](https://x.com/visualaiclub)
-- **ソース:** [Twitter Post](https://x.com/visualaiclub/status/2131053736453624092)
-- **公開日:** 2026年12月10日
+- **ソース:** [Twitter Post](https://x.com/visualaiclub/status/2131451121658925064)
+- **公開日:** 2026年12月11日
 - **言語:** JA-JP
 
 **[👉 今すぐ試す →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ja-JP&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
@@ -4999,6 +4999,6 @@ GitHub の表示長制限により、この README では通常プロンプト�
 **[📝 プロンプトを提出](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ このリポジトリにスターを付ける](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 この README は自動生成されています。最終更新： 2026-12-11T06:44:58.675Z</sub>
+<sub>🤖 この README は自動生成されています。最終更新： 2026-12-12T08:10:38.938Z</sub>
 
 </div>

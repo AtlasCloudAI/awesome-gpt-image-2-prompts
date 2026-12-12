@@ -150,7 +150,7 @@ by {argument name="author" default="Steve Jobs"}
 |--------|-------|
 | 📝 คำสั่งทั้งหมด | **1146** |
 | ⭐ แนะนำ | **6** |
-| 🔄 อัปเดตล่าสุด | **วันศุกร์ที่ 11 ธันวาคม พ.ศ. 2569 เวลา 6 นาฬิกา 44 นาที 58 วินาที UTC** |
+| 🔄 อัปเดตล่าสุด | **วันเสาร์ที่ 12 ธันวาคม พ.ศ. 2569 เวลา 8 นาฬิกา 10 นาที 39 วินาที UTC** |
 
 </div>
 
@@ -372,7 +372,7 @@ by {argument name="author" default="Steve Jobs"}
 
 > 📝 เรียงตามวันที่เผยแพร่ (ใหม่ล่าสุดก่อน)
 
-### No. 1: ภาพบุคคลแฟชั่นวินเทจด้วยแสงอำพันเรืองรองแบบภาพยนตร์
+### No. 1: การแปลงรูปการแกะสลักอินทาเกลียวเพื่อความปลอดภัยธนบัตรแบบคลาสสิก
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
@@ -380,18 +380,18 @@ by {argument name="author" default="Steve Jobs"}
 
 GPT Image 2 บน ChatGPT
 
-อัปโหลดภาพอ้างอิงก่อนการสร้าง
+อัปโหลดภาพอ้างอิงหนึ่งภาพก่อนการสร้าง.
 
 #### 📝 คำสั่ง
 
 ```
 GPT Image 2 on ChatGPT
 
-Upload a reference image before generating.
+Upload one reference image before generating.
 
-MASTER PROMPT — VINTAGE AMBER GLOW | CINEMATIC FASHION EDITORIAL
+MAIN PROMPT
 
-Transform the uploaded photograph into a luxurious cinematic vintage fashion-editorial portrait with warm amber lighting, dreamy optical
+Transform the entire uploaded image into one unified classical banknote-security intaglio engraving. Use the image only as a visual reference. Recreate everything actually present while preserving
 ```
 
 #### 🖼️ รูปภาพที่สร้าง
@@ -399,38 +399,38 @@ Transform the uploaded photograph into a luxurious cinematic vintage fashion-edi
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="ภาพบุคคลแฟชั่นวินเทจด้วยแสงอำพันเรืองรองแบบภาพยนตร์ - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="การแปลงรูปการแกะสลักอินทาเกลียวเพื่อความปลอดภัยธนบัตรแบบคลาสสิก - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="ภาพบุคคลแฟชั่นวินเทจด้วยแสงอำพันเรืองรองแบบภาพยนตร์ - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="การแปลงรูปการแกะสลักอินทาเกลียวเพื่อความปลอดภัยธนบัตรแบบคลาสสิก - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="ภาพบุคคลแฟชั่นวินเทจด้วยแสงอำพันเรืองรองแบบภาพยนตร์ - Image 3">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="การแปลงรูปการแกะสลักอินทาเกลียวเพื่อความปลอดภัยธนบัตรแบบคลาสสิก - Image 3">
 </div>
 
 ##### Image 4
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="ภาพบุคคลแฟชั่นวินเทจด้วยแสงอำพันเรืองรองแบบภาพยนตร์ - Image 4">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="การแปลงรูปการแกะสลักอินทาเกลียวเพื่อความปลอดภัยธนบัตรแบบคลาสสิก - Image 4">
 </div>
 
 ##### Image 5
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="ภาพบุคคลแฟชั่นวินเทจด้วยแสงอำพันเรืองรองแบบภาพยนตร์ - Image 5">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="การแปลงรูปการแกะสลักอินทาเกลียวเพื่อความปลอดภัยธนบัตรแบบคลาสสิก - Image 5">
 </div>
 
 #### 📌 รายละเอียด
 
 - **ผู้เขียน:** [Visual AI Club](https://x.com/visualaiclub)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/visualaiclub/status/2131053736453624092)
-- **เผยแพร่เมื่อ:** 10 ธันวาคม 2569
+- **แหล่งที่มา:** [Twitter Post](https://x.com/visualaiclub/status/2131451121658925064)
+- **เผยแพร่เมื่อ:** 11 ธันวาคม 2569
 - **ภาษา:** TH-TH
 
 **[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
@@ -4999,6 +4999,6 @@ generate a image of physical {argument name="subject" default="high school exam"
 **[📝 ส่งคำสั่ง](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ ให้ดาวกับที่เก็บนี้](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 README นี้ถูกสร้างขึ้นโดยอัตโนมัติ อัปเดตล่าสุด: 2026-12-11T06:44:58.893Z</sub>
+<sub>🤖 README นี้ถูกสร้างขึ้นโดยอัตโนมัติ อัปเดตล่าสุด: 2026-12-12T08:10:39.121Z</sub>
 
 </div>

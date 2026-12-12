@@ -150,7 +150,7 @@ Quando usato in Raycast, puoi sostituire dinamicamente gli argomenti per iterazi
 |--------|-------|
 | 📝 Totale prompt | **1146** |
 | ⭐ In evidenza | **6** |
-| 🔄 Ultimo aggiornamento | **venerdì 11 dicembre 2026 alle ore 06:44:59 UTC** |
+| 🔄 Ultimo aggiornamento | **sabato 12 dicembre 2026 alle ore 08:10:39 UTC** |
 
 </div>
 
@@ -372,13 +372,13 @@ Un poster di riferimento verticale che mostra la stessa frase cinese resa in cin
 
 > 📝 Ordinato per data di pubblicazione (più recente prima)
 
-### No. 1: Ritratto di Moda Cinematografico con Bagliore Ambrato Vintage
+### No. 1: Trasformazione Classica dell'Incisione a Intaglio per la Sicurezza delle Banconote
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
 #### 📖 Descrizione
 
-Immagine GPT 2 su ChatGPT
+GPT Image 2 su ChatGPT
 
 Carica un'immagine di riferimento prima di generare.
 
@@ -387,11 +387,11 @@ Carica un'immagine di riferimento prima di generare.
 ```
 GPT Image 2 on ChatGPT
 
-Upload a reference image before generating.
+Upload one reference image before generating.
 
-MASTER PROMPT — VINTAGE AMBER GLOW | CINEMATIC FASHION EDITORIAL
+MAIN PROMPT
 
-Transform the uploaded photograph into a luxurious cinematic vintage fashion-editorial portrait with warm amber lighting, dreamy optical
+Transform the entire uploaded image into one unified classical banknote-security intaglio engraving. Use the image only as a visual reference. Recreate everything actually present while preserving
 ```
 
 #### 🖼️ Immagini generate
@@ -399,38 +399,38 @@ Transform the uploaded photograph into a luxurious cinematic vintage fashion-edi
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="Ritratto di Moda Cinematografico con Bagliore Ambrato Vintage - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="Trasformazione Classica dell'Incisione a Intaglio per la Sicurezza delle Banconote - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="Ritratto di Moda Cinematografico con Bagliore Ambrato Vintage - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="Trasformazione Classica dell'Incisione a Intaglio per la Sicurezza delle Banconote - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="Ritratto di Moda Cinematografico con Bagliore Ambrato Vintage - Image 3">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="Trasformazione Classica dell'Incisione a Intaglio per la Sicurezza delle Banconote - Image 3">
 </div>
 
 ##### Image 4
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="Ritratto di Moda Cinematografico con Bagliore Ambrato Vintage - Image 4">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="Trasformazione Classica dell'Incisione a Intaglio per la Sicurezza delle Banconote - Image 4">
 </div>
 
 ##### Image 5
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="Ritratto di Moda Cinematografico con Bagliore Ambrato Vintage - Image 5">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="Trasformazione Classica dell'Incisione a Intaglio per la Sicurezza delle Banconote - Image 5">
 </div>
 
 #### 📌 Dettagli
 
 - **Autore:** [Visual AI Club](https://x.com/visualaiclub)
-- **Fonte:** [Twitter Post](https://x.com/visualaiclub/status/2131053736453624092)
-- **Pubblicato:** 10 dicembre 2026
+- **Fonte:** [Twitter Post](https://x.com/visualaiclub/status/2131451121658925064)
+- **Pubblicato:** 11 dicembre 2026
 - **Lingue:** IT-IT
 
 **[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
@@ -4999,6 +4999,6 @@ Concesso in licenza sotto [CC BY 4.0](https://creativecommons.org/licenses/by/4.
 **[📝 Invia un prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Metti una stella a questo repository](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Questo README è generato automaticamente. Ultimo aggiornamento: 2026-12-11T06:44:59.388Z</sub>
+<sub>🤖 Questo README è generato automaticamente. Ultimo aggiornamento: 2026-12-12T08:10:39.609Z</sub>
 
 </div>

@@ -150,7 +150,7 @@ by {argument name="author" default="Steve Jobs"}
 |--------|-------|
 | 📝 提示詞總數 | **1146** |
 | ⭐ 精選 | **6** |
-| 🔄 最後更新 | **2026年12月11日 星期五 清晨6:44:58 [UTC]** |
+| 🔄 最後更新 | **2026年12月12日 星期六 上午8:10:38 [UTC]** |
 
 </div>
 
@@ -372,26 +372,26 @@ by {argument name="author" default="Steve Jobs"}
 
 > 📝 按發布日期排序（最新優先）
 
-### No. 1: 復古琥珀光暈電影感時尚肖像
+### No. 1: 古典鈔票防偽凹版雕刻轉化
 
 ![Language-ZH-TW](https://img.shields.io/badge/Language-ZH-TW-blue)
 
 #### 📖 描述
 
-在 ChatGPT 上的 GPT Image 2
+GPT 圖像 2 於 ChatGPT
 
-請在上傳參考圖像後進行生成。
+生成前請上傳一個參考圖像。
 
 #### 📝 提示詞
 
 ```
 GPT Image 2 on ChatGPT
 
-Upload a reference image before generating.
+Upload one reference image before generating.
 
-MASTER PROMPT — VINTAGE AMBER GLOW | CINEMATIC FASHION EDITORIAL
+MAIN PROMPT
 
-Transform the uploaded photograph into a luxurious cinematic vintage fashion-editorial portrait with warm amber lighting, dreamy optical
+Transform the entire uploaded image into one unified classical banknote-security intaglio engraving. Use the image only as a visual reference. Recreate everything actually present while preserving
 ```
 
 #### 🖼️ 生成圖片
@@ -399,38 +399,38 @@ Transform the uploaded photograph into a luxurious cinematic vintage fashion-edi
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="復古琥珀光暈電影感時尚肖像 - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="古典鈔票防偽凹版雕刻轉化 - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="復古琥珀光暈電影感時尚肖像 - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="古典鈔票防偽凹版雕刻轉化 - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="復古琥珀光暈電影感時尚肖像 - Image 3">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="古典鈔票防偽凹版雕刻轉化 - Image 3">
 </div>
 
 ##### Image 4
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="復古琥珀光暈電影感時尚肖像 - Image 4">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="古典鈔票防偽凹版雕刻轉化 - Image 4">
 </div>
 
 ##### Image 5
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="復古琥珀光暈電影感時尚肖像 - Image 5">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="古典鈔票防偽凹版雕刻轉化 - Image 5">
 </div>
 
 #### 📌 詳情
 
 - **作者:** [Visual AI Club](https://x.com/visualaiclub)
-- **來源:** [Twitter Post](https://x.com/visualaiclub/status/2131053736453624092)
-- **發布時間:** 2026年12月10日
+- **來源:** [Twitter Post](https://x.com/visualaiclub/status/2131451121658925064)
+- **發布時間:** 2026年12月11日
 - **多語言:** ZH-TW
 
 **[👉 立即嘗試 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-TW&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
@@ -4999,6 +4999,6 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 **[📝 提交提示詞](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ 給倉庫點星](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 此 README 自動生成。最後更新： 2026-12-11T06:44:58.595Z</sub>
+<sub>🤖 此 README 自動生成。最後更新： 2026-12-12T08:10:38.860Z</sub>
 
 </div>

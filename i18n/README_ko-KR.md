@@ -150,7 +150,7 @@ Raycast에서 사용하면 인수를 동적으로 교체하여 빠르게 반복�
 |--------|-------|
 | 📝 총 프롬프트 수 | **1146** |
 | ⭐ 추천 | **6** |
-| 🔄 마지막 업데이트 | **2026년 12월 11일 금요일 오전 6시 44분 58초 UTC** |
+| 🔄 마지막 업데이트 | **2026년 12월 12일 토요일 오전 8시 10분 39초 UTC** |
 
 </div>
 
@@ -372,26 +372,26 @@ GPT Image 2에서 사용할 수 있도록 설계된 도시 음식 순위 포스�
 
 > 📝 게시일 기준 정렬(최신순)
 
-### No. 1: 빈티지 엠버 글로우 시네마틱 패션 포트레이트
+### No. 1: 고전 지폐 보안 인태리오 조각 변환
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
 #### 📖 설명
 
-ChatGPT의 GPT 이미지 2
+ChatGPT의 GPT Image 2
 
-생성하기 전에 참조 이미지를 업로드하세요.
+생성 전에 참조 이미지 하나를 업로드하세요.
 
 #### 📝 프롬프트
 
 ```
 GPT Image 2 on ChatGPT
 
-Upload a reference image before generating.
+Upload one reference image before generating.
 
-MASTER PROMPT — VINTAGE AMBER GLOW | CINEMATIC FASHION EDITORIAL
+MAIN PROMPT
 
-Transform the uploaded photograph into a luxurious cinematic vintage fashion-editorial portrait with warm amber lighting, dreamy optical
+Transform the entire uploaded image into one unified classical banknote-security intaglio engraving. Use the image only as a visual reference. Recreate everything actually present while preserving
 ```
 
 #### 🖼️ 생성된 이미지
@@ -399,38 +399,38 @@ Transform the uploaded photograph into a luxurious cinematic vintage fashion-edi
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="빈티지 엠버 글로우 시네마틱 패션 포트레이트 - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="고전 지폐 보안 인태리오 조각 변환 - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="빈티지 엠버 글로우 시네마틱 패션 포트레이트 - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="고전 지폐 보안 인태리오 조각 변환 - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="빈티지 엠버 글로우 시네마틱 패션 포트레이트 - Image 3">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="고전 지폐 보안 인태리오 조각 변환 - Image 3">
 </div>
 
 ##### Image 4
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="빈티지 엠버 글로우 시네마틱 패션 포트레이트 - Image 4">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="고전 지폐 보안 인태리오 조각 변환 - Image 4">
 </div>
 
 ##### Image 5
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="빈티지 엠버 글로우 시네마틱 패션 포트레이트 - Image 5">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="고전 지폐 보안 인태리오 조각 변환 - Image 5">
 </div>
 
 #### 📌 상세 정보
 
 - **작성자:** [Visual AI Club](https://x.com/visualaiclub)
-- **출처:** [Twitter Post](https://x.com/visualaiclub/status/2131053736453624092)
-- **게시일:** 2026년 12월 10일
+- **출처:** [Twitter Post](https://x.com/visualaiclub/status/2131451121658925064)
+- **게시일:** 2026년 12월 11일
 - **언어:** KO-KR
 
 **[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
@@ -4999,6 +4999,6 @@ GitHub 콘텐츠 길이 제한으로 인해 이 README에는 일반 프롬프트
 **[📝 프롬프트 제출](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ 이 저장소에 스타 추가](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 이 README는 자동으로 생성됩니다. 마지막 업데이트: 2026-12-11T06:44:58.771Z</sub>
+<sub>🤖 이 README는 자동으로 생성됩니다. 마지막 업데이트: 2026-12-12T08:10:39.025Z</sub>
 
 </div>

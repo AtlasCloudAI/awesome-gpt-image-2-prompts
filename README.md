@@ -150,7 +150,7 @@ When used in Raycast, you can dynamically replace the arguments for quick iterat
 |--------|-------|
 | 📝 Total Prompts | **1146** |
 | ⭐ Featured | **6** |
-| 🔄 Last Updated | **Friday, December 11, 2026 at 6:44:58 AM UTC** |
+| 🔄 Last Updated | **Saturday, December 12, 2026 at 8:10:38 AM UTC** |
 
 </div>
 
@@ -372,7 +372,7 @@ A vertical reference poster showing the same Chinese phrase rendered in five fam
 
 > 📝 Sorted by publish date (newest first)
 
-### No. 1: Vintage Amber Glow Cinematic Fashion Portrait
+### No. 1: Classical Banknote Security Intaglio Engraving Transformation
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -380,18 +380,18 @@ A vertical reference poster showing the same Chinese phrase rendered in five fam
 
 GPT Image 2 on ChatGPT
 
-Upload a reference image before generating.
+Upload one reference image before generating.
 
 #### 📝 Prompt
 
 ```
 GPT Image 2 on ChatGPT
 
-Upload a reference image before generating.
+Upload one reference image before generating.
 
-MASTER PROMPT — VINTAGE AMBER GLOW | CINEMATIC FASHION EDITORIAL
+MAIN PROMPT
 
-Transform the uploaded photograph into a luxurious cinematic vintage fashion-editorial portrait with warm amber lighting, dreamy optical
+Transform the entire uploaded image into one unified classical banknote-security intaglio engraving. Use the image only as a visual reference. Recreate everything actually present while preserving
 ```
 
 #### 🖼️ Generated Images
@@ -399,38 +399,38 @@ Transform the uploaded photograph into a luxurious cinematic vintage fashion-edi
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="Vintage Amber Glow Cinematic Fashion Portrait - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="Classical Banknote Security Intaglio Engraving Transformation - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="Vintage Amber Glow Cinematic Fashion Portrait - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="Classical Banknote Security Intaglio Engraving Transformation - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="Vintage Amber Glow Cinematic Fashion Portrait - Image 3">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="Classical Banknote Security Intaglio Engraving Transformation - Image 3">
 </div>
 
 ##### Image 4
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="Vintage Amber Glow Cinematic Fashion Portrait - Image 4">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="Classical Banknote Security Intaglio Engraving Transformation - Image 4">
 </div>
 
 ##### Image 5
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="Vintage Amber Glow Cinematic Fashion Portrait - Image 5">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="Classical Banknote Security Intaglio Engraving Transformation - Image 5">
 </div>
 
 #### 📌 Details
 
 - **Author:** [Visual AI Club](https://x.com/visualaiclub)
-- **Source:** [Twitter Post](https://x.com/visualaiclub/status/2131053736453624092)
-- **Published:** December 10, 2026
+- **Source:** [Twitter Post](https://x.com/visualaiclub/status/2131451121658925064)
+- **Published:** December 11, 2026
 - **Languages:** EN
 
 **[👉 Try it now →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
@@ -4999,6 +4999,6 @@ Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[📝 Submit a Prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Star this repo](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 This README is automatically generated. Last updated: 2026-12-11T06:44:58.404Z</sub>
+<sub>🤖 This README is automatically generated. Last updated: 2026-12-12T08:10:38.705Z</sub>
 
 </div>

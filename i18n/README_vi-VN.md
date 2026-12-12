@@ -150,7 +150,7 @@ Khi sử dụng trong Raycast, bạn có thể thay thế động các đối s�
 |--------|-------|
 | 📝 Tổng số câu lệnh | **1146** |
 | ⭐ Nổi bật | **6** |
-| 🔄 Cập nhật lần cuối | **lúc 06:44:58 UTC Thứ Sáu, 11 tháng 12, 2026** |
+| 🔄 Cập nhật lần cuối | **lúc 08:10:39 UTC Thứ Bảy, 12 tháng 12, 2026** |
 
 </div>
 
@@ -372,26 +372,26 @@ Một áp phích tham chiếu dọc thể hiện cùng một cụm từ tiếng 
 
 > 📝 Sắp xếp theo ngày xuất bản (mới nhất trước)
 
-### No. 1: Chân dung Thời trang Điện ảnh với Ánh Sáng Vàng Cam Cổ Điển
+### No. 1: Chuyển đổi Khắc chìm Bảo mật Tiền giấy Cổ điển
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
 #### 📖 Mô tả
 
-GPT Image 2 trên ChatGPT
+Hình ảnh GPT 2 trên ChatGPT
 
-Tải lên một hình ảnh tham khảo trước khi tạo.
+Tải lên một hình ảnh tham chiếu trước khi tạo.
 
 #### 📝 Câu lệnh
 
 ```
 GPT Image 2 on ChatGPT
 
-Upload a reference image before generating.
+Upload one reference image before generating.
 
-MASTER PROMPT — VINTAGE AMBER GLOW | CINEMATIC FASHION EDITORIAL
+MAIN PROMPT
 
-Transform the uploaded photograph into a luxurious cinematic vintage fashion-editorial portrait with warm amber lighting, dreamy optical
+Transform the entire uploaded image into one unified classical banknote-security intaglio engraving. Use the image only as a visual reference. Recreate everything actually present while preserving
 ```
 
 #### 🖼️ Hình ảnh được tạo
@@ -399,38 +399,38 @@ Transform the uploaded photograph into a luxurious cinematic vintage fashion-edi
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="Chân dung Thời trang Điện ảnh với Ánh Sáng Vàng Cam Cổ Điển - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="Chuyển đổi Khắc chìm Bảo mật Tiền giấy Cổ điển - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="Chân dung Thời trang Điện ảnh với Ánh Sáng Vàng Cam Cổ Điển - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="Chuyển đổi Khắc chìm Bảo mật Tiền giấy Cổ điển - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="Chân dung Thời trang Điện ảnh với Ánh Sáng Vàng Cam Cổ Điển - Image 3">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="Chuyển đổi Khắc chìm Bảo mật Tiền giấy Cổ điển - Image 3">
 </div>
 
 ##### Image 4
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="Chân dung Thời trang Điện ảnh với Ánh Sáng Vàng Cam Cổ Điển - Image 4">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="Chuyển đổi Khắc chìm Bảo mật Tiền giấy Cổ điển - Image 4">
 </div>
 
 ##### Image 5
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="Chân dung Thời trang Điện ảnh với Ánh Sáng Vàng Cam Cổ Điển - Image 5">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="Chuyển đổi Khắc chìm Bảo mật Tiền giấy Cổ điển - Image 5">
 </div>
 
 #### 📌 Chi tiết
 
 - **Tác giả:** [Visual AI Club](https://x.com/visualaiclub)
-- **Nguồn:** [Twitter Post](https://x.com/visualaiclub/status/2131053736453624092)
-- **Đã xuất bản:** 10 tháng 12, 2026
+- **Nguồn:** [Twitter Post](https://x.com/visualaiclub/status/2131451121658925064)
+- **Đã xuất bản:** 11 tháng 12, 2026
 - **Ngôn ngữ:** VI-VN
 
 **[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
@@ -4999,6 +4999,6 @@ Xem [CONTRIBUTING.md](docs/CONTRIBUTING.md) để biết hướng dẫn chi ti�
 **[📝 Gửi một câu lệnh](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Đánh dấu sao cho kho lưu trữ này](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 README này được tạo tự động. Cập nhật lần cuối: 2026-12-11T06:44:58.960Z</sub>
+<sub>🤖 README này được tạo tự động. Cập nhật lần cuối: 2026-12-12T08:10:39.184Z</sub>
 
 </div>

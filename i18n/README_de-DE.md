@@ -150,7 +150,7 @@ Bei Verwendung in Raycast können Sie die Argumente dynamisch ersetzen, um schne
 |--------|-------|
 | 📝 Gesamtanzahl Prompts | **1146** |
 | ⭐ Ausgewählt | **6** |
-| 🔄 Zuletzt aktualisiert | **Freitag, 11. Dezember 2026 um 06:44:59 UTC** |
+| 🔄 Zuletzt aktualisiert | **Samstag, 12. Dezember 2026 um 08:10:39 UTC** |
 
 </div>
 
@@ -372,13 +372,13 @@ Ein vertikales Referenzposter, das denselben chinesischen Satz in fünf berühmt
 
 > 📝 Sortiert nach Veröffentlichungsdatum (neueste zuerst)
 
-### No. 1: Filmisches Modeporträt im Vintage-Bernsteinglühen
+### No. 1: Klassische Intaglio-Gravur-Transformation für Banknotensicherheit
 
 ![Language-DE-DE](https://img.shields.io/badge/Language-DE-DE-blue)
 
 #### 📖 Beschreibung
 
-GPT-Bild 2 auf ChatGPT
+GPT Bild 2 auf ChatGPT
 
 Laden Sie ein Referenzbild hoch, bevor Sie generieren.
 
@@ -387,11 +387,11 @@ Laden Sie ein Referenzbild hoch, bevor Sie generieren.
 ```
 GPT Image 2 on ChatGPT
 
-Upload a reference image before generating.
+Upload one reference image before generating.
 
-MASTER PROMPT — VINTAGE AMBER GLOW | CINEMATIC FASHION EDITORIAL
+MAIN PROMPT
 
-Transform the uploaded photograph into a luxurious cinematic vintage fashion-editorial portrait with warm amber lighting, dreamy optical
+Transform the entire uploaded image into one unified classical banknote-security intaglio engraving. Use the image only as a visual reference. Recreate everything actually present while preserving
 ```
 
 #### 🖼️ Generierte Bilder
@@ -399,38 +399,38 @@ Transform the uploaded photograph into a luxurious cinematic vintage fashion-edi
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="Filmisches Modeporträt im Vintage-Bernsteinglühen - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="Klassische Intaglio-Gravur-Transformation für Banknotensicherheit - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="Filmisches Modeporträt im Vintage-Bernsteinglühen - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="Klassische Intaglio-Gravur-Transformation für Banknotensicherheit - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="Filmisches Modeporträt im Vintage-Bernsteinglühen - Image 3">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="Klassische Intaglio-Gravur-Transformation für Banknotensicherheit - Image 3">
 </div>
 
 ##### Image 4
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="Filmisches Modeporträt im Vintage-Bernsteinglühen - Image 4">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="Klassische Intaglio-Gravur-Transformation für Banknotensicherheit - Image 4">
 </div>
 
 ##### Image 5
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="Filmisches Modeporträt im Vintage-Bernsteinglühen - Image 5">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="Klassische Intaglio-Gravur-Transformation für Banknotensicherheit - Image 5">
 </div>
 
 #### 📌 Details
 
 - **Autor:** [Visual AI Club](https://x.com/visualaiclub)
-- **Quelle:** [Twitter Post](https://x.com/visualaiclub/status/2131053736453624092)
-- **Veröffentlicht:** 10. Dezember 2026
+- **Quelle:** [Twitter Post](https://x.com/visualaiclub/status/2131451121658925064)
+- **Veröffentlicht:** 11. Dezember 2026
 - **Sprachen:** DE-DE
 
 **[👉 Jetzt ausprobieren →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=de-DE&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
@@ -4999,6 +4999,6 @@ Lizenziert unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[📝 Prompt einreichen](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Dieses Repository mit Stern markieren](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Dieses README wird automatisch generiert. Zuletzt aktualisiert: 2026-12-11T06:44:59.243Z</sub>
+<sub>🤖 Dieses README wird automatisch generiert. Zuletzt aktualisiert: 2026-12-12T08:10:39.450Z</sub>
 
 </div>

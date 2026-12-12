@@ -150,7 +150,7 @@ Raycast'te kullanıldığında, hızlı yinelemeler için argümanları dinamik 
 |--------|-------|
 | 📝 Toplam İstem | **1146** |
 | ⭐ Öne Çıkan | **6** |
-| 🔄 Son Güncelleme | **11 Aralık 2026 Cuma 06:44:59 UTC** |
+| 🔄 Son Güncelleme | **12 Aralık 2026 Cumartesi 08:10:39 UTC** |
 
 </div>
 
@@ -372,26 +372,26 @@ Aynı Çince ifadenin beş ünlü kaligrafi stilinde işlendiği dikey bir refer
 
 > 📝 Yayın tarihine göre sıralandı (en yeni önce)
 
-### No. 1: Vintage Kehribar Parıltısı Sinematik Moda Portresi
+### No. 1: Klasik Banknot Güvenlik Oyma Gravür Dönüşümü
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
 #### 📖 Açıklama
 
-ChatGPT üzerinde GPT Image 2
+ChatGPT Üzerinde GPT Görsel 2
 
-Oluşturmadan önce bir referans görseli yükleyin.
+Oluşturmadan önce bir referans görsel yükleyin.
 
 #### 📝 İstem
 
 ```
 GPT Image 2 on ChatGPT
 
-Upload a reference image before generating.
+Upload one reference image before generating.
 
-MASTER PROMPT — VINTAGE AMBER GLOW | CINEMATIC FASHION EDITORIAL
+MAIN PROMPT
 
-Transform the uploaded photograph into a luxurious cinematic vintage fashion-editorial portrait with warm amber lighting, dreamy optical
+Transform the entire uploaded image into one unified classical banknote-security intaglio engraving. Use the image only as a visual reference. Recreate everything actually present while preserving
 ```
 
 #### 🖼️ Oluşturulan Görseller
@@ -399,38 +399,38 @@ Transform the uploaded photograph into a luxurious cinematic vintage fashion-edi
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="Vintage Kehribar Parıltısı Sinematik Moda Portresi - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="Klasik Banknot Güvenlik Oyma Gravür Dönüşümü - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="Vintage Kehribar Parıltısı Sinematik Moda Portresi - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="Klasik Banknot Güvenlik Oyma Gravür Dönüşümü - Image 2">
 </div>
 
 ##### Image 3
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="Vintage Kehribar Parıltısı Sinematik Moda Portresi - Image 3">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="Klasik Banknot Güvenlik Oyma Gravür Dönüşümü - Image 3">
 </div>
 
 ##### Image 4
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="Vintage Kehribar Parıltısı Sinematik Moda Portresi - Image 4">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="Klasik Banknot Güvenlik Oyma Gravür Dönüşümü - Image 4">
 </div>
 
 ##### Image 5
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="Vintage Kehribar Parıltısı Sinematik Moda Portresi - Image 5">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="Klasik Banknot Güvenlik Oyma Gravür Dönüşümü - Image 5">
 </div>
 
 #### 📌 Detaylar
 
 - **Yazar:** [Visual AI Club](https://x.com/visualaiclub)
-- **Kaynak:** [Twitter Post](https://x.com/visualaiclub/status/2131053736453624092)
-- **Yayınlandı:** 10 Aralık 2026
+- **Kaynak:** [Twitter Post](https://x.com/visualaiclub/status/2131451121658925064)
+- **Yayınlandı:** 11 Aralık 2026
 - **Diller:** TR-TR
 
 **[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
@@ -4999,6 +4999,6 @@ Detaylı yönergeler için [CONTRIBUTING.md](docs/CONTRIBUTING.md) dosyasına ba
 **[📝 Bir İstem Gönder](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Bu depoya yıldız verin](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Bu README otomatik olarak oluşturulmuştur. Son güncelleme: 2026-12-11T06:44:59.580Z</sub>
+<sub>🤖 Bu README otomatik olarak oluşturulmuştur. Son güncelleme: 2026-12-12T08:10:39.805Z</sub>
 
 </div>
