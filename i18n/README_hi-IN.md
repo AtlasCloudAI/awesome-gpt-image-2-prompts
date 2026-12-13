@@ -150,7 +150,7 @@ Raycast में उपयोग करते समय, आप त्वरि
 |--------|-------|
 | 📝 कुल प्रॉम्पट्स | **1146** |
 | ⭐ विशेष | **6** |
-| 🔄 अंतिम अपडेट | **शनिवार, 12 दिसंबर 2026 को 8:10:39 am UTC बजे** |
+| 🔄 अंतिम अपडेट | **रविवार, 13 दिसंबर 2026 को 4:36:54 am UTC बजे** |
 
 </div>
 
@@ -372,26 +372,21 @@ A cinematic cyberpunk night raid on a rain-soaked rooftop balcony in a dense fut
 
 > 📝 प्रकाशन तिथि के अनुसार क्रमबद्ध (नवीनतम पहले)
 
-### No. 1: शास्त्रीय बैंकनोट सुरक्षा इंटैग्लियो उत्कीर्णन रूपांतरण
+### No. 1: घुंघराले बालों वाली महिला का संपादकीय स्टूडियो चित्र
 
 ![Language-HI-IN](https://img.shields.io/badge/Language-HI-IN-blue)
 
 #### 📖 विवरण
 
-चैटजीपीटी पर जीपीटी इमेज 2
+नैनो बनाना बनाम जीपीटी इमेज 2 — समान प्रॉम्प्ट ⚔️
 
-जनरेट करने से पहले एक संदर्भ छवि अपलोड करें।
+बाएं: नैनो बनाना | दाएं: जीपीटी इमेज 2
+कौन जीतता है?
 
 #### 📝 प्रॉम्पट
 
 ```
-GPT Image 2 on ChatGPT
-
-Upload one reference image before generating.
-
-MAIN PROMPT
-
-Transform the entire uploaded image into one unified classical banknote-security intaglio engraving. Use the image only as a visual reference. Recreate everything actually present while preserving
+Editorial studio portrait of a young woman with curly hair and natural freckles, soft diffused studio light, warm beige background, natural makeup, looking directly
 ```
 
 #### 🖼️ उत्पन्न चित्र
@@ -399,41 +394,23 @@ Transform the entire uploaded image into one unified classical banknote-security
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="शास्त्रीय बैंकनोट सुरक्षा इंटैग्लियो उत्कीर्णन रूपांतरण - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22507_0.jpg" width="600" alt="घुंघराले बालों वाली महिला का संपादकीय स्टूडियो चित्र - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="शास्त्रीय बैंकनोट सुरक्षा इंटैग्लियो उत्कीर्णन रूपांतरण - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="शास्त्रीय बैंकनोट सुरक्षा इंटैग्लियो उत्कीर्णन रूपांतरण - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="शास्त्रीय बैंकनोट सुरक्षा इंटैग्लियो उत्कीर्णन रूपांतरण - Image 4">
-</div>
-
-##### Image 5
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="शास्त्रीय बैंकनोट सुरक्षा इंटैग्लियो उत्कीर्णन रूपांतरण - Image 5">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22507_1.jpg" width="600" alt="घुंघराले बालों वाली महिला का संपादकीय स्टूडियो चित्र - Image 2">
 </div>
 
 #### 📌 विवरण
 
-- **लेखक:** [Visual AI Club](https://x.com/visualaiclub)
-- **स्रोत:** [Twitter Post](https://x.com/visualaiclub/status/2131451121658925064)
-- **प्रकाशित:** 11 दिसंबर 2026
+- **लेखक:** [Ozair AI](https://x.com/Ozayrr_irl)
+- **स्रोत:** [Twitter Post](https://x.com/Ozayrr_irl/status/2131715013752635584)
+- **प्रकाशित:** 12 दिसंबर 2026
 - **भाषाएं:** HI-IN
 
-**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 अभी आज़माएं →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=hi-IN&id=22507&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
@@ -4999,6 +4976,6 @@ Gallery me ye features bhi hain:
 **[📝 एक प्रॉम्पट जमा करें](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ इस रिपॉजिटरी को स्टार करें](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 यह README स्वचालित रूप से जेनरेट किया गया है। अंतिम अपडेट: 2026-12-12T08:10:39.254Z</sub>
+<sub>🤖 यह README स्वचालित रूप से जेनरेट किया गया है। अंतिम अपडेट: 2026-12-13T04:36:54.583Z</sub>
 
 </div>

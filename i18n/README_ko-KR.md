@@ -150,7 +150,7 @@ Raycast에서 사용하면 인수를 동적으로 교체하여 빠르게 반복�
 |--------|-------|
 | 📝 총 프롬프트 수 | **1146** |
 | ⭐ 추천 | **6** |
-| 🔄 마지막 업데이트 | **2026년 12월 12일 토요일 오전 8시 10분 39초 UTC** |
+| 🔄 마지막 업데이트 | **2026년 12월 13일 일요일 오전 4시 36분 54초 UTC** |
 
 </div>
 
@@ -372,26 +372,21 @@ GPT Image 2에서 사용할 수 있도록 설계된 도시 음식 순위 포스�
 
 > 📝 게시일 기준 정렬(최신순)
 
-### No. 1: 고전 지폐 보안 인태리오 조각 변환
+### No. 1: 곱슬머리 여성의 에디토리얼 스튜디오 초상화
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
 #### 📖 설명
 
-ChatGPT의 GPT Image 2
+Nano Banana 대 GPT Image 2 — 동일한 프롬프트 ⚔️
 
-생성 전에 참조 이미지 하나를 업로드하세요.
+왼쪽: Nano Banana | 오른쪽: GPT Image 2
+어느 쪽이 이길까요?
 
 #### 📝 프롬프트
 
 ```
-GPT Image 2 on ChatGPT
-
-Upload one reference image before generating.
-
-MAIN PROMPT
-
-Transform the entire uploaded image into one unified classical banknote-security intaglio engraving. Use the image only as a visual reference. Recreate everything actually present while preserving
+Editorial studio portrait of a young woman with curly hair and natural freckles, soft diffused studio light, warm beige background, natural makeup, looking directly
 ```
 
 #### 🖼️ 생성된 이미지
@@ -399,41 +394,23 @@ Transform the entire uploaded image into one unified classical banknote-security
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="고전 지폐 보안 인태리오 조각 변환 - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22507_0.jpg" width="600" alt="곱슬머리 여성의 에디토리얼 스튜디오 초상화 - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="고전 지폐 보안 인태리오 조각 변환 - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="고전 지폐 보안 인태리오 조각 변환 - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="고전 지폐 보안 인태리오 조각 변환 - Image 4">
-</div>
-
-##### Image 5
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="고전 지폐 보안 인태리오 조각 변환 - Image 5">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22507_1.jpg" width="600" alt="곱슬머리 여성의 에디토리얼 스튜디오 초상화 - Image 2">
 </div>
 
 #### 📌 상세 정보
 
-- **작성자:** [Visual AI Club](https://x.com/visualaiclub)
-- **출처:** [Twitter Post](https://x.com/visualaiclub/status/2131451121658925064)
-- **게시일:** 2026년 12월 11일
+- **작성자:** [Ozair AI](https://x.com/Ozayrr_irl)
+- **출처:** [Twitter Post](https://x.com/Ozayrr_irl/status/2131715013752635584)
+- **게시일:** 2026년 12월 12일
 - **언어:** KO-KR
 
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=22507&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
@@ -4999,6 +4976,6 @@ GitHub 콘텐츠 길이 제한으로 인해 이 README에는 일반 프롬프트
 **[📝 프롬프트 제출](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ 이 저장소에 스타 추가](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 이 README는 자동으로 생성됩니다. 마지막 업데이트: 2026-12-12T08:10:39.025Z</sub>
+<sub>🤖 이 README는 자동으로 생성됩니다. 마지막 업데이트: 2026-12-13T04:36:54.341Z</sub>
 
 </div>

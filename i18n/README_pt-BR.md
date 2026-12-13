@@ -150,7 +150,7 @@ Quando usado no Raycast, você pode substituir dinamicamente os argumentos para 
 |--------|-------|
 | 📝 Total de prompts | **1146** |
 | ⭐ Destaque | **6** |
-| 🔄 Última atualização | **sábado, 12 de dezembro de 2026 às 08:10:39 UTC** |
+| 🔄 Última atualização | **domingo, 13 de dezembro de 2026 às 04:36:54 UTC** |
 
 </div>
 
@@ -372,26 +372,21 @@ Um pôster de referência vertical mostrando a mesma frase chinesa renderizada e
 
 > 📝 Ordenado por data de publicação (mais recente primeiro)
 
-### No. 1: Transformação Clássica de Gravura Intaglio para Segurança em Cédulas
+### No. 1: Retrato Editorial de Estúdio de uma Mulher de Cabelos Cacheados
 
 ![Language-PT-BR](https://img.shields.io/badge/Language-PT-BR-blue)
 
 #### 📖 Descrição
 
-GPT Imagem 2 no ChatGPT
+Nano Banana vs GPT Image 2 — Mesmo Prompt ⚔️
 
-Faça upload de uma imagem de referência antes de gerar.
+Esquerda: Nano Banana | Direita: GPT Image 2
+Qual vence?
 
 #### 📝 Prompt
 
 ```
-GPT Image 2 on ChatGPT
-
-Upload one reference image before generating.
-
-MAIN PROMPT
-
-Transform the entire uploaded image into one unified classical banknote-security intaglio engraving. Use the image only as a visual reference. Recreate everything actually present while preserving
+Editorial studio portrait of a young woman with curly hair and natural freckles, soft diffused studio light, warm beige background, natural makeup, looking directly
 ```
 
 #### 🖼️ Imagens geradas
@@ -399,41 +394,23 @@ Transform the entire uploaded image into one unified classical banknote-security
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="Transformação Clássica de Gravura Intaglio para Segurança em Cédulas - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22507_0.jpg" width="600" alt="Retrato Editorial de Estúdio de uma Mulher de Cabelos Cacheados - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="Transformação Clássica de Gravura Intaglio para Segurança em Cédulas - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="Transformação Clássica de Gravura Intaglio para Segurança em Cédulas - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="Transformação Clássica de Gravura Intaglio para Segurança em Cédulas - Image 4">
-</div>
-
-##### Image 5
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="Transformação Clássica de Gravura Intaglio para Segurança em Cédulas - Image 5">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22507_1.jpg" width="600" alt="Retrato Editorial de Estúdio de uma Mulher de Cabelos Cacheados - Image 2">
 </div>
 
 #### 📌 Detalhes
 
-- **Autor:** [Visual AI Club](https://x.com/visualaiclub)
-- **Fonte:** [Twitter Post](https://x.com/visualaiclub/status/2131451121658925064)
-- **Publicado:** 11 de dezembro de 2026
+- **Autor:** [Ozair AI](https://x.com/Ozayrr_irl)
+- **Fonte:** [Twitter Post](https://x.com/Ozayrr_irl/status/2131715013752635584)
+- **Publicado:** 12 de dezembro de 2026
 - **Idiomas:** PT-BR
 
-**[👉 Experimente agora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=pt-BR&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 Experimente agora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=pt-BR&id=22507&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
@@ -4999,6 +4976,6 @@ Licenciado sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[📝 Enviar um prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Dar estrela a este repositório](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Este README é gerado automaticamente. Última atualização: 2026-12-12T08:10:39.668Z</sub>
+<sub>🤖 Este README é gerado automaticamente. Última atualização: 2026-12-13T04:36:54.990Z</sub>
 
 </div>

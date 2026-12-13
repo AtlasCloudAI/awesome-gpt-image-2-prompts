@@ -150,7 +150,7 @@ Raycast'te kullanıldığında, hızlı yinelemeler için argümanları dinamik 
 |--------|-------|
 | 📝 Toplam İstem | **1146** |
 | ⭐ Öne Çıkan | **6** |
-| 🔄 Son Güncelleme | **12 Aralık 2026 Cumartesi 08:10:39 UTC** |
+| 🔄 Son Güncelleme | **13 Aralık 2026 Pazar 04:36:55 UTC** |
 
 </div>
 
@@ -372,26 +372,21 @@ Aynı Çince ifadenin beş ünlü kaligrafi stilinde işlendiği dikey bir refer
 
 > 📝 Yayın tarihine göre sıralandı (en yeni önce)
 
-### No. 1: Klasik Banknot Güvenlik Oyma Gravür Dönüşümü
+### No. 1: Kıvırcık Saçlı Kadının Editöryal Stüdyo Portresi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
 #### 📖 Açıklama
 
-ChatGPT Üzerinde GPT Görsel 2
+Nano Banana vs GPT Image 2 — Aynı Prompt ⚔️
 
-Oluşturmadan önce bir referans görsel yükleyin.
+Sol: Nano Banana | Sağ: GPT Image 2
+Hangisi kazanır?
 
 #### 📝 İstem
 
 ```
-GPT Image 2 on ChatGPT
-
-Upload one reference image before generating.
-
-MAIN PROMPT
-
-Transform the entire uploaded image into one unified classical banknote-security intaglio engraving. Use the image only as a visual reference. Recreate everything actually present while preserving
+Editorial studio portrait of a young woman with curly hair and natural freckles, soft diffused studio light, warm beige background, natural makeup, looking directly
 ```
 
 #### 🖼️ Oluşturulan Görseller
@@ -399,41 +394,23 @@ Transform the entire uploaded image into one unified classical banknote-security
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="Klasik Banknot Güvenlik Oyma Gravür Dönüşümü - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22507_0.jpg" width="600" alt="Kıvırcık Saçlı Kadının Editöryal Stüdyo Portresi - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="Klasik Banknot Güvenlik Oyma Gravür Dönüşümü - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="Klasik Banknot Güvenlik Oyma Gravür Dönüşümü - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="Klasik Banknot Güvenlik Oyma Gravür Dönüşümü - Image 4">
-</div>
-
-##### Image 5
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="Klasik Banknot Güvenlik Oyma Gravür Dönüşümü - Image 5">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22507_1.jpg" width="600" alt="Kıvırcık Saçlı Kadının Editöryal Stüdyo Portresi - Image 2">
 </div>
 
 #### 📌 Detaylar
 
-- **Yazar:** [Visual AI Club](https://x.com/visualaiclub)
-- **Kaynak:** [Twitter Post](https://x.com/visualaiclub/status/2131451121658925064)
-- **Yayınlandı:** 11 Aralık 2026
+- **Yazar:** [Ozair AI](https://x.com/Ozayrr_irl)
+- **Kaynak:** [Twitter Post](https://x.com/Ozayrr_irl/status/2131715013752635584)
+- **Yayınlandı:** 12 Aralık 2026
 - **Diller:** TR-TR
 
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=22507&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
@@ -4999,6 +4976,6 @@ Detaylı yönergeler için [CONTRIBUTING.md](docs/CONTRIBUTING.md) dosyasına ba
 **[📝 Bir İstem Gönder](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Bu depoya yıldız verin](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Bu README otomatik olarak oluşturulmuştur. Son güncelleme: 2026-12-12T08:10:39.805Z</sub>
+<sub>🤖 Bu README otomatik olarak oluşturulmuştur. Son güncelleme: 2026-12-13T04:36:55.123Z</sub>
 
 </div>

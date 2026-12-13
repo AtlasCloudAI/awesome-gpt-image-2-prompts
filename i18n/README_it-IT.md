@@ -150,7 +150,7 @@ Quando usato in Raycast, puoi sostituire dinamicamente gli argomenti per iterazi
 |--------|-------|
 | 📝 Totale prompt | **1146** |
 | ⭐ In evidenza | **6** |
-| 🔄 Ultimo aggiornamento | **sabato 12 dicembre 2026 alle ore 08:10:39 UTC** |
+| 🔄 Ultimo aggiornamento | **domenica 13 dicembre 2026 alle ore 04:36:54 UTC** |
 
 </div>
 
@@ -372,26 +372,21 @@ Un poster di riferimento verticale che mostra la stessa frase cinese resa in cin
 
 > 📝 Ordinato per data di pubblicazione (più recente prima)
 
-### No. 1: Trasformazione Classica dell'Incisione a Intaglio per la Sicurezza delle Banconote
+### No. 1: Ritratto in Studio Editoriale di una Donna dai Capelli Ricci
 
 ![Language-IT-IT](https://img.shields.io/badge/Language-IT-IT-blue)
 
 #### 📖 Descrizione
 
-GPT Image 2 su ChatGPT
+Nano Banana contro GPT Image 2 — Stesso Prompt ⚔️
 
-Carica un'immagine di riferimento prima di generare.
+Sinistra: Nano Banana | Destra: GPT Image 2
+Quale vince?
 
 #### 📝 Prompt
 
 ```
-GPT Image 2 on ChatGPT
-
-Upload one reference image before generating.
-
-MAIN PROMPT
-
-Transform the entire uploaded image into one unified classical banknote-security intaglio engraving. Use the image only as a visual reference. Recreate everything actually present while preserving
+Editorial studio portrait of a young woman with curly hair and natural freckles, soft diffused studio light, warm beige background, natural makeup, looking directly
 ```
 
 #### 🖼️ Immagini generate
@@ -399,41 +394,23 @@ Transform the entire uploaded image into one unified classical banknote-security
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="Trasformazione Classica dell'Incisione a Intaglio per la Sicurezza delle Banconote - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22507_0.jpg" width="600" alt="Ritratto in Studio Editoriale di una Donna dai Capelli Ricci - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="Trasformazione Classica dell'Incisione a Intaglio per la Sicurezza delle Banconote - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="Trasformazione Classica dell'Incisione a Intaglio per la Sicurezza delle Banconote - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="Trasformazione Classica dell'Incisione a Intaglio per la Sicurezza delle Banconote - Image 4">
-</div>
-
-##### Image 5
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="Trasformazione Classica dell'Incisione a Intaglio per la Sicurezza delle Banconote - Image 5">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22507_1.jpg" width="600" alt="Ritratto in Studio Editoriale di una Donna dai Capelli Ricci - Image 2">
 </div>
 
 #### 📌 Dettagli
 
-- **Autore:** [Visual AI Club](https://x.com/visualaiclub)
-- **Fonte:** [Twitter Post](https://x.com/visualaiclub/status/2131451121658925064)
-- **Pubblicato:** 11 dicembre 2026
+- **Autore:** [Ozair AI](https://x.com/Ozayrr_irl)
+- **Fonte:** [Twitter Post](https://x.com/Ozayrr_irl/status/2131715013752635584)
+- **Pubblicato:** 12 dicembre 2026
 - **Lingue:** IT-IT
 
-**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 Provalo ora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=it-IT&id=22507&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
@@ -4999,6 +4976,6 @@ Concesso in licenza sotto [CC BY 4.0](https://creativecommons.org/licenses/by/4.
 **[📝 Invia un prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Metti una stella a questo repository](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Questo README è generato automaticamente. Ultimo aggiornamento: 2026-12-12T08:10:39.609Z</sub>
+<sub>🤖 Questo README è generato automaticamente. Ultimo aggiornamento: 2026-12-13T04:36:54.932Z</sub>
 
 </div>

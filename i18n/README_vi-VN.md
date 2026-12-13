@@ -150,7 +150,7 @@ Khi sử dụng trong Raycast, bạn có thể thay thế động các đối s�
 |--------|-------|
 | 📝 Tổng số câu lệnh | **1146** |
 | ⭐ Nổi bật | **6** |
-| 🔄 Cập nhật lần cuối | **lúc 08:10:39 UTC Thứ Bảy, 12 tháng 12, 2026** |
+| 🔄 Cập nhật lần cuối | **lúc 04:36:54 UTC Chủ Nhật, 13 tháng 12, 2026** |
 
 </div>
 
@@ -372,26 +372,21 @@ Một áp phích tham chiếu dọc thể hiện cùng một cụm từ tiếng 
 
 > 📝 Sắp xếp theo ngày xuất bản (mới nhất trước)
 
-### No. 1: Chuyển đổi Khắc chìm Bảo mật Tiền giấy Cổ điển
+### No. 1: Chân dung studio biên tập của người phụ nữ tóc xoăn
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
 #### 📖 Mô tả
 
-Hình ảnh GPT 2 trên ChatGPT
+Nano Banana vs GPT Image 2 — Cùng một gợi ý ⚔️
 
-Tải lên một hình ảnh tham chiếu trước khi tạo.
+Bên trái: Nano Banana | Bên phải: GPT Image 2
+Bên nào thắng?
 
 #### 📝 Câu lệnh
 
 ```
-GPT Image 2 on ChatGPT
-
-Upload one reference image before generating.
-
-MAIN PROMPT
-
-Transform the entire uploaded image into one unified classical banknote-security intaglio engraving. Use the image only as a visual reference. Recreate everything actually present while preserving
+Editorial studio portrait of a young woman with curly hair and natural freckles, soft diffused studio light, warm beige background, natural makeup, looking directly
 ```
 
 #### 🖼️ Hình ảnh được tạo
@@ -399,41 +394,23 @@ Transform the entire uploaded image into one unified classical banknote-security
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="Chuyển đổi Khắc chìm Bảo mật Tiền giấy Cổ điển - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22507_0.jpg" width="600" alt="Chân dung studio biên tập của người phụ nữ tóc xoăn - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="Chuyển đổi Khắc chìm Bảo mật Tiền giấy Cổ điển - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="Chuyển đổi Khắc chìm Bảo mật Tiền giấy Cổ điển - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="Chuyển đổi Khắc chìm Bảo mật Tiền giấy Cổ điển - Image 4">
-</div>
-
-##### Image 5
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="Chuyển đổi Khắc chìm Bảo mật Tiền giấy Cổ điển - Image 5">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22507_1.jpg" width="600" alt="Chân dung studio biên tập của người phụ nữ tóc xoăn - Image 2">
 </div>
 
 #### 📌 Chi tiết
 
-- **Tác giả:** [Visual AI Club](https://x.com/visualaiclub)
-- **Nguồn:** [Twitter Post](https://x.com/visualaiclub/status/2131451121658925064)
-- **Đã xuất bản:** 11 tháng 12, 2026
+- **Tác giả:** [Ozair AI](https://x.com/Ozayrr_irl)
+- **Nguồn:** [Twitter Post](https://x.com/Ozayrr_irl/status/2131715013752635584)
+- **Đã xuất bản:** 12 tháng 12, 2026
 - **Ngôn ngữ:** VI-VN
 
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=22507&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
@@ -4999,6 +4976,6 @@ Xem [CONTRIBUTING.md](docs/CONTRIBUTING.md) để biết hướng dẫn chi ti�
 **[📝 Gửi một câu lệnh](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Đánh dấu sao cho kho lưu trữ này](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 README này được tạo tự động. Cập nhật lần cuối: 2026-12-12T08:10:39.184Z</sub>
+<sub>🤖 README này được tạo tự động. Cập nhật lần cuối: 2026-12-13T04:36:54.508Z</sub>
 
 </div>

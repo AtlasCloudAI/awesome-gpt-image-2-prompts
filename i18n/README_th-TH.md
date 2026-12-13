@@ -150,7 +150,7 @@ by {argument name="author" default="Steve Jobs"}
 |--------|-------|
 | 📝 คำสั่งทั้งหมด | **1146** |
 | ⭐ แนะนำ | **6** |
-| 🔄 อัปเดตล่าสุด | **วันเสาร์ที่ 12 ธันวาคม พ.ศ. 2569 เวลา 8 นาฬิกา 10 นาที 39 วินาที UTC** |
+| 🔄 อัปเดตล่าสุด | **วันอาทิตย์ที่ 13 ธันวาคม พ.ศ. 2569 เวลา 4 นาฬิกา 36 นาที 54 วินาที UTC** |
 
 </div>
 
@@ -372,26 +372,21 @@ by {argument name="author" default="Steve Jobs"}
 
 > 📝 เรียงตามวันที่เผยแพร่ (ใหม่ล่าสุดก่อน)
 
-### No. 1: การแปลงรูปการแกะสลักอินทาเกลียวเพื่อความปลอดภัยธนบัตรแบบคลาสสิก
+### No. 1: ภาพถ่ายสตูดิโอแบบบรรณาธิการของผู้หญิงผมหยิก
 
 ![Language-TH-TH](https://img.shields.io/badge/Language-TH-TH-blue)
 
 #### 📖 คำอธิบาย
 
-GPT Image 2 บน ChatGPT
+Nano Banana ปะทะ GPT Image 2 — พร้อมต์เดียวกัน ⚔️
 
-อัปโหลดภาพอ้างอิงหนึ่งภาพก่อนการสร้าง.
+ซ้าย: Nano Banana | ขวา: GPT Image 2
+อันไหนชนะ?
 
 #### 📝 คำสั่ง
 
 ```
-GPT Image 2 on ChatGPT
-
-Upload one reference image before generating.
-
-MAIN PROMPT
-
-Transform the entire uploaded image into one unified classical banknote-security intaglio engraving. Use the image only as a visual reference. Recreate everything actually present while preserving
+Editorial studio portrait of a young woman with curly hair and natural freckles, soft diffused studio light, warm beige background, natural makeup, looking directly
 ```
 
 #### 🖼️ รูปภาพที่สร้าง
@@ -399,41 +394,23 @@ Transform the entire uploaded image into one unified classical banknote-security
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="การแปลงรูปการแกะสลักอินทาเกลียวเพื่อความปลอดภัยธนบัตรแบบคลาสสิก - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22507_0.jpg" width="600" alt="ภาพถ่ายสตูดิโอแบบบรรณาธิการของผู้หญิงผมหยิก - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="การแปลงรูปการแกะสลักอินทาเกลียวเพื่อความปลอดภัยธนบัตรแบบคลาสสิก - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="การแปลงรูปการแกะสลักอินทาเกลียวเพื่อความปลอดภัยธนบัตรแบบคลาสสิก - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="การแปลงรูปการแกะสลักอินทาเกลียวเพื่อความปลอดภัยธนบัตรแบบคลาสสิก - Image 4">
-</div>
-
-##### Image 5
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="การแปลงรูปการแกะสลักอินทาเกลียวเพื่อความปลอดภัยธนบัตรแบบคลาสสิก - Image 5">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22507_1.jpg" width="600" alt="ภาพถ่ายสตูดิโอแบบบรรณาธิการของผู้หญิงผมหยิก - Image 2">
 </div>
 
 #### 📌 รายละเอียด
 
-- **ผู้เขียน:** [Visual AI Club](https://x.com/visualaiclub)
-- **แหล่งที่มา:** [Twitter Post](https://x.com/visualaiclub/status/2131451121658925064)
-- **เผยแพร่เมื่อ:** 11 ธันวาคม 2569
+- **ผู้เขียน:** [Ozair AI](https://x.com/Ozayrr_irl)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Ozayrr_irl/status/2131715013752635584)
+- **เผยแพร่เมื่อ:** 12 ธันวาคม 2569
 - **ภาษา:** TH-TH
 
-**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 ลองเลย →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=th-TH&id=22507&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
@@ -4999,6 +4976,6 @@ generate a image of physical {argument name="subject" default="high school exam"
 **[📝 ส่งคำสั่ง](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ ให้ดาวกับที่เก็บนี้](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 README นี้ถูกสร้างขึ้นโดยอัตโนมัติ อัปเดตล่าสุด: 2026-12-12T08:10:39.121Z</sub>
+<sub>🤖 README นี้ถูกสร้างขึ้นโดยอัตโนมัติ อัปเดตล่าสุด: 2026-12-13T04:36:54.442Z</sub>
 
 </div>

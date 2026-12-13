@@ -150,7 +150,7 @@ by {argument name="author" default="Steve Jobs"}
 |--------|-------|
 | 📝 Total de prompts | **1146** |
 | ⭐ Destacado | **6** |
-| 🔄 Última actualización | **sábado, 12 de diciembre de 2026, 8:10:39 UTC** |
+| 🔄 Última actualización | **domingo, 13 de diciembre de 2026, 4:36:54 UTC** |
 
 </div>
 
@@ -372,26 +372,21 @@ Un póster de referencia vertical que muestra la misma frase china representada 
 
 > 📝 Ordenado por fecha de publicación (más reciente primero)
 
-### No. 1: Transformación del Grabado Intaglio Clásico para la Seguridad de Billetes
+### No. 1: Retrato de estudio editorial de una mujer con cabello rizado
 
 ![Language-ES-ES](https://img.shields.io/badge/Language-ES-ES-blue)
 
 #### 📖 Descripción
 
-GPT Image 2 en ChatGPT
+Nano Banana vs. GPT Image 2 — Mismo prompt ⚔️
 
-Sube una imagen de referencia antes de generar.
+Izquierda: Nano Banana | Derecha: GPT Image 2
+¿Cuál gana?
 
 #### 📝 Prompt
 
 ```
-GPT Image 2 on ChatGPT
-
-Upload one reference image before generating.
-
-MAIN PROMPT
-
-Transform the entire uploaded image into one unified classical banknote-security intaglio engraving. Use the image only as a visual reference. Recreate everything actually present while preserving
+Editorial studio portrait of a young woman with curly hair and natural freckles, soft diffused studio light, warm beige background, natural makeup, looking directly
 ```
 
 #### 🖼️ Imágenes generadas
@@ -399,41 +394,23 @@ Transform the entire uploaded image into one unified classical banknote-security
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_0.jpg" width="600" alt="Transformación del Grabado Intaglio Clásico para la Seguridad de Billetes - Image 1">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22507_0.jpg" width="600" alt="Retrato de estudio editorial de una mujer con cabello rizado - Image 1">
 </div>
 
 ##### Image 2
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_1.jpg" width="600" alt="Transformación del Grabado Intaglio Clásico para la Seguridad de Billetes - Image 2">
-</div>
-
-##### Image 3
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_2.jpg" width="600" alt="Transformación del Grabado Intaglio Clásico para la Seguridad de Billetes - Image 3">
-</div>
-
-##### Image 4
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_3.jpg" width="600" alt="Transformación del Grabado Intaglio Clásico para la Seguridad de Billetes - Image 4">
-</div>
-
-##### Image 5
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22504_4.jpg" width="600" alt="Transformación del Grabado Intaglio Clásico para la Seguridad de Billetes - Image 5">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22507_1.jpg" width="600" alt="Retrato de estudio editorial de una mujer con cabello rizado - Image 2">
 </div>
 
 #### 📌 Detalles
 
-- **Autor:** [Visual AI Club](https://x.com/visualaiclub)
-- **Fuente:** [Twitter Post](https://x.com/visualaiclub/status/2131451121658925064)
-- **Publicado:** 11 de diciembre de 2026
+- **Autor:** [Ozair AI](https://x.com/Ozayrr_irl)
+- **Fuente:** [Twitter Post](https://x.com/Ozayrr_irl/status/2131715013752635584)
+- **Publicado:** 12 de diciembre de 2026
 - **Idiomas:** ES-ES
 
-**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=22504&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+**[👉 Pruébalo ahora →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=es-ES&id=22507&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
@@ -4999,6 +4976,6 @@ Licenciado bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[📝 Enviar un prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Dar estrella a este repositorio](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Este README se genera automáticamente. Última actualización: 2026-12-12T08:10:39.324Z</sub>
+<sub>🤖 Este README se genera automáticamente. Última actualización: 2026-12-13T04:36:54.660Z</sub>
 
 </div>
