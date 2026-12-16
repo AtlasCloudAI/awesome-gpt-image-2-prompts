@@ -148,9 +148,9 @@ Lors de l'utilisation dans Raycast, vous pouvez remplacer dynamiquement les argu
 
 | Métrique | Nombre |
 |--------|-------|
-| 📝 Total des prompts | **1147** |
+| 📝 Total des prompts | **1146** |
 | ⭐ En vedette | **6** |
-| 🔄 Dernière mise à jour | **mardi 15 décembre 2026 à 04:24:14 UTC** |
+| 🔄 Dernière mise à jour | **mercredi 16 décembre 2026 à 08:01:18 UTC** |
 
 </div>
 
@@ -372,57 +372,20 @@ Une affiche de référence verticale montrant la même phrase chinoise rendue da
 
 > 📝 Trié par date de publication (plus récent en premier)
 
-### No. 1: Étirement en Straddle Assis dans une Chambre Doucement Éclairée
+### No. 1: Couverture de magazine de mode avec une robe rouge
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
 #### 📖 Description
 
-gpt-image-2 :
-
-CIBLE VISUELLE : Un plan photoréaliste, de face, à hauteur des yeux, moyen-large d'une femme s'étirant en position de straddle assise sur un tapis de yoga violet dans une chambre doucement éclairée, souriant doucement au
-
-#### 📝 Prompt
-
-```
-gpt-image-2:
-
-VISUAL TARGET: A photorealistic, front-facing, eye-level, medium-wide shot of one woman stretching in a seated straddle on a purple yoga mat in a softly lit bedroom, smiling gently at the camera. The camera sits at roughly her seated head height, square-on to her,
-```
-
-#### 🖼️ Images générées
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22507_0.jpg" width="600" alt="Étirement en Straddle Assis dans une Chambre Doucement Éclairée - Image 1">
-</div>
-
-#### 📌 Détails
-
-- **Auteur:** [AI.ViralFactory](https://x.com/AI_ViralFactory)
-- **Source:** [Twitter Post](https://x.com/AI_ViralFactory/status/2132535409045344285)
-- **Publié:** 14 décembre 2026
-- **Langues:** FR-FR
-
-**[👉 Essayer maintenant →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=fr-FR&id=22507&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 2: Couverture de Magazine de Luxe avec un Modèle Théâtral
-
-![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
-
-#### 📖 Description
-
-LE NUMÉRO DU POUVOIR — Affiche de Couverture de Magazine de Mode 👠
+LE NUMÉRO ROUGE — Couverture de magazine de mode ❤️
 
 Réalisé avec GPT Image 2.
 
 #### 📝 Prompt
 
 ```
-Luxury fashion magazine cover poster of a young woman model with sleek dark hair and bold red lips wearing a black tailored blazer, looking directly into the camera, dramatic
+Fashion magazine cover poster of an elegant young woman in a red evening gown in a confident studio pose, bold magazine masthead at the top, cover lines on both sides, luxury editorial
 ```
 
 #### 🖼️ Images générées
@@ -430,27 +393,21 @@ Luxury fashion magazine cover poster of a young woman model with sleek dark hair
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22509_0.jpg" width="600" alt="Couverture de Magazine de Luxe avec un Modèle Théâtral - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22509_1.jpg" width="600" alt="Couverture de Magazine de Luxe avec un Modèle Théâtral - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22509_0.jpg" width="600" alt="Couverture de magazine de mode avec une robe rouge - Image 1">
 </div>
 
 #### 📌 Détails
 
 - **Auteur:** [Ozair AI](https://x.com/Ozayrr_irl)
-- **Source:** [Twitter Post](https://x.com/Ozayrr_irl/status/2132376048054792367)
-- **Publié:** 14 décembre 2026
+- **Source:** [Twitter Post](https://x.com/Ozayrr_irl/status/2132878270844866736)
+- **Publié:** 15 décembre 2026
 - **Langues:** FR-FR
 
 **[👉 Essayer maintenant →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=fr-FR&id=22509&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 3: Capture d'écran de site web de modèle d'IA
+### No. 2: Capture d'écran de site web de modèle d'IA
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -475,7 +432,7 @@ a computer screen showing a website with AI models and video thumbnails, vibrant
 
 ---
 
-### No. 4: Éditorial de mode luxe voyage sur une falaise
+### No. 3: Éditorial de mode luxe voyage sur une falaise
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -514,7 +471,7 @@ Ultra-realistic luxury travel fashion editorial photography featuring a sophisti
 
 ---
 
-### No. 5: Capture d'écran de site web de modèle d'IA
+### No. 4: Capture d'écran de site web de modèle d'IA
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -553,7 +510,7 @@ An ancient, towering tree with massive twisted roots stands at the center of a l
 
 ---
 
-### No. 6: Éditorial de mode luxe voyage sur une falaise
+### No. 5: Éditorial de mode luxe voyage sur une falaise
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -592,7 +549,7 @@ Use my uploaded image as a STRICT facial reference with absolute identity preser
 
 ---
 
-### No. 7: Selfie dans un Miroir en Tenue Traditionnelle
+### No. 6: Selfie dans un Miroir en Tenue Traditionnelle
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -625,7 +582,7 @@ A high-quality mirror selfie of a beautiful young woman with stylish, messy, hig
 
 ---
 
-### No. 8: Portrait Cinématographique d'un Homme Stylé avec Guitare
+### No. 7: Portrait Cinématographique d'un Homme Stylé avec Guitare
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -664,7 +621,7 @@ Create a hyper-realistic cinematic portrait of an intense, stylish man with a gu
 
 ---
 
-### No. 9: Amorce pour Affiche de Mode Streetwear d'Été Luxueuse
+### No. 8: Amorce pour Affiche de Mode Streetwear d'Été Luxueuse
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -699,7 +656,7 @@ Vibe: [Character Vibe] (Sweet girl / Sophisticated cool woman / Cool & aloof /
 
 ---
 
-### No. 10: Portrait de Mode en Studio sur Fond Bleu Cobalt
+### No. 9: Portrait de Mode en Studio sur Fond Bleu Cobalt
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -750,7 +707,7 @@ Professional studio fashion portrait, cobalt blue background, beautiful Japanese
 
 ---
 
-### No. 11: Infographie de Revue Scientifique sur l'Anatomie du Cerveau Humain
+### No. 10: Infographie de Revue Scientifique sur l'Anatomie du Cerveau Humain
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -783,7 +740,7 @@ A scientific journal style infographic poster in 16:9 horizontal format about th
 
 ---
 
-### No. 12: Amorce pour Figurine Sportive Miniature Réaliste
+### No. 11: Amorce pour Figurine Sportive Miniature Réaliste
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -834,7 +791,7 @@ Turn [uploaded_photo] into a realistic miniature isometric figurine, full body, 
 
 ---
 
-### No. 13: Composition Joyeuse avec Dessins et Micro-Histoire
+### No. 12: Composition Joyeuse avec Dessins et Micro-Histoire
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -879,7 +836,7 @@ Layout:
 
 ---
 
-### No. 14: Portrait Vintage Fujifilm à un Kiosque à Journaux
+### No. 13: Portrait Vintage Fujifilm à un Kiosque à Journaux
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -924,7 +881,7 @@ Use the uploaded person as the only subject, strictly preserve real facial featu
 
 ---
 
-### No. 15: Amorce pour Affiche Storyboard Infographique de Muraliste
+### No. 14: Amorce pour Affiche Storyboard Infographique de Muraliste
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -957,7 +914,7 @@ Create a crisp, clean infographic storyboard poster for THE MURALIST. Wide 16:9 
 
 ---
 
-### No. 16: Amorce pour Génération d'Image Dynamique d'un Joueur
+### No. 15: Amorce pour Génération d'Image Dynamique d'un Joueur
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -1008,7 +965,7 @@ Une amorce structurée pour générer des images d'un joueur avec une ressemblan
 
 ---
 
-### No. 17: Femme stylée traversant un passage piéton en plein jour
+### No. 16: Femme stylée traversant un passage piéton en plein jour
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -1041,7 +998,7 @@ A stylish young woman with long dark brown hair and round black glasses walks co
 
 ---
 
-### No. 18: Selfie Ensoleillé d'une Femme avec un Alpaga en Extérieur
+### No. 17: Selfie Ensoleillé d'une Femme avec un Alpaga en Extérieur
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -1074,7 +1031,7 @@ A bright, sunny outdoor selfie of a young woman with long, windblown reddish-bro
 
 ---
 
-### No. 19: Amorce pour Portrait de Mode Haut de Gamme en Studio
+### No. 18: Amorce pour Portrait de Mode Haut de Gamme en Studio
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -1125,7 +1082,7 @@ Create a high-end studio fashion portrait inspired by the uploaded blue-backgrou
 
 ---
 
-### No. 20: Portrait de rue urbain cinématique avec flou de mouvement
+### No. 19: Portrait de rue urbain cinématique avec flou de mouvement
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -1158,7 +1115,7 @@ Cinematic urban street portrait, a young woman with short tousled hair stands pe
 
 ---
 
-### No. 21: Femme aux cheveux cramoisis et traits éthérés
+### No. 20: Femme aux cheveux cramoisis et traits éthérés
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -1191,7 +1148,7 @@ A breathtakingly beautiful young woman with long flowing wavy crimson-red hair, 
 
 ---
 
-### No. 22: Publicité Apple Watch Ultra 3 pour l'escalade en montagne
+### No. 21: Publicité Apple Watch Ultra 3 pour l'escalade en montagne
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -1237,7 +1194,7 @@ An athlete climbing a mountain at dawn, luxury expedition atmosphere, dramatic l
 
 ---
 
-### No. 23: Conception d'affiche éditoriale streetwear Y2K
+### No. 22: Conception d'affiche éditoriale streetwear Y2K
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -1270,7 +1227,7 @@ Ultra-modern Y2K streetwear editorial poster design featuring a stylish young wo
 
 ---
 
-### No. 24: Le coq qui fit lever le soleil
+### No. 23: Le coq qui fit lever le soleil
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -1303,7 +1260,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 25: Selfie en Miroir en Plongée avec Poses Exagérées
+### No. 24: Selfie en Miroir en Plongée avec Poses Exagérées
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1337,7 +1294,7 @@ Un prompt testant la cohérence des personnages et les expressions dynamiques da
 
 ---
 
-### No. 26: Portrait en studio monochrome marron d'une femme assise
+### No. 25: Portrait en studio monochrome marron d'une femme assise
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1371,7 +1328,7 @@ A realistic studio portrait of a young East Asian woman seated on a simple black
 
 ---
 
-### No. 27: Portrait avec boîte d'œufs dans un rayon d'épicerie
+### No. 26: Portrait avec boîte d'œufs dans un rayon d'épicerie
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1405,7 +1362,7 @@ A candid vertical smartphone photo of a {argument name="woman age" default="youn
 
 ---
 
-### No. 28: Page de démonstration de manga japonais IA
+### No. 27: Page de démonstration de manga japonais IA
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1509,7 +1466,7 @@ Une page de manga anime polie en quatre cases montrant des personnages catgirl r
 
 ---
 
-### No. 29: Guerrière fantastique sauvage avec un loup
+### No. 28: Guerrière fantastique sauvage avec un loup
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1543,7 +1500,7 @@ A cinematic fantasy portrait of a fierce female warrior walking forward across a
 
 ---
 
-### No. 30: Silhouette Féminine Onirique en Style Shanshui
+### No. 29: Silhouette Féminine Onirique en Style Shanshui
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1577,7 +1534,7 @@ A dreamy East Asian ink-and-watercolor fantasy illustration of a woman's side-pr
 
 ---
 
-### No. 31: Impératrice Automnale Fastueuse au Coucher du Soleil
+### No. 30: Impératrice Automnale Fastueuse au Coucher du Soleil
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -1610,7 +1567,7 @@ A hyper-luxurious fantasy portrait of an elegant woman in side profile, centered
 
 ---
 
-### No. 32: Feuille à 4 Cases d'une Élégante Épéiste Anime
+### No. 31: Feuille à 4 Cases d'une Élégante Épéiste Anime
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -1643,7 +1600,7 @@ A polished anime fantasy illustration sheet in a 2x2 grid showing the same elega
 
 ---
 
-### No. 33: Affiche publicitaire de jeu anime samouraï
+### No. 32: Affiche publicitaire de jeu anime samouraï
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -1688,7 +1645,7 @@ Create a high-impact vertical mobile game advertisement poster in glossy anime a
 
 ---
 
-### No. 34: Guerrier céleste nordique épique avec des bêtes de cristal
+### No. 33: Guerrier céleste nordique épique avec des bêtes de cristal
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -1721,7 +1678,7 @@ A dynamic high-fantasy anime illustration in a vertical poster composition, show
 
 ---
 
-### No. 35: Collage Publicitaire d'un Peintre Robot
+### No. 34: Collage Publicitaire d'un Peintre Robot
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1755,7 +1712,7 @@ Un collage promotionnel soigné en 2x2 montrant un robot mignon peignant quatre 
 
 ---
 
-### No. 36: Poster spatial Retro ChatGPT Images 2.0
+### No. 35: Poster spatial Retro ChatGPT Images 2.0
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1789,7 +1746,7 @@ A vintage mid-century space-race propaganda poster pasted on a rough white plast
 
 ---
 
-### No. 37: Planche de Kit de Marque Infra Monochrome
+### No. 36: Planche de Kit de Marque Infra Monochrome
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1823,7 +1780,7 @@ Une planche de présentation de directives de marque et de merchandising en noir
 
 ---
 
-### No. 38: Portrait Photoréaliste en Uniforme Scolaire au Sanctuaire
+### No. 37: Portrait Photoréaliste en Uniforme Scolaire au Sanctuaire
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1857,7 +1814,7 @@ A photorealistic waist-up portrait of a {argument name="subject" default="young 
 
 ---
 
-### No. 39: Confrontation de Countryballs dans le Détroit d'Ormuz
+### No. 38: Confrontation de Countryballs dans le Détroit d'Ormuz
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1891,7 +1848,7 @@ A detailed satirical countryball meme illustration of the {argument name="waterw
 
 ---
 
-### No. 40: Confrontation Countryball au Détroit d'Hormuz
+### No. 39: Confrontation Countryball au Détroit d'Hormuz
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1925,7 +1882,7 @@ A humorous political meme illustration in a simple countryball cartoon style, sh
 
 ---
 
-### No. 41: Affiche de protestation pop-art anime
+### No. 40: Affiche de protestation pop-art anime
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1959,7 +1916,7 @@ A bold anime pop-art poster of a tall white-haired male sorcerer in a dark navy 
 
 ---
 
-### No. 42: Pose de Victoire du Sorcier aux Yeux Bandés
+### No. 41: Pose de Victoire du Sorcier aux Yeux Bandés
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1993,7 +1950,7 @@ A high-impact shonen manga anime illustration of a powerful white-haired sorcere
 
 ---
 
-### No. 43: Affiche de film japonais : Cochon ailé fantastique
+### No. 42: Affiche de film japonais : Cochon ailé fantastique
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -2026,7 +1983,7 @@ A dramatic Japanese fantasy movie poster in a painterly, ultra-detailed cinemati
 
 ---
 
-### No. 44: Autoportrait intérieur stylisé et censuré
+### No. 43: Autoportrait intérieur stylisé et censuré
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2060,7 +2017,7 @@ A realistic indoor selfie-style portrait of a young East Asian man from the ches
 
 ---
 
-### No. 45: Affiche Rétro des Souvenirs d'Enfance Chinois
+### No. 44: Affiche Rétro des Souvenirs d'Enfance Chinois
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2094,7 +2051,7 @@ A nostalgic Chinese retro collage poster about {argument name="theme title" defa
 
 ---
 
-### No. 46: Page de manga comique de bains publics lunaires
+### No. 45: Page de manga comique de bains publics lunaires
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2128,7 +2085,7 @@ A colorful single-page Japanese comic manga set in a whimsical lunar public bath
 
 ---
 
-### No. 47: Journal Fantastique Japonais Vintage
+### No. 46: Journal Fantastique Japonais Vintage
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2162,7 +2119,7 @@ Une première page de journal fantastique japonais inspirée de l'ère Meiji, av
 
 ---
 
-### No. 48: Feuille de Référence de Conception de Personnage
+### No. 47: Feuille de Référence de Conception de Personnage
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2196,7 +2153,7 @@ Create a character design sheet for {argument name="character" default="Hermes A
 
 ---
 
-### No. 49: Affiche publicitaire coréenne de boisson sportive avec célébrité
+### No. 48: Affiche publicitaire coréenne de boisson sportive avec célébrité
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2230,7 +2187,7 @@ A bold Korean beverage advertisement poster in a glossy commercial photography s
 
 ---
 
-### No. 50: Affiche Parodie de Pub pour Boisson au Riz Coréenne
+### No. 49: Affiche Parodie de Pub pour Boisson au Riz Coréenne
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2268,7 +2225,7 @@ At the bottom foreground, place 2 food elements: a brass bowl filled with sweet 
 
 ---
 
-### No. 51: Mise en Page de Question d'Examen Médical
+### No. 50: Mise en Page de Question d'Examen Médical
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2320,7 +2277,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 52: Page de bande dessinée indépendante
+### No. 51: Page de bande dessinée indépendante
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2354,7 +2311,7 @@ A page of a comic book in the style of {argument name="comic style" default="mod
 
 ---
 
-### No. 53: Affiche Parodique Japonaise d'un Parc à Thème Jungle
+### No. 52: Affiche Parodique Japonaise d'un Parc à Thème Jungle
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2388,7 +2345,7 @@ A hyper-detailed Japanese parody theme park advertisement poster in a vertical f
 
 ---
 
-### No. 54: Affiche de film du Nouvelle Vague française des années 1960
+### No. 53: Affiche de film du Nouvelle Vague française des années 1960
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2428,7 +2385,7 @@ Keep all visible text in English. Use a theatrical poster composition.
 
 ---
 
-### No. 55: Astronaute à Côté d'une Terre Vivante
+### No. 54: Astronaute à Côté d'une Terre Vivante
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -2467,7 +2424,7 @@ A cinematic surreal space scene showing 1 astronaut floating in open space besid
 
 ---
 
-### No. 56: Page de manga shonen colorisée
+### No. 55: Page de manga shonen colorisée
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2503,7 +2460,7 @@ Additional instructions: Aspect ratio: Portrait 1440x2560. The pen should have a
 
 ---
 
-### No. 57: Interface de plateforme vidéo vintage steampunk
+### No. 56: Interface de plateforme vidéo vintage steampunk
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2537,7 +2494,7 @@ Create a full-screen fictional video platform homepage in a richly detailed stea
 
 ---
 
-### No. 58: Affiche de Recette Vintage de Gimbap Coréen
+### No. 57: Affiche de Recette Vintage de Gimbap Coréen
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2571,7 +2528,7 @@ Create a vintage Korean food poster on aged beige parchment paper with a slightl
 
 ---
 
-### No. 59: Portrait Selfie Réaliste chez McDonald's
+### No. 58: Portrait Selfie Réaliste chez McDonald's
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -2604,7 +2561,7 @@ A highly realistic casual smartphone selfie taken indoors at a McDonald's restau
 
 ---
 
-### No. 60: Instantané Réaliste de Shopping à Sam's Club
+### No. 59: Instantané Réaliste de Shopping à Sam's Club
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -2637,7 +2594,7 @@ A candid, highly realistic smartphone photo inside a busy Sam’s Club warehouse
 
 ---
 
-### No. 61: Maquette de Page d'Accueil Steampunk ElectroVid
+### No. 60: Maquette de Page d'Accueil Steampunk ElectroVid
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2671,7 +2628,7 @@ Create a full-screen fictional video streaming website homepage in a richly deta
 
 ---
 
-### No. 62: Affiche Vintage de Recette de Crêpes Françaises
+### No. 61: Affiche Vintage de Recette de Crêpes Françaises
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2705,7 +2662,7 @@ Une affiche de recette de style antique richement illustrée montrant des crêpe
 
 ---
 
-### No. 63: Panorama de Continuité des Quatre Saisons
+### No. 62: Panorama de Continuité des Quatre Saisons
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2743,7 +2700,7 @@ There are no visible dividing lines between seasons; the weather, lighting, and 
 
 ---
 
-### No. 64: Affiche verticale cinématographique minimaliste avec référence de personnage
+### No. 63: Affiche verticale cinématographique minimaliste avec référence de personnage
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2799,7 +2756,7 @@ Create a minimalist theater-style vertical poster for {argument name="user input
 
 ---
 
-### No. 65: Oiseau Géométrique à Vélo
+### No. 64: Oiseau Géométrique à Vélo
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -2832,7 +2789,7 @@ A minimalist flat vector illustration on a light gray background showing a whims
 
 ---
 
-### No. 66: Placer le Présentoir sur la Terrasse
+### No. 65: Placer le Présentoir sur la Terrasse
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -2865,7 +2822,7 @@ Using the provided reference image, keep the same garden, pond, trees, hillside,
 
 ---
 
-### No. 67: Affiche de film d'aventure de requin chibi
+### No. 66: Affiche de film d'aventure de requin chibi
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2899,7 +2856,7 @@ A bright, hyper-energetic Japanese movie poster illustration in a polished anime
 
 ---
 
-### No. 68: Infographie de Physique des Trous Noirs pour Adolescents
+### No. 67: Infographie de Physique des Trous Noirs pour Adolescents
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -2938,7 +2895,7 @@ Ce prompt génère une infographie scientifique éditoriale dense d'une seule pa
 
 ---
 
-### No. 69: Infographie Instagram sur les biais cognitifs
+### No. 68: Infographie Instagram sur les biais cognitifs
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2972,7 +2929,7 @@ Create an {argument name="format" default="infographic"} for {argument name="pla
 
 ---
 
-### No. 70: Instantané Instagram de Cosplay d'Albedo
+### No. 69: Instantané Instagram de Cosplay d'Albedo
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3006,7 +2963,7 @@ Style: An Instagram story snapshot of an {argument name="character" default="Alb
 
 ---
 
-### No. 71: Anime d'une Catgirl sur le Toit d'une École au Coucher de Soleil
+### No. 70: Anime d'une Catgirl sur le Toit d'une École au Coucher de Soleil
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3040,7 +2997,7 @@ A high-quality anime illustration of a {argument name="character type" default="
 
 ---
 
-### No. 72: Trois pages d'atterrissage mobiles beauté
+### No. 71: Trois pages d'atterrissage mobiles beauté
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3074,7 +3031,7 @@ A polished promotional mockup showing 3 tall smartphone screens displayed side b
 
 ---
 
-### No. 73: Collage Publicitaire Japonais Multi-Secteurs
+### No. 72: Collage Publicitaire Japonais Multi-Secteurs
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3108,7 +3065,7 @@ A fictional Japanese advertisement. A horizontal 6-panel layout featuring ads fo
 
 ---
 
-### No. 74: Marché Musical Cyberpunk Futuriste
+### No. 73: Marché Musical Cyberpunk Futuriste
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3148,7 +3105,7 @@ A futuristic {argument name="scene" default="cyberpunk outdoor music market"} sc
 
 ---
 
-### No. 75: Page de manga romantique-comique en quatre cases
+### No. 74: Page de manga romantique-comique en quatre cases
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -3181,7 +3138,7 @@ Create a black-and-white manga page with 4 stacked horizontal panels, clean blac
 
 ---
 
-### No. 76: Portrait d'un Road Trip Côtier Mélancolique
+### No. 75: Portrait d'un Road Trip Côtier Mélancolique
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3215,7 +3172,7 @@ A cinematic candid photo of a {argument name="person" default="young woman"} sta
 
 ---
 
-### No. 77: Double-page de livre de mode luxueux
+### No. 76: Double-page de livre de mode luxueux
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3249,7 +3206,7 @@ A high-end editorial fashion photograph shown as an open large-format hardcover 
 
 ---
 
-### No. 78: Salle informatique des années 2000 avec ChatGPT
+### No. 77: Salle informatique des années 2000 avec ChatGPT
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3283,7 +3240,7 @@ A candid documentary-style photo of a {argument name="setting" default="high sch
 
 ---
 
-### No. 79: Portrait Surréaliste de Patio avec Corbeau et Chien
+### No. 78: Portrait Surréaliste de Patio avec Corbeau et Chien
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3317,7 +3274,7 @@ A slightly surreal but photorealistic portrait of a seated person in a quiet cou
 
 ---
 
-### No. 80: Simulation de graphique académique en économie
+### No. 79: Simulation de graphique académique en économie
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3351,7 +3308,7 @@ line graph from an important and prestigious {argument name="field" default="eco
 
 ---
 
-### No. 81: Léonard de Vinci peignant la Joconde
+### No. 80: Léonard de Vinci peignant la Joconde
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -3402,7 +3359,7 @@ A cinematic Renaissance art studio interior lit by soft warm window light, showi
 
 ---
 
-### No. 82: Femme dansant en robe noire
+### No. 81: Femme dansant en robe noire
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3436,7 +3393,7 @@ A dramatic full-body photo of a woman dancing powerfully in a dark upscale loung
 
 ---
 
-### No. 83: Ajouter une Fille Anime à un Salon de Référence
+### No. 82: Ajouter une Fille Anime à un Salon de Référence
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3470,7 +3427,7 @@ Using the provided reference image as the exact background base, keep the same u
 
 ---
 
-### No. 84: Feuille de Référence du Personnage Velvedia
+### No. 83: Feuille de Référence du Personnage Velvedia
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3510,7 +3467,7 @@ Un prompt court pour générer une feuille de référence pour un personnage de 
 
 ---
 
-### No. 85: Animal de Compagnie dans une Scène Cinématographique
+### No. 84: Animal de Compagnie dans une Scène Cinématographique
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3550,7 +3507,7 @@ Can you put {argument name="subject" default="my girl dog"} in the movie {argume
 
 ---
 
-### No. 86: Graphique scientifique en art abstrait
+### No. 85: Graphique scientifique en art abstrait
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3602,7 +3559,7 @@ Un prompt qui génère une interprétation créative d'un graphique sur les hori
 
 ---
 
-### No. 87: Vallée montagneuse en pixels rétro
+### No. 86: Vallée montagneuse en pixels rétro
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -3635,7 +3592,7 @@ A highly detailed retro pixel art landscape of a bright alpine valley in summer,
 
 ---
 
-### No. 88: Promo manga en 8 cases pour GPT-Image-2
+### No. 87: Promo manga en 8 cases pour GPT-Image-2
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3669,7 +3626,7 @@ Ce prompt génère une page de bande dessinée de style manga portugais en noir 
 
 ---
 
-### No. 89: Conception de Publicité Moderne pour Café Glacé
+### No. 88: Conception de Publicité Moderne pour Café Glacé
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3703,7 +3660,7 @@ Create an advertisement for {argument name="product" default="iced coffee"}. A s
 
 ---
 
-### No. 90: Relevé de Facturation d'une Clinique IA Japonaise
+### No. 89: Relevé de Facturation d'une Clinique IA Japonaise
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3737,7 +3694,7 @@ Un relevé médical parodique réaliste en japonais pour un modèle d'IA, utile 
 
 ---
 
-### No. 91: Feuille d'Ordonnance Japonaise pour Modèle d'IA
+### No. 90: Feuille d'Ordonnance Japonaise pour Modèle d'IA
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3858,7 +3815,7 @@ Une photo réaliste en vue plongeante d'un formulaire d'ordonnance humoristique 
 
 ---
 
-### No. 92: Kit d'Ordonnance Humoristique pour ChatGPT
+### No. 91: Kit d'Ordonnance Humoristique pour ChatGPT
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -3905,7 +3862,7 @@ Style: photorealistic documentary product shot, comedic fake prescription prop d
 
 ---
 
-### No. 93: Publicité pour l'Appareil Hologramme Gatebox3
+### No. 92: Publicité pour l'Appareil Hologramme Gatebox3
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -3938,7 +3895,7 @@ A sleek futuristic Japanese tech advertisement in a dark sci-fi showroom with gl
 
 ---
 
-### No. 94: Flyer de film japonais émotionnel
+### No. 93: Flyer de film japonais émotionnel
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3972,7 +3929,7 @@ Please create an {argument name="atmosphere" default="emotional"} Japanese movie
 
 ---
 
-### No. 95: Confrontation de bureau censurée en manga
+### No. 94: Confrontation de bureau censurée en manga
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -4005,7 +3962,7 @@ A dramatic black-and-white manga page in a seinen style, rendered with dense scr
 
 ---
 
-### No. 96: Autocollant de Bonjour Mignon
+### No. 95: Autocollant de Bonjour Mignon
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -4038,7 +3995,7 @@ A cute sticker-style 3D figurine illustration on a clean light gray background, 
 
 ---
 
-### No. 97: Collage Publicitaire Japonais en Quatre Panneaux sur la Guérison
+### No. 96: Collage Publicitaire Japonais en Quatre Panneaux sur la Guérison
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4072,7 +4029,7 @@ Une vignette promotionnelle japonaise audacieuse en quatre quadrants pour des se
 
 ---
 
-### No. 98: Capture d'Écran de Moodboard Éditorial VINCO
+### No. 97: Capture d'Écran de Moodboard Éditorial VINCO
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4112,7 +4069,7 @@ Create a 4:5 editorial fashion lookbook moodboard for a fictional brand called {
 
 ---
 
-### No. 99: Miniature de tutoriel tech avec maquette d'interface
+### No. 98: Miniature de tutoriel tech avec maquette d'interface
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4146,7 +4103,7 @@ A clean modern YouTube thumbnail on a bright white background, split visually be
 
 ---
 
-### No. 100: Photo de Banque d'Images de Lecture dans un Parc d'Automne
+### No. 99: Photo de Banque d'Images de Lecture dans un Parc d'Automne
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4180,7 +4137,7 @@ A realistic lifestyle stock photo of {argument name="subject" default="a young w
 
 ---
 
-### No. 101: Groupe cinématographique devant un fond vert
+### No. 100: Groupe cinématographique devant un fond vert
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -4213,7 +4170,7 @@ A cinematic candid photo of 4 young adults standing in front of a smooth studio 
 
 ---
 
-### No. 102: Peinture Gongbi d'une Reine de la Dynastie Tang et des Minions
+### No. 101: Peinture Gongbi d'une Reine de la Dynastie Tang et des Minions
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4247,7 +4204,7 @@ A traditional Chinese ink and color painting in {argument name="style" default="
 
 ---
 
-### No. 103: Femme Fantastique Étreignant un Bélier Blanc
+### No. 102: Femme Fantastique Étreignant un Bélier Blanc
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4281,7 +4238,7 @@ A photorealistic, cinematic vertical portrait of a medieval or fantasy woman wit
 
 ---
 
-### No. 104: Portrait au rouge à lèvres d'une idole kawaii rose
+### No. 103: Portrait au rouge à lèvres d'une idole kawaii rose
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4315,7 +4272,7 @@ A highly detailed glossy anime idol portrait in a vertical composition, showing 
 
 ---
 
-### No. 105: Conception de Mise en Page Publicitaire Moderne
+### No. 104: Conception de Mise en Page Publicitaire Moderne
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4353,7 +4310,7 @@ Un prompt de mise en page structuré conçu pour la publicité et les affiches j
 
 ---
 
-### No. 106: Raid dans le style World of Warcraft
+### No. 105: Raid dans le style World of Warcraft
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4387,7 +4344,7 @@ a {argument name="player count" default="20"} person horde raid is fighting {arg
 
 ---
 
-### No. 107: Manga du Chat Quantique
+### No. 106: Manga du Chat Quantique
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4421,7 +4378,7 @@ Please draw a manga where a {argument name="subject" default="cat"} {argument na
 
 ---
 
-### No. 108: Feuille de Personnage Anime aux Cheveux Bleus
+### No. 107: Feuille de Personnage Anime aux Cheveux Bleus
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4455,7 +4412,7 @@ Ce prompt génère un collage de personnage anime sur fond blanc avec plusieurs 
 
 ---
 
-### No. 109: Interface logicielle nostalgique
+### No. 108: Interface logicielle nostalgique
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4489,7 +4446,7 @@ a screenshot of {argument name="software" default="Photoshop"} in {argument name
 
 ---
 
-### No. 110: Page de manga de bureau avec une fille mouton mignonne
+### No. 109: Page de manga de bureau avec une fille mouton mignonne
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4535,7 +4492,7 @@ Une page de manga de bureau pastel en quatre cases montrant une employée avec d
 
 ---
 
-### No. 111: Affiche de Film Anime au Coucher de Soleil
+### No. 110: Affiche de Film Anime au Coucher de Soleil
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4569,7 +4526,7 @@ A breathtaking anime movie poster at golden-hour sunset, vertical theatrical one
 
 ---
 
-### No. 112: Page de manga pour débutants en collection de pièces
+### No. 111: Page de manga pour débutants en collection de pièces
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4603,7 +4560,7 @@ Une page de manga anime soignée qui présente la collection de pièces aux déb
 
 ---
 
-### No. 113: Affiche de Film en Pixel Art
+### No. 112: Affiche de Film en Pixel Art
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4637,7 +4594,7 @@ Create a single full-scene image in a 9:16 vertical format, retro 16-bit pixel a
 
 ---
 
-### No. 114: Planche technique d'une Volvo 240 élargie
+### No. 113: Planche technique d'une Volvo 240 élargie
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4677,7 +4634,7 @@ Ce prompt génère une planche de présentation conceptuelle automobile épurée
 
 ---
 
-### No. 115: Pélican à vélo minimaliste
+### No. 114: Pélican à vélo minimaliste
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -4710,7 +4667,7 @@ A minimalist vector-style illustration on a flat light gray background showing a
 
 ---
 
-### No. 116: BD humoristique en quatre cases sur un chat jaloux
+### No. 115: BD humoristique en quatre cases sur un chat jaloux
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -4743,7 +4700,7 @@ A cute hand-drawn four-panel comic in a soft, warm, slice-of-life style on a lig
 
 ---
 
-### No. 117: Mandala fantastique de 108 chibis
+### No. 116: Mandala fantastique de 108 chibis
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -4780,7 +4737,7 @@ The rendering should be extremely dense and crisp, like a 4k fantasy illustratio
 
 ---
 
-### No. 118: Activité Scolaire de Dominos de Multiplication
+### No. 117: Activité Scolaire de Dominos de Multiplication
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 
@@ -4813,7 +4770,7 @@ A realistic documentary-style photo of an elementary school classroom during a m
 
 ---
 
-### No. 119: Feuille d'Exercice Imprimable de Dominos de Multiplication
+### No. 118: Feuille d'Exercice Imprimable de Dominos de Multiplication
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4847,7 +4804,7 @@ Create a vertical printable educational worksheet in Brazilian Portuguese, clean
 
 ---
 
-### No. 120: Générateur de Kit de Marque Multi-pages
+### No. 119: Générateur de Kit de Marque Multi-pages
 
 ![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4899,11 +4856,45 @@ Create a polished multi-page (multiple images) brand kit for {argument name="bra
 
 ---
 
+### No. 120: Affiche de voyage vintage de Malte
+
+![Language-FR-FR](https://img.shields.io/badge/Language-FR-FR-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 Description
+
+Ce prompt génère une affiche de tourisme illustrée et nostalgique de Malte avec un texte d'en-tête audacieux, une route côtière, une voiture classique, des bateaux dans le port et une architecture historique ensoleillée, pour du branding touristique ou de l'art mural.
+
+#### 📝 Prompt
+
+```
+A vintage travel poster illustration for {argument name="destination" default="Malta"}, designed like a mid-century Mediterranean tourism advertisement with elegant painterly realism and slightly textured printed-poster grain. At the top center, place the large headline {argument name="headline text" default="MALTA"} in oversized cream serif capitals, with the subtitle {argument name="subtitle text" default="MEDITERRANEAN PARADISE"} directly below in smaller dark navy sans-serif capitals. Show a sunlit coastal road curving along a stone waterfront in Valletta, viewed from slightly above and behind a classic white 1960s sedan driving away from the viewer in the lower left foreground; the rear license plate reads {argument name="license plate" default="MTA 1964"}. Across the harbor, depict warm honey-colored limestone buildings climbing the hillside, including 1 large domed church, 1 tall narrow church spire, rows of historic townhouses with several colorful enclosed wooden balconies, and distant city walls stretching across the opposite shoreline. In the bay, include exactly 3 traditional Maltese fishing boats in vivid blue, yellow, red, and green, plus 2 tiny white sailboats farther back. Add exactly 4 white seagulls flying across a brilliant turquoise-blue sky with soft white clouds. Frame the whole composition with dark leafy trees and abundant bright magenta bougainvillea blossoms arching in from the top and right edges, with more flowers in the lower right corner, creating a lush border around the scene. Include a palm tree among the waterfront buildings and a spiky agave plant in the lower left foreground. Use warm golden sunlight, saturated coastal colors, romantic vacation-poster composition, clean readable typography, and a nostalgic, idealized Mediterranean atmosphere.
+```
+
+#### 🖼️ Images générées
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14399_1.jpg" width="600" alt="Affiche de voyage vintage de Malte - Image 1">
+</div>
+
+#### 📌 Détails
+
+- **Auteur:** [Zyro](https://x.com/Itswsm105f)
+- **Source:** [Twitter Post](https://x.com/Itswsm105f/status/2046708003014095259#reversed-0)
+- **Publié:** 21 avril 2026
+- **Langues:** FR-FR
+
+**[👉 Essayer maintenant →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=fr-FR&id=14399&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
 ## 📚 Plus de prompts disponibles
 
 <div align="center">
 
-### 🎯 1021 prompts supplémentaires non affichés ici
+### 🎯 1020 prompts supplémentaires non affichés ici
 
 En raison de la limite de longueur du contenu sur GitHub, ce README n'affiche que les 120 premiers prompts standards.
 
@@ -4978,6 +4969,6 @@ Sous licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[📝 Soumettre un prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Mettre une étoile à ce dépôt](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Ce README est généré automatiquement. Dernière mise à jour : 2026-12-15T04:24:14.380Z</sub>
+<sub>🤖 Ce README est généré automatiquement. Dernière mise à jour : 2026-12-16T08:01:18.870Z</sub>
 
 </div>

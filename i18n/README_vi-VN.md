@@ -148,9 +148,9 @@ Khi sử dụng trong Raycast, bạn có thể thay thế động các đối s�
 
 | Chỉ số | Số lượng |
 |--------|-------|
-| 📝 Tổng số câu lệnh | **1147** |
+| 📝 Tổng số câu lệnh | **1146** |
 | ⭐ Nổi bật | **6** |
-| 🔄 Cập nhật lần cuối | **lúc 04:24:13 UTC Thứ Ba, 15 tháng 12, 2026** |
+| 🔄 Cập nhật lần cuối | **lúc 08:01:18 UTC Thứ Tư, 16 tháng 12, 2026** |
 
 </div>
 
@@ -372,57 +372,20 @@ Một áp phích tham chiếu dọc thể hiện cùng một cụm từ tiếng 
 
 > 📝 Sắp xếp theo ngày xuất bản (mới nhất trước)
 
-### No. 1: Động Tác Kéo Giãn Ngồi Dạng Chân Trong Phòng Ngủ Ánh Sáng Dịu
+### No. 1: Bìa Tạp Chí Thời Trang Với Váy Đỏ
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
 #### 📖 Mô tả
 
-gpt-image-2:
-
-MỤC TIÊU HÌNH ẢNH: Một bức ảnh chân thực, góc nhìn chính diện, tầm mắt, cảnh rộng vừa của một phụ nữ đang thực hiện động tác kéo giãn ngồi dạng chân trên thảm yoga màu tím trong phòng ngủ ánh sáng dịu, mỉm cười nhẹ nhàng
-
-#### 📝 Câu lệnh
-
-```
-gpt-image-2:
-
-VISUAL TARGET: A photorealistic, front-facing, eye-level, medium-wide shot of one woman stretching in a seated straddle on a purple yoga mat in a softly lit bedroom, smiling gently at the camera. The camera sits at roughly her seated head height, square-on to her,
-```
-
-#### 🖼️ Hình ảnh được tạo
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22507_0.jpg" width="600" alt="Động Tác Kéo Giãn Ngồi Dạng Chân Trong Phòng Ngủ Ánh Sáng Dịu - Image 1">
-</div>
-
-#### 📌 Chi tiết
-
-- **Tác giả:** [AI.ViralFactory](https://x.com/AI_ViralFactory)
-- **Nguồn:** [Twitter Post](https://x.com/AI_ViralFactory/status/2132535409045344285)
-- **Đã xuất bản:** 14 tháng 12, 2026
-- **Ngôn ngữ:** VI-VN
-
-**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=22507&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 2: Bìa Tạp Chí Thời Trang Sang Trọng Với Người Mẫu Ấn Tượng
-
-![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
-
-#### 📖 Mô tả
-
-SỐ ĐẶC BIỆT QUYỀN LỰC — Poster Bìa Tạp Chí Thời Trang 👠
+SỐ ĐỎ — Bìa Tạp Chí Thời Trang ❤️
 
 Được tạo bằng GPT Image 2.
 
 #### 📝 Câu lệnh
 
 ```
-Luxury fashion magazine cover poster of a young woman model with sleek dark hair and bold red lips wearing a black tailored blazer, looking directly into the camera, dramatic
+Fashion magazine cover poster of an elegant young woman in a red evening gown in a confident studio pose, bold magazine masthead at the top, cover lines on both sides, luxury editorial
 ```
 
 #### 🖼️ Hình ảnh được tạo
@@ -430,27 +393,21 @@ Luxury fashion magazine cover poster of a young woman model with sleek dark hair
 ##### Image 1
 
 <div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22509_0.jpg" width="600" alt="Bìa Tạp Chí Thời Trang Sang Trọng Với Người Mẫu Ấn Tượng - Image 1">
-</div>
-
-##### Image 2
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22509_1.jpg" width="600" alt="Bìa Tạp Chí Thời Trang Sang Trọng Với Người Mẫu Ấn Tượng - Image 2">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22509_0.jpg" width="600" alt="Bìa Tạp Chí Thời Trang Với Váy Đỏ - Image 1">
 </div>
 
 #### 📌 Chi tiết
 
 - **Tác giả:** [Ozair AI](https://x.com/Ozayrr_irl)
-- **Nguồn:** [Twitter Post](https://x.com/Ozayrr_irl/status/2132376048054792367)
-- **Đã xuất bản:** 14 tháng 12, 2026
+- **Nguồn:** [Twitter Post](https://x.com/Ozayrr_irl/status/2132878270844866736)
+- **Đã xuất bản:** 15 tháng 12, 2026
 - **Ngôn ngữ:** VI-VN
 
 **[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=22509&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
 
 ---
 
-### No. 3: Ảnh chụp màn hình website mô hình AI
+### No. 2: Ảnh chụp màn hình website mô hình AI
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -475,7 +432,7 @@ a computer screen showing a website with AI models and video thumbnails, vibrant
 
 ---
 
-### No. 4: Ảnh biên tập thời trang du lịch cao cấp trên vách đá
+### No. 3: Ảnh biên tập thời trang du lịch cao cấp trên vách đá
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -514,7 +471,7 @@ Ultra-realistic luxury travel fashion editorial photography featuring a sophisti
 
 ---
 
-### No. 5: Ảnh chụp màn hình website mô hình AI
+### No. 4: Ảnh chụp màn hình website mô hình AI
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -553,7 +510,7 @@ An ancient, towering tree with massive twisted roots stands at the center of a l
 
 ---
 
-### No. 6: Ảnh biên tập thời trang du lịch cao cấp trên vách đá
+### No. 5: Ảnh biên tập thời trang du lịch cao cấp trên vách đá
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -592,7 +549,7 @@ Use my uploaded image as a STRICT facial reference with absolute identity preser
 
 ---
 
-### No. 7: Ảnh Tự Sướng Trong Gương với Trang Phục Truyền Thống
+### No. 6: Ảnh Tự Sướng Trong Gương với Trang Phục Truyền Thống
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -625,7 +582,7 @@ A high-quality mirror selfie of a beautiful young woman with stylish, messy, hig
 
 ---
 
-### No. 8: Chân Dung Điện Ảnh của Người Đàn Ông Phong Cách với Cây Ghita
+### No. 7: Chân Dung Điện Ảnh của Người Đàn Ông Phong Cách với Cây Ghita
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -664,7 +621,7 @@ Create a hyper-realistic cinematic portrait of an intense, stylish man with a gu
 
 ---
 
-### No. 9: Gợi Ý Áp Phích Thời trang Đường Phố Mùa Hè Cao Cấp
+### No. 8: Gợi Ý Áp Phích Thời trang Đường Phố Mùa Hè Cao Cấp
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -699,7 +656,7 @@ Vibe: [Character Vibe] (Sweet girl / Sophisticated cool woman / Cool & aloof /
 
 ---
 
-### No. 10: Chân Dung Thời Trang Trong Studio với Nền Xanh Coban
+### No. 9: Chân Dung Thời Trang Trong Studio với Nền Xanh Coban
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -750,7 +707,7 @@ Professional studio fashion portrait, cobalt blue background, beautiful Japanese
 
 ---
 
-### No. 11: Đồ Họa Thông Tin Tạp Chí Khoa Học về Giải Phẫu Não Người
+### No. 10: Đồ Họa Thông Tin Tạp Chí Khoa Học về Giải Phẫu Não Người
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -783,7 +740,7 @@ A scientific journal style infographic poster in 16:9 horizontal format about th
 
 ---
 
-### No. 12: Gợi Ý Tượng Nhỏ Thể Thao Hiện Thực
+### No. 11: Gợi Ý Tượng Nhỏ Thể Thao Hiện Thực
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -834,7 +791,7 @@ Turn [uploaded_photo] into a realistic miniature isometric figurine, full body, 
 
 ---
 
-### No. 13: Bố Cục Vui Tươi với Nét Vẽ Nguệch Ngoạc và Câu Chuyện Vi Mô
+### No. 12: Bố Cục Vui Tươi với Nét Vẽ Nguệch Ngoạc và Câu Chuyện Vi Mô
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -879,7 +836,7 @@ Layout:
 
 ---
 
-### No. 14: Chân Dung Phong Cách Fujifilm Cổ Điển tại Quầy Báo
+### No. 13: Chân Dung Phong Cách Fujifilm Cổ Điển tại Quầy Báo
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -924,7 +881,7 @@ Use the uploaded person as the only subject, strictly preserve real facial featu
 
 ---
 
-### No. 15: Gợi Ý Áp Phích Phân Cảnh Đồ Họa Thông Tin của Họa Sĩ Vẽ Tranh Tường
+### No. 14: Gợi Ý Áp Phích Phân Cảnh Đồ Họa Thông Tin của Họa Sĩ Vẽ Tranh Tường
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -957,7 +914,7 @@ Create a crisp, clean infographic storyboard poster for THE MURALIST. Wide 16:9 
 
 ---
 
-### No. 16: Gợi Ý Tạo Hình Ảnh Cầu Thủ Động
+### No. 15: Gợi Ý Tạo Hình Ảnh Cầu Thủ Động
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1008,7 +965,7 @@ Một gợi ý có cấu trúc để tạo hình ảnh một cầu thủ với s
 
 ---
 
-### No. 17: Người phụ nữ phong cách băng qua vạch kẻ đường vào ban ngày
+### No. 16: Người phụ nữ phong cách băng qua vạch kẻ đường vào ban ngày
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1041,7 +998,7 @@ A stylish young woman with long dark brown hair and round black glasses walks co
 
 ---
 
-### No. 18: Người Phụ Nữ và Alpaca Chụp Ảnh Tự Sướng Ngoài Trời Nắng
+### No. 17: Người Phụ Nữ và Alpaca Chụp Ảnh Tự Sướng Ngoài Trời Nắng
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1074,7 +1031,7 @@ A bright, sunny outdoor selfie of a young woman with long, windblown reddish-bro
 
 ---
 
-### No. 19: Gợi Ý Chân Dung Thời Trang Studio Cao Cấp
+### No. 18: Gợi Ý Chân Dung Thời Trang Studio Cao Cấp
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1125,7 +1082,7 @@ Create a high-end studio fashion portrait inspired by the uploaded blue-backgrou
 
 ---
 
-### No. 20: Chân Dung Đường Phố Đô Thị Điện Ảnh Với Hiệu Ứng Mờ Chuyển Động
+### No. 19: Chân Dung Đường Phố Đô Thị Điện Ảnh Với Hiệu Ứng Mờ Chuyển Động
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1158,7 +1115,7 @@ Cinematic urban street portrait, a young woman with short tousled hair stands pe
 
 ---
 
-### No. 21: Người Phụ Nữ Với Mái Tóc Đỏ Thẫm Và Nét Đẹp Thanh Thoát
+### No. 20: Người Phụ Nữ Với Mái Tóc Đỏ Thẫm Và Nét Đẹp Thanh Thoát
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1191,7 +1148,7 @@ A breathtakingly beautiful young woman with long flowing wavy crimson-red hair, 
 
 ---
 
-### No. 22: Quảng Cáo Apple Watch Ultra 3 - Kiên Định Chinh Phục Núi Đồi
+### No. 21: Quảng Cáo Apple Watch Ultra 3 - Kiên Định Chinh Phục Núi Đồi
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1237,7 +1194,7 @@ An athlete climbing a mountain at dawn, luxury expedition atmosphere, dramatic l
 
 ---
 
-### No. 23: Thiết Kế Poster Biên Tập Phong Cách Y2K Streetwear
+### No. 22: Thiết Kế Poster Biên Tập Phong Cách Y2K Streetwear
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1270,7 +1227,7 @@ Ultra-modern Y2K streetwear editorial poster design featuring a stylish young wo
 
 ---
 
-### No. 24: Chú Gà Trống Đánh Thức Mặt Trời
+### No. 23: Chú Gà Trống Đánh Thức Mặt Trời
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1303,7 +1260,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 25: Ảnh Tự Sướng Gương Nhìn Từ Trên Cao với Tư Thế Phóng Đại
+### No. 24: Ảnh Tự Sướng Gương Nhìn Từ Trên Cao với Tư Thế Phóng Đại
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1337,7 +1294,7 @@ Một hướng dẫn kiểm tra tính nhất quán nhân vật và biểu cảm 
 
 ---
 
-### No. 26: Chân dung Studio Đơn sắc Nâu Ngồi
+### No. 25: Chân dung Studio Đơn sắc Nâu Ngồi
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1371,7 +1328,7 @@ A realistic studio portrait of a young East Asian woman seated on a simple black
 
 ---
 
-### No. 27: Chân dung Hộp Trứng Trong Lối đi Siêu thị
+### No. 26: Chân dung Hộp Trứng Trong Lối đi Siêu thị
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1405,7 +1362,7 @@ A candid vertical smartphone photo of a {argument name="woman age" default="youn
 
 ---
 
-### No. 28: Trang Mẫu Manga Nhật Bản AI
+### No. 27: Trang Mẫu Manga Nhật Bản AI
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1509,7 +1466,7 @@ Một trang manga anime bốn khung hoàn chỉnh cho thấy các nhân vật c�
 
 ---
 
-### No. 29: Nữ Chiến Binh Kỳ Ảo Hoang Dã Cùng Sói
+### No. 28: Nữ Chiến Binh Kỳ Ảo Hoang Dã Cùng Sói
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1543,7 +1500,7 @@ A cinematic fantasy portrait of a fierce female warrior walking forward across a
 
 ---
 
-### No. 30: Bóng Người Phụ Nữ Trong Tranh Sơn Thủy Mộng Mơ
+### No. 29: Bóng Người Phụ Nữ Trong Tranh Sơn Thủy Mộng Mơ
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1577,7 +1534,7 @@ A dreamy East Asian ink-and-watercolor fantasy illustration of a woman's side-pr
 
 ---
 
-### No. 31: Nữ Hoàng Mùa Thu Lộng Lẫy Lúc Hoàng Hôn
+### No. 30: Nữ Hoàng Mùa Thu Lộng Lẫy Lúc Hoàng Hôn
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1610,7 +1567,7 @@ A hyper-luxurious fantasy portrait of an elegant woman in side profile, centered
 
 ---
 
-### No. 32: Bộ Tranh 4 Ô Nữ Kiếm Sĩ Anime Thanh Lịch
+### No. 31: Bộ Tranh 4 Ô Nữ Kiếm Sĩ Anime Thanh Lịch
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1643,7 +1600,7 @@ A polished anime fantasy illustration sheet in a 2x2 grid showing the same elega
 
 ---
 
-### No. 33: Poster Quảng Cáo Game Anime Samurai
+### No. 32: Poster Quảng Cáo Game Anime Samurai
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1688,7 +1645,7 @@ Create a high-impact vertical mobile game advertisement poster in glossy anime a
 
 ---
 
-### No. 34: Chiến Binh Bầu Trời Bắc Âu Hùng Tráng Với Thú Tinh Thể
+### No. 33: Chiến Binh Bầu Trời Bắc Âu Hùng Tráng Với Thú Tinh Thể
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -1721,7 +1678,7 @@ A dynamic high-fantasy anime illustration in a vertical poster composition, show
 
 ---
 
-### No. 35: Quảng cáo Ảnh ghép Họa sĩ Robot
+### No. 34: Quảng cáo Ảnh ghép Họa sĩ Robot
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1755,7 +1712,7 @@ Một ảnh ghép quảng cáo chỉn chu 2x2 cho thấy một robot dễ thươ
 
 ---
 
-### No. 36: Poster Không gian ChatGPT Images 2.0 Phong cách Retro
+### No. 35: Poster Không gian ChatGPT Images 2.0 Phong cách Retro
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1789,7 +1746,7 @@ A vintage mid-century space-race propaganda poster pasted on a rough white plast
 
 ---
 
-### No. 37: Bảng Bộ Nhận Diện Thương Hiệu Hạ Tầng Đơn Sắc
+### No. 36: Bảng Bộ Nhận Diện Thương Hiệu Hạ Tầng Đơn Sắc
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1823,7 +1780,7 @@ Một bảng trình bày hướng dẫn thương hiệu và sản phẩm thươn
 
 ---
 
-### No. 38: Chân Dung Chân Thực Đồng Phục Học Sinh Tại Đền Thần
+### No. 37: Chân Dung Chân Thực Đồng Phục Học Sinh Tại Đền Thần
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1857,7 +1814,7 @@ A photorealistic waist-up portrait of a {argument name="subject" default="young 
 
 ---
 
-### No. 39: Bế Tắc Eo Biển Hormuz Countryball
+### No. 38: Bế Tắc Eo Biển Hormuz Countryball
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1891,7 +1848,7 @@ A detailed satirical countryball meme illustration of the {argument name="waterw
 
 ---
 
-### No. 40: Tranh chấp Eo biển Hormuz với Countryball
+### No. 39: Tranh chấp Eo biển Hormuz với Countryball
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1925,7 +1882,7 @@ A humorous political meme illustration in a simple countryball cartoon style, sh
 
 ---
 
-### No. 41: Áp Phích Biểu Tình Anime Pop-Art
+### No. 40: Áp Phích Biểu Tình Anime Pop-Art
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1959,7 +1916,7 @@ A bold anime pop-art poster of a tall white-haired male sorcerer in a dark navy 
 
 ---
 
-### No. 42: Tư Thế Chiến Thắng Pháp Sư Bịt Mắt
+### No. 41: Tư Thế Chiến Thắng Pháp Sư Bịt Mắt
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1993,7 +1950,7 @@ A high-impact shonen manga anime illustration of a powerful white-haired sorcere
 
 ---
 
-### No. 43: Áp Phích Phim Nhật Bản: Heo Có Cánh Fantasy
+### No. 42: Áp Phích Phim Nhật Bản: Heo Có Cánh Fantasy
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -2026,7 +1983,7 @@ A dramatic Japanese fantasy movie poster in a painterly, ultra-detailed cinemati
 
 ---
 
-### No. 44: Chân Dung Tự Sướng Trong Nhà U Ám Bị Che Mờ
+### No. 43: Chân Dung Tự Sướng Trong Nhà U Ám Bị Che Mờ
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2060,7 +2017,7 @@ A realistic indoor selfie-style portrait of a young East Asian man from the ches
 
 ---
 
-### No. 45: Poster Ký Ức Tuổi Thơ Trung Quốc Phong Cách Retro
+### No. 44: Poster Ký Ức Tuổi Thơ Trung Quốc Phong Cách Retro
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2094,7 +2051,7 @@ A nostalgic Chinese retro collage poster about {argument name="theme title" defa
 
 ---
 
-### No. 46: Trang Truyện Manga Hài Nhà Tắm Mặt Trăng
+### No. 45: Trang Truyện Manga Hài Nhà Tắm Mặt Trăng
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2128,7 +2085,7 @@ A colorful single-page Japanese comic manga set in a whimsical lunar public bath
 
 ---
 
-### No. 47: Tờ Báo Phép Thuật Giả Tưởng Nhật Bản Cổ Điển
+### No. 46: Tờ Báo Phép Thuật Giả Tưởng Nhật Bản Cổ Điển
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2162,7 +2119,7 @@ Một trang nhất báo giả tưởng Nhật Bản lấy cảm hứng từ th�
 
 ---
 
-### No. 48: Bảng Tham Chiếu Thiết Kế Nhân Vật
+### No. 47: Bảng Tham Chiếu Thiết Kế Nhân Vật
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2196,7 +2153,7 @@ Create a character design sheet for {argument name="character" default="Hermes A
 
 ---
 
-### No. 49: Áp Phích Quảng Cáo Người Nổi Tiếng Đồ Uống Thể Thao Hàn Quốc
+### No. 48: Áp Phích Quảng Cáo Người Nổi Tiếng Đồ Uống Thể Thao Hàn Quốc
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2230,7 +2187,7 @@ A bold Korean beverage advertisement poster in a glossy commercial photography s
 
 ---
 
-### No. 50: Áp Phích Quảng Cáo Nhại Đồ Uống Gạo Hàn Quốc
+### No. 49: Áp Phích Quảng Cáo Nhại Đồ Uống Gạo Hàn Quốc
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2268,7 +2225,7 @@ At the bottom foreground, place 2 food elements: a brass bowl filled with sweet 
 
 ---
 
-### No. 51: Bố Cục Câu Hỏi Kiểm Tra Thể Chất
+### No. 50: Bố Cục Câu Hỏi Kiểm Tra Thể Chất
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2320,7 +2277,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 52: Trang Truyện tranh Indie
+### No. 51: Trang Truyện tranh Indie
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2354,7 +2311,7 @@ A page of a comic book in the style of {argument name="comic style" default="mod
 
 ---
 
-### No. 53: Poster Nhại Chủ đề Công viên Rừng nhiệt đới Nhật Bản
+### No. 52: Poster Nhại Chủ đề Công viên Rừng nhiệt đới Nhật Bản
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2388,7 +2345,7 @@ A hyper-detailed Japanese parody theme park advertisement poster in a vertical f
 
 ---
 
-### No. 54: Áp phích Phim Làn Sóng Mới Pháp thập niên 1960
+### No. 53: Áp phích Phim Làn Sóng Mới Pháp thập niên 1960
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2428,7 +2385,7 @@ Keep all visible text in English. Use a theatrical poster composition.
 
 ---
 
-### No. 55: Phi Hành Gia Bên Cạnh Trái Đất Sống Động
+### No. 54: Phi Hành Gia Bên Cạnh Trái Đất Sống Động
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -2467,7 +2424,7 @@ A cinematic surreal space scene showing 1 astronaut floating in open space besid
 
 ---
 
-### No. 56: Trang Manga Shonen Có Màu
+### No. 55: Trang Manga Shonen Có Màu
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2503,7 +2460,7 @@ Additional instructions: Aspect ratio: Portrait 1440x2560. The pen should have a
 
 ---
 
-### No. 57: Giao Diện Người Dùng Nền Tảng Video Cổ Điển Steampunk
+### No. 56: Giao Diện Người Dùng Nền Tảng Video Cổ Điển Steampunk
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2537,7 +2494,7 @@ Create a full-screen fictional video platform homepage in a richly detailed stea
 
 ---
 
-### No. 58: Áp Phích Công Thức Gimbap Hàn Quốc Phong Cổ Điển
+### No. 57: Áp Phích Công Thức Gimbap Hàn Quốc Phong Cổ Điển
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2571,7 +2528,7 @@ Create a vintage Korean food poster on aged beige parchment paper with a slightl
 
 ---
 
-### No. 59: Chân Dung Tự Sướng Thực Tế tại McDonald's
+### No. 58: Chân Dung Tự Sướng Thực Tế tại McDonald's
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -2604,7 +2561,7 @@ A highly realistic casual smartphone selfie taken indoors at a McDonald's restau
 
 ---
 
-### No. 60: Ảnh Chụp Nhanh Mua Sắm Thực Tế Tại Sam's Club
+### No. 59: Ảnh Chụp Nhanh Mua Sắm Thực Tế Tại Sam's Club
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -2637,7 +2594,7 @@ A candid, highly realistic smartphone photo inside a busy Sam’s Club warehouse
 
 ---
 
-### No. 61: Mockup Trang Chủ Steampunk ElectroVid
+### No. 60: Mockup Trang Chủ Steampunk ElectroVid
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2671,7 +2628,7 @@ Create a full-screen fictional video streaming website homepage in a richly deta
 
 ---
 
-### No. 62: Áp Phích Công Thức Bánh Crepe Pháp Cổ Điển
+### No. 61: Áp Phích Công Thức Bánh Crepe Pháp Cổ Điển
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2705,7 +2662,7 @@ Một áp phích công thức kiểu cổ xưa Pháp được minh họa phong p
 
 ---
 
-### No. 63: Toàn Cảnh Liên Tục Bốn Mùa
+### No. 62: Toàn Cảnh Liên Tục Bốn Mùa
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2743,7 +2700,7 @@ There are no visible dividing lines between seasons; the weather, lighting, and 
 
 ---
 
-### No. 64: Poster Dọc Điện ảnh Tối giản với Tham chiếu Nhân vật
+### No. 63: Poster Dọc Điện ảnh Tối giản với Tham chiếu Nhân vật
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2799,7 +2756,7 @@ Create a minimalist theater-style vertical poster for {argument name="user input
 
 ---
 
-### No. 65: Chim Hình Học Đạp Xe Đạp
+### No. 64: Chim Hình Học Đạp Xe Đạp
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -2832,7 +2789,7 @@ A minimalist flat vector illustration on a light gray background showing a whims
 
 ---
 
-### No. 66: Di Chuyển Giá Trưng Bày Lên Sàn Gỗ
+### No. 65: Di Chuyển Giá Trưng Bày Lên Sàn Gỗ
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -2865,7 +2822,7 @@ Using the provided reference image, keep the same garden, pond, trees, hillside,
 
 ---
 
-### No. 67: Áp Phích Phim Cuộc Phiêu Lưu Cá Mập Chibi
+### No. 66: Áp Phích Phim Cuộc Phiêu Lưu Cá Mập Chibi
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2899,7 +2856,7 @@ A bright, hyper-energetic Japanese movie poster illustration in a polished anime
 
 ---
 
-### No. 68: Đồ Họa Thông Tin Vật Lý Hố Đen Thân Thiện Với Thanh Thiếu Niên
+### No. 67: Đồ Họa Thông Tin Vật Lý Hố Đen Thân Thiện Với Thanh Thiếu Niên
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -2938,7 +2895,7 @@ Lời nhắc này tạo ra một đồ họa thông tin khoa học biên tập d
 
 ---
 
-### No. 69: Infographic Thiên kiến Nhận thức trên Instagram
+### No. 68: Infographic Thiên kiến Nhận thức trên Instagram
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2972,7 +2929,7 @@ Create an {argument name="format" default="infographic"} for {argument name="pla
 
 ---
 
-### No. 70: Bức Ảnh Cosplay Albedo Trên Instagram
+### No. 69: Bức Ảnh Cosplay Albedo Trên Instagram
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3006,7 +2963,7 @@ Style: An Instagram story snapshot of an {argument name="character" default="Alb
 
 ---
 
-### No. 71: Anime Cô Gái Mèo Trên Sân Thượng Trường Học Lúc Hoàng Hôn
+### No. 70: Anime Cô Gái Mèo Trên Sân Thượng Trường Học Lúc Hoàng Hôn
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3040,7 +2997,7 @@ A high-quality anime illustration of a {argument name="character type" default="
 
 ---
 
-### No. 72: Ba Trang Đích Di Động Làm Đẹp
+### No. 71: Ba Trang Đích Di Động Làm Đẹp
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3074,7 +3031,7 @@ A polished promotional mockup showing 3 tall smartphone screens displayed side b
 
 ---
 
-### No. 73: Bộ Cắt Dán Quảng Cáo Đa Ngành Công Nghiệp Nhật Bản
+### No. 72: Bộ Cắt Dán Quảng Cáo Đa Ngành Công Nghiệp Nhật Bản
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3108,7 +3065,7 @@ A fictional Japanese advertisement. A horizontal 6-panel layout featuring ads fo
 
 ---
 
-### No. 74: Chợ Âm Nhạc Cyberpunk Tương Lai
+### No. 73: Chợ Âm Nhạc Cyberpunk Tương Lai
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3148,7 +3105,7 @@ A futuristic {argument name="scene" default="cyberpunk outdoor music market"} sc
 
 ---
 
-### No. 75: Trang Manga Hài Lãng Mạn Bốn Khung
+### No. 74: Trang Manga Hài Lãng Mạn Bốn Khung
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -3181,7 +3138,7 @@ Create a black-and-white manga page with 4 stacked horizontal panels, clean blac
 
 ---
 
-### No. 76: Chân Dung Chuyến Đi Bộ Đường Duyên Hải Đầy Tâm Trạng
+### No. 75: Chân Dung Chuyến Đi Bộ Đường Duyên Hải Đầy Tâm Trạng
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3215,7 +3172,7 @@ A cinematic candid photo of a {argument name="person" default="young woman"} sta
 
 ---
 
-### No. 77: Trang Sách Thời Trang Cao Cấp
+### No. 76: Trang Sách Thời Trang Cao Cấp
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3249,7 +3206,7 @@ A high-end editorial fashion photograph shown as an open large-format hardcover 
 
 ---
 
-### No. 78: Phòng Máy Tính Đầu Những Năm 2000 Với ChatGPT
+### No. 77: Phòng Máy Tính Đầu Những Năm 2000 Với ChatGPT
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3283,7 +3240,7 @@ A candid documentary-style photo of a {argument name="setting" default="high sch
 
 ---
 
-### No. 79: Chân Dung Ban Công Siêu Thực với Quạ và Chó
+### No. 78: Chân Dung Ban Công Siêu Thực với Quạ và Chó
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3317,7 +3274,7 @@ A slightly surreal but photorealistic portrait of a seated person in a quiet cou
 
 ---
 
-### No. 80: Mô Phỏng Biểu Đồ Kinh Tế Học Thuật
+### No. 79: Mô Phỏng Biểu Đồ Kinh Tế Học Thuật
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3351,7 +3308,7 @@ line graph from an important and prestigious {argument name="field" default="eco
 
 ---
 
-### No. 81: Leonardo Vẽ Mona Lisa
+### No. 80: Leonardo Vẽ Mona Lisa
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -3402,7 +3359,7 @@ A cinematic Renaissance art studio interior lit by soft warm window light, showi
 
 ---
 
-### No. 82: Người Phụ Nữ Khiêu Vũ Trong Váy Đen
+### No. 81: Người Phụ Nữ Khiêu Vũ Trong Váy Đen
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3436,7 +3393,7 @@ A dramatic full-body photo of a woman dancing powerfully in a dark upscale loung
 
 ---
 
-### No. 83: Thêm Cô Gái Anime Vào Phòng Chờ Tham Chiếu
+### No. 82: Thêm Cô Gái Anime Vào Phòng Chờ Tham Chiếu
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3470,7 +3427,7 @@ Using the provided reference image as the exact background base, keep the same u
 
 ---
 
-### No. 84: Bảng Tham Khảo Nhân Vật Velvedia
+### No. 83: Bảng Tham Khảo Nhân Vật Velvedia
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3510,7 +3467,7 @@ Một gợi ý ngắn để tạo ra một bảng tham khảo nhân vật cho m�
 
 ---
 
-### No. 85: Thú Cưng Trong Cảnh Điện Ảnh
+### No. 84: Thú Cưng Trong Cảnh Điện Ảnh
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3550,7 +3507,7 @@ Can you put {argument name="subject" default="my girl dog"} in the movie {argume
 
 ---
 
-### No. 86: Đồ Thị Khoa Học Nghệ Thuật Trừu Tượng
+### No. 85: Đồ Thị Khoa Học Nghệ Thuật Trừu Tượng
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3602,7 +3559,7 @@ Một lời nhắc tạo ra một diễn giải sáng tạo về đồ thị ch�
 
 ---
 
-### No. 87: Thung Lũng Núi Pixel Phong Cách Retro
+### No. 86: Thung Lũng Núi Pixel Phong Cách Retro
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -3635,7 +3592,7 @@ A highly detailed retro pixel art landscape of a bright alpine valley in summer,
 
 ---
 
-### No. 88: Manga Quảng Cáo GPT-Image-2 8 Khung
+### No. 87: Manga Quảng Cáo GPT-Image-2 8 Khung
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3669,7 +3626,7 @@ Prompt này tạo ra một trang truyện tranh manga đen trắng kiểu Bồ �
 
 ---
 
-### No. 89: Thiết Kế Quảng Cáo Cà Phê Đá Hiện Đại
+### No. 88: Thiết Kế Quảng Cáo Cà Phê Đá Hiện Đại
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3703,7 +3660,7 @@ Create an advertisement for {argument name="product" default="iced coffee"}. A s
 
 ---
 
-### No. 90: Hóa đơn Thanh toán Phòng khám AI Nhật Bản
+### No. 89: Hóa đơn Thanh toán Phòng khám AI Nhật Bản
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3737,7 +3694,7 @@ Một bản sao chép hài hước chân thực của hóa đơn y tế bằng t
 
 ---
 
-### No. 91: Phiếu Kê đơn Mô hình AI Nhật Bản
+### No. 90: Phiếu Kê đơn Mô hình AI Nhật Bản
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3858,7 +3815,7 @@ Một bức ảnh chân thực chụp từ trên cao của một mẫu đơn kê
 
 ---
 
-### No. 92: Bộ Đơn Thuốc Đùa Cho ChatGPT
+### No. 91: Bộ Đơn Thuốc Đùa Cho ChatGPT
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -3905,7 +3862,7 @@ Style: photorealistic documentary product shot, comedic fake prescription prop d
 
 ---
 
-### No. 93: Quảng Cáo Thiết Bị Hologram Gatebox3
+### No. 92: Quảng Cáo Thiết Bị Hologram Gatebox3
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -3938,7 +3895,7 @@ A sleek futuristic Japanese tech advertisement in a dark sci-fi showroom with gl
 
 ---
 
-### No. 94: Lời Nhắc Tờ Rơi Phim Nhật Bản Đầy Cảm Xúc
+### No. 93: Lời Nhắc Tờ Rơi Phim Nhật Bản Đầy Cảm Xúc
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3972,7 +3929,7 @@ Please create an {argument name="atmosphere" default="emotional"} Japanese movie
 
 ---
 
-### No. 95: Cuộc Đối Đầu Văn Phòng Manga Bị Kiểm Duyệt
+### No. 94: Cuộc Đối Đầu Văn Phòng Manga Bị Kiểm Duyệt
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -4005,7 +3962,7 @@ A dramatic black-and-white manga page in a seinen style, rendered with dense scr
 
 ---
 
-### No. 96: Nhãn Dán Hình Nhân Vật Chào Buổi Sáng Dễ Thương
+### No. 95: Nhãn Dán Hình Nhân Vật Chào Buổi Sáng Dễ Thương
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -4038,7 +3995,7 @@ A cute sticker-style 3D figurine illustration on a clean light gray background, 
 
 ---
 
-### No. 97: Ảnh ghép Quảng cáo Bốn ô Chữa lành Nhật Bản
+### No. 96: Ảnh ghép Quảng cáo Bốn ô Chữa lành Nhật Bản
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4072,7 +4029,7 @@ Một hình thu nhỏ quảng cáo bốn phần bằng tiếng Nhật nổi bậ
 
 ---
 
-### No. 98: Ảnh Chụp Màn hình Bảng Tâm Trạng Biên Tập VINCO
+### No. 97: Ảnh Chụp Màn hình Bảng Tâm Trạng Biên Tập VINCO
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4112,7 +4069,7 @@ Create a 4:5 editorial fashion lookbook moodboard for a fictional brand called {
 
 ---
 
-### No. 99: Thumbnail Hướng Dẫn Công Nghệ với Bản Phác Giao Diện
+### No. 98: Thumbnail Hướng Dẫn Công Nghệ với Bản Phác Giao Diện
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4146,7 +4103,7 @@ A clean modern YouTube thumbnail on a bright white background, split visually be
 
 ---
 
-### No. 100: Ảnh Stock Đọc Sách Công Viên Mùa Thu
+### No. 99: Ảnh Stock Đọc Sách Công Viên Mùa Thu
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4180,7 +4137,7 @@ A realistic lifestyle stock photo of {argument name="subject" default="a young w
 
 ---
 
-### No. 101: Nhóm Người Trong Cảnh Quay Phim Trước Màn Hình Xanh
+### No. 100: Nhóm Người Trong Cảnh Quay Phim Trước Màn Hình Xanh
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -4213,7 +4170,7 @@ A cinematic candid photo of 4 young adults standing in front of a smooth studio 
 
 ---
 
-### No. 102: Tranh Công Bút Nữ Hoàng Thời Đường và Minions
+### No. 101: Tranh Công Bút Nữ Hoàng Thời Đường và Minions
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4247,7 +4204,7 @@ A traditional Chinese ink and color painting in {argument name="style" default="
 
 ---
 
-### No. 103: Người Phụ Nữ Kỳ Ảo Ôm Cừu Trắng
+### No. 102: Người Phụ Nữ Kỳ Ảo Ôm Cừu Trắng
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4281,7 +4238,7 @@ A photorealistic, cinematic vertical portrait of a medieval or fantasy woman wit
 
 ---
 
-### No. 104: Chân Dung Son Môi Idol Kawaii Màu Hồng
+### No. 103: Chân Dung Son Môi Idol Kawaii Màu Hồng
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4315,7 +4272,7 @@ A highly detailed glossy anime idol portrait in a vertical composition, showing 
 
 ---
 
-### No. 105: Thiết Kế Bố Cục Quảng Cáo Hiện Đại
+### No. 104: Thiết Kế Bố Cục Quảng Cáo Hiện Đại
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4353,7 +4310,7 @@ Một hướng dẫn bố cục có cấu trúc được thiết kế cho quản
 
 ---
 
-### No. 106: Cuộc Đột Kích Theo Phong Cách World of Warcraft
+### No. 105: Cuộc Đột Kích Theo Phong Cách World of Warcraft
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4387,7 +4344,7 @@ a {argument name="player count" default="20"} person horde raid is fighting {arg
 
 ---
 
-### No. 107: Manga Mèo Lượng Tử
+### No. 106: Manga Mèo Lượng Tử
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4421,7 +4378,7 @@ Please draw a manga where a {argument name="subject" default="cat"} {argument na
 
 ---
 
-### No. 108: Bảng Nhân Vật Anime Tóc Xanh
+### No. 107: Bảng Nhân Vật Anime Tóc Xanh
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4455,7 +4412,7 @@ Lời nhắc này tạo ra một ảnh ghép nhân vật anime trên nền trắ
 
 ---
 
-### No. 109: Giao Diện Phần Mềm Hoài Cổ
+### No. 108: Giao Diện Phần Mềm Hoài Cổ
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4489,7 +4446,7 @@ a screenshot of {argument name="software" default="Photoshop"} in {argument name
 
 ---
 
-### No. 110: Trang Truyện Manga Cô Gái Cừu Dễ Thương ở Văn Phòng
+### No. 109: Trang Truyện Manga Cô Gái Cừu Dễ Thương ở Văn Phòng
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4535,7 +4492,7 @@ Một trang manga văn phòng tông màu pastel kỳ ảo gồm bốn khung hìn
 
 ---
 
-### No. 111: Poster Phim Anime Hoàng Hôn
+### No. 110: Poster Phim Anime Hoàng Hôn
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4569,7 +4526,7 @@ A breathtaking anime movie poster at golden-hour sunset, vertical theatrical one
 
 ---
 
-### No. 112: Trang Truyện Manga Sưu Tầm Tiền Xu Cho Người Mới Bắt Đầu
+### No. 111: Trang Truyện Manga Sưu Tầm Tiền Xu Cho Người Mới Bắt Đầu
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4603,7 +4560,7 @@ Một trang manga anime chỉn chu giới thiệu việc sưu tầm tiền xu ch
 
 ---
 
-### No. 113: Đề Xuất Poster Phim Nghệ Thuật Pixel
+### No. 112: Đề Xuất Poster Phim Nghệ Thuật Pixel
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4637,7 +4594,7 @@ Create a single full-scene image in a 9:16 vertical format, retro 16-bit pixel a
 
 ---
 
-### No. 114: Bảng Thông Số Kỹ Thuật Volvo 240 Widebody
+### No. 113: Bảng Thông Số Kỹ Thuật Volvo 240 Widebody
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4677,7 +4634,7 @@ Prompt này tạo ra một bảng trình bày khái niệm ô tô sạch sẽ, h
 
 ---
 
-### No. 115: Chim Bồ Nông Đạp Xe Tối Giản
+### No. 114: Chim Bồ Nông Đạp Xe Tối Giản
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -4710,7 +4667,7 @@ A minimalist vector-style illustration on a flat light gray background showing a
 
 ---
 
-### No. 116: Truyện Tranh Mèo Ghen Tị 4 Khung Đáng Yêu
+### No. 115: Truyện Tranh Mèo Ghen Tị 4 Khung Đáng Yêu
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -4743,7 +4700,7 @@ A cute hand-drawn four-panel comic in a soft, warm, slice-of-life style on a lig
 
 ---
 
-### No. 117: Mạn-đà-la 108 Sinh Vật Huyền Thoại Chibi
+### No. 116: Mạn-đà-la 108 Sinh Vật Huyền Thoại Chibi
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -4780,7 +4737,7 @@ The rendering should be extremely dense and crisp, like a 4k fantasy illustratio
 
 ---
 
-### No. 118: Hoạt Động Lớp Học Domino Nhân
+### No. 117: Hoạt Động Lớp Học Domino Nhân
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 
@@ -4813,7 +4770,7 @@ A realistic documentary-style photo of an elementary school classroom during a m
 
 ---
 
-### No. 119: Bảng Bài Tập Domino Nhân Có Thể In (Tiếng Bồ Đào Nha Brazil)
+### No. 118: Bảng Bài Tập Domino Nhân Có Thể In (Tiếng Bồ Đào Nha Brazil)
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4847,7 +4804,7 @@ Create a vertical printable educational worksheet in Brazilian Portuguese, clean
 
 ---
 
-### No. 120: Bộ Công Cụ Thương Hiệu Nhiều Trang
+### No. 119: Bộ Công Cụ Thương Hiệu Nhiều Trang
 
 ![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4899,11 +4856,45 @@ Create a polished multi-page (multiple images) brand kit for {argument name="bra
 
 ---
 
+### No. 120: Áp Phích Du Lịch Malta Cổ Điển
+
+![Language-VI-VN](https://img.shields.io/badge/Language-VI-VN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 Mô tả
+
+Prompt này tạo ra một áp phích du lịch minh họa hoài cổ về Malta với dòng tiêu đề nổi bật, một con đường ven biển, xe hơi cổ điển, thuyền cảng và kiến trúc lịch sử rực nắng, dành cho xây dựng thương hiệu du lịch hoặc tranh treo tường.
+
+#### 📝 Câu lệnh
+
+```
+A vintage travel poster illustration for {argument name="destination" default="Malta"}, designed like a mid-century Mediterranean tourism advertisement with elegant painterly realism and slightly textured printed-poster grain. At the top center, place the large headline {argument name="headline text" default="MALTA"} in oversized cream serif capitals, with the subtitle {argument name="subtitle text" default="MEDITERRANEAN PARADISE"} directly below in smaller dark navy sans-serif capitals. Show a sunlit coastal road curving along a stone waterfront in Valletta, viewed from slightly above and behind a classic white 1960s sedan driving away from the viewer in the lower left foreground; the rear license plate reads {argument name="license plate" default="MTA 1964"}. Across the harbor, depict warm honey-colored limestone buildings climbing the hillside, including 1 large domed church, 1 tall narrow church spire, rows of historic townhouses with several colorful enclosed wooden balconies, and distant city walls stretching across the opposite shoreline. In the bay, include exactly 3 traditional Maltese fishing boats in vivid blue, yellow, red, and green, plus 2 tiny white sailboats farther back. Add exactly 4 white seagulls flying across a brilliant turquoise-blue sky with soft white clouds. Frame the whole composition with dark leafy trees and abundant bright magenta bougainvillea blossoms arching in from the top and right edges, with more flowers in the lower right corner, creating a lush border around the scene. Include a palm tree among the waterfront buildings and a spiky agave plant in the lower left foreground. Use warm golden sunlight, saturated coastal colors, romantic vacation-poster composition, clean readable typography, and a nostalgic, idealized Mediterranean atmosphere.
+```
+
+#### 🖼️ Hình ảnh được tạo
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14399_1.jpg" width="600" alt="Áp Phích Du Lịch Malta Cổ Điển - Image 1">
+</div>
+
+#### 📌 Chi tiết
+
+- **Tác giả:** [Zyro](https://x.com/Itswsm105f)
+- **Nguồn:** [Twitter Post](https://x.com/Itswsm105f/status/2046708003014095259#reversed-0)
+- **Đã xuất bản:** 21 tháng 4, 2026
+- **Ngôn ngữ:** VI-VN
+
+**[👉 Thử ngay →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=vi-VN&id=14399&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
 ## 📚 Thêm câu lệnh có sẵn
 
 <div align="center">
 
-### 🎯 1021 câu lệnh khác không hiển thị ở đây
+### 🎯 1020 câu lệnh khác không hiển thị ở đây
 
 Do gioi han do dai noi dung cua GitHub, README nay chi hien thi 120 prompt thong thuong dau tien.
 
@@ -4978,6 +4969,6 @@ Xem [CONTRIBUTING.md](docs/CONTRIBUTING.md) để biết hướng dẫn chi ti�
 **[📝 Gửi một câu lệnh](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Đánh dấu sao cho kho lưu trữ này](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 README này được tạo tự động. Cập nhật lần cuối: 2026-12-15T04:24:13.999Z</sub>
+<sub>🤖 README này được tạo tự động. Cập nhật lần cuối: 2026-12-16T08:01:18.531Z</sub>
 
 </div>
