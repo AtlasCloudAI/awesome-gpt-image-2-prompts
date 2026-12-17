@@ -148,9 +148,9 @@ by {argument name="author" default="Steve Jobs"}
 
 | 指标 | 数量 |
 |--------|-------|
-| 📝 提示词总数 | **1146** |
+| 📝 提示词总数 | **1145** |
 | ⭐ 精选 | **6** |
-| 🔄 最后更新 | **2026年12月16日星期三 UTC 08:01:18** |
+| 🔄 最后更新 | **2026年12月17日星期四 UTC 04:51:39** |
 
 </div>
 
@@ -372,42 +372,7 @@ by {argument name="author" default="Steve Jobs"}
 
 > 📝 按发布日期排序（最新优先）
 
-### No. 1: 时尚杂志封面：红色礼服
-
-![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
-
-#### 📖 描述
-
-红色特辑 — 时尚杂志封面 ❤️
-
-使用GPT Image 2制作。
-
-#### 📝 提示词
-
-```
-Fashion magazine cover poster of an elegant young woman in a red evening gown in a confident studio pose, bold magazine masthead at the top, cover lines on both sides, luxury editorial
-```
-
-#### 🖼️ 生成图片
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22509_0.jpg" width="600" alt="时尚杂志封面：红色礼服 - Image 1">
-</div>
-
-#### 📌 详情
-
-- **作者:** [Ozair AI](https://x.com/Ozayrr_irl)
-- **来源:** [Twitter Post](https://x.com/Ozayrr_irl/status/2132878270844866736)
-- **发布时间:** 2026年12月15日
-- **多语言:** ZH-CN
-
-**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=22509&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 2: AI模型网站截图
+### No. 1: AI模型网站截图
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -432,7 +397,7 @@ a computer screen showing a website with AI models and video thumbnails, vibrant
 
 ---
 
-### No. 3: 奢华旅行时尚大片悬崖场景
+### No. 2: 奢华旅行时尚大片悬崖场景
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -471,7 +436,7 @@ Ultra-realistic luxury travel fashion editorial photography featuring a sophisti
 
 ---
 
-### No. 4: AI模型网站截图
+### No. 3: AI模型网站截图
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -510,7 +475,7 @@ An ancient, towering tree with massive twisted roots stands at the center of a l
 
 ---
 
-### No. 5: 奢华旅行时尚大片悬崖场景
+### No. 4: 奢华旅行时尚大片悬崖场景
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -549,7 +514,7 @@ Use my uploaded image as a STRICT facial reference with absolute identity preser
 
 ---
 
-### No. 6: 身着传统服饰的镜子自拍
+### No. 5: 身着传统服饰的镜子自拍
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -582,7 +547,7 @@ A high-quality mirror selfie of a beautiful young woman with stylish, messy, hig
 
 ---
 
-### No. 7: 手持吉他的时尚男士电影感肖像
+### No. 6: 手持吉他的时尚男士电影感肖像
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -621,7 +586,7 @@ Create a hyper-realistic cinematic portrait of an intense, stylish man with a gu
 
 ---
 
-### No. 8: 奢华夏季街头服饰时尚海报提示
+### No. 7: 奢华夏季街头服饰时尚海报提示
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -656,7 +621,7 @@ Vibe: [Character Vibe] (Sweet girl / Sophisticated cool woman / Cool & aloof /
 
 ---
 
-### No. 9: 钴蓝色背景下的影棚时尚肖像
+### No. 8: 钴蓝色背景下的影棚时尚肖像
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -707,7 +672,7 @@ Professional studio fashion portrait, cobalt blue background, beautiful Japanese
 
 ---
 
-### No. 10: 人脑解剖结构的科学期刊信息图
+### No. 9: 人脑解剖结构的科学期刊信息图
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -740,7 +705,7 @@ A scientific journal style infographic poster in 16:9 horizontal format about th
 
 ---
 
-### No. 11: 写实微型运动人偶提示
+### No. 10: 写实微型运动人偶提示
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -791,7 +756,7 @@ Turn [uploaded_photo] into a realistic miniature isometric figurine, full body, 
 
 ---
 
-### No. 12: 融合涂鸦与微故事的欢快构图
+### No. 11: 融合涂鸦与微故事的欢快构图
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -836,7 +801,7 @@ Layout:
 
 ---
 
-### No. 13: 报亭旁的复古富士胶片风格肖像
+### No. 12: 报亭旁的复古富士胶片风格肖像
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -881,7 +846,7 @@ Use the uploaded person as the only subject, strictly preserve real facial featu
 
 ---
 
-### No. 14: 壁画师信息图故事板海报提示
+### No. 13: 壁画师信息图故事板海报提示
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -914,7 +879,7 @@ Create a crisp, clean infographic storyboard poster for THE MURALIST. Wide 16:9 
 
 ---
 
-### No. 15: 动态球员图像生成提示
+### No. 14: 动态球员图像生成提示
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -965,7 +930,7 @@ Create a crisp, clean infographic storyboard poster for THE MURALIST. Wide 16:9 
 
 ---
 
-### No. 16: 日光下穿越斑马线的时尚女性
+### No. 15: 日光下穿越斑马线的时尚女性
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -998,7 +963,7 @@ A stylish young woman with long dark brown hair and round black glasses walks co
 
 ---
 
-### No. 17: 与羊驼合影的晴朗户外自拍女性
+### No. 16: 与羊驼合影的晴朗户外自拍女性
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1031,7 +996,7 @@ A bright, sunny outdoor selfie of a young woman with long, windblown reddish-bro
 
 ---
 
-### No. 18: 高端影棚时尚肖像提示
+### No. 17: 高端影棚时尚肖像提示
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1082,7 +1047,7 @@ Create a high-end studio fashion portrait inspired by the uploaded blue-backgrou
 
 ---
 
-### No. 19: 电影感都市街头肖像与动态模糊
+### No. 18: 电影感都市街头肖像与动态模糊
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1115,7 +1080,7 @@ Cinematic urban street portrait, a young woman with short tousled hair stands pe
 
 ---
 
-### No. 20: 绯红发色与空灵特质的女子
+### No. 19: 绯红发色与空灵特质的女子
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1148,7 +1113,7 @@ A breathtakingly beautiful young woman with long flowing wavy crimson-red hair, 
 
 ---
 
-### No. 21: Apple Watch Ultra 3 一致性登山广告
+### No. 20: Apple Watch Ultra 3 一致性登山广告
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1194,7 +1159,7 @@ An athlete climbing a mountain at dawn, luxury expedition atmosphere, dramatic l
 
 ---
 
-### No. 22: Y2K街头服饰时尚海报设计
+### No. 21: Y2K街头服饰时尚海报设计
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1227,7 +1192,7 @@ Ultra-modern Y2K streetwear editorial poster design featuring a stylish young wo
 
 ---
 
-### No. 23: 唤醒太阳的公鸡
+### No. 22: 唤醒太阳的公鸡
 
 ![Language-ZH-CN](https://img.shields.io/badge/Language-ZH-CN-blue)
 
@@ -1260,7 +1225,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 24: 俯视视角下的夸张姿势镜面自拍
+### No. 23: 俯视视角下的夸张姿势镜面自拍
 
 ![Language-ZH](https://img.shields.io/badge/Language-ZH-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1294,7 +1259,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 25: 棕色调室内坐姿肖像
+### No. 24: 棕色调室内坐姿肖像
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1328,7 +1293,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 26: 超市货架鸡蛋盒人像
+### No. 25: 超市货架鸡蛋盒人像
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1362,7 +1327,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 27: 日语 AI 漫画演示页面
+### No. 26: 日语 AI 漫画演示页面
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1466,7 +1431,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 28: 狂野奇幻女战士与狼
+### No. 27: 狂野奇幻女战士与狼
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1500,7 +1465,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 29: 梦幻山水女子剪影
+### No. 28: 梦幻山水女子剪影
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1534,7 +1499,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 30: 落日余晖下的华美秋之女皇
+### No. 29: 落日余晖下的华美秋之女皇
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -1567,7 +1532,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 31: 优雅动漫女剑士 4 格设定图
+### No. 30: 优雅动漫女剑士 4 格设定图
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -1600,7 +1565,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 32: 动漫武士游戏广告海报
+### No. 31: 动漫武士游戏广告海报
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -1645,7 +1610,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 33: 史诗级北欧天空战士与水晶神兽
+### No. 32: 史诗级北欧天空战士与水晶神兽
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -1678,7 +1643,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 34: 机器人画家拼贴广告
+### No. 33: 机器人画家拼贴广告
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1712,7 +1677,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 35: Retro ChatGPT Images 2.0 太空海报
+### No. 34: Retro ChatGPT Images 2.0 太空海报
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1746,7 +1711,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 36: Monochrome Infra 品牌工具包项目
+### No. 35: Monochrome Infra 品牌工具包项目
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1780,7 +1745,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 37: 写实风格校服神社肖像
+### No. 36: 写实风格校服神社肖像
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1814,7 +1779,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 38: Countryball 霍尔木兹海峡对峙
+### No. 37: Countryball 霍尔木兹海峡对峙
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1848,7 +1813,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 39: 国家球霍尔木兹海峡对峙
+### No. 38: 国家球霍尔木兹海峡对峙
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1882,7 +1847,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 40: 动漫波普艺术抗议海报
+### No. 39: 动漫波普艺术抗议海报
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1916,7 +1881,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 41: 蒙眼术士胜利姿势
+### No. 40: 蒙眼术士胜利姿势
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1950,7 +1915,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 42: 日式奇幻带翼猪电影海报
+### No. 41: 日式奇幻带翼猪电影海报
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -1983,7 +1948,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 43: 忧郁风格遮挡室内自拍肖像
+### No. 42: 忧郁风格遮挡室内自拍肖像
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2017,7 +1982,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 44: 复古中国童年记忆海报
+### No. 43: 复古中国童年记忆海报
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2051,7 +2016,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 45: 月面澡堂喜剧漫画页面
+### No. 44: 月面澡堂喜剧漫画页面
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2085,7 +2050,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 46: 复古日式奇幻魔法报纸
+### No. 45: 复古日式奇幻魔法报纸
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2119,7 +2084,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 47: 角色设计参考表
+### No. 46: 角色设计参考表
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2153,7 +2118,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 48: 韩式运动饮料名人广告海报
+### No. 47: 韩式运动饮料名人广告海报
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2187,7 +2152,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 49: 韩式甜米露恶搞广告海报
+### No. 48: 韩式甜米露恶搞广告海报
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2225,7 +2190,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 50: 物理考试题目布局
+### No. 49: 物理考试题目布局
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2277,7 +2242,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 51: 独立漫画书页面
+### No. 50: 独立漫画书页面
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2311,7 +2276,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 52: 日式丛林主题公园恶搞海报
+### No. 51: 日式丛林主题公园恶搞海报
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2345,7 +2310,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 53: 20 世纪 60 年代法国新浪潮电影海报
+### No. 52: 20 世纪 60 年代法国新浪潮电影海报
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2385,7 +2350,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 54: 宇航员与“生命地球”
+### No. 53: 宇航员与“生命地球”
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2424,7 +2389,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 55: 彩色少年漫画页面
+### No. 54: 彩色少年漫画页面
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2460,7 +2425,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 56: 蒸汽朋克复古视频平台 UI
+### No. 55: 蒸汽朋克复古视频平台 UI
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2494,7 +2459,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 57: 复古风韩式紫菜包饭食谱海报
+### No. 56: 复古风韩式紫菜包饭食谱海报
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2528,7 +2493,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 58: 逼真的麦当劳自拍肖像
+### No. 57: 逼真的麦当劳自拍肖像
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2561,7 +2526,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 59: 写实的 Sam's Club 购物快照
+### No. 58: 写实的 Sam's Club 购物快照
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2594,7 +2559,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 60: 蒸汽朋克风格 ElectroVid 首页设计稿
+### No. 59: 蒸汽朋克风格 ElectroVid 首页设计稿
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2628,7 +2593,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 61: 复古法式可丽饼食谱海报
+### No. 60: 复古法式可丽饼食谱海报
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2662,7 +2627,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 62: 四季更迭全景图
+### No. 61: 四季更迭全景图
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2700,7 +2665,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 63: 带有角色参考的极简电影感竖版海报
+### No. 62: 带有角色参考的极简电影感竖版海报
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2756,7 +2721,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 64: 骑自行车的几何小鸟
+### No. 63: 骑自行车的几何小鸟
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2789,7 +2754,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 65: 将展示架移至露台上
+### No. 64: 将展示架移至露台上
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2822,7 +2787,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 66: Q 版鲨鱼冒险电影海报
+### No. 65: Q 版鲨鱼冒险电影海报
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2856,7 +2821,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 67: 适合青少年的黑洞物理学信息图
+### No. 66: 适合青少年的黑洞物理学信息图
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2895,7 +2860,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 68: 认知偏差 Instagram 信息图
+### No. 67: 认知偏差 Instagram 信息图
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2929,7 +2894,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 69: Albedo Cosplay Instagram 快照
+### No. 68: Albedo Cosplay Instagram 快照
 
 ![Language-ZH](https://img.shields.io/badge/Language-ZH-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2963,7 +2928,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 70: 日落时分校园天台的猫耳少女动漫插画
+### No. 69: 日落时分校园天台的猫耳少女动漫插画
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2997,7 +2962,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 71: 三款精美移动端落地页
+### No. 70: 三款精美移动端落地页
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3031,7 +2996,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 72: 多行业日本广告拼贴画
+### No. 71: 多行业日本广告拼贴画
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3065,7 +3030,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 73: 未来赛博朋克音乐市场
+### No. 72: 未来赛博朋克音乐市场
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3105,7 +3070,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 74: 四格浪漫喜剧漫画页面
+### No. 73: 四格浪漫喜剧漫画页面
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3138,7 +3103,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 75: 忧郁海岸公路旅行人像
+### No. 74: 忧郁海岸公路旅行人像
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3172,7 +3137,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 76: 奢华时尚书籍内页
+### No. 75: 奢华时尚书籍内页
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3206,7 +3171,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 77: 21 世纪初的计算机实验室与 ChatGPT
+### No. 76: 21 世纪初的计算机实验室与 ChatGPT
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3240,7 +3205,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 78: 超现实露台肖像：乌鸦与小狗
+### No. 77: 超现实露台肖像：乌鸦与小狗
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3274,7 +3239,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 79: 学术经济学图表模拟
+### No. 78: 学术经济学图表模拟
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3308,7 +3273,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 80: 列奥纳多绘制《蒙娜丽莎》
+### No. 79: 列奥纳多绘制《蒙娜丽莎》
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3359,7 +3324,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 81: 身着黑色礼服跳舞的女性
+### No. 80: 身着黑色礼服跳舞的女性
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3393,7 +3358,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 82: 将动漫少女添加到参考休息室
+### No. 81: 将动漫少女添加到参考休息室
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3427,7 +3392,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 83: Velvedia 角色参考图提示词
+### No. 82: Velvedia 角色参考图提示词
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3467,7 +3432,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 84: 将宠物置入电影场景
+### No. 83: 将宠物置入电影场景
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3507,7 +3472,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 85: 抽象艺术科学图表
+### No. 84: 抽象艺术科学图表
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3559,7 +3524,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 86: 复古像素山谷
+### No. 85: 复古像素山谷
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3592,7 +3557,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 87: 8 格 GPT-Image-2 漫画宣传页
+### No. 86: 8 格 GPT-Image-2 漫画宣传页
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3626,7 +3591,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 88: 现代冰咖啡广告设计
+### No. 87: 现代冰咖啡广告设计
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3660,7 +3625,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 89: 日式 AI 诊所医疗账单
+### No. 88: 日式 AI 诊所医疗账单
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3694,7 +3659,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 90: 日文 AI 模型处方单
+### No. 89: 日文 AI 模型处方单
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3815,7 +3780,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 91: ChatGPT 幽默处方药套装
+### No. 90: ChatGPT 幽默处方药套装
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3862,7 +3827,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 92: Gatebox3 全息设备广告
+### No. 91: Gatebox3 全息设备广告
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3895,7 +3860,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 93: 情感类日本电影海报提示词
+### No. 92: 情感类日本电影海报提示词
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3929,7 +3894,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 94: 办公室漫画冲突（已打码）
+### No. 93: 办公室漫画冲突（已打码）
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3962,7 +3927,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 95: 可爱早安问候人偶贴纸
+### No. 94: 可爱早安问候人偶贴纸
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3995,7 +3960,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 96: 日式四格治愈系广告拼图
+### No. 95: 日式四格治愈系广告拼图
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4029,7 +3994,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 97: VINCO 编辑风格项目截图
+### No. 96: VINCO 编辑风格项目截图
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4069,7 +4034,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 98: 科技教程缩略图及 UI 模型
+### No. 97: 科技教程缩略图及 UI 模型
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4103,7 +4068,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 99: 秋季公园阅读素材照片
+### No. 98: 秋季公园阅读素材照片
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4137,7 +4102,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 100: 绿幕前的电影感合影
+### No. 99: 绿幕前的电影感合影
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4170,7 +4135,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 101: 唐朝贵妃与小黄人工笔画
+### No. 100: 唐朝贵妃与小黄人工笔画
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4204,7 +4169,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 102: 奇幻女子拥抱白公羊
+### No. 101: 奇幻女子拥抱白公羊
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4238,7 +4203,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 103: 粉色可爱偶像口红肖像
+### No. 102: 粉色可爱偶像口红肖像
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4272,7 +4237,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 104: 现代广告排版设计
+### No. 103: 现代广告排版设计
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4310,7 +4275,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 105: 魔兽世界风格团队副本
+### No. 104: 魔兽世界风格团队副本
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4344,7 +4309,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 106: 量子猫漫画
+### No. 105: 量子猫漫画
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4378,7 +4343,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 107: 蓝发动漫角色设定集
+### No. 106: 蓝发动漫角色设定集
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4412,7 +4377,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 108: 怀旧软件界面
+### No. 107: 怀旧软件界面
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4446,7 +4411,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 109: 可爱的羊角少女办公室漫画页
+### No. 108: 可爱的羊角少女办公室漫画页
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4492,7 +4457,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 110: 动漫日落电影海报
+### No. 109: 动漫日落电影海报
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4526,7 +4491,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 111: 新手钱币收藏漫画页面
+### No. 110: 新手钱币收藏漫画页面
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4560,7 +4525,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 112: 像素艺术电影海报提示词
+### No. 111: 像素艺术电影海报提示词
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4594,7 +4559,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 113: 宽体 Volvo 240 规格项目
+### No. 112: 宽体 Volvo 240 规格项目
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4634,7 +4599,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 114: 极简鹈鹕骑自行车
+### No. 113: 极简鹈鹕骑自行车
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4667,7 +4632,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 115: 可爱的四格猫咪吃醋漫画
+### No. 114: 可爱的四格猫咪吃醋漫画
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4700,7 +4665,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 116: 108 款 Q 版奇幻曼陀罗
+### No. 115: 108 款 Q 版奇幻曼陀罗
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4737,7 +4702,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 117: 乘法多米诺骨牌课堂活动
+### No. 116: 乘法多米诺骨牌课堂活动
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4770,7 +4735,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 118: 可打印乘法多米诺骨牌练习表
+### No. 117: 可打印乘法多米诺骨牌练习表
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4804,7 +4769,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 119: 多页面品牌工具包生成器
+### No. 118: 多页面品牌工具包生成器
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4856,7 +4821,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 120: 复古马耳他旅行海报
+### No. 119: 复古马耳他旅行海报
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4890,11 +4855,44 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
+### No. 120: 猫咪变身人类肖像
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 描述
+
+此提示词可将猫咪参考照片转换为写实风格的人类肖像，同时保留原始姿势、构图和背景，打造趣味十足的“宠物变人”肖像。
+
+#### 📝 提示词
+
+```
+使用提供的参考图像，将猫咪转换为写实的人类肖像，同时保持相同的慵懒姿势、摄像机角度、构图以及相同的毛绒绿松石色椅子背景。以猫咪的橙白相间花纹为灵感，将其转化为人类外观：将人物设定为一位皮肤白皙的年轻女性，拥有温暖的姜黄色头发和柔和、平静的表情。让她穿着舒适的米白色居家服：1 件宽松的针织 V 领毛衣和 1 条奶油色抽绳长裤，身体自然地坐在椅子上，姿态放松。要求照片级写实，采用柔和的室内自然光，呈现杂志生活方式摄影的质感。
+```
+
+#### 🖼️ 生成图片
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14670_1.jpg" width="600" alt="猫咪变身人类肖像 - Image 1">
+</div>
+
+#### 📌 详情
+
+- **作者:** [Bojan Tunguz](https://x.com/tunguz)
+- **来源:** [Twitter Post](https://x.com/tunguz/status/2046707703481852106#reversed-1)
+- **发布时间:** 2026年4月21日
+- **多语言:** EN
+
+**[👉 立即尝试 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=zh-CN&id=14670&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
 ## 📚 更多提示词
 
 <div align="center">
 
-### 🎯 1020 更多提示词未在此显示
+### 🎯 1019 更多提示词未在此显示
 
 由于 GitHub 内容长度限制，此 README 仅展示前 120 条常规提示词。
 
@@ -4969,6 +4967,6 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 **[📝 提交提示词](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ 给仓库点星](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 此 README 自动生成。最后更新： 2026-12-16T08:01:18.118Z</sub>
+<sub>🤖 此 README 自动生成。最后更新： 2026-12-17T04:51:39.656Z</sub>
 
 </div>

@@ -148,9 +148,9 @@ Raycast'te kullanıldığında, hızlı yinelemeler için argümanları dinamik 
 
 | Metrik | Sayı |
 |--------|-------|
-| 📝 Toplam İstem | **1146** |
+| 📝 Toplam İstem | **1145** |
 | ⭐ Öne Çıkan | **6** |
-| 🔄 Son Güncelleme | **16 Aralık 2026 Çarşamba 08:01:19 UTC** |
+| 🔄 Son Güncelleme | **17 Aralık 2026 Perşembe 04:51:40 UTC** |
 
 </div>
 
@@ -372,42 +372,7 @@ Aynı Çince ifadenin beş ünlü kaligrafi stilinde işlendiği dikey bir refer
 
 > 📝 Yayın tarihine göre sıralandı (en yeni önce)
 
-### No. 1: Kırmızı Elbiseli Moda Dergisi Kapağı
-
-![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
-
-#### 📖 Açıklama
-
-KIRMIZI SAYI — Moda Dergisi Kapağı ❤️
-
-GPT Image 2 ile oluşturulmuştur.
-
-#### 📝 İstem
-
-```
-Fashion magazine cover poster of an elegant young woman in a red evening gown in a confident studio pose, bold magazine masthead at the top, cover lines on both sides, luxury editorial
-```
-
-#### 🖼️ Oluşturulan Görseller
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22509_0.jpg" width="600" alt="Kırmızı Elbiseli Moda Dergisi Kapağı - Image 1">
-</div>
-
-#### 📌 Detaylar
-
-- **Yazar:** [Ozair AI](https://x.com/Ozayrr_irl)
-- **Kaynak:** [Twitter Post](https://x.com/Ozayrr_irl/status/2132878270844866736)
-- **Yayınlandı:** 15 Aralık 2026
-- **Diller:** TR-TR
-
-**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=22509&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 2: Yapay Zeka modeli web sitesi ekran görüntüsü
+### No. 1: Yapay Zeka modeli web sitesi ekran görüntüsü
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -432,7 +397,7 @@ a computer screen showing a website with AI models and video thumbnails, vibrant
 
 ---
 
-### No. 3: Lüks seyahat moda editoryalı uçurum kenarı sahnesi
+### No. 2: Lüks seyahat moda editoryalı uçurum kenarı sahnesi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -471,7 +436,7 @@ Ultra-realistic luxury travel fashion editorial photography featuring a sophisti
 
 ---
 
-### No. 4: Yapay Zeka modeli web sitesi ekran görüntüsü
+### No. 3: Yapay Zeka modeli web sitesi ekran görüntüsü
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -510,7 +475,7 @@ An ancient, towering tree with massive twisted roots stands at the center of a l
 
 ---
 
-### No. 5: Lüks seyahat moda editoryalı uçurum kenarı sahnesi
+### No. 4: Lüks seyahat moda editoryalı uçurum kenarı sahnesi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -549,7 +514,7 @@ Use my uploaded image as a STRICT facial reference with absolute identity preser
 
 ---
 
-### No. 6: Geleneksel Kıyafetli Ayna Selfiesi
+### No. 5: Geleneksel Kıyafetli Ayna Selfiesi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -582,7 +547,7 @@ A high-quality mirror selfie of a beautiful young woman with stylish, messy, hig
 
 ---
 
-### No. 7: Gitarıyla Şık Bir Adamın Sinematik Portresi
+### No. 6: Gitarıyla Şık Bir Adamın Sinematik Portresi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -621,7 +586,7 @@ Create a hyper-realistic cinematic portrait of an intense, stylish man with a gu
 
 ---
 
-### No. 8: Lüks Yaz Sokak Giyimi Moda Afişi İsteği
+### No. 7: Lüks Yaz Sokak Giyimi Moda Afişi İsteği
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -656,7 +621,7 @@ Vibe: [Character Vibe] (Sweet girl / Sophisticated cool woman / Cool & aloof /
 
 ---
 
-### No. 9: Kobalt Mavisi Fonlu Stüdyo Moda Portresi
+### No. 8: Kobalt Mavisi Fonlu Stüdyo Moda Portresi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -707,7 +672,7 @@ Professional studio fashion portrait, cobalt blue background, beautiful Japanese
 
 ---
 
-### No. 10: İnsan Beyni Anatomisi Bilimsel Dergi İnfografiği
+### No. 9: İnsan Beyni Anatomisi Bilimsel Dergi İnfografiği
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -740,7 +705,7 @@ A scientific journal style infographic poster in 16:9 horizontal format about th
 
 ---
 
-### No. 11: Gerçekçi Mini Spor Figürü İsteği
+### No. 10: Gerçekçi Mini Spor Figürü İsteği
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -791,7 +756,7 @@ Turn [uploaded_photo] into a realistic miniature isometric figurine, full body, 
 
 ---
 
-### No. 12: Karalamalar ve Mikro Hikaye ile Neşeli Kompozisyon
+### No. 11: Karalamalar ve Mikro Hikaye ile Neşeli Kompozisyon
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -836,7 +801,7 @@ Layout:
 
 ---
 
-### No. 13: Gazete Kulübesinde Vintage Fujifilm Portresi
+### No. 12: Gazete Kulübesinde Vintage Fujifilm Portresi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -881,7 +846,7 @@ Use the uploaded person as the only subject, strictly preserve real facial featu
 
 ---
 
-### No. 14: Duvar Resmi Sanatçısı İnfografik Senaryo Afişi İsteği
+### No. 13: Duvar Resmi Sanatçısı İnfografik Senaryo Afişi İsteği
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -914,7 +879,7 @@ Create a crisp, clean infographic storyboard poster for THE MURALIST. Wide 16:9 
 
 ---
 
-### No. 15: Dinamik Oyuncu Görseli Oluşturma İsteği
+### No. 14: Dinamik Oyuncu Görseli Oluşturma İsteği
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -965,7 +930,7 @@ Doğru benzerlik ve dinamik pozla bir oyuncunun görsellerini oluşturmak için 
 
 ---
 
-### No. 16: Gündüz vakti yaya geçidini geçen şık kadın
+### No. 15: Gündüz vakti yaya geçidini geçen şık kadın
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -998,7 +963,7 @@ A stylish young woman with long dark brown hair and round black glasses walks co
 
 ---
 
-### No. 17: Alpakalı Kadın Güneşli Açık Hava Selfiesi
+### No. 16: Alpakalı Kadın Güneşli Açık Hava Selfiesi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1031,7 +996,7 @@ A bright, sunny outdoor selfie of a young woman with long, windblown reddish-bro
 
 ---
 
-### No. 18: Yüksek Kaliteli Stüdyo Moda Portresi İsteği
+### No. 17: Yüksek Kaliteli Stüdyo Moda Portresi İsteği
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1082,7 +1047,7 @@ Create a high-end studio fashion portrait inspired by the uploaded blue-backgrou
 
 ---
 
-### No. 19: Hareket Bulanıklığı İçeren Sinematik Kentsel Sokak Portresi
+### No. 18: Hareket Bulanıklığı İçeren Sinematik Kentsel Sokak Portresi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1115,7 +1080,7 @@ Cinematic urban street portrait, a young woman with short tousled hair stands pe
 
 ---
 
-### No. 20: Kızıl Saçlı ve Eterik Özelliklere Sahip Kadın
+### No. 19: Kızıl Saçlı ve Eterik Özelliklere Sahip Kadın
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1148,7 +1113,7 @@ A breathtakingly beautiful young woman with long flowing wavy crimson-red hair, 
 
 ---
 
-### No. 21: Apple Watch Ultra 3 Tutarlılık Dağ Tırmanışı Reklamı
+### No. 20: Apple Watch Ultra 3 Tutarlılık Dağ Tırmanışı Reklamı
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1194,7 +1159,7 @@ An athlete climbing a mountain at dawn, luxury expedition atmosphere, dramatic l
 
 ---
 
-### No. 22: Y2K Sokak Giyim Tarzı Editoryal Poster Tasarımı
+### No. 21: Y2K Sokak Giyim Tarzı Editoryal Poster Tasarımı
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1227,7 +1192,7 @@ Ultra-modern Y2K streetwear editorial poster design featuring a stylish young wo
 
 ---
 
-### No. 23: Güneşi Başlatan Horoz
+### No. 22: Güneşi Başlatan Horoz
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1260,7 +1225,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 24: Abartılı Pozlarla Tepe Aynası Selfiesi
+### No. 23: Abartılı Pozlarla Tepe Aynası Selfiesi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1294,7 +1259,7 @@ Yukarıdan aşağıya bir ayna selfie perspektifinde karakter tutarlılığını
 
 ---
 
-### No. 25: Oturan Kahverengi Monokrom Stüdyo Portresi
+### No. 24: Oturan Kahverengi Monokrom Stüdyo Portresi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1328,7 +1293,7 @@ A realistic studio portrait of a young East Asian woman seated on a simple black
 
 ---
 
-### No. 26: Market Reyonunda Yumurta Kartonu Portresi
+### No. 25: Market Reyonunda Yumurta Kartonu Portresi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1362,7 +1327,7 @@ A candid vertical smartphone photo of a {argument name="woman age" default="youn
 
 ---
 
-### No. 27: Japon Yapay Zeka Manga Demo Sayfası
+### No. 26: Japon Yapay Zeka Manga Demo Sayfası
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1466,7 +1431,7 @@ Kedikızı karakterlerin etkileyici bir şekilde renderlanmış Japonca diyalogl
 
 ---
 
-### No. 28: Vahşi Fantezi Savaşçısı ve Kurt
+### No. 27: Vahşi Fantezi Savaşçısı ve Kurt
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1500,7 +1465,7 @@ A cinematic fantasy portrait of a fierce female warrior walking forward across a
 
 ---
 
-### No. 29: Rüya Gibi Shanshui Kadın Silüeti
+### No. 28: Rüya Gibi Shanshui Kadın Silüeti
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1534,7 +1499,7 @@ A dreamy East Asian ink-and-watercolor fantasy illustration of a woman's side-pr
 
 ---
 
-### No. 30: İhtişamlı Gün Batımında Sonbahar İmparatoriçesi
+### No. 29: İhtişamlı Gün Batımında Sonbahar İmparatoriçesi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1567,7 +1532,7 @@ A hyper-luxurious fantasy portrait of an elegant woman in side profile, centered
 
 ---
 
-### No. 31: Zarif Anime Kadın Kılıç Ustası 4 Panelli Tablo
+### No. 30: Zarif Anime Kadın Kılıç Ustası 4 Panelli Tablo
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1600,7 +1565,7 @@ A polished anime fantasy illustration sheet in a 2x2 grid showing the same elega
 
 ---
 
-### No. 32: Anime Samuray Oyunu Reklam Posteri
+### No. 31: Anime Samuray Oyunu Reklam Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1645,7 +1610,7 @@ Create a high-impact vertical mobile game advertisement poster in glossy anime a
 
 ---
 
-### No. 33: Epik Norse Gökyüzü Savaşçısı ve Kristal Canavarlar
+### No. 32: Epik Norse Gökyüzü Savaşçısı ve Kristal Canavarlar
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1678,7 +1643,7 @@ A dynamic high-fantasy anime illustration in a vertical poster composition, show
 
 ---
 
-### No. 34: Robot Ressam Kolaj Reklamı
+### No. 33: Robot Ressam Kolaj Reklamı
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1712,7 +1677,7 @@ Yapay zeka görsel aracı duyuruları ve sosyal medya afişleri için ideal, sev
 
 ---
 
-### No. 35: Retro ChatGPT Images 2.0 Uzay Posteri
+### No. 34: Retro ChatGPT Images 2.0 Uzay Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1746,7 +1711,7 @@ A vintage mid-century space-race propaganda poster pasted on a rough white plast
 
 ---
 
-### No. 36: Monokrom Infra Marka Kiti Panosu
+### No. 35: Monokrom Infra Marka Kiti Panosu
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1780,7 +1745,7 @@ Kurgusal bir altyapı teknolojisi markası için temiz siyah-beyaz marka kılavu
 
 ---
 
-### No. 37: Fotoğraf Gerçekçi Okul Üniforması Tapınak Portresi
+### No. 36: Fotoğraf Gerçekçi Okul Üniforması Tapınak Portresi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1814,7 +1779,7 @@ A photorealistic waist-up portrait of a {argument name="subject" default="young 
 
 ---
 
-### No. 38: Countryball Hürmüz Boğazı Karşılaşması
+### No. 37: Countryball Hürmüz Boğazı Karşılaşması
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1848,7 +1813,7 @@ A detailed satirical countryball meme illustration of the {argument name="waterw
 
 ---
 
-### No. 39: Countryball Hürmüz Boğazı Çıkmazı
+### No. 38: Countryball Hürmüz Boğazı Çıkmazı
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1882,7 +1847,7 @@ A humorous political meme illustration in a simple countryball cartoon style, sh
 
 ---
 
-### No. 40: Anime Pop-Art Protesto Posteri
+### No. 39: Anime Pop-Art Protesto Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1916,7 +1881,7 @@ A bold anime pop-art poster of a tall white-haired male sorcerer in a dark navy 
 
 ---
 
-### No. 41: Gözleri Bağlı Büyücü Zafer Pozu
+### No. 40: Gözleri Bağlı Büyücü Zafer Pozu
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1950,7 +1915,7 @@ A high-impact shonen manga anime illustration of a powerful white-haired sorcere
 
 ---
 
-### No. 42: Japon Fantezi Kanatlı Domuz Film Posteri
+### No. 41: Japon Fantezi Kanatlı Domuz Film Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -1983,7 +1948,7 @@ A dramatic Japanese fantasy movie poster in a painterly, ultra-detailed cinemati
 
 ---
 
-### No. 43: Kasvetli Sansürlü İç Mekan Selfie Portresi
+### No. 42: Kasvetli Sansürlü İç Mekan Selfie Portresi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2017,7 +1982,7 @@ A realistic indoor selfie-style portrait of a young East Asian man from the ches
 
 ---
 
-### No. 44: Retro Çin Çocukluk Anısı Posteri
+### No. 43: Retro Çin Çocukluk Anısı Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2051,7 +2016,7 @@ A nostalgic Chinese retro collage poster about {argument name="theme title" defa
 
 ---
 
-### No. 45: Ay Hamamı Komedi Manga Sayfası
+### No. 44: Ay Hamamı Komedi Manga Sayfası
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2085,7 +2050,7 @@ A colorful single-page Japanese comic manga set in a whimsical lunar public bath
 
 ---
 
-### No. 46: Vintage Japon Fantazi Sihir Gazetesi
+### No. 45: Vintage Japon Fantazi Sihir Gazetesi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2119,7 +2084,7 @@ Devasa bir sihirli başlık, rüzgarlı saçlı gizemli bir kızın ortada oyulm
 
 ---
 
-### No. 47: Karakter Tasarım Referans Sayfası
+### No. 46: Karakter Tasarım Referans Sayfası
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2153,7 +2118,7 @@ Create a character design sheet for {argument name="character" default="Hermes A
 
 ---
 
-### No. 48: Kore Spor İçeceği Ünlü Reklam Posteri
+### No. 47: Kore Spor İçeceği Ünlü Reklam Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2187,7 +2152,7 @@ A bold Korean beverage advertisement poster in a glossy commercial photography s
 
 ---
 
-### No. 49: Kore Pirinç İçeceği Parodi Reklam Posteri
+### No. 48: Kore Pirinç İçeceği Parodi Reklam Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2225,7 +2190,7 @@ At the bottom foreground, place 2 food elements: a brass bowl filled with sweet 
 
 ---
 
-### No. 50: Fizik Sınavı Sorusu Düzeni
+### No. 49: Fizik Sınavı Sorusu Düzeni
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2277,7 +2242,7 @@ generate a image of physical {argument name="subject" default="high school exam"
 
 ---
 
-### No. 51: Bağımsız Çizgi Roman Sayfası
+### No. 50: Bağımsız Çizgi Roman Sayfası
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2311,7 +2276,7 @@ A page of a comic book in the style of {argument name="comic style" default="mod
 
 ---
 
-### No. 52: Japonca Orman Temalı Park Parodi Posteri
+### No. 51: Japonca Orman Temalı Park Parodi Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2345,7 +2310,7 @@ A hyper-detailed Japanese parody theme park advertisement poster in a vertical f
 
 ---
 
-### No. 53: 1960'ler Fransız Yeni Dalga Film Afişi
+### No. 52: 1960'ler Fransız Yeni Dalga Film Afişi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2385,7 +2350,7 @@ Keep all visible text in English. Use a theatrical poster composition.
 
 ---
 
-### No. 54: Canlı Dünya'nın Yanındaki Astronot
+### No. 53: Canlı Dünya'nın Yanındaki Astronot
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -2424,7 +2389,7 @@ A cinematic surreal space scene showing 1 astronaut floating in open space besid
 
 ---
 
-### No. 55: Renklendirilmiş Shonen Manga Sayfası
+### No. 54: Renklendirilmiş Shonen Manga Sayfası
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2460,7 +2425,7 @@ Additional instructions: Aspect ratio: Portrait 1440x2560. The pen should have a
 
 ---
 
-### No. 56: Steampunk Vintage Video Platformu Kullanıcı Arayüzü
+### No. 55: Steampunk Vintage Video Platformu Kullanıcı Arayüzü
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2494,7 +2459,7 @@ Create a full-screen fictional video platform homepage in a richly detailed stea
 
 ---
 
-### No. 57: Vintage Kore Gimbap Tarifi Posteri
+### No. 56: Vintage Kore Gimbap Tarifi Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2528,7 +2493,7 @@ Create a vintage Korean food poster on aged beige parchment paper with a slightl
 
 ---
 
-### No. 58: Gerçekçi McDonald's Selfie Portresi
+### No. 57: Gerçekçi McDonald's Selfie Portresi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -2561,7 +2526,7 @@ A highly realistic casual smartphone selfie taken indoors at a McDonald's restau
 
 ---
 
-### No. 59: Gerçekçi Sam's Club Alışveriş Anlık Görüntüsü
+### No. 58: Gerçekçi Sam's Club Alışveriş Anlık Görüntüsü
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -2594,7 +2559,7 @@ A candid, highly realistic smartphone photo inside a busy Sam’s Club warehouse
 
 ---
 
-### No. 60: Steampunk ElectroVid Ana Sayfa Maketi
+### No. 59: Steampunk ElectroVid Ana Sayfa Maketi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2628,7 +2593,7 @@ Create a full-screen fictional video streaming website homepage in a richly deta
 
 ---
 
-### No. 61: Vintage Fransız Krep Tarifi Posteri
+### No. 60: Vintage Fransız Krep Tarifi Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2662,7 +2627,7 @@ Tereyağlı krep, malzemeler ve altı pişirme adımını gösteren, zengin bir 
 
 ---
 
-### No. 62: Dört Mevsim Süreklilik Panoraması
+### No. 61: Dört Mevsim Süreklilik Panoraması
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2700,7 +2665,7 @@ There are no visible dividing lines between seasons; the weather, lighting, and 
 
 ---
 
-### No. 63: Karakter Referanslı Minimalist Sinematik Dikey Poster
+### No. 62: Karakter Referanslı Minimalist Sinematik Dikey Poster
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2756,7 +2721,7 @@ Create a minimalist theater-style vertical poster for {argument name="user input
 
 ---
 
-### No. 64: Geometrik Kuş Bisiklet Süren
+### No. 63: Geometrik Kuş Bisiklet Süren
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -2789,7 +2754,7 @@ A minimalist flat vector illustration on a light gray background showing a whims
 
 ---
 
-### No. 65: Vitrin Standını Dekin Üzerine Taşı
+### No. 64: Vitrin Standını Dekin Üzerine Taşı
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -2822,7 +2787,7 @@ Using the provided reference image, keep the same garden, pond, trees, hillside,
 
 ---
 
-### No. 66: Chibi Köpekbalığı Macera Filmi Afişi
+### No. 65: Chibi Köpekbalığı Macera Filmi Afişi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2856,7 +2821,7 @@ A bright, hyper-energetic Japanese movie poster illustration in a polished anime
 
 ---
 
-### No. 67: Gençlere Yönelik Kara Delik Fiziği İnfografiği
+### No. 66: Gençlere Yönelik Kara Delik Fiziği İnfografiği
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -2895,7 +2860,7 @@ Bu istem, karmaşık bir kara delik ve karanlık madde makalesini, sosyal payla�
 
 ---
 
-### No. 68: Bilişsel önyargı Instagram bilgilendirme grafiği
+### No. 67: Bilişsel önyargı Instagram bilgilendirme grafiği
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2929,7 +2894,7 @@ Create an {argument name="format" default="infographic"} for {argument name="pla
 
 ---
 
-### No. 69: Albedo Cosplay Instagram Anlık Görüntüsü
+### No. 68: Albedo Cosplay Instagram Anlık Görüntüsü
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2963,7 +2928,7 @@ Style: An Instagram story snapshot of an {argument name="character" default="Alb
 
 ---
 
-### No. 70: Gün Batımında Çatıda Catgirl Okul Anime'si
+### No. 69: Gün Batımında Çatıda Catgirl Okul Anime'si
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2997,7 +2962,7 @@ A high-quality anime illustration of a {argument name="character type" default="
 
 ---
 
-### No. 71: Üçlü Güzellik Mobil Açılış Sayfası
+### No. 70: Üçlü Güzellik Mobil Açılış Sayfası
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3031,7 +2996,7 @@ A polished promotional mockup showing 3 tall smartphone screens displayed side b
 
 ---
 
-### No. 72: Japon Çok Sektörlü Reklam Kolajı
+### No. 71: Japon Çok Sektörlü Reklam Kolajı
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3065,7 +3030,7 @@ A fictional Japanese advertisement. A horizontal 6-panel layout featuring ads fo
 
 ---
 
-### No. 73: Fütüristik Cyberpunk Müzik Pazarı
+### No. 72: Fütüristik Cyberpunk Müzik Pazarı
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3105,7 +3070,7 @@ A futuristic {argument name="scene" default="cyberpunk outdoor music market"} sc
 
 ---
 
-### No. 74: Dört Panelli Romantik Komedi Manga Sayfası
+### No. 73: Dört Panelli Romantik Komedi Manga Sayfası
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -3138,7 +3103,7 @@ Create a black-and-white manga page with 4 stacked horizontal panels, clean blac
 
 ---
 
-### No. 75: Kasvetli Sahil Yolu Seyahat Portresi
+### No. 74: Kasvetli Sahil Yolu Seyahat Portresi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3172,7 +3137,7 @@ A cinematic candid photo of a {argument name="person" default="young woman"} sta
 
 ---
 
-### No. 76: Lüks Moda Kitabı Açık Sayfa
+### No. 75: Lüks Moda Kitabı Açık Sayfa
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3206,7 +3171,7 @@ A high-end editorial fashion photograph shown as an open large-format hardcover 
 
 ---
 
-### No. 77: 2000'lerin Başı Bilgisayar Laboratuvarı ve ChatGPT
+### No. 76: 2000'lerin Başı Bilgisayar Laboratuvarı ve ChatGPT
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3240,7 +3205,7 @@ A candid documentary-style photo of a {argument name="setting" default="high sch
 
 ---
 
-### No. 78: Karga ve Köpekli Sürreal Teras Portresi
+### No. 77: Karga ve Köpekli Sürreal Teras Portresi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3274,7 +3239,7 @@ A slightly surreal but photorealistic portrait of a seated person in a quiet cou
 
 ---
 
-### No. 79: Akademik Ekonomi Grafik Simülasyonu
+### No. 78: Akademik Ekonomi Grafik Simülasyonu
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3308,7 +3273,7 @@ line graph from an important and prestigious {argument name="field" default="eco
 
 ---
 
-### No. 80: Mona Lisa'yı Resmeden Leonardo
+### No. 79: Mona Lisa'yı Resmeden Leonardo
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -3359,7 +3324,7 @@ A cinematic Renaissance art studio interior lit by soft warm window light, showi
 
 ---
 
-### No. 81: Siyah Elbiseli Dans Eden Kadın
+### No. 80: Siyah Elbiseli Dans Eden Kadın
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3393,7 +3358,7 @@ A dramatic full-body photo of a woman dancing powerfully in a dark upscale loung
 
 ---
 
-### No. 82: Referans Salonuna Anime Kızı Ekle
+### No. 81: Referans Salonuna Anime Kızı Ekle
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3427,7 +3392,7 @@ Using the provided reference image as the exact background base, keep the same u
 
 ---
 
-### No. 83: Velvedia Karakter Referans Sayfası
+### No. 82: Velvedia Karakter Referans Sayfası
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3467,7 +3432,7 @@ Velvedia adlı mecha tarzı bir karakter için bir karakter referans sayfası ol
 
 ---
 
-### No. 84: Sinematik Sahnede Evcil Hayvan
+### No. 83: Sinematik Sahnede Evcil Hayvan
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3507,7 +3472,7 @@ Can you put {argument name="subject" default="my girl dog"} in the movie {argume
 
 ---
 
-### No. 85: Soyut Sanat Bilimsel Grafik
+### No. 84: Soyut Sanat Bilimsel Grafik
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3559,7 +3524,7 @@ Jean-Michel Basquiat'ın farklı tarzını ve Voynich el yazması estetiğini ku
 
 ---
 
-### No. 86: Retro Piksel Dağ Vadisi
+### No. 85: Retro Piksel Dağ Vadisi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -3592,7 +3557,7 @@ A highly detailed retro pixel art landscape of a bright alpine valley in summer,
 
 ---
 
-### No. 87: 8 Panelli GPT-Image-2 Manga Tanıtımı
+### No. 86: 8 Panelli GPT-Image-2 Manga Tanıtımı
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3626,7 +3591,7 @@ Bu prompt, sosyal medyaya uygun bir tanıtım formatında GPT-Image-2'yi duyurma
 
 ---
 
-### No. 88: Modern Soğuk Kahve Reklam Tasarımı
+### No. 87: Modern Soğuk Kahve Reklam Tasarımı
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3660,7 +3625,7 @@ Create an advertisement for {argument name="product" default="iced coffee"}. A s
 
 ---
 
-### No. 89: Japonca Yapay Zeka Kliniği Fatura Dekontu
+### No. 88: Japonca Yapay Zeka Kliniği Fatura Dekontu
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3694,7 +3659,7 @@ Mizahi klinik tarzı evrak işleri ve belge sahteleri oluşturmak için kullanı
 
 ---
 
-### No. 90: Japonca Yapay Zeka Modeli Reçete Formu
+### No. 89: Japonca Yapay Zeka Modeli Reçete Formu
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3815,7 +3780,7 @@ Resmi görünümlü parodi belgeleri ve sahte evrak işleri oluşturmak için ku
 
 ---
 
-### No. 91: ChatGPT Mizah Reçete Seti
+### No. 90: ChatGPT Mizah Reçete Seti
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -3862,7 +3827,7 @@ Style: photorealistic documentary product shot, comedic fake prescription prop d
 
 ---
 
-### No. 92: Gatebox3 Hologram Cihazı Reklamı
+### No. 91: Gatebox3 Hologram Cihazı Reklamı
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -3895,7 +3860,7 @@ A sleek futuristic Japanese tech advertisement in a dark sci-fi showroom with gl
 
 ---
 
-### No. 93: Duygusal Japon Film Afişi Prompt'u
+### No. 92: Duygusal Japon Film Afişi Prompt'u
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3929,7 +3894,7 @@ Please create an {argument name="atmosphere" default="emotional"} Japanese movie
 
 ---
 
-### No. 94: Sansürlü Ofis Manga Yüzleşmesi
+### No. 93: Sansürlü Ofis Manga Yüzleşmesi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -3962,7 +3927,7 @@ A dramatic black-and-white manga page in a seinen style, rendered with dense scr
 
 ---
 
-### No. 95: Sevimli Sabah Selamlama Figür Sticker'ı
+### No. 94: Sevimli Sabah Selamlama Figür Sticker'ı
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -3995,7 +3960,7 @@ A cute sticker-style 3D figurine illustration on a clean light gray background, 
 
 ---
 
-### No. 96: Japonca Dört Panelli İyileştirici Reklam Kolajı
+### No. 95: Japonca Dört Panelli İyileştirici Reklam Kolajı
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4029,7 +3994,7 @@ Sosyal medya gönderileri, profil bağlantıları veya pazar yeri kapak görsell
 
 ---
 
-### No. 97: VINCO Editoryal Moodboard Ekran Görüntüsü
+### No. 96: VINCO Editoryal Moodboard Ekran Görüntüsü
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4069,7 +4034,7 @@ Create a 4:5 editorial fashion lookbook moodboard for a fictional brand called {
 
 ---
 
-### No. 98: Teknik Eğitim Başlıklı UI Maketi
+### No. 97: Teknik Eğitim Başlıklı UI Maketi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4103,7 +4068,7 @@ A clean modern YouTube thumbnail on a bright white background, split visually be
 
 ---
 
-### No. 99: Sonbahar Parkında Okuma Stok Fotoğrafı
+### No. 98: Sonbahar Parkında Okuma Stok Fotoğrafı
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4137,7 +4102,7 @@ A realistic lifestyle stock photo of {argument name="subject" default="a young w
 
 ---
 
-### No. 100: Yeşil Perde Önünde Sinematik Grup
+### No. 99: Yeşil Perde Önünde Sinematik Grup
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -4170,7 +4135,7 @@ A cinematic candid photo of 4 young adults standing in front of a smooth studio 
 
 ---
 
-### No. 101: Tang Hanedanı Kraliçesi ve Minyonlar Gongbi Resmi
+### No. 100: Tang Hanedanı Kraliçesi ve Minyonlar Gongbi Resmi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4204,7 +4169,7 @@ A traditional Chinese ink and color painting in {argument name="style" default="
 
 ---
 
-### No. 102: Fantastik Kadın Beyaz Bir Koçu Kucaklıyor
+### No. 101: Fantastik Kadın Beyaz Bir Koçu Kucaklıyor
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4238,7 +4203,7 @@ A photorealistic, cinematic vertical portrait of a medieval or fantasy woman wit
 
 ---
 
-### No. 103: Pembe Kawaii Idol Ruj Portresi
+### No. 102: Pembe Kawaii Idol Ruj Portresi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4272,7 +4237,7 @@ A highly detailed glossy anime idol portrait in a vertical composition, showing 
 
 ---
 
-### No. 104: Modern Reklam Düzeni Tasarımı
+### No. 103: Modern Reklam Düzeni Tasarımı
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4310,7 +4275,7 @@ Japon reklamcılığı ve posterleri için tasarlanmış, belirli metin ve göz 
 
 ---
 
-### No. 105: World of Warcraft Tarzı Baskın
+### No. 104: World of Warcraft Tarzı Baskın
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4344,7 +4309,7 @@ a {argument name="player count" default="20"} person horde raid is fighting {arg
 
 ---
 
-### No. 106: Kuantum Kedi Mangası
+### No. 105: Kuantum Kedi Mangası
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4378,7 +4343,7 @@ Please draw a manga where a {argument name="subject" default="cat"} {argument na
 
 ---
 
-### No. 107: Mavi Saçlı Anime Karakter Sayfası
+### No. 106: Mavi Saçlı Anime Karakter Sayfası
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4412,7 +4377,7 @@ Bu prompt, beyaz arka plan üzerinde birden fazla portre ve pozu içeren bir ani
 
 ---
 
-### No. 108: Nostaljik Yazılım Arayüzü
+### No. 107: Nostaljik Yazılım Arayüzü
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4446,7 +4411,7 @@ a screenshot of {argument name="software" default="Photoshop"} in {argument name
 
 ---
 
-### No. 109: Sevimli Koyun Kız Ofis Manga Sayfası
+### No. 108: Sevimli Koyun Kız Ofis Manga Sayfası
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4492,7 +4457,7 @@ Koyun boynuzlu bir memur ve tüylü bir koyunun evrak işlerini uykulu, rahat bi
 
 ---
 
-### No. 110: Anime Gün Batımı Film Posteri
+### No. 109: Anime Gün Batımı Film Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4526,7 +4491,7 @@ A breathtaking anime movie poster at golden-hour sunset, vertical theatrical one
 
 ---
 
-### No. 111: Yeni Başlayanlar İçin Para Biriktirme Manga Sayfası
+### No. 110: Yeni Başlayanlar İçin Para Biriktirme Manga Sayfası
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4560,7 +4525,7 @@ Cilalı bir sayfalık anime manga, yeni başlayanlara para biriktirmeyi tanıtı
 
 ---
 
-### No. 112: Pixel Sanatı Film Afişi İstemi
+### No. 111: Pixel Sanatı Film Afişi İstemi
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4594,7 +4559,7 @@ Create a single full-scene image in a 9:16 vertical format, retro 16-bit pixel a
 
 ---
 
-### No. 113: Geniş Karoserli Volvo 240 Özellik Tablosu
+### No. 112: Geniş Karoserli Volvo 240 Özellik Tablosu
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4634,7 +4599,7 @@ Bu prompt, modifiye edilmiş bir Volvo 240'ı altı açıdan gösteren, etiketli
 
 ---
 
-### No. 114: Minimal Pelikan Bisiklet Sürüyor
+### No. 113: Minimal Pelikan Bisiklet Sürüyor
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -4667,7 +4632,7 @@ A minimalist vector-style illustration on a flat light gray background showing a
 
 ---
 
-### No. 115: Sevimli Dört Panelli Kedi Kıskançlığı Çizgi Romanı
+### No. 114: Sevimli Dört Panelli Kedi Kıskançlığı Çizgi Romanı
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -4700,7 +4665,7 @@ A cute hand-drawn four-panel comic in a soft, warm, slice-of-life style on a lig
 
 ---
 
-### No. 116: 108 Chibi Fantezi Mandala
+### No. 115: 108 Chibi Fantezi Mandala
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -4737,7 +4702,7 @@ The rendering should be extremely dense and crisp, like a 4k fantasy illustratio
 
 ---
 
-### No. 117: Çarpma Domino Sınıf Etkinliği
+### No. 116: Çarpma Domino Sınıf Etkinliği
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 
@@ -4770,7 +4735,7 @@ A realistic documentary-style photo of an elementary school classroom during a m
 
 ---
 
-### No. 118: Yazdırılabilir Çarpma Domino Çalışma Kağıdı
+### No. 117: Yazdırılabilir Çarpma Domino Çalışma Kağıdı
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4804,7 +4769,7 @@ Create a vertical printable educational worksheet in Brazilian Portuguese, clean
 
 ---
 
-### No. 119: Çok Sayfalı Marka Kiti Oluşturucu
+### No. 118: Çok Sayfalı Marka Kiti Oluşturucu
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4856,7 +4821,7 @@ Create a polished multi-page (multiple images) brand kit for {argument name="bra
 
 ---
 
-### No. 120: Vintage Malta Seyahat Posteri
+### No. 119: Vintage Malta Seyahat Posteri
 
 ![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4890,11 +4855,44 @@ A vintage travel poster illustration for {argument name="destination" default="M
 
 ---
 
+### No. 120: Kediden İnsan Portresi Dönüşümü
+
+![Language-TR-TR](https://img.shields.io/badge/Language-TR-TR-blue)
+
+#### 📖 Açıklama
+
+Bu prompt, bir kedi referans fotoğrafını, orijinal poz, kompozisyon ve ortamı koruyarak fotoğraf gerçekçiliğinde bir insan versiyonuna dönüştürür; eğlenceli evcil hayvandan kişiye portreler için.
+
+#### 📝 İstem
+
+```
+Using the provided reference image, turn the cat into a realistic human portrait while keeping the same lounging pose, camera angle, framing, and the same plush turquoise chair background. Preserve the cat’s orange-and-white color pattern as inspiration for the human look: make the person a fair-skinned young woman with warm ginger hair and a soft, calm expression. Dress her in cozy off-white loungewear: 1 loose knit V-neck sweater and 1 pair of cream drawstring pants, seated naturally in the chair with relaxed body language. Make it photorealistic, soft natural indoor lighting, editorial lifestyle photo quality.
+```
+
+#### 🖼️ Oluşturulan Görseller
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14670_1.jpg" width="600" alt="Kediden İnsan Portresi Dönüşümü - Image 1">
+</div>
+
+#### 📌 Detaylar
+
+- **Yazar:** [Bojan Tunguz](https://x.com/tunguz)
+- **Kaynak:** [Twitter Post](https://x.com/tunguz/status/2046707703481852106#reversed-1)
+- **Yayınlandı:** 21 Nisan 2026
+- **Diller:** TR-TR
+
+**[👉 Şimdi dene →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=tr-TR&id=14670&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
 ## 📚 Daha fazla istem mevcut
 
 <div align="center">
 
-### 🎯 1020 burada gösterilmeyen daha fazla istem
+### 🎯 1019 burada gösterilmeyen daha fazla istem
 
 GitHub icerik uzunlugu siniri nedeniyle bu README yalnizca ilk 120 normal promptu gosterir.
 
@@ -4969,6 +4967,6 @@ Detaylı yönergeler için [CONTRIBUTING.md](docs/CONTRIBUTING.md) dosyasına ba
 **[📝 Bir İstem Gönder](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ Bu depoya yıldız verin](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 Bu README otomatik olarak oluşturulmuştur. Son güncelleme: 2026-12-16T08:01:19.137Z</sub>
+<sub>🤖 Bu README otomatik olarak oluşturulmuştur. Son güncelleme: 2026-12-17T04:51:40.678Z</sub>
 
 </div>

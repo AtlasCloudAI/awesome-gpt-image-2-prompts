@@ -148,9 +148,9 @@ Raycast에서 사용하면 인수를 동적으로 교체하여 빠르게 반복�
 
 | 지표 | 수 |
 |--------|-------|
-| 📝 총 프롬프트 수 | **1146** |
+| 📝 총 프롬프트 수 | **1145** |
 | ⭐ 추천 | **6** |
-| 🔄 마지막 업데이트 | **2026년 12월 16일 수요일 오전 8시 1분 18초 UTC** |
+| 🔄 마지막 업데이트 | **2026년 12월 17일 목요일 오전 4시 51분 39초 UTC** |
 
 </div>
 
@@ -372,42 +372,7 @@ GPT Image 2에서 사용할 수 있도록 설계된 도시 음식 순위 포스�
 
 > 📝 게시일 기준 정렬(최신순)
 
-### No. 1: 빨간 가운을 입은 패션 잡지 표지
-
-![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
-
-#### 📖 설명
-
-레드 이슈 — 패션 잡지 표지 ❤️
-
-GPT Image 2로 제작됨.
-
-#### 📝 프롬프트
-
-```
-Fashion magazine cover poster of an elegant young woman in a red evening gown in a confident studio pose, bold magazine masthead at the top, cover lines on both sides, luxury editorial
-```
-
-#### 🖼️ 생성된 이미지
-
-##### Image 1
-
-<div align="center">
-<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/22509_0.jpg" width="600" alt="빨간 가운을 입은 패션 잡지 표지 - Image 1">
-</div>
-
-#### 📌 상세 정보
-
-- **작성자:** [Ozair AI](https://x.com/Ozayrr_irl)
-- **출처:** [Twitter Post](https://x.com/Ozayrr_irl/status/2132878270844866736)
-- **게시일:** 2026년 12월 15일
-- **언어:** KO-KR
-
-**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=22509&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
-
----
-
-### No. 2: AI 모델 웹사이트 스크린샷
+### No. 1: AI 모델 웹사이트 스크린샷
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -432,7 +397,7 @@ a computer screen showing a website with AI models and video thumbnails, vibrant
 
 ---
 
-### No. 3: 럭셔리 여행 패션 에디토리얼 절벽 풍경
+### No. 2: 럭셔리 여행 패션 에디토리얼 절벽 풍경
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -471,7 +436,7 @@ Ultra-realistic luxury travel fashion editorial photography featuring a sophisti
 
 ---
 
-### No. 4: AI 모델 웹사이트 스크린샷
+### No. 3: AI 모델 웹사이트 스크린샷
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -510,7 +475,7 @@ An ancient, towering tree with massive twisted roots stands at the center of a l
 
 ---
 
-### No. 5: 럭셔리 여행 패션 에디토리얼 절벽 풍경
+### No. 4: 럭셔리 여행 패션 에디토리얼 절벽 풍경
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -549,7 +514,7 @@ Use my uploaded image as a STRICT facial reference with absolute identity preser
 
 ---
 
-### No. 6: 전통 의상을 입은 거울 셀카
+### No. 5: 전통 의상을 입은 거울 셀카
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -582,7 +547,7 @@ A high-quality mirror selfie of a beautiful young woman with stylish, messy, hig
 
 ---
 
-### No. 7: 기타를 든 스타일리시한 남성의 영화적 초상화
+### No. 6: 기타를 든 스타일리시한 남성의 영화적 초상화
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -621,7 +586,7 @@ Create a hyper-realistic cinematic portrait of an intense, stylish man with a gu
 
 ---
 
-### No. 8: 럭셔리 여름 스트리트웨어 패션 포스터 프롬프트
+### No. 7: 럭셔리 여름 스트리트웨어 패션 포스터 프롬프트
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -656,7 +621,7 @@ Vibe: [Character Vibe] (Sweet girl / Sophisticated cool woman / Cool & aloof /
 
 ---
 
-### No. 9: 코발트 블루 배경의 스튜디오 패션 초상화
+### No. 8: 코발트 블루 배경의 스튜디오 패션 초상화
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -707,7 +672,7 @@ Professional studio fashion portrait, cobalt blue background, beautiful Japanese
 
 ---
 
-### No. 10: 인간 뇌 해부학에 관한 과학 저널 인포그래픽
+### No. 9: 인간 뇌 해부학에 관한 과학 저널 인포그래픽
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -740,7 +705,7 @@ A scientific journal style infographic poster in 16:9 horizontal format about th
 
 ---
 
-### No. 11: 사실적인 미니어처 스포츠 피규어 프롬프트
+### No. 10: 사실적인 미니어처 스포츠 피규어 프롬프트
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -791,7 +756,7 @@ Turn [uploaded_photo] into a realistic miniature isometric figurine, full body, 
 
 ---
 
-### No. 12: 낙서와 미니 스토리가 담긴 유쾌한 구성
+### No. 11: 낙서와 미니 스토리가 담긴 유쾌한 구성
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -836,7 +801,7 @@ Layout:
 
 ---
 
-### No. 13: 신문 가게에서 찍은 빈티지 후지필름 초상화
+### No. 12: 신문 가게에서 찍은 빈티지 후지필름 초상화
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -881,7 +846,7 @@ Use the uploaded person as the only subject, strictly preserve real facial featu
 
 ---
 
-### No. 14: 벽화가 인포그래픽 스토리보드 포스터 프롬프트
+### No. 13: 벽화가 인포그래픽 스토리보드 포스터 프롬프트
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -914,7 +879,7 @@ Create a crisp, clean infographic storyboard poster for THE MURALIST. Wide 16:9 
 
 ---
 
-### No. 15: 역동적인 선수 이미지 생성 프롬프트
+### No. 14: 역동적인 선수 이미지 생성 프롬프트
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -965,7 +930,7 @@ Create a crisp, clean infographic storyboard poster for THE MURALIST. Wide 16:9 
 
 ---
 
-### No. 16: 낮 시간대에 횡단보도를 건너는 스타일리시한 여성
+### No. 15: 낮 시간대에 횡단보도를 건너는 스타일리시한 여성
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -998,7 +963,7 @@ A stylish young woman with long dark brown hair and round black glasses walks co
 
 ---
 
-### No. 17: 알파카와 함께한 햇살 좋은 야외 셀카 여성
+### No. 16: 알파카와 함께한 햇살 좋은 야외 셀카 여성
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1031,7 +996,7 @@ A bright, sunny outdoor selfie of a young woman with long, windblown reddish-bro
 
 ---
 
-### No. 18: 하이엔드 스튜디오 패션 초상화 프롬프트
+### No. 17: 하이엔드 스튜디오 패션 초상화 프롬프트
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1082,7 +1047,7 @@ Create a high-end studio fashion portrait inspired by the uploaded blue-backgrou
 
 ---
 
-### No. 19: 모션 블러가 더해진 시네마틱 도시 거리 초상화
+### No. 18: 모션 블러가 더해진 시네마틱 도시 거리 초상화
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1115,7 +1080,7 @@ Cinematic urban street portrait, a young woman with short tousled hair stands pe
 
 ---
 
-### No. 20: 진홍빛 머리카락과 에테르적 특징을 가진 여성
+### No. 19: 진홍빛 머리카락과 에테르적 특징을 가진 여성
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1148,7 +1113,7 @@ A breathtakingly beautiful young woman with long flowing wavy crimson-red hair, 
 
 ---
 
-### No. 21: 애플 워치 울트라 3 일관성 산악 등반 광고
+### No. 20: 애플 워치 울트라 3 일관성 산악 등반 광고
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1194,7 +1159,7 @@ An athlete climbing a mountain at dawn, luxury expedition atmosphere, dramatic l
 
 ---
 
-### No. 22: Y2K 스트리트웨어 에디토리얼 포스터 디자인
+### No. 21: Y2K 스트리트웨어 에디토리얼 포스터 디자인
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1227,7 +1192,7 @@ Ultra-modern Y2K streetwear editorial poster design featuring a stylish young wo
 
 ---
 
-### No. 23: 태양을 깨운 수탉
+### No. 22: 태양을 깨운 수탉
 
 ![Language-KO-KR](https://img.shields.io/badge/Language-KO-KR-blue)
 
@@ -1260,7 +1225,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 24: 과장된 포즈의 오버헤드 거울 셀카
+### No. 23: 과장된 포즈의 오버헤드 거울 셀카
 
 ![Language-ZH](https://img.shields.io/badge/Language-ZH-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1294,7 +1259,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 25: 브라운 모노크롬 스튜디오 좌식 인물 사진
+### No. 24: 브라운 모노크롬 스튜디오 좌식 인물 사진
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1328,7 +1293,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 26: 식료품점 계란 카톤 인물 사진
+### No. 25: 식료품점 계란 카톤 인물 사진
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1362,7 +1327,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 27: 일본어 AI 만화 데모 페이지
+### No. 26: 일본어 AI 만화 데모 페이지
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1466,7 +1431,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 28: 늑대와 함께하는 와일드 판타지 전사
+### No. 27: 늑대와 함께하는 와일드 판타지 전사
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1500,7 +1465,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 29: 몽환적인 산수화 여성 실루엣
+### No. 28: 몽환적인 산수화 여성 실루엣
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1534,7 +1499,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 30: 노을 속 화려한 가을의 여제
+### No. 29: 노을 속 화려한 가을의 여제
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -1567,7 +1532,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 31: 우아한 애니메이션 검사 4컷 시트
+### No. 30: 우아한 애니메이션 검사 4컷 시트
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -1600,7 +1565,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 32: 애니메이션 사무라이 게임 광고 포스터
+### No. 31: 애니메이션 사무라이 게임 광고 포스터
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -1645,7 +1610,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 33: 수정 야수들과 함께하는 웅장한 북유럽 하늘의 전사
+### No. 32: 수정 야수들과 함께하는 웅장한 북유럽 하늘의 전사
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -1678,7 +1643,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 34: 로봇 화가 콜라주 광고
+### No. 33: 로봇 화가 콜라주 광고
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1712,7 +1677,7 @@ Create a 16:9 image. [PROJECT CARD] Create a compact designed masthead, not a ta
 
 ---
 
-### No. 35: 레트로 ChatGPT Images 2.0 우주 포스터
+### No. 34: 레트로 ChatGPT Images 2.0 우주 포스터
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1746,7 +1711,7 @@ ChatGPT Images 2.0을 우주 시대 로켓 광고로 표현한 빈티지한 레�
 
 ---
 
-### No. 36: Monochrome Infra 브랜드 키트 보드
+### No. 35: Monochrome Infra 브랜드 키트 보드
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1780,7 +1745,7 @@ ChatGPT Images 2.0을 우주 시대 로켓 광고로 표현한 빈티지한 레�
 
 ---
 
-### No. 37: 실사풍 학교 교복 신사 인물 사진
+### No. 36: 실사풍 학교 교복 신사 인물 사진
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1814,7 +1779,7 @@ ChatGPT Images 2.0을 우주 시대 로켓 광고로 표현한 빈티지한 레�
 
 ---
 
-### No. 38: 컨트리볼 호르무즈 해협 대치
+### No. 37: 컨트리볼 호르무즈 해협 대치
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1848,7 +1813,7 @@ ChatGPT Images 2.0을 우주 시대 로켓 광고로 표현한 빈티지한 레�
 
 ---
 
-### No. 39: 컨트리볼 호르무즈 해협 대치
+### No. 38: 컨트리볼 호르무즈 해협 대치
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1882,7 +1847,7 @@ ChatGPT Images 2.0을 우주 시대 로켓 광고로 표현한 빈티지한 레�
 
 ---
 
-### No. 40: 애니메이션 팝아트 스타일의 저항 포스터
+### No. 39: 애니메이션 팝아트 스타일의 저항 포스터
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1916,7 +1881,7 @@ ChatGPT Images 2.0을 우주 시대 로켓 광고로 표현한 빈티지한 레�
 
 ---
 
-### No. 41: 눈을 가린 마법사의 승리 포즈
+### No. 40: 눈을 가린 마법사의 승리 포즈
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -1950,7 +1915,7 @@ ChatGPT Images 2.0을 우주 시대 로켓 광고로 표현한 빈티지한 레�
 
 ---
 
-### No. 42: 일본 판타지 날개 달린 돼지 영화 포스터
+### No. 41: 일본 판타지 날개 달린 돼지 영화 포스터
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -1983,7 +1948,7 @@ ChatGPT Images 2.0을 우주 시대 로켓 광고로 표현한 빈티지한 레�
 
 ---
 
-### No. 43: 분위기 있는 검열된 실내 셀카 초상화
+### No. 42: 분위기 있는 검열된 실내 셀카 초상화
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2017,7 +1982,7 @@ ChatGPT Images 2.0을 우주 시대 로켓 광고로 표현한 빈티지한 레�
 
 ---
 
-### No. 44: 레트로 중국 어린 시절 추억 포스터
+### No. 43: 레트로 중국 어린 시절 추억 포스터
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2051,7 +2016,7 @@ ChatGPT Images 2.0을 우주 시대 로켓 광고로 표현한 빈티지한 레�
 
 ---
 
-### No. 45: 달 목욕탕 코미디 만화 페이지
+### No. 44: 달 목욕탕 코미디 만화 페이지
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2085,7 +2050,7 @@ ChatGPT Images 2.0을 우주 시대 로켓 광고로 표현한 빈티지한 레�
 
 ---
 
-### No. 46: 빈티지 일본 판타지 마법 신문
+### No. 45: 빈티지 일본 판타지 마법 신문
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2119,7 +2084,7 @@ ChatGPT Images 2.0을 우주 시대 로켓 광고로 표현한 빈티지한 레�
 
 ---
 
-### No. 47: 캐릭터 디자인 레퍼런스 시트
+### No. 46: 캐릭터 디자인 레퍼런스 시트
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2153,7 +2118,7 @@ ChatGPT Images 2.0을 우주 시대 로켓 광고로 표현한 빈티지한 레�
 
 ---
 
-### No. 48: 한국 스포츠 음료 연예인 광고 포스터
+### No. 47: 한국 스포츠 음료 연예인 광고 포스터
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2187,7 +2152,7 @@ ChatGPT Images 2.0을 우주 시대 로켓 광고로 표현한 빈티지한 레�
 
 ---
 
-### No. 49: 한국 식혜 패러디 광고 포스터
+### No. 48: 한국 식혜 패러디 광고 포스터
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2225,7 +2190,7 @@ ChatGPT Images 2.0을 우주 시대 로켓 광고로 표현한 빈티지한 레�
 
 ---
 
-### No. 50: 신체 검사 문제 레이아웃
+### No. 49: 신체 검사 문제 레이아웃
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2277,7 +2242,7 @@ ChatGPT Images 2.0을 우주 시대 로켓 광고로 표현한 빈티지한 레�
 
 ---
 
-### No. 51: 인디 만화책 페이지
+### No. 50: 인디 만화책 페이지
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2311,7 +2276,7 @@ ChatGPT Images 2.0을 우주 시대 로켓 광고로 표현한 빈티지한 레�
 
 ---
 
-### No. 52: 일본 정글 테마파크 패러디 포스터
+### No. 51: 일본 정글 테마파크 패러디 포스터
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2345,7 +2310,7 @@ ChatGPT Images 2.0을 우주 시대 로켓 광고로 표현한 빈티지한 레�
 
 ---
 
-### No. 53: 1960년대 프랑스 누벨바그 영화 포스터
+### No. 52: 1960년대 프랑스 누벨바그 영화 포스터
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2385,7 +2350,7 @@ ChatGPT Images 2.0을 우주 시대 로켓 광고로 표현한 빈티지한 레�
 
 ---
 
-### No. 54: 살아있는 지구 옆의 우주비행사
+### No. 53: 살아있는 지구 옆의 우주비행사
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2424,7 +2389,7 @@ ChatGPT Images 2.0을 우주 시대 로켓 광고로 표현한 빈티지한 레�
 
 ---
 
-### No. 55: 컬러 소년 만화 페이지
+### No. 54: 컬러 소년 만화 페이지
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2460,7 +2425,7 @@ ChatGPT Images 2.0을 우주 시대 로켓 광고로 표현한 빈티지한 레�
 
 ---
 
-### No. 56: 스팀펑크 빈티지 비디오 플랫폼 UI
+### No. 55: 스팀펑크 빈티지 비디오 플랫폼 UI
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2494,7 +2459,7 @@ ChatGPT Images 2.0을 우주 시대 로켓 광고로 표현한 빈티지한 레�
 
 ---
 
-### No. 57: 빈티지 스타일 한국 김밥 레시피 포스터
+### No. 56: 빈티지 스타일 한국 김밥 레시피 포스터
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2528,7 +2493,7 @@ ChatGPT Images 2.0을 우주 시대 로켓 광고로 표현한 빈티지한 레�
 
 ---
 
-### No. 58: 사실적인 맥도날드 셀카 인물 사진
+### No. 57: 사실적인 맥도날드 셀카 인물 사진
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2561,7 +2526,7 @@ ChatGPT Images 2.0을 우주 시대 로켓 광고로 표현한 빈티지한 레�
 
 ---
 
-### No. 59: 실감 나는 Sam's Club 쇼핑 스냅샷
+### No. 58: 실감 나는 Sam's Club 쇼핑 스냅샷
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2594,7 +2559,7 @@ ChatGPT Images 2.0을 우주 시대 로켓 광고로 표현한 빈티지한 레�
 
 ---
 
-### No. 60: 스팀펑크 ElectroVid 홈페이지 목업
+### No. 59: 스팀펑크 ElectroVid 홈페이지 목업
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2628,7 +2593,7 @@ AI 이미지 텍스트 렌더링에 관한 레트로 퓨처리즘 웹 UI 콘셉�
 
 ---
 
-### No. 61: 빈티지 프랑스 크레페 레시피 포스터
+### No. 60: 빈티지 프랑스 크레페 레시피 포스터
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2662,7 +2627,7 @@ AI 이미지 텍스트 렌더링에 관한 레트로 퓨처리즘 웹 UI 콘셉�
 
 ---
 
-### No. 62: 사계절 연속 파노라마
+### No. 61: 사계절 연속 파노라마
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2700,7 +2665,7 @@ AI 이미지 텍스트 렌더링에 관한 레트로 퓨처리즘 웹 UI 콘셉�
 
 ---
 
-### No. 63: 캐릭터 레퍼런스를 활용한 미니멀리즘 영화 포스터
+### No. 62: 캐릭터 레퍼런스를 활용한 미니멀리즘 영화 포스터
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2756,7 +2721,7 @@ AI 이미지 텍스트 렌더링에 관한 레트로 퓨처리즘 웹 UI 콘셉�
 
 ---
 
-### No. 64: 자전거를 타는 기하학적 새
+### No. 63: 자전거를 타는 기하학적 새
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2789,7 +2754,7 @@ AI 이미지 텍스트 렌더링에 관한 레트로 퓨처리즘 웹 UI 콘셉�
 
 ---
 
-### No. 65: 디스플레이 스탠드를 데크 위로 이동
+### No. 64: 디스플레이 스탠드를 데크 위로 이동
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2822,7 +2787,7 @@ AI 이미지 텍스트 렌더링에 관한 레트로 퓨처리즘 웹 UI 콘셉�
 
 ---
 
-### No. 66: 치비 상어 어드벤처 영화 포스터
+### No. 65: 치비 상어 어드벤처 영화 포스터
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2856,7 +2821,7 @@ AI 이미지 텍스트 렌더링에 관한 레트로 퓨처리즘 웹 UI 콘셉�
 
 ---
 
-### No. 67: 청소년을 위한 블랙홀 물리학 인포그래픽
+### No. 66: 청소년을 위한 블랙홀 물리학 인포그래픽
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -2895,7 +2860,7 @@ AI 이미지 텍스트 렌더링에 관한 레트로 퓨처리즘 웹 UI 콘셉�
 
 ---
 
-### No. 68: 인지 편향 관련 Instagram 인포그래픽
+### No. 67: 인지 편향 관련 Instagram 인포그래픽
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2929,7 +2894,7 @@ AI 이미지 텍스트 렌더링에 관한 레트로 퓨처리즘 웹 UI 콘셉�
 
 ---
 
-### No. 69: Albedo 코스프레 인스타그램 스냅샷
+### No. 68: Albedo 코스프레 인스타그램 스냅샷
 
 ![Language-ZH](https://img.shields.io/badge/Language-ZH-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2963,7 +2928,7 @@ AI 이미지 텍스트 렌더링에 관한 레트로 퓨처리즘 웹 UI 콘셉�
 
 ---
 
-### No. 70: 노을 지는 학교 옥상의 고양이 소녀 애니메이션
+### No. 69: 노을 지는 학교 옥상의 고양이 소녀 애니메이션
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -2997,7 +2962,7 @@ AI 이미지 텍스트 렌더링에 관한 레트로 퓨처리즘 웹 UI 콘셉�
 
 ---
 
-### No. 71: 3종 뷰티 모바일 랜딩 페이지
+### No. 70: 3종 뷰티 모바일 랜딩 페이지
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3031,7 +2996,7 @@ AI로 생성한 코스메틱 브랜드 랜딩 페이지 콘셉트를 소셜 미�
 
 ---
 
-### No. 72: 다양한 산업 분야를 아우르는 일본 광고 콜라주
+### No. 71: 다양한 산업 분야를 아우르는 일본 광고 콜라주
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3065,7 +3030,7 @@ AI로 생성한 코스메틱 브랜드 랜딩 페이지 콘셉트를 소셜 미�
 
 ---
 
-### No. 73: 미래지향적 사이버펑크 음악 시장
+### No. 72: 미래지향적 사이버펑크 음악 시장
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3105,7 +3070,7 @@ AI로 생성한 코스메틱 브랜드 랜딩 페이지 콘셉트를 소셜 미�
 
 ---
 
-### No. 74: 4컷 로맨틱 코미디 만화 페이지
+### No. 73: 4컷 로맨틱 코미디 만화 페이지
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3138,7 +3103,7 @@ AI로 생성한 코스메틱 브랜드 랜딩 페이지 콘셉트를 소셜 미�
 
 ---
 
-### No. 75: 분위기 있는 해안 도로 여행 인물 사진
+### No. 74: 분위기 있는 해안 도로 여행 인물 사진
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3172,7 +3137,7 @@ AI로 생성한 코스메틱 브랜드 랜딩 페이지 콘셉트를 소셜 미�
 
 ---
 
-### No. 76: 럭셔리 패션 북 스프레드
+### No. 75: 럭셔리 패션 북 스프레드
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3206,7 +3171,7 @@ AI로 생성한 코스메틱 브랜드 랜딩 페이지 콘셉트를 소셜 미�
 
 ---
 
-### No. 77: ChatGPT 가 있는 2000년대 초반 컴퓨터 실습실
+### No. 76: ChatGPT 가 있는 2000년대 초반 컴퓨터 실습실
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3240,7 +3205,7 @@ AI로 생성한 코스메틱 브랜드 랜딩 페이지 콘셉트를 소셜 미�
 
 ---
 
-### No. 78: 까마귀와 강아지가 함께하는 초현실적인 테라스 인물 사진
+### No. 77: 까마귀와 강아지가 함께하는 초현실적인 테라스 인물 사진
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3274,7 +3239,7 @@ AI로 생성한 코스메틱 브랜드 랜딩 페이지 콘셉트를 소셜 미�
 
 ---
 
-### No. 79: 학술 경제학 차트 시뮬레이션
+### No. 78: 학술 경제학 차트 시뮬레이션
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3308,7 +3273,7 @@ AI로 생성한 코스메틱 브랜드 랜딩 페이지 콘셉트를 소셜 미�
 
 ---
 
-### No. 80: 레오나르도 다 빈치의 모나리자 작업
+### No. 79: 레오나르도 다 빈치의 모나리자 작업
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3359,7 +3324,7 @@ AI로 생성한 코스메틱 브랜드 랜딩 페이지 콘셉트를 소셜 미�
 
 ---
 
-### No. 81: 검은 드레스를 입고 춤추는 여성
+### No. 80: 검은 드레스를 입고 춤추는 여성
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3393,7 +3358,7 @@ AI로 생성한 코스메틱 브랜드 랜딩 페이지 콘셉트를 소셜 미�
 
 ---
 
-### No. 82: 레퍼런스 라운지에 애니메이션 소녀 추가하기
+### No. 81: 레퍼런스 라운지에 애니메이션 소녀 추가하기
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3427,7 +3392,7 @@ AI로 생성한 코스메틱 브랜드 랜딩 페이지 콘셉트를 소셜 미�
 
 ---
 
-### No. 83: Velvedia 캐릭터 참조 시트
+### No. 82: Velvedia 캐릭터 참조 시트
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3467,7 +3432,7 @@ AI로 생성한 코스메틱 브랜드 랜딩 페이지 콘셉트를 소셜 미�
 
 ---
 
-### No. 84: 영화적 장면 속 반려동물
+### No. 83: 영화적 장면 속 반려동물
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3507,7 +3472,7 @@ AI로 생성한 코스메틱 브랜드 랜딩 페이지 콘셉트를 소셜 미�
 
 ---
 
-### No. 85: 추상 예술 과학 그래프
+### No. 84: 추상 예술 과학 그래프
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3559,7 +3524,7 @@ Jean-Michel Basquiat의 독특한 스타일과 Voynich manuscript의 미학을 �
 
 ---
 
-### No. 86: 레트로 픽셀 산악 계곡
+### No. 85: 레트로 픽셀 산악 계곡
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3592,7 +3557,7 @@ Jean-Michel Basquiat의 독특한 스타일과 Voynich manuscript의 미학을 �
 
 ---
 
-### No. 87: 8컷 GPT-Image-2 만화 프로모션
+### No. 86: 8컷 GPT-Image-2 만화 프로모션
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3626,7 +3591,7 @@ Jean-Michel Basquiat의 독특한 스타일과 Voynich manuscript의 미학을 �
 
 ---
 
-### No. 88: 모던한 아이스 커피 광고 디자인
+### No. 87: 모던한 아이스 커피 광고 디자인
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3660,7 +3625,7 @@ Jean-Michel Basquiat의 독특한 스타일과 Voynich manuscript의 미학을 �
 
 ---
 
-### No. 89: 일본어 AI 클리닉 진료 명세서
+### No. 88: 일본어 AI 클리닉 진료 명세서
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3694,7 +3659,7 @@ AI 모델을 위한 사실적인 일본어 의료 명세서 패러디로, 유머
 
 ---
 
-### No. 90: 일본어 AI 모델 처방전
+### No. 89: 일본어 AI 모델 처방전
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3815,7 +3780,7 @@ AI 모델을 위한 유머러스한 일본어 처방전 양식을 담은 사실�
 
 ---
 
-### No. 91: ChatGPT 처방전 세트 (유머)
+### No. 90: ChatGPT 처방전 세트 (유머)
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3862,7 +3827,7 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
-### No. 92: Gatebox3 홀로그램 기기 광고
+### No. 91: Gatebox3 홀로그램 기기 광고
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3895,7 +3860,7 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
-### No. 93: 감성적인 일본 영화 전단지 프롬프트
+### No. 92: 감성적인 일본 영화 전단지 프롬프트
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -3929,7 +3894,7 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
-### No. 94: 검열된 오피스 만화 대치 상황
+### No. 93: 검열된 오피스 만화 대치 상황
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3962,7 +3927,7 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
-### No. 95: 귀여운 아침 인사 피규어 스티커
+### No. 94: 귀여운 아침 인사 피규어 스티커
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -3995,7 +3960,7 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
-### No. 96: 일본식 4분할 힐링 광고 콜라주
+### No. 95: 일본식 4분할 힐링 광고 콜라주
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4029,7 +3994,7 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
-### No. 97: VINCO 에디토리얼 무드보드 스크린샷
+### No. 96: VINCO 에디토리얼 무드보드 스크린샷
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4069,7 +4034,7 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
-### No. 98: 기술 튜토리얼 썸네일 및 UI 목업
+### No. 97: 기술 튜토리얼 썸네일 및 UI 목업
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4103,7 +4068,7 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
-### No. 99: 가을 공원에서 독서하는 모습의 스톡 사진
+### No. 98: 가을 공원에서 독서하는 모습의 스톡 사진
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4137,7 +4102,7 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
-### No. 100: 그린 스크린 앞의 영화 같은 그룹
+### No. 99: 그린 스크린 앞의 영화 같은 그룹
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4170,7 +4135,7 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
-### No. 101: 당나라 왕비와 미니언즈의 공필화
+### No. 100: 당나라 왕비와 미니언즈의 공필화
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4204,7 +4169,7 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
-### No. 102: 흰 숫양을 안고 있는 판타지 여성
+### No. 101: 흰 숫양을 안고 있는 판타지 여성
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4238,7 +4203,7 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
-### No. 103: 핑크 카와이 아이돌 립스틱 초상화
+### No. 102: 핑크 카와이 아이돌 립스틱 초상화
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4272,7 +4237,7 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
-### No. 104: 모던 광고 레이아웃 디자인
+### No. 103: 모던 광고 레이아웃 디자인
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4310,7 +4275,7 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
-### No. 105: World of Warcraft 스타일의 레이드
+### No. 104: World of Warcraft 스타일의 레이드
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4344,7 +4309,7 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
-### No. 106: 퀀텀 캣 만화
+### No. 105: 퀀텀 캣 만화
 
 ![Language-JA](https://img.shields.io/badge/Language-JA-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4378,7 +4343,7 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
-### No. 107: 푸른 머리 애니메이션 캐릭터 시트
+### No. 106: 푸른 머리 애니메이션 캐릭터 시트
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4412,7 +4377,7 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
-### No. 108: 향수를 불러일으키는 소프트웨어 인터페이스
+### No. 107: 향수를 불러일으키는 소프트웨어 인터페이스
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4446,7 +4411,7 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
-### No. 109: 귀여운 양 소녀 오피스 만화 페이지
+### No. 108: 귀여운 양 소녀 오피스 만화 페이지
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4492,7 +4457,7 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
-### No. 110: 애니메이션 스타일 석양 영화 포스터
+### No. 109: 애니메이션 스타일 석양 영화 포스터
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4526,7 +4491,7 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
-### No. 111: 초보자를 위한 동전 수집 만화 페이지
+### No. 110: 초보자를 위한 동전 수집 만화 페이지
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4560,7 +4525,7 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
-### No. 112: 픽셀 아트 영화 포스터 프롬프트
+### No. 111: 픽셀 아트 영화 포스터 프롬프트
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4594,7 +4559,7 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
-### No. 113: 와이드바디 Volvo 240 사양 보드
+### No. 112: 와이드바디 Volvo 240 사양 보드
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4634,7 +4599,7 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
-### No. 114: 자전거를 타는 미니멀한 펠리컨
+### No. 113: 자전거를 타는 미니멀한 펠리컨
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4667,7 +4632,7 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
-### No. 115: 귀여운 4컷 고양이 질투 만화
+### No. 114: 귀여운 4컷 고양이 질투 만화
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4700,7 +4665,7 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
-### No. 116: 108종의 치비 판타지 만다라
+### No. 115: 108종의 치비 판타지 만다라
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4737,7 +4702,7 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
-### No. 117: 곱셈 도미노 교실 활동
+### No. 116: 곱셈 도미노 교실 활동
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 
@@ -4770,7 +4735,7 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
-### No. 118: 출력 가능한 곱셈 도미노 학습지
+### No. 117: 출력 가능한 곱셈 도미노 학습지
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4804,7 +4769,7 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
-### No. 119: 다중 페이지 브랜드 키트 생성기
+### No. 118: 다중 페이지 브랜드 키트 생성기
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4856,7 +4821,7 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
-### No. 120: 빈티지 몰타 여행 포스터
+### No. 119: 빈티지 몰타 여행 포스터
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
@@ -4890,11 +4855,44 @@ ChatGPT를 위한 유머러스한 일본식 의약품 처방전 세트를 담은
 
 ---
 
+### No. 120: 고양이에서 사람으로의 초상화 변환
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 설명
+
+이 프롬프트는 고양이 참조 사진을 실사 같은 사람 버전으로 변환하며, 원본의 포즈, 구도, 배경을 유지하여 재미있는 반려동물-사람 초상화를 만들어 줍니다.
+
+#### 📝 프롬프트
+
+```
+제공된 참조 이미지를 사용하여 고양이를 실사 같은 사람 초상화로 변환하되, 동일한 휴식 자세, 카메라 앵글, 프레이밍, 그리고 푹신한 청록색 의자 배경을 그대로 유지하세요. 고양이의 주황색과 흰색 패턴을 사람의 외형에 반영하여, 따뜻한 진저 컬러의 머리카락을 가진 밝은 피부 톤의 젊은 여성으로 표현하고 표정은 부드럽고 차분하게 설정하세요. 편안한 오프 화이트 색상의 라운지웨어를 입히되, 헐렁한 니트 V넥 스웨터 1벌과 크림색 드로스트링 팬츠 1벌을 착용시키고 의자에 자연스럽게 앉아 있는 편안한 자세를 연출하세요. 실사 같은 느낌으로, 부드러운 실내 자연광을 활용하여 에디토리얼 라이프스타일 사진 퀄리티로 제작하세요.
+```
+
+#### 🖼️ 생성된 이미지
+
+##### Image 1
+
+<div align="center">
+<img src="https://static.atlascloud.ai/prompt/gpt-image2/images/14670_1.jpg" width="600" alt="고양이에서 사람으로의 초상화 변환 - Image 1">
+</div>
+
+#### 📌 상세 정보
+
+- **작성자:** [Bojan Tunguz](https://x.com/tunguz)
+- **출처:** [Twitter Post](https://x.com/tunguz/status/2046707703481852106#reversed-1)
+- **게시일:** 2026년 4월 21일
+- **언어:** EN
+
+**[👉 지금 시도하기 →](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=ko-KR&id=14670&utm_source=github&utm_campaign=awesome-gpt-image-2-prompts)**
+
+---
+
 ## 📚 더 많은 프롬프트
 
 <div align="center">
 
-### 🎯 1020 여기에 표시되지 않은 더 많은 프롬프트가 있습니다
+### 🎯 1019 여기에 표시되지 않은 더 많은 프롬프트가 있습니다
 
 GitHub 콘텐츠 길이 제한으로 인해 이 README에는 일반 프롬프트 상위 120개만 표시됩니다.
 
@@ -4969,6 +4967,6 @@ GitHub 콘텐츠 길이 제한으로 인해 이 README에는 일반 프롬프트
 **[📝 프롬프트 제출](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts/issues/new?template=prompt.yml)** •
 **[⭐ 이 저장소에 스타 추가](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)**
 
-<sub>🤖 이 README는 자동으로 생성됩니다. 마지막 업데이트: 2026-12-16T08:01:18.367Z</sub>
+<sub>🤖 이 README는 자동으로 생성됩니다. 마지막 업데이트: 2026-12-17T04:51:39.896Z</sub>
 
 </div>
